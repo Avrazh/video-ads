@@ -21,7 +21,7 @@ Repot används för att ta fram videoannonser för RESET tillsammans med Avraz. 
 ## Arbetsflöde
 - Nytt material i `assets/inbox/`: titta på det, flytta till rätt mapp under `assets/` med namn enligt README, och notera vad det är.
 - Ny annons: kopiera `ads/_mall/` till `ads/NNN-kort-namn/` (nästa lediga nummer). Fyll i README.md (koncept, hook, målgrupp) och skapa `v1/ad.yaml`.
-- Bygg: `python3 tools/build_ad.py ads/NNN-.../vX/ad.yaml` (se `tools/README.md`). Granska med en contact sheet (ffmpeg tile) innan leverans.
+- Bygg: `python3 tools/build_ad.py ads/NNN-.../vX/ad.yaml` (se `tools/README.md`). Granska med en contact sheet (ffmpeg tile) innan leverans: text och logga får inte täcka ansikten eller produkten – flytta med `style: {text_y: ..., watermark: false}` per scen.
 - Nya versioner = ny mapp `vX`, ändra aldrig en levererad version.
 - Uppdatera hook-banken och `results/log.md` när något testas.
 - Stora filer: max ~50 MB per fil i git. Komprimera källvideor vid behov (H.264, 1080p).
