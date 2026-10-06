@@ -50,12 +50,14 @@ När båda filerna finns klipper Claude in "Reset Move." i pausen och tajmar om 
 ## Ny röst (v4) – manus
 Samma röst som annons 001 (ElevenLabs Elin – Neutral and Clear) så att RESET får en igenkännbar röst. Klistra in hela texten på en gång:
 ```
-Luktar dina skor? Tipset alla ger är bikarbonat.
-Men det dammar överallt… och lukten?
+Luktar dina skor? Alla säger samma sak: häll i bikarbonat.
+Men det dammar överallt… och luktar de verkligen bättre?
 Det finns ett enklare sätt.
 Reset Move tar bort dålig lukt – och fräschar upp.
 Inget damm. Bara fräscha skor.
 ```
+Varför: rad 1 ger sammanhanget (alla har hört tipset), rad 2 är en fråga folk vill svara på i kommentarerna (debatt = spridning), sedan lösning och en kort, slagkraftig avslutning.
+Hook-variant att A/B-testa (byt bara rad 1): `Du vet de där skorna som ingen vill sitta bredvid? Alla säger: häll i bikarbonat.`
 Om "Reset Move" får svenskt uttal: generera om raden som `Ri-sett Moov tar bort dålig lukt – och fräschar upp.`
 I v4 uppdateras texten i bild och slutbilden till "Tar bort dålig lukt och fräschar upp." (4:5 + 9:16).
 
