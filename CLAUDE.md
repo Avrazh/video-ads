@@ -26,6 +26,19 @@ Repot används för att ta fram videoannonser för RESET tillsammans med Avraz. 
 - Uppdatera hook-banken och `results/log.md` när något testas.
 - Stora filer: max ~50 MB per fil i git. Komprimera källvideor vid behov (H.264, 1080p).
 
+## Produktionsflöde
+1. **Claude** skriver koncept, inspelningslista med prompter (Seedream-startbild + videorörelse) och ElevenLabs-manus i `ads/NNN-.../README.md`.
+2. **Avraz** genererar i OpenArt (Seedream för startbild → videomodell för rörelse) och röst i ElevenLabs manuellt, laddar upp i Drive `video/`.
+3. **Claude** hämtar, sorterar in i `assets/`, klipper, lägger text, ljudeffekter och slutbild.
+
+Riktlinjer för AI-klipp (ge dessa till Avraz i promptlistorna):
+- 9:16, minst 720p (helst 1080p), 5–10 s, en händelse per klipp, lugn kamera.
+- Flaskan med tydlig RESET-etikett i startbilden (använd produktbild som referens) – annars hittar AI:n på en egen flaska.
+- Ingen text i genererade bilder/videor – Claude lägger all text.
+- 2–3 varianter per scen. Undvik att händer vrider/greppar om flaskan.
+
+ElevenLabs-manus: skriv med `<break time="..s" />`, utan pris och utan webbadress, och tajma mot scenlängderna.
+
 ## Avraz regler för annonser
 - **Inga riktiga foton** på produkten – använd bara genererade (AI) bilder, de ser mer professionella ut.
 - **Inget pris i videon** – varken i bild eller voiceover.
