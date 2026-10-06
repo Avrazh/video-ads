@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | v3 klar (4:5 + 9:16, röst: Adam) – v4 väntar på ny röst (Elin), se manus nedan |
+| **Status** | v4 klar (9:16 + 4:5, röst: Elin) – redo att publicera |
 | **Produkt** | MOVE |
 | **Målgrupp** | Alla med luktande skor – tränande, föräldrar, pendlare |
 | **Plattform & format** | 4:5 för Meta-flödet (annonser) · 9:16 för Reels/TikTok (organisk spridning) · 14,7 s |
@@ -96,4 +96,5 @@ Den blir första scenen med texten "Luktar dina skor?".
 |---|---|---|---|
 | v1 | 2026-10-07 | 4:5, text + ljudeffekter | `v1/reset-003-v1-4x5.mp4` |
 | v2 | 2026-10-07 | Förklarande början, "Tar bort dålig lukt.", ingen engelsk tagline. 4:5 och 9:16 | `v2/reset-003-v2-4x5.mp4`, `v2/reset-003-v2-9x16.mp4` |
+| v4 | 2026-10-07 | Ny röst (Elin, samma som 001), raden om dammet struken, "Reset Move tar bort dålig lukt – och fräschar upp.", MOVE-bild på "…och fräschar upp", slutbild "Tar bort dålig lukt och fräschar upp." (15,8 s) | `v4/reset-003-v4-9x16.mp4`, `v4/reset-003-v4-4x5.mp4` |
 | v3 | 2026-10-07 | Svensk voiceover (ElevenLabs Adam), bilderna tajmade efter rösten, pausen för produktnamnet kortad, sprayscen med MOVE inlagd (18,2 s) | `v3/reset-003-v3-4x5.mp4`, `v3/reset-003-v3-9x16.mp4` |

@@ -1,0 +1,49 @@
+# v4: ny röst (ElevenLabs Elin, hastighet 1,1) – samma röst som annons 001. Kortare: raden om dammet struken.
+# Bygg: python3 tools/build_ad.py ads/003-bikarbonat-i-skorna/v4/ad-9x16.yaml
+output: ads/003-bikarbonat-i-skorna/v4/reset-003-v4-9x16.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false}
+
+audio:
+  voiceover_parts:   # tider i ljudfilen
+    - {file: &vo assets/audio/voiceover/reset-003-v4-elin.mp3, start: 0.03, end: 1.40}   # Luktar dina skor?
+    - {file: *vo, start: 2.48, end: 4.13}    # Alla säger samma sak:
+    - {file: *vo, start: 4.35, end: 5.87}    # häll i bikarbonat.
+    - {file: *vo, start: 6.32, end: 8.27}    # Men det finns ett enklare sätt.
+    - {file: *vo, start: 9.26, end: 12.99}   # Reset Move tar bort dålig lukt – och fräschar upp.
+    - {file: *vo, start: 13.98, end: 15.06}  # Inget damm.
+    - {file: *vo, start: 15.57, end: 17.10}  # Bara fräscha skor.
+  loudness: -16
+  sfx:
+    - {file: assets/audio/sfx/pudder.wav, at: 1.70}
+    - {file: assets/audio/sfx/pudder.wav, at: 3.05, volume: -3}
+    - {file: assets/audio/sfx/whoosh.wav, at: 4.45, volume: -5}
+    - {file: assets/audio/sfx/spray.wav, at: 4.65, volume: -4}
+    - {file: assets/audio/sfx/spray.wav, at: 5.60}
+    - {file: assets/audio/sfx/ding.wav, at: 10.30, volume: -7}
+
+# Rösten efter klippning: Luktar dina skor? 0,1–1,2 · Alla säger samma sak: 1,6–2,9 · häll i bikarbonat. 3,1–4,4 ·
+# Men det finns ett enklare sätt. 4,7–6,3 · Reset Move tar bort dålig lukt – 6,7–8,8 · och fräschar upp. 9,2–10,0 ·
+# Inget damm. 10,4–11,2 · Bara fräscha skor. 11,5–12,5. Bilderna byter i pauserna.
+segments:
+  - {source: &bik assets/video/ads/reset-000-bikarbonat-i-skorna.mp4, start: 0.40, dur: 1.30, out: 1.37,
+     crop: &band "crop=1080:604:0:658", fit: blur, text: "Luktar dina skor?", style: {text_y: 0.25, text_size: 92}}
+  - {source: *bik, start: 1.70, dur: 1.65, crop: *band, fit: blur, text: "Alla säger samma sak:", style: {text_y: 0.25}}
+  - {source: *bik, start: 5.00, dur: 1.53, crop: *band, fit: blur, text: "häll i bikarbonat.", style: {text_y: 0.25}}
+  - {image: assets/images/lifestyle/ai-move-hand-sprayar-sneakers.jpg, dur: 1.00, focus: [0.78, 0.5],
+     text: "Men det finns ett\nenklare sätt.", style: {text_y: 0.64}}
+  - {source: &mol assets/video/footage/ai-move-spray-luktmolekyler-forsvinner.mp4, start: 0.00, dur: 0.95,
+     text: "Men det finns ett\nenklare sätt.", style: {text_y: 0.6}}
+  - {source: *mol, start: 1.00, dur: 2.47, text: "Tar bort dålig lukt", style: {text_y: 0.22}}
+  - {image: assets/images/lifestyle/ai-move-sneakers-gymvaska.jpg, dur: 1.26,
+     text: "…och fräschar upp.", style: {text_y: 0.18}}
+  - {source: *mol, start: 3.75, dur: 1.25, out: 2.60, text: "Inget damm.\nBara fräscha skor.", style: {text_y: 0.18}}
+
+endcard:
+  packshot: assets/images/packshots/ai-move-narbild.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "MOVE · för skor, gymkläder & väskor"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 3.0
