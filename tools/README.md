@@ -25,6 +25,7 @@ Kräver `ffmpeg`, Python 3 med `Pillow` och `PyYAML`, samt typsnittet Inter.
 
 ### Scener
 - **Videoklipp:** `source`, `start`, `dur` (sekunder ur källan), valfritt `out` (visningstid, längre = slow motion), `crop` (ffmpeg `crop=w:h:x:y` i källans pixlar), `blur` (lista med `[x, y, w, h]` att sudda), `text`.
+- `fit: blur` visar hela klippet i full bredd på en suddig, mörkad kopia av sig självt (för liggande klipp i stående format); `offset_y` flyttar bilden (andel av höjden).
 - **Stillbild:** `image`, `dur`, `text` – får en långsam inzoomning.
 - `text` med `\n` ger egna radbrytningar.
 - `style` per scen skriver över den globala stilen, t.ex. `style: {text_y: 0.56, watermark: false}` när texten annars hamnar på ett ansikte.
