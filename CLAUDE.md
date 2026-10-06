@@ -52,8 +52,8 @@ Riktlinjer för AI-klipp (ge dessa till Avraz i promptlistorna):
 ElevenLabs-manus: skriv som **talspråk** (kommatecken och "…" i stället för punkt efter varje ord, hela meningar), utan pris och utan webbadress. Använd få eller inga `<break>`-taggar – Claude kortar/förlänger pauserna i klippningen (`voiceover_parts`). Korta hackiga fraser och långa pauser gör rösten robotisk.
 - Föreslå inställningar: hastighet 1,0–1,05, stabilitet 40–45, likhet 75, stil 0–15. Mest naturligt: Avraz läser in texten själv och kör den genom ElevenLabs Voice Changer.
 - **Produktnamn ska uttalas på engelska** (Reset, Move, Wear, Night, Home). Skriv dem aldrig i versaler (kan läsas bokstav för bokstav).
-  Lägg namnet som **egen mening** och ge två tagningar: den svenska med en paus där namnet ska in, och en separat engelsk tagning (t.ex. `Reset Move.`) med samma röst. Claude klipper in namnet i pausen.
-  Alternativ: fonetisk stavning i den svenska texten, t.ex. `Ri-sett Moov` (Avraz testar och väljer).
+  Avraz vill ha namnet **inne i meningen**, t.ex. `Reset tar bort dålig lukt.` Ge en fonetisk reservrad (`Ri-sett tar bort dålig lukt.` / `Ri-sett Moov …`) att generera om ifall uttalet blir svenskt.
+  Sista utväg: separat engelsk tagning (`Reset.`) med samma röst som Claude klipper in.
 
 ## Avraz regler för annonser
 - **Inga riktiga foton** på produkten – använd bara genererade (AI) bilder, de ser mer professionella ut.
