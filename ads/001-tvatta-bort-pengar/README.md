@@ -20,12 +20,14 @@ Spargrisen i tvättmaskinen: varje onödig tvätt kostar el, vatten, tvättmedel
 | v1 | 2026-10-06 | Original från InShot (21 s). Analys: `v1/analys.md` | `assets/video/ads/reset-001-v1-original.mp4` |
 | v2 | 2026-10-06 | Omklippt, text i bild, logga, ny slutbild, utan ljud (17 s) | `v2/reset-001-v2-utan-ljud.mp4` |
 | v2 | 2026-10-06 | Tajmad efter ElevenLabs-voiceover (24 s) | `v2/reset-001-v2.mp4` (bygg: `v2/ad.yaml`) |
+| v3 | 2026-10-06 | Som v2, slutbild med riktigt produktfoto (3-pack) | `v3/reset-001-v3.mp4` (bygg: `v3/ad.yaml`) |
 
 ## Kvar att göra
 - [ ] Lyssna igenom slutet ("På resetlabs punkt se" verkar kort i ljudfilen)
 - [ ] Lägga på musik
 - [ ] Nya sprayklipp (kavaj, säng, soffa) så alla varianter visas
-- [ ] Stående packshot med alla fyra → 4-pack 599 kr
+- [x] Riktigt produktfoto i slutbilden (v3)
+- [ ] Bekräfta pris för 3-pack (449 eller 399 kr?)
 
 ## Resultat
 Se `results/log.md`.

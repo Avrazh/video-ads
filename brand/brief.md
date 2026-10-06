@@ -19,7 +19,9 @@
 
 Paket: 2-pack (MOVE+WEAR) 299 kr · 3-pack (MOVE+WEAR+NIGHT) 449 kr · 4-pack (alla) 599 kr
 
-- **Fri frakt / erbjudanden / rabattkoder just nu:** TODO
+> ⚠️ **Prisfråga:** Google Doc "Priser" (Drive, sep 2026) säger 3-pack **399 kr** (exkl. frakt), HOME 249 kr, 4-pack **549 kr** inkl. frakt, fri frakt över 400 kr, inget 2-pack. Vilka priser gäller? TODO
+
+- **Fri frakt / erbjudanden / rabattkoder just nu:** Enligt Priser-dokumentet: fri frakt över 400 kr. Bekräfta. TODO
 - **Leveranstid:** TODO
 - **Vilken produkt/paket vill ni helst sälja mest?** TODO
 
@@ -56,6 +58,8 @@ Beskriv 2–4 typiska kunder. Exempel att utgå från:
 - **Musikstil:** TODO
 
 ## 7. Kanaler och mål
+- **Mål till årsskiftet 2026/2027:** 1 000 ordrar = godkänt, 2 000 = jättebra (från Priser-dokumentet)
+- **UGC-plan:** ge bort ca 130 produkter till personer som gör videor; ge dem färdiga repliker att säga
 - **Plattformar:** Meta (Reels/Stories/Feed) / TikTok / YouTube? TODO
 - **Mål:** köp / trafik / kännedom? TODO
 - **Budget per månad (ungefär):** TODO

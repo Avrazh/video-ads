@@ -1,0 +1,36 @@
+# Bygg: python3 tools/build_ad.py ads/001-tvatta-bort-pengar/v3/ad.yaml
+# v3: som v2 men slutbilden använder riktigt produktfoto
+output: ads/001-tvatta-bort-pengar/v3/reset-001-v3.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+
+audio:
+  voiceover: assets/audio/voiceover/reset-001-v2-sanna-calm.mp3
+  # music: assets/audio/music/....mp3
+  # music_volume: -20      # dB under rösten
+  loudness: -16
+
+# source/start/dur = vilket klipp och vilken del (sekunder i källfilen)
+# out = hur länge det visas i annonsen (längre än dur = slow motion)
+# crop = ffmpeg-beskärning i källans pixlar, blur = [x, y, bredd, höjd] att sudda
+segments:
+  - {source: &v1 assets/video/ads/reset-001-v1-original.mp4, start: 0.00, dur: 1.55, text: "Du tvättar\nbort pengar."}
+  - {source: *v1, start: 3.10, dur: 0.95, text: "El.", crop: "crop=750:1333:165:450",
+     blur: [[540, 670, 240, 60], [180, 890, 400, 360], [740, 740, 120, 120]]}
+  - {source: *v1, start: 4.10, dur: 0.88, out: 1.06, text: "Vatten."}
+  - {source: *v1, start: 5.00, dur: 0.97, out: 1.29, text: "Tvättmedel.", crop: "crop=608:1080:150:300"}
+  - {source: *v1, start: 6.00, dur: 1.00, text: "…och plaggen slits ut.", blur: [[380, 80, 320, 90]]}
+  - {source: *v1, start: 7.45, dur: 0.84, text: "…och plaggen slits ut."}
+  - {source: *v1, start: 14.92, dur: 1.40, out: 2.79, text: "Men de flesta kläder\när inte smutsiga."}
+  - {source: *v1, start: 11.92, dur: 1.45, text: "De luktar bara.", blur: [[330, 380, 260, 80]]}
+  - {source: *v1, start: 10.04, dur: 1.84, out: 2.93, text: "Spraya.\nLukten är borta."}
+  - {source: *v1, start: 13.42, dur: 1.47, out: 2.50, text: "Ingen tvätt.\nIngen torkning."}
+  - {source: *v1, start: 16.34, dur: 1.68, out: 2.99, text: "Don't wash.\nJust reset."}
+
+endcard:
+  packshot: assets/images/packshots/foto-3-pack-move-wear-night-beskuren.jpg
+  tagline: "Don't wash. Just reset."
+  offer: "MOVE + WEAR + NIGHT  ·  449 kr"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 4.65

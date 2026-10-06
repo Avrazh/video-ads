@@ -1,0 +1,135 @@
+# Katalog över material
+
+Översiktsbild finns i varje mapp: `_oversikt.jpg`. Källa: Google Drive-mappen **branding** (se `CLAUDE.md`).
+
+## Produktbilder (packshots)
+`assets/images/packshots/` – `foto-*` = riktiga foton (bäst för slutbilder, `-beskuren` passar endcard). `ai-*` = AI-genererade.
+
+| Fil | Storlek |
+|---|---|
+| `3-pack-move-wear-night-liggande.png` | 1080×720 (liggande) |
+| `ai-ai-3-pack-rosa.jpg` | 1536×1024 (liggande) |
+| `ai-ai-3-pack-staende.jpg` | 1080×1920 (9:16) |
+| `ai-ai-3-pack-sten.jpg` | 1536×1024 (liggande) |
+| `ai-ai-4-pack-alla-fyra.jpg` | 1536×1024 (liggande) |
+| `ai-ai-move-narbild.jpg` | 1122×1402 (stående) |
+| `ai-ai-move-rosa-staende.jpg` | 1080×1920 (9:16) |
+| `foto-3-pack-move-wear-night-beskuren.jpg` | 1351×1200 (liggande) |
+| `foto-3-pack-move-wear-night.jpg` | 1351×2400 (9:16) |
+| `foto-4-pack-alla-fyra-beskuren.jpg` | 1351×1220 (liggande) |
+| `foto-4-pack-alla-fyra.jpg` | 1351×2400 (9:16) |
+| `foto-4-pack-home-liggande.jpg` | 1351×2400 (9:16) |
+| `foto-night.jpg` | 1351×2400 (9:16) |
+| `foto-wear.jpg` | 1351×2400 (9:16) |
+| `fraktkartong.png` | 929×773 (liggande) |
+
+## Lifestyle-scener
+`assets/images/lifestyle/` – Scener utan text. Stående 9:16 passar direkt som `image:`-scen i ad.yaml. Prefix = variant.
+
+| Fil | Storlek |
+|---|---|
+| `ai-home-golden-i-soffan.jpg` | 1080×1920 (9:16) |
+| `ai-home-hand-sprayar-kudde.jpg` | 1254×1254 (kvadrat) |
+| `ai-home-hund-i-soffan.jpg` | 1080×1920 (9:16) |
+| `ai-home-kudde-narbild.jpg` | 1122×1402 (stående) |
+| `ai-home-soffa.jpg` | 1080×1920 (9:16) |
+| `ai-home-sten-svensk-flagga.jpg` | 1080×1920 (9:16) |
+| `ai-home-vardagsrum.jpg` | 1080×1920 (9:16) |
+| `ai-home-vattendroppar.jpg` | 1122×1402 (stående) |
+| `ai-move-gym-morkt.jpg` | 1080×1920 (9:16) |
+| `ai-move-gym-skor.jpg` | 1122×1402 (stående) |
+| `ai-move-gymvaska-kontor.jpg` | 1122×1402 (stående) |
+| `ai-move-hand-sprayar-sneakers.jpg` | 1254×1254 (kvadrat) |
+| `ai-move-inifran-skon.jpg` | 1080×1920 (9:16) |
+| `ai-move-omkladningsrum.jpg` | 1080×1920 (9:16) |
+| `ai-move-skap-smutsiga-klader.jpg` | 1080×1920 (9:16) |
+| `ai-move-sneakers-gymvaska.jpg` | 1122×1402 (stående) |
+| `ai-move-spray-sneakers-omkladningsrum.jpg` | 1080×1920 (9:16) |
+| `ai-move-strålkastare-skor.jpg` | 1080×1920 (9:16) |
+| `ai-move-vaska-under-skrivbord.jpg` | 1080×1920 (9:16) |
+| `ai-night-hotellsang.jpg` | 1080×1920 (9:16) |
+| `ai-night-nattduksbord-0300.jpg` | 1198×1313 (stående) |
+| `ai-night-nattduksbord.jpg` | 1024×1536 (stående) |
+| `ai-night-sang-natt-0300.jpg` | 1080×1920 (9:16) |
+| `ai-wear-flaska-pa-kavaj.jpg` | 1122×1402 (stående) |
+| `ai-wear-flaska-pa-marinbla.jpg` | 1080×1920 (9:16) |
+| `ai-wear-garderob-burit-3-ganger.jpg` | 1122×1402 (stående) |
+| `ai-wear-garderob.jpg` | 1086×1448 (stående) |
+| `ai-wear-hand-sprayar-skjortor.jpg` | 1254×1254 (kvadrat) |
+| `ai-wear-jacka-garderob-lapp.jpg` | 1080×1920 (9:16) |
+| `ai-wear-kavaj-burit-3-ganger.jpg` | 1080×1920 (9:16) |
+| `ai-wear-kavaj-pa-krok.jpg` | 1080×1920 (9:16) |
+| `ai-wear-kladhangare.jpg` | 1080×1920 (9:16) |
+| `ai-wear-spray-narbild-tyg.jpg` | 1080×1920 (9:16) |
+| `ai-wear-stol-med-klader-fore-efter.jpg` | 1080×1920 (9:16) |
+| `foto-person-hanger-jeans-kok.jpg` | 1081×1920 (9:16) |
+
+## Koncept / humor
+`assets/images/koncept/` – Idébilder: tvättmaskinen som tackar, kalendrar, flaskan i trumman.
+
+| Fil | Storlek |
+|---|---|
+| `ai-flaska-i-trumman.jpg` | 1080×1920 (9:16) |
+| `ai-kalender-oktober.jpg` | 1080×1920 (9:16) |
+| `ai-kalender-tvattdagar.jpg` | 1080×1920 (9:16) |
+| `ai-klaghog-morkt.jpg` | 1080×1920 (9:16) |
+| `ai-tvattmaskin-pa-semester.jpg` | 1080×1920 (9:16) |
+| `ai-tvattmaskin-tack-for-pausen.jpg` | 1080×1920 (9:16) |
+| `ai-tvattmaskin-tack-reset.jpg` | 1312×1199 (liggande) |
+
+## Grafik med text
+`assets/images/grafik/` – Har inbränd text – använd som de är eller som referens.
+
+| Fil | Storlek |
+|---|---|
+| `ai-home-gaster-om-5-minuter.jpg` | 1080×1920 (9:16) |
+| `ai-home-hotel-feeling.jpg` | 1080×1920 (9:16) |
+| `ai-move-from-the-gym-to-the-meeting.jpg` | 1122×1402 (stående) |
+| `ai-move-infografik.jpg` | 1254×1254 (kvadrat) |
+| `ai-not-perfume-performance.jpg` | 1920×1047 (liggande) |
+| `ai-odor-removing-praglat.jpg` | 1080×1920 (9:16) |
+| `ai-think-deodorant-for-your-clothes.jpg` | 1920×1047 (liggande) |
+| `ai-wear-infografik.jpg` | 1254×1254 (kvadrat) |
+| `ai-wear-refresh-more-wash-less.jpg` | 1254×1254 (kvadrat) |
+| `ai-wear-you-know-this-chair.jpg` | 1080×1920 (9:16) |
+
+## Egna annonsbilder (hooks)
+`assets/references/egna-annonsbilder/` – Tidigare annonsidéer med hook-text. Se `brand/hooks.md`.
+
+| Fil | Storlek |
+|---|---|
+| `ai-hook-bakpulver-i-skorna.jpg` | 1920×1047 (liggande) |
+| `ai-hook-banan-pa-kladerna.jpg` | 1920×1047 (liggande) |
+| `ai-hook-din-vaska-luktar.jpg` | 1920×1047 (liggande) |
+| `ai-hook-handlar-inte-bara-om-lukten.jpg` | 1080×1920 (9:16) |
+| `ai-hook-jeans-i-frysen.jpg` | 1920×1047 (liggande) |
+| `ai-hook-lok-i-skorna.jpg` | 1920×1047 (liggande) |
+| `ai-hook-sniffar-klader.jpg` | 1920×1047 (liggande) |
+| `ai-hook-tacke-pa-balkongen.jpg` | 1920×1047 (liggande) |
+| `ai-hook-tvattar-du-din-jacka.jpg` | 1920×1047 (liggande) |
+| `ai-hook-tvattar-du-din-jeans.jpg` | 1920×1047 (liggande) |
+
+## Logga och etiketter
+`assets/brand/`
+
+| Fil | Beskrivning |
+|---|---|
+| `logo/reset-logo-vit-fran-v1.png` | Vit logga, utklippt ur v1 (580 px bred). **Saknas: logga i vektor/hög upplösning.** |
+| `etikett-home/move/wear/night.png` | Etikettframsidor 600×600 |
+
+## Video
+| Fil | Beskrivning |
+|---|---|
+| `assets/video/ads/reset-001-v1-original.mp4` | Annons 001 v1 (spargrisen), 21 s |
+| `assets/video/ads/reset-000-jeans-i-frysen.mp4` | Tidigare annons: jeans i frysen → MOVE-packshot, 8,7 s |
+| `assets/video/ads/reset-000-bikarbonat-i-skorna.mp4` | Tidigare annons: bikarbonat i skorna → MOVE-packshot, 13 s |
+| `assets/video/footage/ai-kling-jeans-i-frysen-liggande.mp4` | AI-klipp (Kling) jeans i frysen, 16:9, 5 s |
+
+## Ljud
+| Fil | Beskrivning |
+|---|---|
+| `assets/audio/voiceover/reset-001-v2-sanna-calm.mp3` | Voiceover annons 001 (ElevenLabs, Sanna) |
+
+## Övrigt
+- `assets/references/landningssida-forslag.jpg` – förslag på landningssida ("Sluta tvätta det som inte är smutsigt…")
+- `assets/images/packshots/fraktkartong.png` – fraktkartong

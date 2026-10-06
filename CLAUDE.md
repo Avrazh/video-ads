@@ -8,6 +8,16 @@ Repot används för att ta fram videoannonser för RESET tillsammans med Avraz. 
 - `brand/hooks.md` – hook-bank
 - `results/log.md` – vad som fungerat
 
+## Google Drive – Avraz material
+- Mapp **branding**: https://drive.google.com/drive/folders/1BRJWZUcjb-Fqc3NvjX2t5-NYPbmcPNBI (delad med länk)
+  - `video/` (1cfbd_VXVNYvcMVURBUzO0z65lXakc1Au) – nya klipp och annonser hamnar här
+  - `bilder/original` (1GGVuzi_lIo_5UCJqgmqQplBF3kZJzNJj), `bilder/generated` (14vnXuDU0CCBtTZr6wnwktAos3wY2WvOw)
+  - `Priser` (Google Doc), `A DEODORANT FOR FABRIC`, `Gammalt` (etiketter)
+- Lista filer: Drive-verktyget `search_files` med `parentId = '<mapp-id>'`, eller
+  `curl -sL "https://drive.google.com/embeddedfolderview?id=<mapp-id>"` och plocka `/file/d/<id>`.
+- Ladda ner: `curl -sL -o fil "https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t"`
+- Importerat hittills: se `assets/KATALOG.md`. Importera bara det som används; komprimera (bilder max 1920 px, jpg q88).
+
 ## Arbetsflöde
 - Nytt material i `assets/inbox/`: titta på det, flytta till rätt mapp under `assets/` med namn enligt README, och notera vad det är.
 - Ny annons: kopiera `ads/_mall/` till `ads/NNN-kort-namn/` (nästa lediga nummer). Fyll i README.md (koncept, hook, målgrupp) och skapa `v1/ad.yaml`.
