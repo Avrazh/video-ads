@@ -26,6 +26,11 @@ Repot används för att ta fram videoannonser för RESET tillsammans med Avraz. 
 - Uppdatera hook-banken och `results/log.md` när något testas.
 - Stora filer: max ~50 MB per fil i git. Komprimera källvideor vid behov (H.264, 1080p).
 
+## Avraz regler för annonser
+- **Inga riktiga foton** på produkten – använd bara genererade (AI) bilder, de ser mer professionella ut.
+- **Inget pris i videon** – varken i bild eller voiceover.
+- **Voiceover ska inte läsa upp webbadressen** – den står bara i text på slutbilden.
+
 ## Teknik och begränsningar
 - Format 9:16 1080×1920 standard; även 4:5, 1:1, 16:9. Text inom säkra ytor (ca 13–60 % av höjden).
 - Ljud normaliseras till ca −14 till −16 LUFS.

@@ -1,5 +1,5 @@
+# v3: inget pris, genererad 4-pack-bild i slutbilden, rösten slutar efter "Just reset."
 # Bygg: python3 tools/build_ad.py ads/001-tvatta-bort-pengar/v3/ad.yaml
-# v3: som v2 men slutbilden använder riktigt produktfoto
 output: ads/001-tvatta-bort-pengar/v3/reset-001-v3.mp4
 format: "9:16"
 logo: assets/brand/logo/reset-logo-vit-fran-v1.png
@@ -8,6 +8,7 @@ audio:
   voiceover: assets/audio/voiceover/reset-001-v2-sanna-calm.mp3
   # music: assets/audio/music/....mp3
   # music_volume: -20      # dB under rösten
+  voiceover_end: 19.2     # klipper bort pris och "resetlabs punkt se"
   loudness: -16
 
 # source/start/dur = vilket klipp och vilken del (sekunder i källfilen)
@@ -28,9 +29,10 @@ segments:
   - {source: *v1, start: 16.34, dur: 1.68, out: 2.99, text: "Don't wash.\nJust reset."}
 
 endcard:
-  packshot: assets/images/packshots/foto-3-pack-move-wear-night-beskuren.jpg
+  # Originalfotot är borttaget ur repot; v2 kan inte byggas om exakt. Se v3.
+  packshot: assets/images/packshots/ai-4-pack-alla-fyra.jpg
   tagline: "Don't wash. Just reset."
-  offer: "MOVE + WEAR + NIGHT  ·  449 kr"
+  offer: "MOVE · WEAR · NIGHT · HOME"
   cta: "Shoppa på resetlabs.se"
   footer: "Made in Sweden"
-  duration: 4.65
+  duration: 3.5

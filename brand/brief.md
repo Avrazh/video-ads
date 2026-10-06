@@ -50,6 +50,8 @@ Beskriv 2–4 typiska kunder. Exempel att utgå från:
 - **Annonser/stil ni INTE vill likna:** TODO
 
 ## 6. Ton och visuell stil
+- **Bilder:** bara genererade (AI) bilder – inga riktiga produktfoton.
+- **Pris:** visas inte i videoannonser.
 - **Tre ord som beskriver känslan:** TODO (förslag: lugn, ren, smart)
 - **Färger (hex):** TODO
 - **Typsnitt:** TODO

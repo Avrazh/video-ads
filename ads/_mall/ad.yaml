@@ -13,12 +13,11 @@ segments:
   # Videoklipp: source + start + dur (+ out för slow motion)
   - {source: assets/video/footage/move-spray-sko-01.mp4, start: 0.0, dur: 2.0, text: "Hook-text här."}
   # Stillbild med långsam inzoomning
-  - {image: assets/images/packshots/alla-fyra-staende.png, dur: 1.5, text: "Text."}
+  - {image: assets/images/lifestyle/ai-home-soffa.jpg, dur: 1.5, text: "Text."}
 
 endcard:
-  packshot: assets/images/packshots/3-pack-move-wear-night-liggande.png
+  packshot: assets/images/packshots/ai-4-pack-alla-fyra.jpg
   tagline: "Don't wash. Just reset."
-  offer: "MOVE + WEAR + NIGHT  ·  449 kr"
   cta: "Shoppa på resetlabs.se"
   footer: "Made in Sweden"
   duration: 4

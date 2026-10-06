@@ -184,7 +184,9 @@ def build(spec_file):
         inputs, chains, mix, n = ['-f', 'concat', '-safe', '0', '-i', lst], [], [], 1
         if audio.get('voiceover'):
             inputs += ['-i', path(audio['voiceover'])]
-            chains.append(f'[{n}:a]adelay={int(audio.get("voiceover_delay", 0) * 1000)}:all=1,aresample=48000,'
+            end = audio.get('voiceover_end')
+            trim = f'atrim=end={end},afade=t=out:st={end - 0.3}:d=0.3,' if end else ''
+            chains.append(f'[{n}:a]{trim}adelay={int(audio.get("voiceover_delay", 0) * 1000)}:all=1,aresample=48000,'
                           f'aformat=channel_layouts=stereo[vo]')
             mix.append('[vo]')
             n += 1
