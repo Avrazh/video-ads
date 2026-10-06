@@ -2,6 +2,18 @@
 
 Repot används för att ta fram videoannonser för RESET tillsammans med Avraz. Kommunicera på svenska.
 
+## Målet
+**Skapa videor som kan gå viralt** – det är när en video sprids som RESET säljer. Varje beslut (hook, manus, klippning, ljud, längd) ska bedömas efter: *stannar folk, tittar de klart, delar/taggar/kommenterar de?*
+
+Principer:
+- **Hooken avgör allt** – rörelse + nyfikenhet/igenkänning inom 0,5 s. Text i bild från första bildrutan.
+- **Igenkänning, humor eller överraskning** före produktinfo. Produkten är lösningen, inte huvudpersonen.
+- **Kort och snabbt** – 7–20 s, ny bild/text var 1–3 s, inga döda sekunder. Slutet får gärna loopa mot början.
+- **Fungerar utan ljud** (text) men blir bättre med ljud (röst, effekter, trendande ljud organiskt).
+- **Ge folk ett skäl att dela:** "tagga någon som…", något att säga emot, en igenkänning.
+- **Volym och test slår perfektion:** flera hook-varianter per idé, mät hook rate (3 s-visningar), tittartid och delningar, gör mer av det som vinner (`results/log.md`).
+- Viralitet kan inte garanteras – öka oddsen genom många skott och snabb iteration.
+
 ## Läs först
 - `brand/brief.md` – produkter, priser, målgrupper, ton
 - `brand/claims.md` – tillåtna och förbjudna påståenden (följ alltid)
