@@ -27,7 +27,8 @@ segments:
   - {source: *v1, start: 16.34, dur: 1.68, out: 2.99, text: "Don't wash.\nJust reset."}
 
 endcard:
-  packshot: assets/images/packshots/3-pack-move-wear-night-liggande.png
+  # Originalfotot är borttaget ur repot; v2 kan inte byggas om exakt. Se v3.
+  packshot: assets/images/packshots/ai-3-pack-sten.jpg
   tagline: "Don't wash. Just reset."
   offer: "MOVE + WEAR + NIGHT  ·  449 kr"
   cta: "Shoppa på resetlabs.se"

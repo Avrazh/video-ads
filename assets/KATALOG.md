@@ -3,24 +3,16 @@
 Översiktsbild finns i varje mapp: `_oversikt.jpg`. Källa: Google Drive-mappen **branding** (se `CLAUDE.md`).
 
 ## Produktbilder (packshots)
-`assets/images/packshots/` – `foto-*` = riktiga foton (bäst för slutbilder, `-beskuren` passar endcard). `ai-*` = AI-genererade.
+`assets/images/packshots/` – Endast AI-genererade bilder (regel: inga riktiga foton). `ai-4-pack-alla-fyra.jpg` passar slutbilder.
 
 | Fil | Storlek |
 |---|---|
-| `3-pack-move-wear-night-liggande.png` | 1080×720 (liggande) |
-| `ai-ai-3-pack-rosa.jpg` | 1536×1024 (liggande) |
-| `ai-ai-3-pack-staende.jpg` | 1080×1920 (9:16) |
-| `ai-ai-3-pack-sten.jpg` | 1536×1024 (liggande) |
-| `ai-ai-4-pack-alla-fyra.jpg` | 1536×1024 (liggande) |
-| `ai-ai-move-narbild.jpg` | 1122×1402 (stående) |
-| `ai-ai-move-rosa-staende.jpg` | 1080×1920 (9:16) |
-| `foto-3-pack-move-wear-night-beskuren.jpg` | 1351×1200 (liggande) |
-| `foto-3-pack-move-wear-night.jpg` | 1351×2400 (9:16) |
-| `foto-4-pack-alla-fyra-beskuren.jpg` | 1351×1220 (liggande) |
-| `foto-4-pack-alla-fyra.jpg` | 1351×2400 (9:16) |
-| `foto-4-pack-home-liggande.jpg` | 1351×2400 (9:16) |
-| `foto-night.jpg` | 1351×2400 (9:16) |
-| `foto-wear.jpg` | 1351×2400 (9:16) |
+| `ai-3-pack-rosa.jpg` | 1536×1024 (liggande) |
+| `ai-3-pack-staende.jpg` | 1080×1920 (9:16) |
+| `ai-3-pack-sten.jpg` | 1536×1024 (liggande) |
+| `ai-4-pack-alla-fyra.jpg` | 1536×1024 (liggande) |
+| `ai-move-narbild.jpg` | 1122×1402 (stående) |
+| `ai-move-rosa-staende.jpg` | 1080×1920 (9:16) |
 | `fraktkartong.png` | 929×773 (liggande) |
 
 ## Lifestyle-scener
@@ -62,7 +54,6 @@
 | `ai-wear-kladhangare.jpg` | 1080×1920 (9:16) |
 | `ai-wear-spray-narbild-tyg.jpg` | 1080×1920 (9:16) |
 | `ai-wear-stol-med-klader-fore-efter.jpg` | 1080×1920 (9:16) |
-| `foto-person-hanger-jeans-kok.jpg` | 1081×1920 (9:16) |
 
 ## Koncept / humor
 `assets/images/koncept/` – Idébilder: tvättmaskinen som tackar, kalendrar, flaskan i trumman.
@@ -133,3 +124,4 @@
 ## Övrigt
 - `assets/references/landningssida-forslag.jpg` – förslag på landningssida ("Sluta tvätta det som inte är smutsigt…")
 - `assets/images/packshots/fraktkartong.png` – fraktkartong
+
