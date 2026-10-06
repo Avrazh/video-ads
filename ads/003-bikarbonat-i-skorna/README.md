@@ -29,17 +29,23 @@
 | 11,7–14,7 | Slutbild MOVE | Tar bort dålig lukt. · Shoppa på resetlabs.se |
 
 ## Voiceover (ElevenLabs) – klistra in
-Röst: Sanna (Calm and Soothing) eller en lite piggare röst. Hastighet 1.0.
+Röst: Sanna (Calm and Soothing) eller en lite piggare röst. Hastighet 1.0. Två tagningar med samma röst:
+
+**1. Svensk tagning** (pausen på 1,2 s är där produktnamnet klipps in):
 ```
 Luktar dina skor? <break time="0.3s" />
 Tipset alla ger: bikarbonat. <break time="0.4s" />
 Men det dammar överallt… <break time="0.5s" />
 och lukten? <break time="0.8s" />
-Det finns ett enklare sätt. <break time="0.3s" />
-RESET MOVE tar bort dålig lukt. <break time="0.5s" />
+Det finns ett enklare sätt. <break time="1.2s" />
+Tar bort dålig lukt. <break time="0.5s" />
 Inget damm. Bara fräscha skor.
 ```
-När ljudfilen finns tajmar Claude om klippen efter rösten.
+**2. Engelsk tagning** (separat generering, ger engelskt uttal):
+```
+Reset Move.
+```
+När båda filerna finns klipper Claude in "Reset Move." i pausen och tajmar om klippen efter rösten.
 
 ## Största förbättringen kvar: en ansiktsreaktion som hook
 Ett ansikte som rynkar på näsan stoppar scrollandet bättre än ett paket bikarbonat. Generera i OpenArt (9:16, minst 720p):
