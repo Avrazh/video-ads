@@ -16,7 +16,8 @@ Kräver `ffmpeg`, Python 3 med `Pillow` och `PyYAML`, samt typsnittet Inter.
 | `format` | `"9:16"` (standard), `"4:5"`, `"1:1"`, `"16:9"` |
 | `logo` | PNG med transparent bakgrund – visas litet överst och stort på slutbilden |
 | `style` | Valfritt: `text_size` (78), `text_y` (0.27 = andel av höjden), `watermark` (true), `watermark_y`, `box_opacity` |
-| `audio.voiceover` | Voiceover-fil; `voiceover_delay` i sekunder |
+| `audio.voiceover` | Voiceover-fil; `voiceover_delay` i sekunder; `voiceover_end` klipper slutet |
+| `audio.voiceover_parts` | I stället för `voiceover`: röst ihopklippt av delar, t.ex. `[{file: sv.mp3, end: 10.25}, {file: en.mp3, start: 0.1, end: 1.0}, {silence: 0.2}, {file: sv.mp3, start: 11.45}]` – för att korta pauser eller klippa in engelska produktnamn |
 | `audio.music` | Musikfil (loopas, tonas ut i slutet); `music_volume` i dB (−18) |
 | `audio.sfx` | Ljudeffekter: lista med `{file, at, volume}` (sekunder, dB). Färdiga i `assets/audio/sfx/`: spray, pop, boing, whoosh, ding |
 | `audio.loudness` | Mål i LUFS (−16) |
@@ -25,6 +26,7 @@ Kräver `ffmpeg`, Python 3 med `Pillow` och `PyYAML`, samt typsnittet Inter.
 
 ### Scener
 - **Videoklipp:** `source`, `start`, `dur` (sekunder ur källan), valfritt `out` (visningstid, längre = slow motion), `crop` (ffmpeg `crop=w:h:x:y` i källans pixlar), `blur` (lista med `[x, y, w, h]` att sudda), `text`.
+- `focus: [x, y]` (0–1) styr vilken del av bilden som blir kvar när den beskärs till formatet, t.ex. `[0.78, 0.5]` för att behålla högerkanten.
 - `fit: blur` visar hela klippet i full bredd på en suddig, mörkad kopia av sig självt (för liggande klipp i stående format); `offset_y` flyttar bilden (andel av höjden).
 - **Stillbild:** `image`, `dur`, `text` – får en långsam inzoomning.
 - `text` med `\n` ger egna radbrytningar.

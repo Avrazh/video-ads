@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | v2 klar (4:5 + 9:16, text + ljudeffekter) – väntar på voiceover |
+| **Status** | v3 klar (4:5 + 9:16) med svensk voiceover – väntar på engelska tagningen "Reset Move." |
 | **Produkt** | MOVE |
 | **Målgrupp** | Alla med luktande skor – tränande, föräldrar, pendlare |
 | **Plattform & format** | 4:5 för Meta-flödet (annonser) · 9:16 för Reels/TikTok (organisk spridning) · 14,7 s |
@@ -47,6 +47,21 @@ Reset Move.
 ```
 När båda filerna finns klipper Claude in "Reset Move." i pausen och tajmar om klippen efter rösten.
 
+## v3 – tajmning mot rösten
+Röst: `assets/audio/voiceover/reset-003-sv-adam.mp3` (pausen 9,8–11,5 s kortad till 0,5 s i bygget).
+
+| Tid | Bild | Text | Röst |
+|---|---|---|---|
+| 0,0–1,4 | Paketet över skon | Luktar dina skor? | Luktar dina skor? |
+| 1,4–4,3 | Pulvret börjar rinna | Tipset alla ger: bikarbonat. | Tipset alla ger: bikarbonat. |
+| 4,3–6,3 | Pulvret yr | Men det dammar överallt… | Men det dammar överallt… |
+| 6,3–7,7 | Dammoln | …och lukten? | och lukten? |
+| 7,7–9,0 | Hand sprayar MOVE på sneakers (bild) | Det finns ett enklare sätt. | Det finns ett enklare sätt. |
+| 9,0–10,1 | MOVE sprayas i skon | Det finns ett enklare sätt. | *(här klipps "Reset Move." in)* |
+| 10,1–12,8 | Lukten lyfter ur fibrerna | Tar bort dålig lukt. | Tar bort dålig lukt. |
+| 12,8–15,2 | Ren sko | Inget damm. Bara fräscha skor. | Inget damm. Bara fräscha skor. |
+| 15,2–18,2 | Slutbild MOVE | Tar bort dålig lukt. · Shoppa på resetlabs.se | – |
+
 ## Största förbättringen kvar: en ansiktsreaktion som hook
 Ett ansikte som rynkar på näsan stoppar scrollandet bättre än ett paket bikarbonat. Generera i OpenArt (9:16, minst 720p):
 - **Seedream (startbild):** *Vertical 9:16 realistic smartphone photo, Scandinavian hallway, a young man sitting on a wooden bench holding a worn white running sneaker close to his nose, face scrunched in disgust, natural evening light, no text, no logos.*
@@ -68,3 +83,4 @@ Den blir första scenen med texten "Luktar dina skor?".
 |---|---|---|---|
 | v1 | 2026-10-07 | 4:5, text + ljudeffekter | `v1/reset-003-v1-4x5.mp4` |
 | v2 | 2026-10-07 | Förklarande början, "Tar bort dålig lukt.", ingen engelsk tagline. 4:5 och 9:16 | `v2/reset-003-v2-4x5.mp4`, `v2/reset-003-v2-9x16.mp4` |
+| v3 | 2026-10-07 | Svensk voiceover (ElevenLabs Adam), bilderna tajmade efter rösten, pausen för produktnamnet kortad, sprayscen med MOVE inlagd (18,2 s) | `v3/reset-003-v3-4x5.mp4`, `v3/reset-003-v3-9x16.mp4` |

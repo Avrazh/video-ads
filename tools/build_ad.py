@@ -129,7 +129,8 @@ def build_segment(seg, i, W, H, logo, style, tmp):
     text_overlay(seg.get('text', ''), ov, W, H, logo, {**style, **seg.get('style', {})})
     out_dur = seg.get('out', seg['dur'])
     out = os.path.join(tmp, f'p{i}.mp4')
-    cover = f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}'
+    fx, fy = seg.get('focus', (0.5, 0.5))   # which part of the frame survives cover-cropping (0–1)
+    cover = f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}'
     if 'image' in seg:
         # Still image with a slow push-in
         frames = int(round(out_dur * 30))
@@ -161,6 +162,25 @@ def build_segment(seg, i, W, H, logo, style, tmp):
     return out
 
 
+def assemble_voiceover(parts, out):
+    """Concatenate voiceover pieces: {file, start?, end?} or {silence: seconds}."""
+    inputs, chains, labels = [], [], []
+    for k, part in enumerate(parts):
+        if 'silence' in part:
+            inputs += ['-f', 'lavfi', '-t', str(part['silence']), '-i', 'anullsrc=r=48000:cl=mono']
+            chains.append(f'[{k}:a]aformat=sample_rates=48000:channel_layouts=mono[p{k}]')
+        else:
+            inputs += ['-i', path(part['file'])]
+            start = part.get('start', 0)
+            trim = f'atrim=start={start}' + (f':end={part["end"]}' if 'end' in part else '')
+            fade = f',afade=t=out:st={part["end"] - start - 0.015}:d=0.015' if 'end' in part else ''
+            chains.append(f'[{k}:a]{trim},asetpts=PTS-STARTPTS,aresample=48000,'
+                          f'aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.015{fade}[p{k}]')
+        labels.append(f'[p{k}]')
+    chains.append(f'{"".join(labels)}concat=n={len(parts)}:v=0:a=1[out]')
+    ffmpeg(*inputs, '-filter_complex', ';'.join(chains), '-map', '[out]', out)
+
+
 def build(spec_file):
     spec = yaml.safe_load(open(spec_file))
     W, H = FORMATS[spec.get('format', '9:16')]
@@ -189,8 +209,12 @@ def build(spec_file):
         audio = spec.get('audio', {})
         lufs = audio.get('loudness', -16)
         inputs, chains, mix, n = ['-f', 'concat', '-safe', '0', '-i', lst], [], [], 1
-        if audio.get('voiceover'):
-            inputs += ['-i', path(audio['voiceover'])]
+        vo_file = audio.get('voiceover')
+        if audio.get('voiceover_parts'):
+            vo_file = os.path.join(tmp, 'vo.wav')
+            assemble_voiceover(audio['voiceover_parts'], vo_file)
+        if vo_file:
+            inputs += ['-i', path(vo_file)]
             end = audio.get('voiceover_end')
             trim = f'atrim=end={end},afade=t=out:st={end - 0.3}:d=0.3,' if end else ''
             chains.append(f'[{n}:a]{trim}adelay={int(audio.get("voiceover_delay", 0) * 1000)}:all=1,aresample=48000,'
