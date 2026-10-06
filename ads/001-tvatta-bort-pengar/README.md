@@ -29,5 +29,24 @@ Spargrisen i tvättmaskinen: varje onödig tvätt kostar el, vatten, tvättmedel
 - [x] Inget pris, ingen webbadress i rösten (v3)
 - [ ] Ev. ny sista replik i ElevenLabs, t.ex. "Testa själv."
 
+## Ny voiceover (v5) – mer naturlig
+v3/v4-rösten (Sanna, hastighet 0,93) lät för robotisk. Nytt manus skrivet som talspråk – kommatecken i stället för punkt efter varje ord, inga långa pauser (Claude justerar pauserna i klippningen).
+
+**1. Svensk tagning:**
+```
+Du tvättar bort pengar.
+El, vatten, tvättmedel… och kläderna slits ut.
+Men de flesta kläder är inte ens smutsiga. De luktar bara.
+Så spraya istället.
+Ingen tvätt, ingen torkning.
+Tvätta mindre – och spara pengarna.
+Tar bort dålig lukt.
+```
+**2. Engelsk tagning** (samma röst, klipps in före sista meningen): `Reset.`
+
+Inställningar att prova: hastighet 1,0–1,05 · stabilitet 40–45 · likhet 75 · stil 0–15 · speaker boost på. Gör 3–4 tagningar och välj den bästa.
+
+Bilder ↔ röst (Claude tajmar om): spargris → *Du tvättar bort pengar* · elmätare/vatten/tvättmedel → *El, vatten, tvättmedel…* · tröja/t-shirts → *…och kläderna slits ut* · skor/kavaj → *Men de flesta kläder… De luktar bara* · kvinnan sprayar → *Så spraya istället* · jeans → *Ingen tvätt, ingen torkning* · spargris → *Tvätta mindre – och spara pengarna* · slutbild → *Reset. Tar bort dålig lukt.* Texterna i bild justeras så att de matchar rösten.
+
 ## Resultat
 Se `results/log.md`.
