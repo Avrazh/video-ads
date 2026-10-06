@@ -18,6 +18,7 @@ Kräver `ffmpeg`, Python 3 med `Pillow` och `PyYAML`, samt typsnittet Inter.
 | `style` | Valfritt: `text_size` (78), `text_y` (0.27 = andel av höjden), `watermark` (true), `watermark_y`, `box_opacity` |
 | `audio.voiceover` | Voiceover-fil; `voiceover_delay` i sekunder |
 | `audio.music` | Musikfil (loopas, tonas ut i slutet); `music_volume` i dB (−18) |
+| `audio.sfx` | Ljudeffekter: lista med `{file, at, volume}` (sekunder, dB). Färdiga i `assets/audio/sfx/`: spray, pop, boing, whoosh, ding |
 | `audio.loudness` | Mål i LUFS (−16) |
 | `segments` | Lista med scener, se nedan |
 | `endcard` | `packshot`, `tagline`, `offer`, `cta`, `footer`, `duration` |

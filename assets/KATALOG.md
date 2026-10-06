@@ -140,6 +140,9 @@
 | `assets/audio/voiceover/reset-001-v2-sanna-calm.mp3` | Voiceover annons 001 (ElevenLabs, Sanna) |
 | `assets/audio/voiceover/okand-louise-warm-friendly-2026-10-05.mp3` | ElevenLabs Louise, 19,9 s – **text okänd**, behöver manus |
 
+## Ljudeffekter
+`assets/audio/sfx/` – syntetiska effekter: `spray.wav`, `pop.wav`, `boing.wav`, `whoosh.wav`, `ding.wav`.
+
 ## Övrigt
 - `assets/references/landningssida-forslag.jpg` – förslag på landningssida ("Sluta tvätta det som inte är smutsigt…")
 - `assets/images/packshots/fraktkartong.png` – fraktkartong
