@@ -40,13 +40,13 @@ Men de flesta kläder är inte ens smutsiga. De luktar bara.
 Så spraya istället.
 Ingen tvätt, ingen torkning.
 Tvätta mindre – och spara pengarna.
-Reset tar bort dålig lukt.
+Reset tar bort dålig lukt – och fräschar upp.
 ```
-Om "Reset" får svenskt uttal: generera om sista raden som `Ri-sett tar bort dålig lukt.` Reserv: separat engelsk tagning `Reset.` som Claude klipper in.
+Om "Reset" får svenskt uttal: generera om sista raden som `Ri-sett tar bort dålig lukt – och fräschar upp.` Reserv: separat engelsk tagning `Reset.` som Claude klipper in.
 
 Inställningar att prova: hastighet 1,0–1,05 · stabilitet 40–45 · likhet 75 · stil 0–15 · speaker boost på. Gör 3–4 tagningar och välj den bästa.
 
-Bilder ↔ röst (Claude tajmar om): spargris → *Du tvättar bort pengar* · elmätare/vatten/tvättmedel → *El, vatten, tvättmedel…* · tröja/t-shirts → *…och kläderna slits ut* · skor/kavaj → *Men de flesta kläder… De luktar bara* · kvinnan sprayar → *Så spraya istället* · jeans → *Ingen tvätt, ingen torkning* · spargris → *Tvätta mindre – och spara pengarna* · slutbild → *Reset tar bort dålig lukt.* Texterna i bild justeras så att de matchar rösten.
+Bilder ↔ röst (Claude tajmar om): spargris → *Du tvättar bort pengar* · elmätare/vatten/tvättmedel → *El, vatten, tvättmedel…* · tröja/t-shirts → *…och kläderna slits ut* · skor/kavaj → *Men de flesta kläder… De luktar bara* · kvinnan sprayar → *Så spraya istället* · jeans → *Ingen tvätt, ingen torkning* · spargris → *Tvätta mindre – och spara pengarna* · slutbild → *Reset tar bort dålig lukt – och fräschar upp.* (slutbildstext: "Tar bort dålig lukt och fräschar upp.") Texterna i bild justeras så att de matchar rösten.
 
 ## Resultat
 Se `results/log.md`.
