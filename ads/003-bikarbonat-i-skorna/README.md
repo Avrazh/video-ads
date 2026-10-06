@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | v3 klar (4:5 + 9:16) med svensk voiceover – väntar på engelska tagningen "Reset Move." |
+| **Status** | v3 klar (4:5 + 9:16, röst: Adam) – v4 väntar på ny röst (Elin), se manus nedan |
 | **Produkt** | MOVE |
 | **Målgrupp** | Alla med luktande skor – tränande, föräldrar, pendlare |
 | **Plattform & format** | 4:5 för Meta-flödet (annonser) · 9:16 för Reels/TikTok (organisk spridning) · 14,7 s |
@@ -46,6 +46,18 @@ Inget damm. Bara fräscha skor.
 Reset Move.
 ```
 När båda filerna finns klipper Claude in "Reset Move." i pausen och tajmar om klippen efter rösten.
+
+## Ny röst (v4) – manus
+Samma röst som annons 001 (ElevenLabs Elin – Neutral and Clear) så att RESET får en igenkännbar röst. Klistra in hela texten på en gång:
+```
+Luktar dina skor? Tipset alla ger är bikarbonat.
+Men det dammar överallt… och lukten?
+Det finns ett enklare sätt.
+Reset Move tar bort dålig lukt – och fräschar upp.
+Inget damm. Bara fräscha skor.
+```
+Om "Reset Move" får svenskt uttal: generera om raden som `Ri-sett Moov tar bort dålig lukt – och fräschar upp.`
+I v4 uppdateras texten i bild och slutbilden till "Tar bort dålig lukt och fräschar upp." (4:5 + 9:16).
 
 ## v3 – tajmning mot rösten
 Röst: `assets/audio/voiceover/reset-003-sv-adam.mp3` (pausen 9,8–11,5 s kortad till 0,5 s i bygget).
