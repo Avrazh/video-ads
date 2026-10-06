@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | v6 klar (röst: Elin) – redo att publicera, gärna med musik/trendande ljud lågt under |
+| **Status** | v7 klar (bara Elins röst, inga effekter) – redo att publicera |
 | **Produkt/paket** | Hela serien (MOVE, WEAR, NIGHT, HOME) – inget pris i videon |
 | **Målgrupp** | Bred – vuxna som tvättar ofta |
 | **Plattform & format** | Meta Reels / TikTok, 9:16 |
@@ -20,6 +20,7 @@ Spargrisen i tvättmaskinen: varje onödig tvätt kostar el, vatten, tvättmedel
 | v1 | 2026-10-06 | Original från InShot (21 s). Analys: `v1/analys.md` | `assets/video/ads/reset-001-v1-original.mp4` |
 | v2 | 2026-10-06 | Omklippt, text i bild, logga, ny slutbild, utan ljud (17 s) | `v2/reset-001-v2-utan-ljud.mp4` |
 | v2 | 2026-10-06 | Tajmad efter ElevenLabs-voiceover (24 s) | `v2/reset-001-v2.mp4` (bygg: `v2/ad.yaml`) |
+| v7 | 2026-10-07 | Som v6 men utan ljudeffekter – bara rösten | `v7/reset-001-v7.mp4` |
 | v6 | 2026-10-07 | Ny röst (ElevenLabs Elin – Neutral and Clear) i stället för Evelina. Pauser kortade, bildbyten på orden. "Så spraya istället." saknas i ljudfilen → kvinnan sprayar i en kort paus med texten + sprayljud (19,0 s) | `v6/reset-001-v6.mp4` |
 | v5 | 2026-10-07 | Ny röst (ElevenLabs Evelina, naturligare), pauser kortade till ca 0,4 s, bildbyten på orden, "Reset tar bort dålig lukt – och fräschar upp." över slutbilden. "Ingen tvätt, ingen torkning." saknas i ljudfilen → visas som text på jeansscenen (18,4 s) | `v5/reset-001-v5.mp4` |
 | v4 | 2026-10-07 | Utan engelska taglinen: rösten slutar efter "Ingen torkning.", sista scenen "Tvätta mindre. Spara pengarna.", slutbild "Tar bort dålig lukt." (21,9 s) | `v4/reset-001-v4.mp4` |

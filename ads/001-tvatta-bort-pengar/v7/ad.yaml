@@ -1,0 +1,51 @@
+# v7: som v6 men utan ljudeffekter – bara rösten (Avraz).
+# v6: ny röst (ElevenLabs Elin – Neutral and Clear). Pauserna kortade, bildbyten på orden.
+# "Så spraya istället." finns inte i ljudfilen → kvinnan sprayar i en kort paus med texten + sprayljud.
+# Bygg: python3 tools/build_ad.py ads/001-tvatta-bort-pengar/v7/ad.yaml
+output: ads/001-tvatta-bort-pengar/v7/reset-001-v7.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+
+audio:
+  voiceover_parts:   # tider i ljudfilen (Elin)
+    - {file: &vo assets/audio/voiceover/reset-001-v6-elin.mp3, start: 0.05, end: 1.33}   # Du tvättar bort pengar.
+    - {file: *vo, start: 2.00, end: 4.61}    # El, vatten, tvättmedel…
+    - {file: *vo, start: 5.41, end: 6.58}    # och kläderna
+    - {file: *vo, start: 6.84, end: 7.78}    # slits ut.
+    - {file: *vo, start: 8.53, end: 9.83}    # Men de flesta kläder
+    - {file: *vo, start: 10.09, end: 11.32}  # är inte ens smutsiga.
+    - {file: *vo, start: 12.02, end: 13.37}  # De luktar bara.
+    - {silence: 1.20}                        # kvinnan sprayar ("Så spraya istället." som text)
+    - {file: *vo, start: 13.84, end: 14.84}  # Ingen tvätt,
+    - {file: *vo, start: 14.93, end: 15.90}  # ingen torkning.
+    - {file: *vo, start: 16.74, end: 17.87}  # Tvätta mindre –
+    - {file: *vo, start: 18.31, end: 19.77}  # och spara pengarna.
+    - {file: *vo, start: 20.67, end: 23.68}  # Reset tar bort dålig lukt – och fräschar upp.
+  loudness: -16
+
+# Rösten efter klippning: Du tvättar bort pengar 0,1–1,1 · El 1,5–1,9 · vatten 2,0–2,6 · tvättmedel 2,9–3,7 ·
+# och kläderna 4,1–5,0 · slits ut 5,2–5,8 · Men de flesta kläder 6,2–7,2 · är inte ens smutsiga 7,4–8,3 ·
+# De luktar bara 8,7–9,7 · (paus) · Ingen tvätt, ingen torkning 11,3–12,9 · Tvätta mindre – och spara pengarna 13,3–15,4 ·
+# Reset tar bort dålig lukt – och fräschar upp 15,8–18,5 (över slutbilden)
+segments:
+  - {source: &v1 assets/video/ads/reset-001-v1-original.mp4, start: 0.00, dur: 1.40, text: "Du tvättar\nbort pengar."}
+  - {source: *v1, start: 3.10, dur: 0.52, text: "El.", crop: "crop=750:1333:165:450",
+     blur: [[540, 670, 240, 60], [180, 890, 400, 360], [740, 740, 120, 120]]}
+  - {source: *v1, start: 4.10, dur: 0.83, text: "Vatten."}
+  - {source: *v1, start: 5.00, dur: 0.97, out: 1.17, text: "Tvättmedel.", crop: "crop=608:1080:150:300"}
+  - {source: *v1, start: 6.00, dur: 1.15, text: "…och kläderna\nslits ut.", blur: [[380, 80, 320, 90]]}
+  - {source: *v1, start: 7.45, dur: 1.03, text: "…och kläderna\nslits ut."}
+  - {source: *v1, start: 14.92, dur: 1.40, out: 2.43, text: "Men de flesta kläder\när inte ens smutsiga."}
+  - {source: *v1, start: 11.92, dur: 1.27, text: "De luktar bara.", blur: [[330, 380, 260, 80]]}
+  - {source: *v1, start: 10.10, dur: 1.70, out: 1.38, text: "Så spraya istället.",
+     style: {text_y: 0.56, watermark: false}}   # text under ansiktet, ingen logga på pannan
+  - {source: *v1, start: 13.42, dur: 1.47, out: 1.97, text: "Ingen tvätt.\nIngen torkning."}
+  - {source: *v1, start: 16.34, dur: 1.68, out: 2.59, text: "Tvätta mindre –\noch spara pengarna."}
+
+endcard:
+  packshot: assets/images/packshots/ai-4-pack-alla-fyra.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "MOVE · WEAR · NIGHT · HOME"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 3.2
