@@ -60,6 +60,7 @@ ElevenLabs-manus: skriv med `<break time="..s" />`, utan pris och utan webbadres
 - **Voiceover ska inte läsa upp webbadressen** – den står bara i text på slutbilden.
 - **Effekten formuleras alltid "Tar bort dålig lukt."** – aldrig "Neutraliserar lukten. Maskerar den inte."
 - **Ingen "Don't wash. Just reset." i svenska annonser** (låter konstigt på svenska) – avsluta på svenska, t.ex. "Tar bort dålig lukt." i slutbilden.
+- **Andra varumärken (t.ex. Nike) får synas i bild** – OK enligt Avraz. Påminn bara om att *betalda* annonser kan nekas av Meta/TikTok när tredjepartsloggor syns tydligt.
 - **Början ska ge sammanhang** för den som inte känner till grejen (t.ex. *varför* folk häller bikarbonat i skorna) – utan att tappa tempo.
 
 ## Teknik och begränsningar
