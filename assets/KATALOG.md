@@ -116,10 +116,29 @@
 | `assets/video/ads/reset-000-bikarbonat-i-skorna.mp4` | Tidigare annons: bikarbonat i skorna → MOVE-packshot, 13 s |
 | `assets/video/footage/ai-kling-jeans-i-frysen-liggande.mp4` | AI-klipp (Kling) jeans i frysen, 16:9, 5 s |
 
+### AI-klipp från OpenArt (Drive `video/`, 2026-10-06) – `assets/video/footage/`
+| Fil | Innehåll | Format | Anteckning |
+|---|---|---|---|
+| `ai-kvinna-lagger-jeans-i-frysen.mp4` | Kvinna viker jeans och lägger dem i frysen | 720×1280, 8 s | Hook "jeans i frysen" |
+| `ai-hook-lok-i-skorna.mp4` | Skär lök och stoppar i skorna | 720×1280, 7 s | Hook "huskur" |
+| `ai-move-man-luktar-pa-sko.mp4` | Man luktar på sko, grimaserar, flaska bredvid | **360×640**, 4 s | Stark hook, låg upplösning |
+| `ai-move-spray-luktmolekyler-forsvinner.mp4` | Spray på sko → makro på fibrer, lukt-rök försvinner → ren sko | 720×1280, 5 s | Visar "neutraliserar, maskerar inte". RESET MOVE-etikett ok |
+| `ai-gym-luktmonster-pa-ryggen.mp4` | Kvinna på löpband, tecknade luktmonster dyker upp på tröjan | 720×1280, 7 s | Humor. ⚠️ Kalla dem *luktmonster*, inte bakterier |
+| `ai-gym-spray-luktmonster-forsvinner.mp4` | Vän sprayar ryggen, monstren försvinner, tummen upp | 720×1280, 7 s | Fortsättning på ovan |
+| `ai-pengar-snurrar-i-tvattmaskin.mp4` | Sedlar snurrar i tvättmaskinen | 720×1280, 5 s | Hook "du tvättar bort pengar" |
+| `ai-spargris-i-tvattmaskin.mp4` | Spargris i tvättmaskin (AI-version av v1) | 720×1280, 7 s | ⚠️ Fel flaska (blå etikett) sista ~1 s – använd 0–6 s |
+| `ai-kavaj-laggs-i-tvattmaskin.mp4` | Kavaj stoppas in i tvättmaskinen | 720×1280, 7 s | Hook "Tvättar du din kavaj?" |
+| `ai-ugc-kvinna-pratar-wear-soffa.mp4` | UGC-stil: kvinna pratar i kameran med WEAR, sprayar soffan | 720×1280, 7 s | Läppar rör sig – kräver matchande röst |
+| `ai-wear-sprayar-jeansjacka.mp4` | Kvinna sprayar jeansjacka på klädställning | **360×640**, 8 s | Bra WEAR-scen, låg upplösning |
+| `ai-night-sprayar-sangen.mp4` | Kvinna sprayar och slätar till täcket | **360×640**, 8 s | NIGHT, låg upplösning |
+| `ai-tshirt-i-akvarium.mp4` | T-shirt svävar i akvarium | 720×1280, 7 s | Koncept? |
+| `ai-tshirt-akvarium-krossas-med-hammare.mp4` | Hammare krossar akvariet, t-shirten faller ut | 720×1280, 10 s | Koncept? |
+
 ## Ljud
 | Fil | Beskrivning |
 |---|---|
 | `assets/audio/voiceover/reset-001-v2-sanna-calm.mp3` | Voiceover annons 001 (ElevenLabs, Sanna) |
+| `assets/audio/voiceover/okand-louise-warm-friendly-2026-10-05.mp3` | ElevenLabs Louise, 19,9 s – **text okänd**, behöver manus |
 
 ## Övrigt
 - `assets/references/landningssida-forslag.jpg` – förslag på landningssida ("Sluta tvätta det som inte är smutsigt…")
