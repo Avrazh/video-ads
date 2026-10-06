@@ -4,6 +4,7 @@ Första 1–2 sekunderna avgör om någon stannar. Varje hook = bild + text i bi
 
 | # | Vinkel | Text i bild | Bild | Status | Resultat (hook rate / CTR) |
 |---|---|---|---|---|---|
+| 0 | Igenkänning + humor | "Ingen vågar säga det till dig… men din gymtröja luktar." | Luktmonster på ryggen (löpband) | Annons 002 v1 | TODO |
 | 1 | Pengar | "Du tvättar bort pengar." | Spargris i tvättmaskinen | Testad i v2 | TODO |
 | 2 | Äckel → lättnad | "Lukta inte på dina skor." | Någon luktar på gymsko, grimaserar | Idé | |
 | 3 | Myt | "Dina jeans är inte smutsiga." | Jeans på stol, spray | Idé | |

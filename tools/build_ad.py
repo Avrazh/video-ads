@@ -196,6 +196,12 @@ def build(spec_file):
                           f'afade=t=out:st={max(0, total - 1.5)}:d=1.5[mu]')
             mix.append('[mu]')
             n += 1
+        for k, fx in enumerate(audio.get('sfx', [])):
+            inputs += ['-i', path(fx['file'])]
+            chains.append(f'[{n}:a]aresample=48000,aformat=channel_layouts=stereo,volume={fx.get("volume", 0)}dB,'
+                          f'adelay={int(fx["at"] * 1000)}:all=1[fx{k}]')
+            mix.append(f'[fx{k}]')
+            n += 1
         if mix:
             chains.append(f'{"".join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,'
                           f'loudnorm=I={lufs}:TP=-1.5:LRA=11,apad[a]')
