@@ -138,6 +138,7 @@
 | Fil | Beskrivning |
 |---|---|
 | `assets/audio/voiceover/reset-001-v2-sanna-calm.mp3` | Voiceover annons 001 (ElevenLabs, Sanna) |
+| `assets/audio/voiceover/reset-001-v5-evelina.mp3` | ElevenLabs Evelina (Calm, Clear and Engaging), annons 001 v5, 20,5 s. Saknar "Ingen tvätt, ingen torkning." |
 | `assets/audio/voiceover/reset-003-sv-adam.mp3` | ElevenLabs Adam (Resonant and Smooth), svensk tagning för 003, 16,5 s. Paus 9,8–11,5 s för "Reset Move." |
 | `assets/audio/voiceover/okand-louise-warm-friendly-2026-10-05.mp3` | ElevenLabs Louise, 19,9 s – **text okänd**, behöver manus |
 
