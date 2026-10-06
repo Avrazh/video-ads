@@ -1,0 +1,211 @@
+#!/usr/bin/env python3
+"""Bygg en videoannons från en ad.yaml-fil.
+
+    python3 tools/build_ad.py ads/001-tvatta-bort-pengar/v2/ad.yaml
+
+Alla sökvägar i ad.yaml är relativa till repots rot. Se tools/README.md för formatet.
+Kräver ffmpeg, Pillow och PyYAML.
+"""
+import os
+import subprocess
+import sys
+import tempfile
+
+import yaml
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FONT_DIR = '/usr/share/fonts/opentype/inter'
+FONTS = {
+    'bold': os.path.join(FONT_DIR, 'Inter-Bold.otf'),
+    'semibold': os.path.join(FONT_DIR, 'Inter-SemiBold.otf'),
+    'medium': os.path.join(FONT_DIR, 'Inter-Medium.otf'),
+}
+FORMATS = {'9:16': (1080, 1920), '4:5': (1080, 1350), '1:1': (1080, 1080), '16:9': (1920, 1080)}
+
+
+def path(p):
+    return p if os.path.isabs(p) else os.path.join(ROOT, p)
+
+
+def ffmpeg(*args):
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *args], check=True)
+
+
+def font(style, size):
+    return ImageFont.truetype(FONTS.get(style, style), size)
+
+
+def wrap(draw, text, fnt, maxw):
+    if '\n' in text:
+        return text.split('\n')
+    lines, cur = [], ''
+    for word in text.split():
+        t = (cur + ' ' + word).strip()
+        if draw.textlength(t, font=fnt) <= maxw:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = word
+    lines.append(cur)
+    return lines
+
+
+def load_logo(spec):
+    logo = spec.get('logo')
+    return Image.open(path(logo)).convert('RGBA') if logo else None
+
+
+def scaled(img, width):
+    return img.resize((width, int(width * img.height / img.width)), Image.LANCZOS)
+
+
+def text_overlay(text, out, W, H, logo, style):
+    """Transparent PNG with the watermark logo and the caption box."""
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    if logo is not None and style.get('watermark', True):
+        small = scaled(logo, style.get('watermark_width', 200))
+        x, y = (W - small.width) // 2, int(H * style.get('watermark_y', 0.13))
+        shadow = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        shadow.paste((0, 0, 0, 255), (x + 2, y + 3), small.getchannel('A').point(lambda v: int(v * 0.7)))
+        shadow = shadow.filter(ImageFilter.GaussianBlur(6))
+        im.alpha_composite(shadow)
+        im.alpha_composite(shadow)
+        im.alpha_composite(small, (x, y))
+    if text:
+        size = style.get('text_size', 78)
+        fnt = font('bold', size)
+        lines = wrap(d, text, fnt, int(W * 0.8))
+        lh = int(size * 1.22)
+        tw = max(d.textlength(l, font=fnt) for l in lines)
+        th = lh * len(lines)
+        y0, pad = int(H * style.get('text_y', 0.27)), 34
+        d.rounded_rectangle(((W - tw) / 2 - pad, y0 - pad + 4, (W + tw) / 2 + pad, y0 + th + pad - 8), 28,
+                            fill=(0, 0, 0, style.get('box_opacity', 150)))
+        for i, line in enumerate(lines):
+            d.text((W / 2, y0 + i * lh), line, font=fnt, fill='white', anchor='ma')
+    im.save(out)
+
+
+def endcard_image(ec, W, H, logo, out):
+    pack = Image.open(path(ec['packshot'])).convert('RGB')
+    # Background: the packshot blown up, blurred and darkened
+    s = max(W / pack.width, H / pack.height)
+    bg = pack.resize((int(pack.width * s) + 1, int(pack.height * s) + 1), Image.LANCZOS)
+    bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width + W) // 2, (bg.height + H) // 2))
+    bg = Image.blend(bg.filter(ImageFilter.GaussianBlur(40)), Image.new('RGB', (W, H), (14, 14, 16)), 0.62).convert('RGBA')
+    d = ImageDraw.Draw(bg)
+    y = int(H * 0.12)
+    if logo is not None:
+        big = scaled(logo, int(W * 0.52))
+        bg.alpha_composite(big, ((W - big.width) // 2, y))
+        y += big.height + int(H * 0.012)
+    p = scaled(pack, W)
+    max_h = int(H * 0.40)
+    if p.height > max_h:
+        p = pack.resize((int(pack.width * max_h / pack.height), max_h), Image.LANCZOS)
+    bg.paste(p, ((W - p.width) // 2, y))
+    y += p.height + int(H * 0.025)
+    if ec.get('tagline'):
+        d.text((W / 2, y), ec['tagline'], font=font('bold', 74), fill='white', anchor='ma')
+        y += 105
+    if ec.get('offer'):
+        d.text((W / 2, y), ec['offer'], font=font('semibold', 56), fill=(235, 235, 235), anchor='ma')
+        y += 100
+    if ec.get('cta'):
+        f = font('bold', 50)
+        bw, bh = max(620, int(d.textlength(ec['cta'], font=f)) + 120), 110
+        d.rounded_rectangle(((W - bw) / 2, y, (W + bw) / 2, y + bh), 55, fill='white')
+        d.text((W / 2, y + bh / 2), ec['cta'], font=f, fill=(14, 14, 16), anchor='mm')
+        y += bh + 40
+    if ec.get('footer'):
+        d.text((W / 2, y), ec['footer'], font=font('medium', 36), fill=(200, 200, 200), anchor='ma')
+    bg.convert('RGB').save(out)
+
+
+def build_segment(seg, i, W, H, logo, style, tmp):
+    ov = os.path.join(tmp, f'ov{i}.png')
+    text_overlay(seg.get('text', ''), ov, W, H, logo, style)
+    out_dur = seg.get('out', seg['dur'])
+    out = os.path.join(tmp, f'p{i}.mp4')
+    cover = f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}'
+    if 'image' in seg:
+        # Still image with a slow push-in
+        frames = int(round(out_dur * 30))
+        ffmpeg('-loop', '1', '-framerate', '30', '-t', str(out_dur), '-i', path(seg['image']), '-loop', '1', '-i', ov,
+               '-filter_complex',
+               f"[0:v]{cover},zoompan=z='1+0.0008*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps=30,"
+               f"setsar=1,format=yuv420p[v0];[v0][1:v]overlay=0:0,format=yuv420p[v]",
+               '-map', '[v]', '-frames:v', str(frames), '-c:v', 'libx264', '-crf', '18', out)
+        return out
+    fl, cur = [], '0:v'
+    for j, (x, y, w, h) in enumerate(seg.get('blur', [])):
+        fl.append(f'[{cur}]split[a{j}][b{j}];[b{j}]crop={w}:{h}:{x}:{y},boxblur=lr=14:lp=3:cr=7:cp=3[bb{j}];'
+                  f'[a{j}][bb{j}]overlay={x}:{y}[m{j}]')
+        cur = f'm{j}'
+    crop = seg.get('crop')
+    speed = out_dur / seg['dur']
+    fl.append(f'[{cur}]{crop + "," if crop else ""}{cover},setsar=1,setpts=PTS*{speed:.4f},fps=30,'
+              f'trim=duration={out_dur},format=yuv420p[v0];[v0][1:v]overlay=0:0,format=yuv420p[v]')
+    ffmpeg('-ss', str(seg['start']), '-t', str(seg['dur'] + 0.1), '-i', path(seg['source']), '-loop', '1', '-i', ov,
+           '-filter_complex', ';'.join(fl), '-map', '[v]', '-an', '-t', str(out_dur),
+           '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', out)
+    return out
+
+
+def build(spec_file):
+    spec = yaml.safe_load(open(spec_file))
+    W, H = FORMATS[spec.get('format', '9:16')]
+    style = spec.get('style', {})
+    logo = load_logo(spec)
+    out_file = path(spec['output'])
+    os.makedirs(os.path.dirname(out_file), exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        parts = [build_segment(seg, i, W, H, logo, style, tmp) for i, seg in enumerate(spec['segments'])]
+        total = sum(s.get('out', s['dur']) for s in spec['segments'])
+        ec = spec.get('endcard')
+        if ec:
+            img = os.path.join(tmp, 'end.png')
+            endcard_image(ec, W, H, logo, img)
+            dur = ec.get('duration', 4)
+            out = os.path.join(tmp, 'pend.mp4')
+            ffmpeg('-loop', '1', '-framerate', '30', '-t', str(dur), '-i', img, '-vf',
+                   f"zoompan=z='1+0.0006*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps=30,format=yuv420p",
+                   '-c:v', 'libx264', '-crf', '18', out)
+            parts.append(out)
+            total += dur
+        lst = os.path.join(tmp, 'list.txt')
+        with open(lst, 'w') as f:
+            f.writelines(f"file '{p}'\n" for p in parts)
+
+        audio = spec.get('audio', {})
+        lufs = audio.get('loudness', -16)
+        inputs, chains, mix, n = ['-f', 'concat', '-safe', '0', '-i', lst], [], [], 1
+        if audio.get('voiceover'):
+            inputs += ['-i', path(audio['voiceover'])]
+            chains.append(f'[{n}:a]adelay={int(audio.get("voiceover_delay", 0) * 1000)}:all=1,aresample=48000,'
+                          f'aformat=channel_layouts=stereo[vo]')
+            mix.append('[vo]')
+            n += 1
+        if audio.get('music'):
+            inputs += ['-stream_loop', '-1', '-i', path(audio['music'])]
+            chains.append(f'[{n}:a]aresample=48000,aformat=channel_layouts=stereo,volume={audio.get("music_volume", -18)}dB,'
+                          f'afade=t=out:st={max(0, total - 1.5)}:d=1.5[mu]')
+            mix.append('[mu]')
+            n += 1
+        if mix:
+            chains.append(f'{"".join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,'
+                          f'loudnorm=I={lufs}:TP=-1.5:LRA=11,apad[a]')
+        else:
+            inputs += ['-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo']
+            chains.append(f'[{n}:a]anull[a]')
+        ffmpeg(*inputs, '-filter_complex', ';'.join(chains), '-map', '0:v', '-map', '[a]', '-t', f'{total:.3f}',
+               '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p',
+               '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out_file)
+    print(f'{os.path.relpath(out_file, ROOT)}  ({total:.1f} s)')
+
+
+if __name__ == '__main__':
+    for f in sys.argv[1:] or sys.exit(__doc__):
+        build(f)

@@ -44,7 +44,7 @@ Beskriv 2–4 typiska kunder. Exempel att utgå från:
 
 ## 5. Konkurrenter och referenser
 - **Konkurrenter ni jämförs med** (t.ex. Febreze, Zara Home textilspray): TODO
-- **Annonser ni gillar (länkar eller filer i `assets/annonser-referens/`) och varför:** TODO
+- **Annonser ni gillar (länkar eller filer i `assets/references/`) och varför:** TODO
 - **Annonser/stil ni INTE vill likna:** TODO
 
 ## 6. Ton och visuell stil
@@ -61,9 +61,5 @@ Beskriv 2–4 typiska kunder. Exempel att utgå från:
 - **Budget per månad (ungefär):** TODO
 - **Nuvarande resultat (CTR, CPA, ROAS) om ni kör annonser:** TODO
 
-## 8. Regler – vad vi INTE säger
-- Inga hälsopåståenden om sömn/andning för NIGHT – prata om känslan ("doften av nybäddat").
-- "COSMOS-certifierad luktbindare", inte "COSMOS-certifierad spray".
-- Generella miljöpåståenden kräver underlag.
-- MOVE: ej för hudkontakt.
-- Övrigt: TODO
+## 8. Regler
+Se `brand/claims.md`.

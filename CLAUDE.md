@@ -1,16 +1,23 @@
 # video-ads – instruktioner för Claude
 
-Repot innehåller videoannonser. Kommunicera på svenska.
+Repot används för att ta fram videoannonser för RESET tillsammans med Avraz. Kommunicera på svenska.
 
-## RESET
-- Varumärkesbrief (läs alltid först): `reset/brief.md`
-- Material: `reset/assets/` (produktbilder, logga, klipp, ljud, referensannonser)
-- Tidigare versioner och analyser: `reset/` (v1-feedback.md, reset_v2*.mp4, build-skript)
-- Hook-bank och testresultat: `reset/hooks.md`
+## Läs först
+- `brand/brief.md` – produkter, priser, målgrupper, ton
+- `brand/claims.md` – tillåtna och förbjudna påståenden (följ alltid)
+- `brand/hooks.md` – hook-bank
+- `results/log.md` – vad som fungerat
 
-## Arbetssätt
-- Annonser byggs med ffmpeg + Pillow (se `reset/build_v2_vo.py` som mall).
-- Standardformat 9:16, 1080×1920, 30 fps. Text inom säkra ytor (inte översta 250 px / nedersta ~650 px).
-- Ljud normaliseras till ca −14 LUFS.
-- Claude kan inte höra ljud – be om manus/transkription.
-- Undvik hälsopåståenden (sömn/andning), generella miljöpåståenden och "COSMOS-certifierad produkt" (det är ingrediensen som är certifierad).
+## Arbetsflöde
+- Nytt material i `assets/inbox/`: titta på det, flytta till rätt mapp under `assets/` med namn enligt README, och notera vad det är.
+- Ny annons: kopiera `ads/_mall/` till `ads/NNN-kort-namn/` (nästa lediga nummer). Fyll i README.md (koncept, hook, målgrupp) och skapa `v1/ad.yaml`.
+- Bygg: `python3 tools/build_ad.py ads/NNN-.../vX/ad.yaml` (se `tools/README.md`). Granska med en contact sheet (ffmpeg tile) innan leverans.
+- Nya versioner = ny mapp `vX`, ändra aldrig en levererad version.
+- Uppdatera hook-banken och `results/log.md` när något testas.
+- Stora filer: max ~50 MB per fil i git. Komprimera källvideor vid behov (H.264, 1080p).
+
+## Teknik och begränsningar
+- Format 9:16 1080×1920 standard; även 4:5, 1:1, 16:9. Text inom säkra ytor (ca 13–60 % av höjden).
+- Ljud normaliseras till ca −14 till −16 LUFS.
+- Claude kan inte höra ljud: be om manus/transkription; använd silencedetect för att hitta fraser och tajma bilder.
+- Claude kan inte generera realistiska filmade scener, röst eller musik – be om klipp, ElevenLabs-filer och musik.

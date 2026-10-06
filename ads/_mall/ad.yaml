@@ -1,0 +1,24 @@
+# Bygg: python3 tools/build_ad.py ads/NNN-namn/v1/ad.yaml
+output: ads/NNN-namn/v1/reset-NNN-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+
+audio:
+  voiceover: assets/audio/voiceover/reset-NNN-v1.mp3
+  # music: assets/audio/music/lugn-01.mp3
+  # music_volume: -20
+  loudness: -16
+
+segments:
+  # Videoklipp: source + start + dur (+ out för slow motion)
+  - {source: assets/video/footage/move-spray-sko-01.mp4, start: 0.0, dur: 2.0, text: "Hook-text här."}
+  # Stillbild med långsam inzoomning
+  - {image: assets/images/packshots/alla-fyra-staende.png, dur: 1.5, text: "Text."}
+
+endcard:
+  packshot: assets/images/packshots/3-pack-move-wear-night-liggande.png
+  tagline: "Don't wash. Just reset."
+  offer: "MOVE + WEAR + NIGHT  ·  449 kr"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 4
