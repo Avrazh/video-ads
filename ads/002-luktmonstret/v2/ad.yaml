@@ -1,0 +1,47 @@
+# v2: "Tar bort dålig lukt.", ingen engelsk tagline
+# Bygg: python3 tools/build_ad.py ads/002-luktmonstret/v2/ad.yaml
+output: ads/002-luktmonstret/v2/reset-002-v2.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false}      # loggan skulle hamna på hennes ansikte – varumärket syns på flaskan och i slutet
+
+audio:
+  loudness: -18
+  sfx:
+    - {file: assets/audio/sfx/boing.wav, at: 0.20}
+    - {file: assets/audio/sfx/boing.wav, at: 0.45, volume: -3}
+    - {file: assets/audio/sfx/pop.wav, at: 0.70}
+    - {file: assets/audio/sfx/whoosh.wav, at: 3.75, volume: -4}
+    - {file: assets/audio/sfx/spray.wav, at: 4.20}
+    - {file: assets/audio/sfx/spray.wav, at: 5.10, volume: -2}
+    - {file: assets/audio/sfx/pop.wav, at: 6.95}
+    - {file: assets/audio/sfx/pop.wav, at: 7.15, volume: -2}
+    - {file: assets/audio/sfx/pop.wav, at: 7.35}
+    - {file: assets/audio/sfx/pop.wav, at: 7.60, volume: -3}
+    - {file: assets/audio/sfx/spray.wav, at: 8.35}
+    - {file: assets/audio/sfx/whoosh.wav, at: 9.20, volume: -4}
+    - {file: assets/audio/sfx/ding.wav, at: 12.00, volume: -2}
+
+segments:
+  # HOOK – monstren poppar upp direkt
+  - {source: &gym assets/video/footage/ai-gym-luktmonster-pa-ryggen.mp4, start: 3.10, dur: 1.90,
+     text: "Ingen vågar säga\ndet till dig…", style: {text_y: 0.105, text_size: 84}}
+  - {source: *gym, start: 5.00, dur: 2.00, text: "…men din gymtröja luktar.", style: {text_y: 0.105}}
+  # LÖSNING – texten under ansiktet
+  - {source: &spray assets/video/footage/ai-gym-spray-luktmonster-forsvinner.mp4, start: 0.00, dur: 3.00,
+     text: "Tvätta den igen? Nej.\nSpraya.", style: {text_y: 0.73}}
+  - {source: *spray, start: 3.20, dur: 1.40, text: "Lukten: borta.", style: {text_y: 0.74}}
+  # BEVIS
+  - {source: &mol assets/video/footage/ai-move-spray-luktmolekyler-forsvinner.mp4, start: 0.00, dur: 1.00,
+     text: "RESET MOVE", style: {text_y: 0.74}}
+  - {source: *mol, start: 1.00, dur: 2.60, text: "Tar bort dålig lukt."}
+  # PAYOFF
+  - {source: *spray, start: 4.60, dur: 2.30, text: "Fräsch igen.\nUtan att tvätta.", style: {text_y: 0.73}}
+
+endcard:
+  packshot: assets/images/packshots/ai-move-narbild.jpg
+  tagline: "Tar bort dålig lukt."
+  offer: "MOVE · för skor, gymkläder & väskor"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 3.0

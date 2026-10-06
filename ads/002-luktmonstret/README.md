@@ -9,7 +9,7 @@
 | **Mål** | Räckvidd/delningar → köp |
 
 ## Koncept
-Humor och igenkänning: tecknade *luktmonster* dyker upp på ryggen på någon som springer på löpbandet. En vän sprayar – monstren försvinner. Bevis: lukten lyfter ur fibrerna. "Don't wash. Just reset."
+Humor och igenkänning: tecknade *luktmonster* dyker upp på ryggen på någon som springer på löpbandet. En vän sprayar – monstren försvinner. Bevis: lukten lyfter ur fibrerna. "Tar bort dålig lukt."
 
 ## Varför den kan spridas
 - **Hook direkt (0,2 s):** monster poppar upp + texten "Ingen vågar säga det till dig…" → nyfikenhet.
@@ -26,8 +26,8 @@ Humor och igenkänning: tecknade *luktmonster* dyker upp på ryggen på någon s
 | 3,9–6,9 | Vännen sprayar ryggen | Tvätta den igen? Nej. Spraya. |
 | 6,9–8,3 | Monstren försvinner | Lukten: borta. |
 | 8,3–9,3 | MOVE sprayas på sko | RESET MOVE |
-| 9,3–11,9 | Lukten lyfter ur fibrerna | Neutraliserar lukten. Maskerar den inte. |
-| 11,9–14,2 | Hon ler, tummen upp | Don't wash. Just reset. |
+| 9,3–11,9 | Lukten lyfter ur fibrerna | Tar bort dålig lukt. |
+| 11,9–14,2 | Hon ler, tummen upp | Fräsch igen. Utan att tvätta. |
 | 14,2–17,2 | Slutbild MOVE | Shoppa på resetlabs.se |
 
 ## Publicering
@@ -42,3 +42,4 @@ Humor och igenkänning: tecknade *luktmonster* dyker upp på ryggen på någon s
 | Version | Datum | Ändring | Fil |
 |---|---|---|---|
 | v1 | 2026-10-06 | Första version, text + ljudeffekter, utan musik | `v1/reset-002-v1.mp4` |
+| v2 | 2026-10-07 | "Tar bort dålig lukt.", ingen engelsk tagline | `v2/reset-002-v2.mp4` |

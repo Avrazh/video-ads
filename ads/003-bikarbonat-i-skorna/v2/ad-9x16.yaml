@@ -1,0 +1,35 @@
+# v2 i 9:16 för Reels/TikTok. v2: förklarar varför (luktande skor → tipset alla ger), "Tar bort dålig lukt.", ingen engelsk tagline
+# Bygg: python3 tools/build_ad.py ads/003-bikarbonat-i-skorna/v2/ad-9x16.yaml
+output: ads/003-bikarbonat-i-skorna/v2/reset-003-v2-9x16.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false}
+
+audio:
+  loudness: -18
+  sfx:
+    - {file: assets/audio/sfx/pudder.wav, at: 1.20}
+    - {file: assets/audio/sfx/pudder.wav, at: 2.80, volume: -3}
+    - {file: assets/audio/sfx/whoosh.wav, at: 6.45, volume: -4}
+    - {file: assets/audio/sfx/spray.wav, at: 6.75}
+    - {file: assets/audio/sfx/whoosh.wav, at: 7.75, volume: -6}
+    - {file: assets/audio/sfx/ding.wav, at: 10.50, volume: -2}
+
+segments:
+  - {source: &bik assets/video/ads/reset-000-bikarbonat-i-skorna.mp4, start: 0.80, dur: 1.20,
+     crop: &band "crop=1080:604:0:658", fit: blur, text: "Luktar dina skor?", style: {text_y: 0.25, text_size: 92}}
+  - {source: *bik, start: 2.00, dur: 1.80, crop: *band, fit: blur, text: "Tipset alla ger:\nbikarbonat.", style: {text_y: 0.21}}
+  - {source: *bik, start: 3.80, dur: 1.80, crop: *band, fit: blur, text: "Men det dammar överallt…", style: {text_y: 0.25}}
+  - {source: *bik, start: 5.60, dur: 2.00, crop: *band, fit: blur, text: "…och lukten?", style: {text_y: 0.25}}
+  - {source: &mol assets/video/footage/ai-move-spray-luktmolekyler-forsvinner.mp4, start: 0.00, dur: 1.00,
+     text: "Det finns ett\nenklare sätt.", style: {text_y: 0.60}}
+  - {source: *mol, start: 1.00, dur: 2.60, text: "Tar bort dålig lukt.", style: {text_y: 0.22}}
+  - {source: *mol, start: 3.70, dur: 1.30, text: "Inget damm.\nBara fräscha skor.", style: {text_y: 0.18}}
+
+endcard:
+  packshot: assets/images/packshots/ai-move-narbild.jpg
+  tagline: "Tar bort dålig lukt."
+  offer: "MOVE · för skor, gymkläder & väskor"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 3.0
