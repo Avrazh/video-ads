@@ -20,7 +20,7 @@ Första 1–2 sekunderna avgör om någon stannar. Varje hook = bild + text i bi
 | # | Text i bild | Bild/källa | Status |
 |---|---|---|---|
 | 9 | "Någon sa till mig att jag skulle lägga mina jeans i frysen för att ta bort lukten. Det finns ett bättre sätt." | `assets/video/ads/reset-000-jeans-i-frysen.mp4`, `ai-hook-jeans-i-frysen.jpg` | Gjord som video (sep) |
-| 10 | "Sluta hälla bakpulver i dina skor." / "Det finns ett enklare sätt." | `assets/video/ads/reset-000-bikarbonat-i-skorna.mp4`, `ai-hook-bakpulver-i-skorna.jpg` | Gjord som video (sep) |
+| 10 | "Häller du bikarbonat i skorna?" → "…och lukten?" | `assets/video/ads/reset-000-bikarbonat-i-skorna.mp4` | Annons 003 v1 (4:5) |
 | 11 | "Det finns ett bättre sätt." (lök i skorna) | `ai-hook-lok-i-skorna.jpg` | Bild |
 | 12 | "Gnid en banan på dina kläder för att ta bort lukten." | `ai-hook-banan-pa-kladerna.jpg` | Bild |
 | 13 | Täcke vädras på balkongen – "Det finns ett enklare sätt." | `ai-hook-tacke-pa-balkongen.jpg` | Bild |

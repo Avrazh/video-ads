@@ -146,7 +146,14 @@ def build_segment(seg, i, W, H, logo, style, tmp):
         cur = f'm{j}'
     crop = seg.get('crop')
     speed = out_dur / seg['dur']
-    fl.append(f'[{cur}]{crop + "," if crop else ""}{cover},setsar=1,setpts=PTS*{speed:.4f},fps=30,'
+    if seg.get('fit') == 'blur':
+        # Whole frame visible at full width, centred (+ offset_y) on a blurred, darkened copy of itself
+        dy = int(seg.get('offset_y', 0) * H)
+        frame = (f'split[s1][s2];[s1]{cover},boxblur=40:2,eq=brightness=-0.12[bg];[s2]scale={W}:-2[fg];'
+                 f'[bg][fg]overlay=0:(H-h)/2+{dy}')
+    else:
+        frame = cover
+    fl.append(f'[{cur}]{crop + "," if crop else ""}{frame},setsar=1,setpts=PTS*{speed:.4f},fps=30,'
               f'trim=duration={out_dur},format=yuv420p[v0];[v0][1:v]overlay=0:0,format=yuv420p[v]')
     ffmpeg('-ss', str(seg['start']), '-t', str(seg['dur'] + 0.1), '-i', path(seg['source']), '-loop', '1', '-i', ov,
            '-filter_complex', ';'.join(fl), '-map', '[v]', '-an', '-t', str(out_dur),

@@ -141,7 +141,7 @@
 | `assets/audio/voiceover/okand-louise-warm-friendly-2026-10-05.mp3` | ElevenLabs Louise, 19,9 s – **text okänd**, behöver manus |
 
 ## Ljudeffekter
-`assets/audio/sfx/` – syntetiska effekter: `spray.wav`, `pop.wav`, `boing.wav`, `whoosh.wav`, `ding.wav`.
+`assets/audio/sfx/` – syntetiska effekter: `spray.wav`, `pop.wav`, `boing.wav`, `whoosh.wav`, `ding.wav`, `pudder.wav`.
 
 ## Övrigt
 - `assets/references/landningssida-forslag.jpg` – förslag på landningssida ("Sluta tvätta det som inte är smutsigt…")
