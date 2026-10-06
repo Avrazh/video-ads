@@ -5,7 +5,7 @@
 ## 1. Grundfakta
 - **Företag:** Calm Home AB (under registrering), Stockholm. Ägare: Avraz Hirori (VD) + bror (50/50)
 - **Varumärke:** RESET · resetlabs.se · Made in Sweden by ResetLabs
-- **Tagline:** "Don't wash. Just reset."
+- **Tagline:** "Don't wash. Just reset." – *används inte i svenska annonser*; där avslutar vi med "Tar bort dålig lukt."
 - **Positionering:** Deodorant för dina kläder. Neutraliserar luktmolekyler i stället för att maskera dem. Polyfix™ Odor-Removing Technology med COSMOS-certifierad aktiv ingrediens.
 - **Kärnidé:** De flesta kläder är inte smutsiga – de luktar bara. RESET är en ritual, inte en städprodukt.
 

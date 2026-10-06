@@ -2,47 +2,57 @@
 
 | | |
 |---|---|
-| **Status** | v1 klar (4:5, text + ljudeffekter) – väntar på voiceover |
+| **Status** | v2 klar (4:5 + 9:16, text + ljudeffekter) – väntar på voiceover |
 | **Produkt** | MOVE |
 | **Målgrupp** | Alla med luktande skor – tränande, föräldrar, pendlare |
-| **Plattform & format** | Meta-flöde (Instagram/Facebook) 4:5, 1080×1350, 14 s |
-| **Mål** | Räckvidd + kommentarer → köp |
+| **Plattform & format** | 4:5 för Meta-flödet (annonser) · 9:16 för Reels/TikTok (organisk spridning) · 14,7 s |
+| **Mål** | Viral spridning (kommentarer, delningar) → köp |
 
 ## Koncept
-"Huskur-myten": bikarbonat i skorna är något många gör. Vi visar hur det dammar och ställer frågan *"…och lukten?"* – utan att påstå något om bikarbonat – och visar sedan det enklare sättet: MOVE som neutraliserar lukten i fibrerna.
+"Huskur-myten": luktande skor → tipset alla ger är bikarbonat. Vi visar hur det dammar och ställer frågan *"…och lukten?"* – utan att påstå något om bikarbonat – och visar sedan det enklare sättet: MOVE tar bort dålig lukt.
 
 ## Varför den kan spridas
-- **Igenkänning:** många har testat bikarbonat → de stannar.
-- **Öppen fråga** ("…och lukten?") → folk kommenterar "funkar visst!" / "funkar inte alls" → algoritmen gillar diskussion.
+- **Hook alla förstår:** "Luktar dina skor?" – direkt igenkänning, och nästa bild förklarar *varför* bikarbonat (tipset alla ger).
+- **Öppen fråga** ("…och lukten?") → folk kommenterar "funkar visst!" / "funkar inte alls" → diskussion = mer spridning.
 - **Visuell kontrast:** damm och smuts → ren sko.
 
-## Manus
+## Manus v2
 | Tid | Bild | Text i bild |
 |---|---|---|
-| 0,0–1,8 | Bikarbonat hälls i skon | Häller du bikarbonat i skorna? |
-| 1,8–4,0 | Pulvret yr | Det dammar överallt… |
-| 4,0–6,4 | Dammoln över skon | …och lukten? |
-| 6,4–7,4 | MOVE sprayas i skon | Det finns ett enklare sätt. |
-| 7,4–10,0 | Lukten lyfter ur fibrerna | Neutraliserar lukten. Maskerar den inte. |
-| 10,0–11,3 | Ren sko | Inget damm. Ingen lukt. |
-| 11,3–14,3 | Slutbild MOVE | Don't wash. Just reset. · Shoppa på resetlabs.se |
+| 0,0–1,2 | Bikarbonatpaketet över skon | Luktar dina skor? |
+| 1,2–3,0 | Pulvret börjar rinna | Tipset alla ger: bikarbonat. |
+| 3,0–4,8 | Pulvret yr | Men det dammar överallt… |
+| 4,8–6,8 | Dammoln över skon | …och lukten? |
+| 6,8–7,8 | MOVE sprayas i skon | Det finns ett enklare sätt. |
+| 7,8–10,4 | Lukten lyfter ur fibrerna | Tar bort dålig lukt. |
+| 10,4–11,7 | Ren sko | Inget damm. Bara fräscha skor. |
+| 11,7–14,7 | Slutbild MOVE | Tar bort dålig lukt. · Shoppa på resetlabs.se |
 
 ## Voiceover (ElevenLabs) – klistra in
-Röst: samma som tidigare (Sanna – Calm and Soothing) eller en lite piggare röst. Hastighet 1.0.
+Röst: Sanna (Calm and Soothing) eller en lite piggare röst. Hastighet 1.0.
 ```
-Häller du bikarbonat i skorna? <break time="0.4s" />
-Det dammar överallt… <break time="0.6s" />
+Luktar dina skor? <break time="0.3s" />
+Tipset alla ger: bikarbonat. <break time="0.4s" />
+Men det dammar överallt… <break time="0.5s" />
 och lukten? <break time="0.8s" />
 Det finns ett enklare sätt. <break time="0.3s" />
-RESET MOVE neutraliserar lukten. Maskerar den inte. <break time="0.4s" />
-Inget damm. Ingen lukt. <break time="0.5s" />
-Don't wash. Just reset.
+RESET MOVE tar bort dålig lukt. <break time="0.5s" />
+Inget damm. Bara fräscha skor.
 ```
-När ljudfilen finns tajmar Claude om klippen efter rösten (som annons 001).
+När ljudfilen finns tajmar Claude om klippen efter rösten.
+
+## Största förbättringen kvar: en ansiktsreaktion som hook
+Ett ansikte som rynkar på näsan stoppar scrollandet bättre än ett paket bikarbonat. Generera i OpenArt (9:16, minst 720p):
+- **Seedream (startbild):** *Vertical 9:16 realistic smartphone photo, Scandinavian hallway, a young man sitting on a wooden bench holding a worn white running sneaker close to his nose, face scrunched in disgust, natural evening light, no text, no logos.*
+- **Video (rörelse):** *He sniffs the sneaker, recoils with an exaggerated disgusted face and holds the shoe at arm's length. Static camera, 4–5 seconds.*
+
+Den blir första scenen med texten "Luktar dina skor?".
 
 ## Publicering
+- **9:16 på TikTok/Reels** med ett trendande ljud lågt under → störst chans att spridas.
+- **4:5 som betald annons** i Meta-flödet (musik från Metas Sound Collection, inte trendande låtar).
 - **Caption:** "Bikarbonat i skorna – funkar det på riktigt? 🤔 Säg din bästa huskur i kommentarerna 👇"
-- **Ljud:** organiskt – trendande ljud lågt under; betald annons – musik från Metas Sound Collection.
+- **Svara på kommentarerna** de första timmarna – det håller igång diskussionen.
 
 ## Källmaterial
 - Bikarbonatklippet är utklippt ur `assets/video/ads/reset-000-bikarbonat-i-skorna.mp4` (bildytan 1080×608, utan den gamla inbrända texten) och visas på suddig bakgrund (`fit: blur`).
@@ -51,3 +61,4 @@ När ljudfilen finns tajmar Claude om klippen efter rösten (som annons 001).
 | Version | Datum | Ändring | Fil |
 |---|---|---|---|
 | v1 | 2026-10-07 | 4:5, text + ljudeffekter | `v1/reset-003-v1-4x5.mp4` |
+| v2 | 2026-10-07 | Förklarande början, "Tar bort dålig lukt.", ingen engelsk tagline. 4:5 och 9:16 | `v2/reset-003-v2-4x5.mp4`, `v2/reset-003-v2-9x16.mp4` |

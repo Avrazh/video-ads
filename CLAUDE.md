@@ -55,6 +55,9 @@ ElevenLabs-manus: skriv med `<break time="..s" />`, utan pris och utan webbadres
 - **Inga riktiga foton** på produkten – använd bara genererade (AI) bilder, de ser mer professionella ut.
 - **Inget pris i videon** – varken i bild eller voiceover.
 - **Voiceover ska inte läsa upp webbadressen** – den står bara i text på slutbilden.
+- **Effekten formuleras alltid "Tar bort dålig lukt."** – aldrig "Neutraliserar lukten. Maskerar den inte."
+- **Ingen "Don't wash. Just reset." i svenska annonser** (låter konstigt på svenska) – avsluta på svenska, t.ex. "Tar bort dålig lukt." i slutbilden.
+- **Början ska ge sammanhang** för den som inte känner till grejen (t.ex. *varför* folk häller bikarbonat i skorna) – utan att tappa tempo.
 
 ## Teknik och begränsningar
 - Format 9:16 1080×1920 standard; även 4:5, 1:1, 16:9. Text inom säkra ytor (ca 13–60 % av höjden).
