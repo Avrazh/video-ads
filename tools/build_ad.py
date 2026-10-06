@@ -88,6 +88,13 @@ def text_overlay(text, out, W, H, logo, style):
     im.save(out)
 
 
+def fitted(d, text, style, size, maxw, min_size=40):
+    """Largest font (<= size) at which text fits within maxw."""
+    while size > min_size and d.textlength(text, font=font(style, size)) > maxw:
+        size -= 2
+    return font(style, size)
+
+
 def endcard_image(ec, W, H, logo, out):
     pack = Image.open(path(ec['packshot'])).convert('RGB')
     # Background: the packshot blown up, blurred and darkened
@@ -108,10 +115,10 @@ def endcard_image(ec, W, H, logo, out):
     bg.paste(p, ((W - p.width) // 2, y))
     y += p.height + int(H * 0.025)
     if ec.get('tagline'):
-        d.text((W / 2, y), ec['tagline'], font=font('bold', 74), fill='white', anchor='ma')
+        d.text((W / 2, y), ec['tagline'], font=fitted(d, ec['tagline'], 'bold', 74, W * 0.9), fill='white', anchor='ma')
         y += 105
     if ec.get('offer'):
-        d.text((W / 2, y), ec['offer'], font=font('semibold', 56), fill=(235, 235, 235), anchor='ma')
+        d.text((W / 2, y), ec['offer'], font=fitted(d, ec['offer'], 'semibold', 56, W * 0.9), fill=(235, 235, 235), anchor='ma')
         y += 100
     if ec.get('cta'):
         f = font('bold', 50)

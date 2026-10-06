@@ -3,7 +3,7 @@
 Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket). Meta och TikTok granskar också.
 
 ## ✅ OK att säga
-- **Standardformulering i annonser: "Tar bort dålig lukt."** (Avraz beslut – använd inte "neutraliserar/maskerar inte" i text eller röst)
+- **Standardformulering i annonser: "Tar bort dålig lukt och fräschar upp."** (Avraz beslut – produkten tar bort lukt och har en fräsch doft; använd inte "neutraliserar/maskerar inte" i text eller röst)
 - "Med COSMOS-certifierad luktbindare" (WEAR, MOVE)
 - "Färre tvättar" / "Tvätta mer sällan"
 - "Doften av nybäddat" / "hotellkänsla" (NIGHT – känsla, inte effekt)

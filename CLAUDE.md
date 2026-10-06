@@ -52,15 +52,15 @@ Riktlinjer för AI-klipp (ge dessa till Avraz i promptlistorna):
 ElevenLabs-manus: skriv som **talspråk** (kommatecken och "…" i stället för punkt efter varje ord, hela meningar), utan pris och utan webbadress. Använd få eller inga `<break>`-taggar – Claude kortar/förlänger pauserna i klippningen (`voiceover_parts`). Korta hackiga fraser och långa pauser gör rösten robotisk.
 - Föreslå inställningar: hastighet 1,0–1,05, stabilitet 40–45, likhet 75, stil 0–15. Mest naturligt: Avraz läser in texten själv och kör den genom ElevenLabs Voice Changer.
 - **Produktnamn ska uttalas på engelska** (Reset, Move, Wear, Night, Home). Skriv dem aldrig i versaler (kan läsas bokstav för bokstav).
-  Avraz vill ha namnet **inne i meningen**, t.ex. `Reset tar bort dålig lukt.` Ge en fonetisk reservrad (`Ri-sett tar bort dålig lukt.` / `Ri-sett Moov …`) att generera om ifall uttalet blir svenskt.
+  Avraz vill ha namnet **inne i meningen**, t.ex. `Reset tar bort dålig lukt – och fräschar upp.` Ge en fonetisk reservrad (`Ri-sett tar bort …` / `Ri-sett Moov …`) att generera om ifall uttalet blir svenskt.
   Sista utväg: separat engelsk tagning (`Reset.`) med samma röst som Claude klipper in.
 
 ## Avraz regler för annonser
 - **Inga riktiga foton** på produkten – använd bara genererade (AI) bilder, de ser mer professionella ut.
 - **Inget pris i videon** – varken i bild eller voiceover.
 - **Voiceover ska inte läsa upp webbadressen** – den står bara i text på slutbilden.
-- **Effekten formuleras alltid "Tar bort dålig lukt."** – aldrig "Neutraliserar lukten. Maskerar den inte."
-- **Ingen "Don't wash. Just reset." i svenska annonser** (låter konstigt på svenska) – avsluta på svenska, t.ex. "Tar bort dålig lukt." i slutbilden.
+- **Effekten formuleras alltid "Tar bort dålig lukt och fräschar upp."** (RESET tar bort lukt *och* ger fräsch doft) – i röst t.ex. "Reset tar bort dålig lukt – och fräschar upp." Aldrig "Neutraliserar lukten. Maskerar den inte."
+- **Ingen "Don't wash. Just reset." i svenska annonser** (låter konstigt på svenska) – avsluta på svenska, t.ex. "Tar bort dålig lukt och fräschar upp." i slutbilden.
 - **Andra varumärken (t.ex. Nike) får synas i bild** – OK enligt Avraz. Påminn bara om att *betalda* annonser kan nekas av Meta/TikTok när tredjepartsloggor syns tydligt.
 - **Början ska ge sammanhang** för den som inte känner till grejen (t.ex. *varför* folk häller bikarbonat i skorna) – utan att tappa tempo.
 
