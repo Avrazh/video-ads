@@ -126,7 +126,7 @@ def endcard_image(ec, W, H, logo, out):
 
 def build_segment(seg, i, W, H, logo, style, tmp):
     ov = os.path.join(tmp, f'ov{i}.png')
-    text_overlay(seg.get('text', ''), ov, W, H, logo, style)
+    text_overlay(seg.get('text', ''), ov, W, H, logo, {**style, **seg.get('style', {})})
     out_dur = seg.get('out', seg['dur'])
     out = os.path.join(tmp, f'p{i}.mp4')
     cover = f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}'

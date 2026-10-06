@@ -26,5 +26,6 @@ Kräver `ffmpeg`, Python 3 med `Pillow` och `PyYAML`, samt typsnittet Inter.
 - **Videoklipp:** `source`, `start`, `dur` (sekunder ur källan), valfritt `out` (visningstid, längre = slow motion), `crop` (ffmpeg `crop=w:h:x:y` i källans pixlar), `blur` (lista med `[x, y, w, h]` att sudda), `text`.
 - **Stillbild:** `image`, `dur`, `text` – får en långsam inzoomning.
 - `text` med `\n` ger egna radbrytningar.
+- `style` per scen skriver över den globala stilen, t.ex. `style: {text_y: 0.56, watermark: false}` när texten annars hamnar på ett ansikte.
 
 Allt fylls ut till valt format (beskärs från mitten).

@@ -24,7 +24,8 @@ segments:
   - {source: *v1, start: 7.45, dur: 0.84, text: "…och plaggen slits ut."}
   - {source: *v1, start: 14.92, dur: 1.40, out: 2.79, text: "Men de flesta kläder\när inte smutsiga."}
   - {source: *v1, start: 11.92, dur: 1.45, text: "De luktar bara.", blur: [[330, 380, 260, 80]]}
-  - {source: *v1, start: 10.04, dur: 1.84, out: 2.93, text: "Spraya.\nLukten är borta."}
+  - {source: *v1, start: 10.04, dur: 1.84, out: 2.93, text: "Spraya.\nLukten är borta.",
+     style: {text_y: 0.56, watermark: false}}   # text under ansiktet, ingen logga på pannan
   - {source: *v1, start: 13.42, dur: 1.47, out: 2.50, text: "Ingen tvätt.\nIngen torkning."}
   - {source: *v1, start: 16.34, dur: 1.68, out: 2.99, text: "Don't wash.\nJust reset."}
 
