@@ -2,6 +2,27 @@
 
 Första 1–2 sekunderna avgör om någon stannar. Varje hook = bild + text i bild (+ första repliken).
 
+## Vinklar – översikt (13)
+En **vinkel** är det övergripande argumentet; en **hook** är öppningen i en specifik video.
+
+| # | Vinkel | Kärnan | Exempel på hook | Status |
+|---|---|---|---|---|
+| V1 | Pengar | Varje tvätt kostar el, vatten och tvättmedel | "Du tvättar bort pengar." | ✅ Annons 001 |
+| V2 | Huskur-myten | Det folk gör i dag funkar dåligt | Bikarbonat, jeans i frysen, lök, banan | ✅ Annons 003 – material för fler |
+| V3 | Pinsam igenkänning | Alla känner någon som luktar | "Ingen vågar säga det till dig…" · "Din väska luktar." | ✅ Annons 002 |
+| V4 | Inte smutsigt – luktar bara | Kärnidén: du tvättar i onödan | "Dina jeans är inte smutsiga." · "När tvättade du din kavaj senast?" | Idé |
+| V5 | Erkännandet | Vi gör alla så här | "Du sniffar dina kläder innan du tar på dig dem. Vi vet." · stolen med kläder | Idé – bilder finns |
+| V6 | Tid och bekvämlighet | 10 sekunder i stället för en tvättsöndag | "Söndag. 3 timmar tvätt. Eller 10 sekunder." | Idé |
+| V7 | Kläderna håller längre | Tvätt sliter på favoritplaggen | "Din favorittröja dör i tvättmaskinen." | Del av 001 |
+| V8 | Tvättmaskinen som karaktär | Humor – maskinen får semester | "Thanks for the break. – The Machine" | Idé – bilder finns |
+| V9 | Gäster och hemmet (HOME) | Fräscht hem utan att städa | "Gäster om 10 minuter?" · hunden i soffan | Idé |
+| V10 | Hotellkänsla (NIGHT) | Nybäddat varje kväll | "Hotellakan. Varje kväll." | Idé |
+| V11 | Gym → möte (MOVE/WEAR) | Ingen märker att du kommer från gymmet | "Från gymmet. Till mötet. Ingen märker något." | Idé |
+| V12 | Deodorant för kläder | Positioneringen – aha-ögonblicket | "Du använder deo. Varför inte på dina kläder?" | Idé |
+| V13 | Miljö – färre tvättar | Varje tvätt du hoppar över sparar vatten, el, tid och slitage | "Den bästa tvätten är den du aldrig behöver köra." · "Mindre vatten. Mindre el. Mindre slitage. Samma fräscha kläder." | Idé |
+
+**V13 – formulera konkret:** säg *vad* som sparas (vatten, el, tid, slitage) – aldrig generiska miljöord ("miljövänlig", "bättre för miljön", "hållbar", "klimatsmart", "grön"), se `brand/claims.md`.
+
 | # | Vinkel | Text i bild | Bild | Status | Resultat (hook rate / CTR) |
 |---|---|---|---|---|---|
 | 0 | Igenkänning + humor | "Ingen vågar säga det till dig… men din gymtröja luktar." | Luktmonster på ryggen (löpband) | Annons 002 v1 | TODO |

@@ -10,10 +10,13 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket). M
 - "Made in Sweden" (om blandning och fyllning sker i Sverige)
 - Priser och paket enligt `brief.md`
 
-## ⚠️ Kräver underlag innan användning
-- "En tvätt använder 50 liter vatten" – källa?
-- Siffror om pengar/el som sparas
-- "Bättre för miljön" / "hållbart" – generella miljöpåståenden granskas hårt i EU; måste vara konkreta och styrkta
+## ✅ Miljövinkeln (Avraz beslut – OK utan separat underlag när den är konkret)
+- "Färre tvättar = mindre vatten och el." · "Varje tvätt du hoppar över sparar vatten, el och tid." · "Kläderna håller längre när du tvättar mindre." · "Den bästa tvätten är den du aldrig behöver köra."
+- Självklart sant per tvätt som hoppas över – säg *vad* som sparas.
+
+## ⚠️ Undvik
+- **Generiska miljöord:** "miljövänlig", "bättre för miljön", "hållbar", "klimatsmart", "grön", "eko" – förbjudna i EU-reklam utan bevis (nya regler från hösten 2026), och kan nekas av Meta/TikTok.
+- **Exakta siffror** ("50 liter per tvätt", "sparar X kr/år") – bara med källa; skriv annars "vatten och el".
 - "Molekylnivå"
 
 ## ❌ Säg inte
