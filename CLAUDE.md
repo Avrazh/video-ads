@@ -50,6 +50,9 @@ Riktlinjer för AI-klipp (ge dessa till Avraz i promptlistorna):
 - 2–3 varianter per scen. Undvik att händer vrider/greppar om flaskan.
 
 ElevenLabs-manus: skriv med `<break time="..s" />`, utan pris och utan webbadress, och tajma mot scenlängderna.
+- **Produktnamn ska uttalas på engelska** (Reset, Move, Wear, Night, Home). Skriv dem aldrig i versaler (kan läsas bokstav för bokstav).
+  Lägg namnet som **egen mening** och ge två tagningar: den svenska med en paus där namnet ska in, och en separat engelsk tagning (t.ex. `Reset Move.`) med samma röst. Claude klipper in namnet i pausen.
+  Alternativ: fonetisk stavning i den svenska texten, t.ex. `Ri-sett Moov` (Avraz testar och väljer).
 
 ## Avraz regler för annonser
 - **Inga riktiga foton** på produkten – använd bara genererade (AI) bilder, de ser mer professionella ut.
