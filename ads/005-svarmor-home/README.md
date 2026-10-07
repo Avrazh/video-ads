@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Manus – väntar på röst |
+| **Status** | Röst klar (Elin, snabbad till 51 s) – väntar på bilder |
 | **Produkt** | HOME (Fresh Cucumber) – soffor, kuddar, gardiner |
 | **Målgrupp** | Har gäster hemma, 28–55 |
 | **Plattform & format** | TikTok/Reels 9:16, ca 35–40 s (följer förlagan) |
