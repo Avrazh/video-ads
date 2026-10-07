@@ -65,6 +65,15 @@ Rösten (`reset-005-elin-snabbare.mp3`, 51 s) är färdig – bilderna läggs ef
 | S18 | 49,1–51,0 | …får du pengarna tillbaka. | Avraz ler med paketet | ✅ finns |
 
 ## OpenArt-prompter (9:16, minst 720p, 5–8 s, ingen text, lugn kamera)
+
+**Realism – lägg till i ALLA prompter** (gör att det ser filmat ut, inte AI/reklam):
+- Seedream: *Shot on iPhone 15 Pro, candid real-life photo, natural daylight only, true-to-life colors, slight imperfections (a crumb, a crease in the fabric, a fingerprint), real home not a showroom, realistic skin texture with pores, subtle film grain, no CGI, no 3D render, no glossy advertising look, no oversaturation.*
+- Video: *Handheld smartphone footage with slight natural hand movement, real-time speed unless stated, realistic physics, natural motion blur, no morphing, no warping, no extra fingers, objects keep their shape.*
+- Undvik orden: *perfect, flawless, cinematic, ultra-detailed, 8K, hyperrealistic, glossy* – de ger AI-looken.
+
+**S03+S04 (en video, `005-S03-S04.mp4`)**
+- Seedream: *Vertical 9:16 photo, shot on iPhone 15 Pro, an ordinary Scandinavian home kitchen counter in morning daylight, a fresh green cucumber with a few water drops on a used light wooden cutting board, a kitchen knife beside it, a few cucumber slices already cut, a tea towel and a glass of water in the background slightly out of focus, a woman's hand with natural skin resting near the board, candid real-life photo, true-to-life colors, subtle film grain, no CGI, no glossy advertising look, no text, no logos.*
+- Video: *Handheld smartphone footage. The hand picks up the knife and slices the cucumber in a few normal, real-time cuts, slices tip over naturally, a little juice on the board, a water drop runs down the cucumber skin. Slight natural hand movement of the camera, realistic physics, no morphing, the knife and fingers keep their shape. 6 seconds.*
 Stil för alla: *bright Scandinavian home, soft natural daylight, light linen and wood tones, clean and calm, realistic, no text, no logos.* Lägg till den i varje Seedream-prompt så att klippen hänger ihop.
 
 | # | Seedream (startbild) | Video (rörelse) |
