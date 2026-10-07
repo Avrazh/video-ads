@@ -18,6 +18,7 @@ Principer:
 - `brand/brief.md` – produkter, priser, målgrupper, ton
 - `brand/claims.md` – tillåtna och förbjudna påståenden (följ alltid)
 - `brand/hooks.md` – hook-bank
+- `brand/beskrivningar.md` – allmän TikTok/Reels-beskrivning, hashtags och profiltext
 - `results/log.md` – vad som fungerat
 
 ## Google Drive – Avraz material
