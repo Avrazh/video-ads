@@ -1,0 +1,62 @@
+# v2: rörliga AI-klipp i stället för stillbilder (S01–S10), plan B för S13–S14 (bild + kuddklipp).
+# Saknas fortfarande som video: S11 (avslöjandet) och S15 (Fresh Cucumber) – bilder tills vidare.
+# Röst: Elin (snabbad). Inga ljudeffekter.
+# Bygg: python3 tools/build_ad.py ads/005-svarmor-home/v2/ad.yaml
+output: ads/005-svarmor-home/v2/reset-005-v2.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.16}
+
+audio:
+  voiceover: assets/audio/voiceover/reset-005-elin-snabbare.mp3
+  loudness: -16
+
+segments:
+  # S01–S02 HOOK – dörren öppnas in i hemmet
+  - {source: &dorr assets/video/footage/ai-home-dorr-oppnas-in-i-hemmet.mp4, start: 0.00, dur: 2.79,
+     text: "Min svärmor kom på besök\noch hon sa:", style: {text_size: 80}}
+  - {source: *dorr, start: 2.85, dur: 2.05, text: "\"Vad är det för doft\njag känner?\"", style: {text_size: 80}}
+  # S03–S04 gurka
+  - {source: &gurka assets/video/footage/ai-home-gurka-skars.mp4, start: 0.00, dur: 1.61, text: "Det doftar friskt…"}
+  - {source: *gurka, start: 1.65, dur: 2.05, out: 2.53, text: "…lite som färsk gurka…"}
+  # S05 nytvättat
+  - {source: &night assets/video/footage/ai-night-sprayar-sangen.mp4, start: 0.00, dur: 2.14, text: "…lite som nytvättat."}
+  # S06 kudden
+  - {source: &kudde assets/video/footage/ai-home-hand-pa-kudde.mp4, start: 0.00, dur: 2.53, text: "Inte sött. Inte tungt."}
+  # S07–S08 för mycket rumsdoft
+  - {source: &doft assets/video/footage/ai-home-for-mycket-rumsdoft.mp4, start: 0.00, dur: 3.60, out: 4.13,
+     text: "Inte den där starka\nparfymdoften…"}
+  - {source: *doft, start: 3.60, dur: 2.40, out: 2.94, text: "…så att du får vädra\nresten av dagen."}
+  # S09 doften stannar… försvinner
+  - {source: *kudde, start: 3.60, dur: 1.40, out: 2.23, text: "En doft som stannar\nen stund…"}
+  - {source: *dorr, start: 4.90, dur: 1.10, out: 2.06, text: "…och sen försvinner\nden lugnt."}
+  # S10 som att någon har städat
+  - {source: *night, start: 4.40, dur: 1.20, out: 1.73, text: "Som att någon\nhar städat."}
+  # S11 avslöjandet (bild tills video finns)
+  - {image: &sten assets/images/lifestyle/ai-home-sten-svensk-flagga.jpg, dur: 2.21, text: "Du behöver inte gissa…"}
+  - {image: *sten, dur: 1.74, text: "Det är Reset Home.", style: {text_size: 90}}
+  # S12 familjeföretag
+  - {source: &selfie assets/video/footage/avraz-home-selfie-med-paketet.mp4, start: 0.00, dur: 1.96,
+     text: "Ett svenskt\nfamiljeföretag.", style: {text_y: 0.47}}
+  # S13–S14 plan B: HOME-bilden + kuddklippet spegelvänt och inzoomat
+  - {image: assets/images/lifestyle/ai-home-hand-sprayar-kudde.jpg, dur: 3.01, text: "Soffan. Kuddarna.\nGardinerna.", style: {text_y: 0.70}}
+  - {source: *kudde, start: 0.20, dur: 2.40, out: 3.15, crop: "hflip,crop=600:1067:60:120",
+     text: "Tar bort dålig lukt\noch fräschar upp."}
+  # S15 Fresh Cucumber (bild tills video finns)
+  - {image: assets/images/lifestyle/ai-home-vattendroppar.jpg, dur: 2.30, focus: [0.3, 0.5], text: "Doften: Fresh Cucumber"}
+  # S16 varianterna
+  - {image: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg, dur: 1.55, text: "Kläderna – Wear"}
+  - {image: assets/images/lifestyle/ai-night-nattduksbord.jpg, dur: 1.61, text: "Sängen – Night"}
+  - {image: assets/images/packshots/ai-move-narbild.jpg, dur: 1.45, text: "Skorna – Move"}
+  # S17–S18 garantin
+  - {source: &paket assets/video/footage/avraz-home-dorr-paket-pa-golvet.mp4, start: 4.00, dur: 1.45, text: "Prova Reset Home."}
+  - {source: *paket, start: 6.60, dur: 1.90, text: "Doftar den inte som\njag beskrev…"}
+  - {source: *selfie, start: 0.90, dur: 1.85, text: "…får du pengarna\ntillbaka.", style: {text_y: 0.47}}
+
+endcard:
+  packshot: assets/images/lifestyle/ai-home-sten-svensk-flagga.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "HOME · för soffor, kuddar & gardiner"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 3.0
