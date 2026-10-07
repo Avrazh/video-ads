@@ -156,6 +156,8 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 | Fil | Beskrivning |
 |---|---|
 | `assets/audio/voiceover/reset-001-v2-sanna-calm.mp3` | Voiceover annons 001 (ElevenLabs, Sanna) |
+| `assets/audio/voiceover/reset-005-elin.mp3` | ElevenLabs Elin (hastighet 1,1), annons 005, 60,0 s. Alla rader finns med |
+| `assets/audio/voiceover/reset-005-elin-snabbare.mp3` | Samma, pauser kortade till max 0,28 s + 10 % snabbare (tonhöjd oförändrad), 51,0 s – används i 005 |
 | `assets/audio/voiceover/reset-004-peter.mp3` | ElevenLabs Peter (Natural and Engaging), annons 004, 22,0 s. Alla rader utom "Reset Wear… som deodorant" |
 | `assets/audio/voiceover/reset-003-v4-elin.mp3` | ElevenLabs Elin (hastighet 1,1), annons 003 v4, 17,1 s. Alla fyra raderna finns med |
 | `assets/audio/voiceover/reset-001-v6-elin.mp3` | ElevenLabs Elin (Neutral and Clear), annons 001 v6, 23,7 s. Saknar "Så spraya istället." |
