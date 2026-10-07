@@ -1,0 +1,49 @@
+# v1: följer Mother's Earth-förlagan – fint hem i bild, berättelsen i röst + text. Ingen svärmor i bild.
+# Röst: Elin, pauser kortade + 10 % snabbare. Inga ljudeffekter.
+# Bygg: python3 tools/build_ad.py ads/005-svarmor-home/v1/ad.yaml
+output: ads/005-svarmor-home/v1/reset-005-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.60}
+
+audio:
+  voiceover: assets/audio/voiceover/reset-005-elin-snabbare.mp3
+  loudness: -16
+
+segments:
+  # HOOK – ljust, städat hem + citatet
+  - {image: &vard assets/images/lifestyle/ai-home-vardagsrum.jpg, dur: 2.79, text: "Min svärmor kom på besök\noch hon sa:", style: {text_y: 0.16, text_size: 80}}
+  - {image: &soffa assets/images/lifestyle/ai-home-soffa.jpg, dur: 2.05, text: "\"Vad är det för doft\njag känner?\"", style: {text_y: 0.16, text_size: 80}}
+  # DOFTEN
+  - {image: &drop assets/images/lifestyle/ai-home-vattendroppar.jpg, dur: 1.61, text: "Det doftar friskt…", style: {text_y: 0.16}}
+  - {image: *drop, dur: 2.53, focus: [0.75, 0.5], text: "…lite som färsk gurka…", style: {text_y: 0.16}}
+  - {image: assets/images/lifestyle/ai-night-hotellsang.jpg, dur: 2.14, text: "…lite som nytvättat.", style: {text_y: 0.16}}
+  - {image: &kudde assets/images/lifestyle/ai-home-kudde-narbild.jpg, dur: 2.53, text: "Inte sött. Inte tungt.", style: {text_y: 0.16}}
+  - {image: *vard, dur: 4.13, focus: [0.8, 0.5], text: "Inte den där starka\nparfymdoften…", style: {text_y: 0.16}}
+  - {source: &dorr assets/video/footage/avraz-home-dorr-paket-pa-golvet.mp4, start: 0.30, dur: 2.94, text: "…så att du får vädra\nresten av dagen."}
+  - {image: assets/images/lifestyle/ai-home-golden-i-soffan.jpg, dur: 2.23, text: "En doft som stannar\nen stund…", style: {text_y: 0.70}}
+  - {image: *kudde, dur: 2.06, focus: [0.2, 0.5], text: "…och sen försvinner\nden lugnt.", style: {text_y: 0.16}}
+  - {image: *soffa, dur: 1.73, focus: [0.3, 0.5], text: "Som att någon\nhar städat.", style: {text_y: 0.16}}
+  # AVSLÖJANDET
+  - {image: &sten assets/images/lifestyle/ai-home-sten-svensk-flagga.jpg, dur: 2.21, text: "Du behöver inte gissa…", style: {text_y: 0.16}}
+  - {image: *sten, dur: 1.74, text: "Det är Reset Home.", style: {text_y: 0.16, text_size: 90}}
+  - {source: &selfie assets/video/footage/avraz-home-selfie-med-paketet.mp4, start: 0.00, dur: 1.96, text: "Ett svenskt\nfamiljeföretag.", style: {text_y: 0.47}}
+  - {image: assets/images/lifestyle/ai-home-hand-sprayar-kudde.jpg, dur: 3.01, text: "Soffan. Kuddarna.\nGardinerna.", style: {text_y: 0.70}}
+  - {image: assets/images/lifestyle/ai-home-hund-i-soffan.jpg, dur: 3.15, text: "Tar bort dålig lukt\noch fräschar upp.", style: {text_y: 0.16}}
+  - {image: *drop, dur: 2.30, focus: [0.3, 0.5], text: "Doften: Fresh Cucumber", style: {text_y: 0.16}}
+  # VARIANTERNA
+  - {image: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg, dur: 1.55, text: "Kläderna – Wear", style: {text_y: 0.16}}
+  - {image: assets/images/lifestyle/ai-night-nattduksbord.jpg, dur: 1.61, text: "Sängen – Night", style: {text_y: 0.16}}
+  - {image: assets/images/packshots/ai-move-narbild.jpg, dur: 1.45, text: "Skorna – Move", style: {text_y: 0.16}}
+  # GARANTIN
+  - {source: *dorr, start: 4.00, dur: 1.45, text: "Prova Reset Home.", style: {text_y: 0.16}}
+  - {source: *dorr, start: 6.60, dur: 1.90, text: "Doftar den inte som\njag beskrev…", style: {text_y: 0.16}}
+  - {source: *selfie, start: 0.90, dur: 1.85, text: "…får du pengarna\ntillbaka.", style: {text_y: 0.47}}
+
+endcard:
+  packshot: assets/images/lifestyle/ai-home-sten-svensk-flagga.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "HOME · för soffor, kuddar & gardiner"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 3.0
