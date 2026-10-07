@@ -7,6 +7,7 @@ Fyll i efter 3–7 dagar per annons. Hook rate = 3-sekunders visningar / visning
 | 001 | v7 – "Du tvättar bort pengar" (röst: Elin, inga effekter) | | | | | | | | | | |
 | 003 | v5 – "Luktar dina skor? Alla säger samma sak: häll i bikarbonat." (röst: Elin, inga effekter, 9:16 + 4:5) | | | | | | | | | | |
 | 002 | v2 – "Ingen vågar säga det till dig…" (luktmonstret) | | | | | | | | | | |
+| 004 | v1 – "Sluta kemtvätta dina kavajer." (Avraz egna klipp, text + spray-ljud, ingen röst) | | | | | | | | | | |
 
 ## Lärdomar
 - 
