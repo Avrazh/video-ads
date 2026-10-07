@@ -155,6 +155,7 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 ### AI-klipp för annons 005 (Drive `video/`)
 | Fil | Innehåll | Källa |
 |---|---|---|
+| `ai-home-gurka-skars.mp4` | Hand skivar gurka på skärbräda i morgonljus. ⚠️ 3,8–5,0 s: en gurkbit försvinner ur bild – använd inte | 005-S03-S04.mp4 (165CG0pmCwYCgT1bckvLNIfyrEAp5r7RK), 720×1280, 6 s |
 | `ai-home-dorr-oppnas-in-i-hemmet.mp4` | Dörren öppnas, kameran glider in i ljust vardagsrum, gardin fladdrar i slutet | 005-S01-S02.mp4 (1RvTToSMT81fhDretKAa25c0apvbMG7rK), 720×1280, 6 s |
 
 ### Avraz mobilklipp 2026-10-07 (Drive `video/`)

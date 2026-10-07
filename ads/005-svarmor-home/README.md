@@ -47,8 +47,8 @@ Rösten (`reset-005-elin-snabbare.mp3`, 51 s) är färdig – bilderna läggs ef
 |---|---|---|---|---|
 | S01 | 0,0–2,8 | Min svärmor kom på besök och hon sa… | Dörren öppnas, kameran glider in – `ai-home-dorr-oppnas-in-i-hemmet.mp4` 0,0–2,8 s (HOOK) | ✅ finns |
 | S02 | 2,8–4,8 | Vad är det för doft jag känner? | Soffan i solljuset, gardinen fladdrar – samma klipp 3,6–5,6 s | ✅ finns |
-| S03 | 4,8–6,5 | Det doftar friskt… | Vattendroppar på gröna blad i motljus | 🎬 generera |
-| S04 | 6,5–9,0 | lite som färsk gurka… | Gurka skivas | 🎬 generera |
+| S03 | 4,8–6,5 | Det doftar friskt… | Gurkan på skärbrädan – `ai-home-gurka-skars.mp4` 0,0–1,6 s | ✅ finns |
+| S04 | 6,5–9,0 | lite som färsk gurka… | Första snittet – samma klipp 1,6–3,7 s. ⚠️ Använd inte 3,8–5,0 s (en gurkbit försvinner ur bild) | ✅ finns |
 | S05 | 9,0–11,1 | lite som nytvättat. | Kvinna sprayar täcket – `ai-night-sprayar-sangen.mp4` 0,0–2,1 s | ✅ finns (360p – byt gärna mot skarpare) |
 | S06 | 11,1–13,7 | Inte sött, inte tungt… | Hand stryker över mjuk linnekudde | 🎬 generera |
 | S07 | 13,7–17,8 | …starka parfymdoften… sprayat för mycket… | För mycket rumsdoft – tjock dimma | 🎬 generera |
