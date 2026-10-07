@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | v1 klar – lägg på trendande ljud i appen |
+| **Status** | v2 klar men har bara ljudeffekter – nästa version behöver röst i stället (Avraz: aldrig ljudeffekter) |
 | **Produkt** | MOVE (skor, gymkläder, väskor) |
 | **Målgrupp** | Tränar regelbundet, 20–40 |
 | **Plattform & format** | TikTok / Reels, 9:16, ca 17 s |
@@ -14,7 +14,7 @@ Humor och igenkänning: tecknade *luktmonster* dyker upp på ryggen på någon s
 ## Varför den kan spridas
 - **Hook direkt (0,2 s):** monster poppar upp + texten "Ingen vågar säga det till dig…" → nyfikenhet.
 - **Igenkänning + humor:** alla har haft en gymtröja som luktar – folk taggar sina gymkompisar.
-- **Snabb rytm:** ny bild/text var 1–3 s, ljudeffekter på varje händelse.
+- **Snabb rytm:** ny bild/text var 1–3 s.
 - **Tydlig vändning:** problem → spray → borta på 8 sekunder.
 - **Tagga-en-vän-läge:** caption-förslag nedan.
 
@@ -31,7 +31,7 @@ Humor och igenkänning: tecknade *luktmonster* dyker upp på ryggen på någon s
 | 14,2–17,2 | Slutbild MOVE | Shoppa på resetlabs.se |
 
 ## Publicering
-- **Ljud:** lägg på ett trendande ljud i TikTok/Instagram (låg volym under effekterna). Trendande ljud ger mer spridning än egen musik.
+- **Ljud:** röst (kommer i nästa version) – lägg gärna på ett trendande ljud i TikTok/Instagram på låg volym. Trendande ljud ger mer spridning än egen musik.
 - **Caption-förslag:**
   - "Tagga gymkompisen som behöver höra det 😬 #gym #träning #fyp"
   - "Din tröja är inte smutsig. Den luktar bara. 🫠"
