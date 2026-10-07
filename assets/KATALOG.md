@@ -27,6 +27,7 @@
 | `ai-home-soffa.jpg` | 1080×1920 (9:16) |
 | `ai-home-sten-svensk-flagga-narbild.jpg` | 1080×1920 (9:16) – närbild ur ai-home-sten-svensk-flagga (HOME-etiketten + flaggan) |
 | `ai-home-sten-svensk-flagga.jpg` | 1080×1920 (9:16) |
+| `ai-home-sten-svensk-flagga-narbild.jpg` | 1080×1920 (9:16) – närbild: HOME-etiketten + svenska flaggan |
 | `ai-home-vardagsrum.jpg` | 1080×1920 (9:16) |
 | `ai-home-vattendroppar.jpg` | 1122×1402 (stående) |
 | `ai-move-gym-morkt.jpg` | 1080×1920 (9:16) |
