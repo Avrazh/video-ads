@@ -65,7 +65,16 @@ Kemtvättar du kavajen bara för att den luktar? Gör så här i stället.
 Fler idéer: "Din kavaj behöver ingen kemtvätt."
 
 ## Publicering
-- **Caption:** "Hur ofta kemtvättar du kavajen? 👇 (Fläckar räknas inte 😉) #kavaj #herrmode #stil #lifehack #reset"
+- **TikTok-beskrivning (rekommenderad)** – fråga som lockar kommentarer, sökord ("kavaj", "kemtvätt") och svenska hashtags:
+  ```
+  Hur ofta kemtvättar du kavajen? 👔👇
+  De flesta är inte ens smutsiga – de luktar bara.
+
+  Reset Wear tar bort dålig lukt och fräschar upp. Fläckarna lämnar vi till kemtvätten 😉
+
+  #kavaj #kemtvätt #herrmode #lifehack #svensktiktok
+  ```
+- **Alternativ (grundaren berättar):** "Jag har slutat kemtvätta mina kavajer. Så här gör jag i stället 👔 Vem mer luktar på kavajen innan jobbet? 😅👇 #kavaj #kemtvätt #herrmode #svensktiktok"
 - **Pinna kommentar:** "Funkar på rocken och kostymen också."
 - Publicera v2 (med röst). v1 har spray-ljud och ska inte publiceras (Avraz: aldrig ljudeffekter).
 
