@@ -8,6 +8,7 @@ Fyll i efter 3–7 dagar per annons. Hook rate = 3-sekunders visningar / visning
 | 003 | v5 – "Luktar dina skor? Alla säger samma sak: häll i bikarbonat." (röst: Elin, inga effekter, 9:16 + 4:5) | | | | | | | | | | |
 | 002 | v2 – "Ingen vågar säga det till dig…" (luktmonstret) | | | | | | | | | | |
 | 004 | v2 – "Sluta kemtvätta dina kavajer." (Avraz egna klipp, röst: Peter, inga effekter) | | | | | | | | | | |
+| 005 | v1 – "Min svärmor kom på besök…" (HOME, efter Mother's Earth-förlagan, röst: Elin) | | | | | | | | | | |
 
 ## Lärdomar
 - 

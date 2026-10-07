@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Röst klar (Elin, 51 s) · klippschema klart – väntar på klipp A–G |
+| **Status** | v1 klar (befintliga bilder + Avraz paketvideor, Elins röst) – kan förbättras med klipp B–E |
 | **Produkt** | HOME (Fresh Cucumber) – soffor, kuddar, gardiner |
 | **Målgrupp** | Har gäster hemma, 28–55 |
 | **Plattform & format** | TikTok/Reels 9:16, ca 35–40 s (följer förlagan) |
@@ -64,7 +64,7 @@ Prova Reset Home… och om den inte doftar som jag just beskrev, får du pengarn
 ## OpenArt – att generera (9:16, minst 720p, 5–8 s, ingen text)
 Seedream för startbild → videomodell för rörelse. 2–3 varianter av A (hooken).
 
-**A – Svärmor kommer in (HOOK, viktigast)**
+**A – (behövs inte – förlagan visar bara ett fint hem, ingen svärmor)**
 - Seedream: *Vertical 9:16 realistic smartphone photo, bright Scandinavian apartment hallway, front door open, a stylish woman in her early 60s with short grey hair and a camel coat stepping inside, natural daylight, warm and homey, no text, no logos.*
 - Video: *She steps in, stops, lifts her chin and sniffs the air curiously, then smiles with a surprised, delighted expression. Static camera, 6 seconds.*
 
@@ -97,3 +97,4 @@ Se `brand/beskrivningar.md` (hashtags för Home: #soffa #hemmatips).
 ## Versioner
 | Version | Datum | Ändring | Fil |
 |---|---|---|---|
+| v1 | 2026-10-07 | Som förlagan: fint hem i bild, berättelsen i röst + text. AI-bilder med push-in + Avraz paketvideor. Inga ljudeffekter. 53,9 s | `v1/reset-005-v1.mp4` |
