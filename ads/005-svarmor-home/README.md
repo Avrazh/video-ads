@@ -51,8 +51,8 @@ Rösten (`reset-005-elin-snabbare.mp3`, 51 s) är färdig – bilderna läggs ef
 | S04 | 6,5–9,0 | lite som färsk gurka… | Första snittet – samma klipp 1,6–3,7 s. ⚠️ Använd inte 3,8–5,0 s (en gurkbit försvinner ur bild) | ✅ finns |
 | S05 | 9,0–11,1 | lite som nytvättat. | Kvinna sprayar täcket – `ai-night-sprayar-sangen.mp4` 0,0–2,1 s | ✅ finns (360p – byt gärna mot skarpare) |
 | S06 | 11,1–13,7 | Inte sött, inte tungt… | Hand stryker över mjuk linnekudde | 🎬 generera |
-| S07 | 13,7–17,8 | …starka parfymdoften… sprayat för mycket… | För mycket rumsdoft – tjock dimma | 🎬 generera |
-| S08 | 17,8–20,7 | …fönstret öppet resten av dagen. | Fönster öppnas, gardin fladdrar | 🎬 generera |
+| S07 | 13,7–17,8 | …starka parfymdoften… sprayat för mycket… | Kvinna sprayar för mycket, hostar – `ai-home-for-mycket-rumsdoft.mp4` 0,0–4,1 s | ✅ finns |
+| S08 | 17,8–20,7 | …fönstret öppet resten av dagen. | Hon viftar bort dimman vid fönstret – samma klipp 3,5–6,0 s (fönstret öppnas inte i klippet) | ✅ finns |
 | S09 | 20,7–25,0 | En doft som stannar en stund… försvinner lugnt. | Solljus genom gardin över soffan | 🎬 generera |
 | S10 | 25,0–26,7 | Som att någon har städat. | Hon slätar till täcket – `ai-night-sprayar-sangen.mp4` 4,4–5,6 s | ✅ finns (360p) |
 | S11 | 26,7–30,7 | Men du behöver inte gissa… Det är Reset Home. | HOME-flaskan, kameran åker in | 🎬 generera (startbild finns) |
