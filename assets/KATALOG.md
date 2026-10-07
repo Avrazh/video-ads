@@ -25,6 +25,7 @@
 | `ai-home-hund-i-soffan.jpg` | 1080×1920 (9:16) |
 | `ai-home-kudde-narbild.jpg` | 1122×1402 (stående) |
 | `ai-home-soffa.jpg` | 1080×1920 (9:16) |
+| `ai-home-sten-svensk-flagga-narbild.jpg` | 1080×1920 (9:16) – närbild ur ai-home-sten-svensk-flagga (HOME-etiketten + flaggan) |
 | `ai-home-sten-svensk-flagga.jpg` | 1080×1920 (9:16) |
 | `ai-home-vardagsrum.jpg` | 1080×1920 (9:16) |
 | `ai-home-vattendroppar.jpg` | 1122×1402 (stående) |

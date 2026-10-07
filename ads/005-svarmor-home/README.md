@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | v2 klar (rörliga klipp S01–S10, plan B för S13–S14) – S11 och S15 är fortfarande bilder |
+| **Status** | v3 klar (som v2, Avraz syns inte i bild) – S11 och S15 är fortfarande bilder |
 | **Produkt** | HOME (Fresh Cucumber) – soffor, kuddar, gardiner |
 | **Målgrupp** | Har gäster hemma, 28–55 |
 | **Plattform & format** | TikTok/Reels 9:16, ca 35–40 s (följer förlagan) |
@@ -56,13 +56,13 @@ Rösten (`reset-005-elin-snabbare.mp3`, 51 s) är färdig – bilderna läggs ef
 | S09 | 20,7–25,0 | En doft som stannar en stund… försvinner lugnt. | Kudden i solljuset (samma klipp 3,6–5,0 s, lite slowmotion) → soffan och gardinen (`ai-home-dorr-oppnas-in-i-hemmet.mp4` 3,9–5,9 s) | ✅ finns |
 | S10 | 25,0–26,7 | Som att någon har städat. | Hon slätar till täcket – `ai-night-sprayar-sangen.mp4` 4,4–5,6 s | ✅ finns (360p) |
 | S11 | 26,7–30,7 | Men du behöver inte gissa… Det är Reset Home. | HOME-flaskan, kameran åker in | 🎬 generera (startbild finns) |
-| S12 | 30,7–32,7 | Ett svenskt familjeföretag. | Avraz selfie med paketet | ✅ finns |
+| S12 | 30,7–32,7 | Ett svenskt familjeföretag. | Paketet i hallen (`avraz-home-dorr-paket-pa-golvet.mp4` 3,6–5,6 s) – Avraz syns inte (kvinnoröst) | ✅ finns |
 | S13 | 32,7–35,7 | Du sprayar på soffan, kuddarna och gardinerna… | Plan B: `ai-home-hand-sprayar-kudde.jpg` med inzoomning | ✅ (bild) |
 | S14 | 35,7–38,8 | …tar bort dålig lukt och fräschar upp. | Plan B: kuddklippet spegelvänt och inzoomat (hunden struken) | ✅ |
 | S15 | 38,8–41,1 | Doften heter Fresh Cucumber. | HOME-flaskan bredvid gurkskivor | 🎬 generera |
 | S16 | 41,1–45,7 | Kläderna, sängen och skorna – Wear, Night, Move. | WEAR-, NIGHT-, MOVE-bilder | ✅ finns |
 | S17 | 45,7–49,1 | Prova Reset Home… doftar den inte som jag beskrev… | Dörren öppnas – paketet på hallgolvet | ✅ finns |
-| S18 | 49,1–51,0 | …får du pengarna tillbaka. | Avraz ler med paketet | ✅ finns |
+| S18 | 49,1–51,0 | …får du pengarna tillbaka. | Tillbaka i hemmet (S01-klippet 3,0–4,9 s) – loopar mot början | ✅ finns |
 
 ## OpenArt-prompter (9:16, minst 720p, 5–8 s, ingen text, lugn kamera)
 
@@ -103,3 +103,4 @@ Se `brand/beskrivningar.md` (hashtags för Home: #soffa #hemmatips).
 |---|---|---|---|
 | v1 | 2026-10-07 | Som förlagan: fint hem i bild, berättelsen i röst + text. AI-bilder med push-in + Avraz paketvideor. Inga ljudeffekter. 53,9 s | `v1/reset-005-v1.mp4` |
 | v2 | 2026-10-07 | Rörliga AI-klipp S01–S10 (dörren, gurkan, sängen, kudden, rumsdoften). S13–S14 plan B: HOME-bilden + kuddklippet (OpenArt-klippet `005-S13-S14` hade fel flaska och glitch – används inte). S11 och S15 bilder. 53,9 s | `v2/reset-005-v2.mp4` |
+| v3 | 2026-10-07 | Som v2 men Avraz syns inte (kvinnoröst + man i bild krockade, Avraz beslut): S12 = paketet i hallen, "Det är Reset Home" = HOME-närbild med svenska flaggan, slutet tillbaka i hemmet (loopar). 53,9 s | `v3/reset-005-v3.mp4` |
