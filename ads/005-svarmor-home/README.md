@@ -5,7 +5,7 @@
 | **Status** | Manus – väntar på röst |
 | **Produkt** | HOME (Fresh Cucumber) – soffor, kuddar, gardiner |
 | **Målgrupp** | Har gäster hemma, 28–55 |
-| **Plattform & format** | TikTok/Reels 9:16, ca 22–25 s |
+| **Plattform & format** | TikTok/Reels 9:16, ca 35–40 s (följer förlagan) |
 | **Mål** | Viral spridning → köp |
 | **Förlaga** | Mother's Earth "My mother-in-law came to visit…" (58 s) – samma struktur, eget manus och egna bilder |
 
@@ -19,18 +19,23 @@ Berättelse-hook med ett citat: svärmor kommer på besök och frågar vad det �
 - **Garantin** tar bort risken att prova.
 
 ## Röst (ElevenLabs) – klistra in hela texten på en gång
-Peter (som 004) eller Avraz själv. Hastighet 1,0–1,05, stabilitet 40–45, likhet 75, stil 0–15.
+Följer förlagan rad för rad (Avraz önskemål). Peter (som 004) eller Avraz själv. Hastighet 1,0–1,05, stabilitet 40–45, likhet 75, stil 0–15. Ca 35–40 s.
 ```
-Min svärmor kom på besök, och det första hon sa var… vad är det som doftar så gott här?
-Det doftar lite som färsk gurka… lite som nytvättat…
-Inte sött, inte tungt… och inte den där parfymdoften man måste vädra ut.
-Det känns bara rent.
-Hon trodde att jag hade storstädat… men jag hade bara sprayat soffan.
-Reset Home tar bort dålig lukt – och fräschar upp.
-Soffan, kuddarna, gardinerna…
-Och gillar du den inte, får du pengarna tillbaka.
+Min svärmor kom på besök, och hon sa… vad är det för doft jag känner?
+Det doftar friskt… lite som färsk gurka… lite som nytvättat.
+Inte sött, inte tungt… inte den där starka parfymdoften man får när man har sprayat lite för mycket, och sen får ha fönstret öppet resten av dagen.
+Det är en doft som stannar en stund… och sen försvinner den lugnt.
+Som att någon har städat.
+Men du behöver inte gissa vad det är… det är Reset Home.
+Ett svenskt familjeföretag.
+Du sprayar på soffan, kuddarna och gardinerna… och Reset Home tar bort dålig lukt – och fräschar upp.
+Doften heter Fresh Cucumber.
+Och för kläderna, sängen och skorna finns Wear, Night och Move.
+Prova Reset Home… och om den inte doftar som jag just beskrev, får du pengarna tillbaka.
 ```
-Om "Reset Home" får svenskt uttal: generera om raden som `Ri-sett Hååm tar bort dålig lukt – och fräschar upp.`
+- Om "Reset Home" får svenskt uttal: generera om raderna med `Ri-sett Hååm`.
+- Förlagan säger "i trettio dagar" – lägg till det i sista raden bara om villkoret stämmer.
+- Skillnader mot förlagan: inget antal kunder (siffror saknas), och "starka parfymdoften" i stället för "kemiska" (vi påstår inget om andras produkter eller att vår är kemikaliefri).
 
 ## Bildlista (preliminär – OpenArt-prompter skrivs när rösten finns)
 | Rad | Bild |
