@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | v1 (text i bild + spray-ljud) klar – väntar på röst (v2) |
+| **Status** | v1 klar (text + spray-ljud – publiceras inte) – väntar på röst till v2 |
 | **Produkt** | WEAR (kavajer, rockar, kostymer) |
 | **Målgrupp** | Män och kvinnor som bär kavaj/rock till jobbet, 25–55 |
 | **Plattform & format** | Reels/TikTok 9:16, 23,7 s |
@@ -38,31 +38,36 @@ Texten ligger på 60 % av höjden – under händer och flaska, ansiktet är fri
 | 18,1–20,2 | Kavajen över axeln, ler mot kameran (174832 46,2 s) | Spara kemtvätten till fläckarna. |
 | 20,2–23,7 | Slutbild WEAR (AI-bild, flaska på beige kavaj) | Tar bort dålig lukt och fräschar upp. · Shoppa på resetlabs.se |
 
-Ljud v1: bara spray-ljud (`spray.wav`) där sprayningarna hörs svagt i originalljudet. Tas bort när rösten läggs på.
+Ljud v1: spray-ljud (byggd innan Avraz regel om inga ljudeffekter). v2 får bara rösten – inga ljudeffekter.
 
-## Röst (ElevenLabs) – klistra in hela texten på en gång
-Samma röst som 001/003 (Elin): hastighet 1,0–1,05, stabilitet 40–45, likhet 75, stil 0–15.
-**Bäst: Avraz läser in texten själv** (mobilen räcker, tyst rum, 20–30 cm från munnen) – grundarens egen röst gör videon ännu mer äkta. Kör den gärna genom ElevenLabs Voice Changer, eller skicka den rå så rensar jag ljudet.
+## Röst (v2) – klistra in hela texten på en gång
+**Bäst: Avraz läser in texten själv** – grundarens egen röst gör videon mer äkta. Spela in med mobilen (röstmemo) i klädrummet där kläderna dämpar ekot, 20–30 cm från munnen, lugnt men med energi som om du berättar för en kompis. Läs hela texten 2–3 gånger. Kör den gärna genom ElevenLabs Voice Changer, eller skicka den rå så rensar jag ljudet.
+**Annars ElevenLabs Elin** (samma röst som 001/003): hastighet 1,0–1,05, stabilitet 40–45, likhet 75, stil 0–15.
 ```
-Sluta kemtvätta dina kavajer.
-Gör så här i stället.
-De flesta kavajer är inte smutsiga – de luktar bara.
-Spraya… och låt den torka.
+Sluta kemtvätta dina kavajer, gör så här i stället.
+De flesta kavajer är inte ens smutsiga – de luktar bara.
+Spraya, och låt den torka.
 Reset Wear tar bort dålig lukt – och fräschar upp.
 Kavajen, rocken, kostymen…
-Ingen kemtvätt. Ingen väntan.
+Ingen kemtvätt, och ingen väntan.
 Spara kemtvätten till fläckarna.
+Reset Wear… som deodorant, fast för kläderna.
 ```
-Om "Reset Wear" får svenskt uttal: generera om raden som `Ri-sett Wär tar bort dålig lukt – och fräschar upp.`
+- Rösten är ca 22 s – passar klippet. Sista raden ligger på slutbilden så att slutet inte blir tyst.
+- Om "Reset Wear" får svenskt uttal: generera om raderna som `Ri-sett Wear …`. Hjälper inte det: gör en separat engelsk tagning av bara "Reset Wear." med samma röst, så klipper jag in den.
+- Texten i bild justeras efter rösten i v2 (t.ex. "inte ens smutsiga").
 
-## Hook-varianter att testa (byt bara första texten/repliken)
-- "Din kavaj behöver ingen kemtvätt."
-- "Kemtvätt? För en kavaj som bara luktar?"
+## Hook-variant att A/B-testa
+Generera som en egen tagning med samma röst och inställningar – den ersätter första raden:
+```
+Kemtvättar du kavajen bara för att den luktar? Gör så här i stället.
+```
+Fler idéer: "Din kavaj behöver ingen kemtvätt."
 
 ## Publicering
 - **Caption:** "Hur ofta kemtvättar du kavajen? 👇 (Fläckar räknas inte 😉) #kavaj #herrmode #stil #lifehack #reset"
 - **Pinna kommentar:** "Funkar på rocken och kostymen också."
-- v1 utan röst: lägg gärna på ett trendande ljud i appen (låg volym) – spray-ljuden finns kvar under.
+- Publicera v2 (med röst). v1 har spray-ljud och ska inte publiceras (Avraz: aldrig ljudeffekter).
 
 ## Ljudet i originalklippen
 Klippen har inget användbart tal – bara rumsbrus (ca −50 LUFS) där sprayningarna hörs svagt. Rösten läggs därför på separat.

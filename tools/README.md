@@ -19,7 +19,7 @@ Kräver `ffmpeg`, Python 3 med `Pillow` och `PyYAML`, samt typsnittet Inter.
 | `audio.voiceover` | Voiceover-fil; `voiceover_delay` i sekunder; `voiceover_end` klipper slutet |
 | `audio.voiceover_parts` | I stället för `voiceover`: röst ihopklippt av delar, t.ex. `[{file: sv.mp3, end: 10.25}, {file: en.mp3, start: 0.1, end: 1.0}, {silence: 0.2}, {file: sv.mp3, start: 11.45}]` – för att korta pauser eller klippa in engelska produktnamn |
 | `audio.music` | Musikfil (loopas, tonas ut i slutet); `music_volume` i dB (−18) |
-| `audio.sfx` | Ljudeffekter: lista med `{file, at, volume}` (sekunder, dB). Färdiga i `assets/audio/sfx/`: spray, pop, boing, whoosh, ding |
+| `audio.sfx` | **Används inte** – Avraz regel: aldrig ljudeffekter i videorna. Finns kvar så att äldre versioner kan byggas om: lista med `{file, at, volume}` (sekunder, dB) |
 | `audio.loudness` | Mål i LUFS (−16) |
 | `segments` | Lista med scener, se nedan |
 | `endcard` | `packshot`, `tagline`, `offer`, `cta`, `footer`, `duration` |

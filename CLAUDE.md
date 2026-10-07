@@ -9,7 +9,7 @@ Principer:
 - **Hooken avgör allt** – rörelse + nyfikenhet/igenkänning inom 0,5 s. Text i bild från första bildrutan.
 - **Igenkänning, humor eller överraskning** före produktinfo. Produkten är lösningen, inte huvudpersonen.
 - **Kort och snabbt** – 7–20 s, ny bild/text var 1–3 s, inga döda sekunder. Slutet får gärna loopa mot början.
-- **Fungerar utan ljud** (text) men blir bättre med ljud (röst, effekter, trendande ljud organiskt).
+- **Fungerar utan ljud** (text) men blir bättre med ljud (röst, trendande ljud organiskt).
 - **Ge folk ett skäl att dela:** "tagga någon som…", något att säga emot, en igenkänning.
 - **Volym och test slår perfektion:** flera hook-varianter per idé, mät hook rate (3 s-visningar), tittartid och delningar, gör mer av det som vinner (`results/log.md`).
 - Viralitet kan inte garanteras – öka oddsen genom många skott och snabb iteration.
@@ -41,7 +41,7 @@ Principer:
 ## Produktionsflöde
 1. **Claude** skriver koncept, inspelningslista med prompter (Seedream-startbild + videorörelse) och ElevenLabs-manus i `ads/NNN-.../README.md`.
 2. **Avraz** genererar i OpenArt (Seedream för startbild → videomodell för rörelse) och röst i ElevenLabs manuellt, laddar upp i Drive `video/`.
-3. **Claude** hämtar, sorterar in i `assets/`, klipper, lägger text, ljudeffekter och slutbild.
+3. **Claude** hämtar, sorterar in i `assets/`, klipper, lägger text, röst och slutbild.
 
 Riktlinjer för AI-klipp (ge dessa till Avraz i promptlistorna):
 - 9:16, minst 720p (helst 1080p), 5–10 s, en händelse per klipp, lugn kamera.
@@ -61,7 +61,7 @@ ElevenLabs-manus: skriv som **talspråk** (kommatecken och "…" i stället för
 - **Voiceover ska inte läsa upp webbadressen** – den står bara i text på slutbilden.
 - **Effekten formuleras alltid "Tar bort dålig lukt och fräschar upp."** (RESET tar bort lukt *och* ger fräsch doft) – i röst t.ex. "Reset tar bort dålig lukt – och fräschar upp." Aldrig "Neutraliserar lukten. Maskerar den inte."
 - **Ingen "Don't wash. Just reset." i svenska annonser** (låter konstigt på svenska) – avsluta på svenska, t.ex. "Tar bort dålig lukt och fräschar upp." i slutbilden.
-- **Inga ljudeffekter när annonsen har röst** – rösten räcker (Avraz). Effekter (`audio.sfx`) bara i annonser helt utan röst.
+- **Aldrig ljudeffekter i videorna** (Avraz) – använd inte `audio.sfx`, inte heller i videor utan röst. Ljudet är rösten; trendande ljud läggs på i appen.
 - **Miljövinkeln är OK** – formulera konkret: färre tvättar sparar vatten, el, tid och slitage. Aldrig generiska miljöord ("miljövänlig", "bättre för miljön", "hållbar") – se `brand/claims.md`.
 - **Andra varumärken (t.ex. Nike) får synas i bild** – OK enligt Avraz. Påminn bara om att *betalda* annonser kan nekas av Meta/TikTok när tredjepartsloggor syns tydligt.
 - **Början ska ge sammanhang** för den som inte känner till grejen (t.ex. *varför* folk häller bikarbonat i skorna) – utan att tappa tempo.

@@ -164,6 +164,7 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 
 ## Ljudeffekter
 `assets/audio/sfx/` – syntetiska effekter: `spray.wav`, `pop.wav`, `boing.wav`, `whoosh.wav`, `ding.wav`, `pudder.wav`.
+**Används inte längre** – Avraz regel: aldrig ljudeffekter i videorna. Finns kvar så att äldre versioner går att bygga om (001 v6, 002 v1–v2, 003 v1–v4, 004 v1).
 
 ## Övrigt
 - `assets/references/landningssida-forslag.jpg` – förslag på landningssida ("Sluta tvätta det som inte är smutsigt…")
