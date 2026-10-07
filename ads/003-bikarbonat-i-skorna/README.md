@@ -85,7 +85,17 @@ Den blir första scenen med texten "Luktar dina skor?".
 ## Publicering
 - **9:16 på TikTok/Reels** med ett trendande ljud lågt under → störst chans att spridas.
 - **4:5 som betald annons** i Meta-flödet (musik från Metas Sound Collection, inte trendande låtar).
-- **Caption:** "Bikarbonat i skorna – funkar det på riktigt? 🤔 Säg din bästa huskur i kommentarerna 👇"
+- **TikTok-beskrivning (rekommenderad)** – fråga som lockar kommentarer, sökord ("luktande skor") och svenska hashtags så att TikTok visar den för svenska tittare:
+  ```
+  Bikarbonat i skorna – funkar det på riktigt? 🤔👟
+  Skriv din bästa huskur mot luktande skor 👇
+
+  Reset Move tar bort dålig lukt och fräschar upp – utan damm.
+
+  #luktandeskor #skolukt #bikarbonat #huskur #svensktiktok
+  ```
+- **Alternativ (humor, får folk att tagga):** "POV: du ska ta av dig skorna hemma hos svärföräldrarna 😬👟 Tagga någon som behöver se det här. #luktandeskor #skolukt #lifehack #svensktiktok"
+- **Pinna kommentar:** "Funkar på gymväskan och träningskläderna också 🎒"
 - **Svara på kommentarerna** de första timmarna – det håller igång diskussionen.
 
 ## Källmaterial
