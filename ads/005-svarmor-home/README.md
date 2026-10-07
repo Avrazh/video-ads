@@ -49,12 +49,12 @@ Rösten (`reset-005-elin-snabbare.mp3`, 51 s) är färdig – bilderna läggs ef
 | S02 | 2,8–4,8 | Vad är det för doft jag känner? | Hall med solljus, gardiner som rör sig | 🎬 generera |
 | S03 | 4,8–6,5 | Det doftar friskt… | Vattendroppar på gröna blad i motljus | 🎬 generera |
 | S04 | 6,5–9,0 | lite som färsk gurka… | Gurka skivas | 🎬 generera |
-| S05 | 9,0–11,1 | lite som nytvättat. | Vitt lakan skakas ut i solljus | 🎬 generera |
+| S05 | 9,0–11,1 | lite som nytvättat. | Kvinna sprayar täcket – `ai-night-sprayar-sangen.mp4` 0,0–2,1 s | ✅ finns (360p – byt gärna mot skarpare) |
 | S06 | 11,1–13,7 | Inte sött, inte tungt… | Hand stryker över mjuk linnekudde | 🎬 generera |
 | S07 | 13,7–17,8 | …starka parfymdoften… sprayat för mycket… | För mycket rumsdoft – tjock dimma | 🎬 generera |
 | S08 | 17,8–20,7 | …fönstret öppet resten av dagen. | Fönster öppnas, gardin fladdrar | 🎬 generera |
 | S09 | 20,7–25,0 | En doft som stannar en stund… försvinner lugnt. | Solljus genom gardin över soffan | 🎬 generera |
-| S10 | 25,0–26,7 | Som att någon har städat. | Hand slätar till plaid på nystädad soffa | 🎬 generera |
+| S10 | 25,0–26,7 | Som att någon har städat. | Hon slätar till täcket – `ai-night-sprayar-sangen.mp4` 4,4–5,6 s | ✅ finns (360p) |
 | S11 | 26,7–30,7 | Men du behöver inte gissa… Det är Reset Home. | HOME-flaskan, kameran åker in | 🎬 generera (startbild finns) |
 | S12 | 30,7–32,7 | Ett svenskt familjeföretag. | Avraz selfie med paketet | ✅ finns |
 | S13 | 32,7–35,7 | Du sprayar på soffan, kuddarna och gardinerna… | HOME sprayas på kudde | 🎬 generera (startbild finns) |
