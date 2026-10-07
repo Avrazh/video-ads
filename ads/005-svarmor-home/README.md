@@ -45,8 +45,8 @@ Rösten (`reset-005-elin-snabbare.mp3`, 51 s) är färdig – bilderna läggs ef
 
 | # | Tid (s) | Röst | Bild | Status |
 |---|---|---|---|---|
-| S01 | 0,0–2,8 | Min svärmor kom på besök och hon sa… | Ljust, städat kök/vardagsrum – kameran glider in (HOOK) | 🎬 generera |
-| S02 | 2,8–4,8 | Vad är det för doft jag känner? | Hall med solljus, gardiner som rör sig | 🎬 generera |
+| S01 | 0,0–2,8 | Min svärmor kom på besök och hon sa… | Dörren öppnas, kameran glider in – `ai-home-dorr-oppnas-in-i-hemmet.mp4` 0,0–2,8 s (HOOK) | ✅ finns |
+| S02 | 2,8–4,8 | Vad är det för doft jag känner? | Soffan i solljuset, gardinen fladdrar – samma klipp 3,6–5,6 s | ✅ finns |
 | S03 | 4,8–6,5 | Det doftar friskt… | Vattendroppar på gröna blad i motljus | 🎬 generera |
 | S04 | 6,5–9,0 | lite som färsk gurka… | Gurka skivas | 🎬 generera |
 | S05 | 9,0–11,1 | lite som nytvättat. | Kvinna sprayar täcket – `ai-night-sprayar-sangen.mp4` 0,0–2,1 s | ✅ finns (360p – byt gärna mot skarpare) |
