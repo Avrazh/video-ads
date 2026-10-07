@@ -152,6 +152,11 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 | `avraz-wear-beige-luktar-och-sprayar.mp4` | Luktar på beige kavaj (fodret syns), sprayar den | 174832 31,0–36,5 | 5,5 s |
 | `avraz-wear-beige-over-axeln-ler.mp4` | Kavajen över axeln, ler mot kameran, går ut ur bild | 174832 45,5–48,5 | 3,0 s |
 
+### AI-klipp för annons 005 (Drive `video/`)
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `ai-home-dorr-oppnas-in-i-hemmet.mp4` | Dörren öppnas, kameran glider in i ljust vardagsrum, gardin fladdrar i slutet | 005-S01-S02.mp4 (1RvTToSMT81fhDretKAa25c0apvbMG7rK), 720×1280, 6 s |
+
 ### Avraz mobilklipp 2026-10-07 (Drive `video/`)
 | Fil | Innehåll | Källa |
 |---|---|---|
