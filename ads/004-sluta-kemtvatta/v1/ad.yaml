@@ -1,0 +1,55 @@
+# v1: text i bild + spray-ljud (ingen röst än). Avraz egna klipp (2026-10-06).
+# Spray-ljuden ligger där sprayningarna hörs svagt i originalljudet – ta bort sfx när rösten läggs på (v2).
+# Bygg: python3 tools/build_ad.py ads/004-sluta-kemtvatta/v1/ad.yaml
+output: ads/004-sluta-kemtvatta/v1/reset-004-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.60}   # ansiktet är högst upp, flaskan i mitten – texten under händerna
+
+audio:
+  loudness: -18
+  sfx:
+    - {file: &spray assets/audio/sfx/spray.wav, at: 7.20, volume: -4}    # grå kavaj
+    - {file: *spray, at: 8.95, volume: -4}     # brun rock på galgen
+    - {file: *spray, at: 10.75}                # mörkblå – synlig spraydimma
+    - {file: *spray, at: 13.15, volume: -4}    # beige kavaj
+    - {file: *spray, at: 13.75, volume: -2}    # Kavajen.
+    - {file: *spray, at: 14.55, volume: -2}    # Rocken.
+    - {file: *spray, at: 15.35, volume: -2}    # Kostymen.
+
+segments:
+  # HOOK – sniff-testet (inzoomat)
+  - {source: assets/video/footage/avraz-wear-luktar-pa-brun-rock.mp4, start: 1.45, dur: 2.00,
+     crop: "crop=900:1600:180:0", text: "Sluta kemtvätta\ndina kavajer.", style: {text_size: 90}}
+  - {source: assets/video/footage/avraz-wear-flaska-mot-kameran.mp4, start: 1.35, dur: 1.80,
+     crop: "crop=864:1536:0:40", text: "Gör så här i stället."}
+  # SAMMANHANG – varför folk kemtvättar
+  - {source: &beige assets/video/footage/avraz-wear-beige-luktar-och-sprayar.mp4, start: 0.20, dur: 2.00,
+     text: "De flesta kavajer är\ninte smutsiga…"}
+  - {source: assets/video/footage/avraz-wear-beige-ler-mot-kameran.mp4, start: 0.30, dur: 1.20,
+     text: "…de luktar bara."}
+  # LÖSNINGEN
+  - {source: assets/video/footage/avraz-wear-sprayar-gra-kavaj.mp4, start: 0.55, dur: 1.60, text: "Spraya…"}
+  - {source: assets/video/footage/avraz-wear-sprayar-brun-rock.mp4, start: 0.80, dur: 1.80, text: "…och låt den torka."}
+  - {source: &navy assets/video/footage/avraz-wear-marinbla-sprayar.mp4, start: 3.90, dur: 1.60,
+     text: "Tar bort dålig lukt…"}
+  - {source: *beige, start: 3.00, dur: 1.70, text: "…och fräschar upp."}
+  # MONTAGE – ett spray per bild
+  - {source: assets/video/footage/avraz-wear-sprayar-och-luktar-gra-kavaj.mp4, start: 0.50, dur: 0.80,
+     text: "Kavajen.", style: {text_size: 96}}
+  - {source: assets/video/footage/avraz-wear-sprayar-brun-rock-2.mp4, start: 0.30, dur: 0.80,
+     text: "Rocken.", style: {text_size: 96}}
+  - {source: *navy, start: 0.00, dur: 0.80, text: "Kostymen.", style: {text_size: 96}}
+  # PAYOFF – ärlig nyans på slutet
+  - {source: assets/video/footage/avraz-wear-ler-mot-flaskan.mp4, start: 1.00, dur: 2.00,
+     text: "Ingen kemtvätt.\nIngen väntan."}
+  - {source: assets/video/footage/avraz-wear-beige-over-axeln-ler.mp4, start: 0.70, dur: 2.05,
+     text: "Spara kemtvätten\ntill fläckarna."}
+
+endcard:
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · för kavajer, jackor & stickat"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 3.5

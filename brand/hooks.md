@@ -2,7 +2,7 @@
 
 Första 1–2 sekunderna avgör om någon stannar. Varje hook = bild + text i bild (+ första repliken).
 
-## Vinklar – översikt (13)
+## Vinklar – översikt (14)
 En **vinkel** är det övergripande argumentet; en **hook** är öppningen i en specifik video.
 
 | # | Vinkel | Kärnan | Exempel på hook | Status |
@@ -20,6 +20,7 @@ En **vinkel** är det övergripande argumentet; en **hook** är öppningen i en 
 | V11 | Gym → möte (MOVE/WEAR) | Ingen märker att du kommer från gymmet | "Från gymmet. Till mötet. Ingen märker något." | Idé |
 | V12 | Deodorant för kläder | Positioneringen – aha-ögonblicket | "Du använder deo. Varför inte på dina kläder?" | Idé |
 | V13 | Miljö – färre tvättar | Varje tvätt du hoppar över sparar vatten, el, tid och slitage | "Den bästa tvätten är den du aldrig behöver köra." · "Mindre vatten. Mindre el. Mindre slitage. Samma fräscha kläder." | Idé |
+| V14 | Kemtvätt | Kavajer och rockar kemtvättas fast de bara luktar | "Sluta kemtvätta dina kavajer." · "Spara kemtvätten till fläckarna." | ✅ Annons 004 |
 
 **V13 – formulera konkret:** säg *vad* som sparas (vatten, el, tid, slitage) – aldrig generiska miljöord ("miljövänlig", "bättre för miljön", "hållbar", "klimatsmart", "grön"), se `brand/claims.md`.
 
@@ -34,6 +35,9 @@ En **vinkel** är det övergripande argumentet; en **hook** är öppningen i en 
 | 6 | Gäster | "Gäster om 10 minuter?" | Soffa, HOME-spray | Idé | |
 | 7 | Fråga | "När tvättade du din kavaj senast?" | Kavaj på galge | Idé | |
 | 8 | Deodorant | "Du använder deo. Varför inte dina kläder?" | Deo → RESET-flaska | Idé | |
+| 32 | Kemtvätt (provokation) | "Sluta kemtvätta dina kavajer." | Avraz luktar på sin bruna rock | Annons 004 v1 | TODO |
+| 33 | Kemtvätt (påstående) | "Din kavaj behöver ingen kemtvätt." | Samma bild | Variant till 004 | |
+| 34 | Kemtvätt (fråga) | "Kemtvätt? För en kavaj som bara luktar?" | Samma bild | Variant till 004 | |
 
 ## Hooks från tidigare material (Drive: branding)
 

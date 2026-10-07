@@ -134,6 +134,24 @@
 | `ai-tshirt-i-akvarium.mp4` | T-shirt svävar i akvarium | 720×1280, 7 s | Koncept? |
 | `ai-tshirt-akvarium-krossas-med-hammare.mp4` | Hammare krossar akvariet, t-shirten faller ut | 720×1280, 10 s | Koncept? |
 
+### Avraz egna mobilklipp (Drive `video/`, filmade 2026-10-06) – `assets/video/footage/`
+Utdrag ur originalen (8K, HEVC) nerskalade till 1080×1920, utan ljud. Originalen har inget tal – bara rumsbrus (ca −50 LUFS) där sprayningarna hörs svagt.
+Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6jPJ0v8f1ubgDjQWib2MIYVFTzpxqB), `174642` (16znwPYEAXI_uG-oF0p-MIKnGQ21_h5eq), `174832` (1EqP2ihsX3RX65QRiXuYs3FBElxpReIuF). Oanvända: `173657` (rosa skjorta, 1GxZhgpzJVUxSVVpM8UjHFIloYydlZt0v), `174555` (skor – spara till MOVE, 1UrNoY3-k4k863hGScWVviKmkd3oRrajQ).
+
+| Fil | Innehåll | Källa (s) | Längd |
+|---|---|---|---|
+| `avraz-wear-luktar-pa-brun-rock.mp4` | Tar ner brun rock och luktar på kragen (sniff-testet) | 174228 24,0–28,0 | 4,0 s |
+| `avraz-wear-flaska-mot-kameran.mp4` | Håller fram WEAR mot kameran – etiketten läsbar | 174228 9,5–13,2 | 3,7 s |
+| `avraz-wear-sprayar-och-luktar-gra-kavaj.mp4` | Sprayar grå kavaj, luktar, hänger tillbaka | 174228 17,0–21,5 | 4,5 s |
+| `avraz-wear-sprayar-gra-kavaj.mp4` | Håller upp grå kavaj och sprayar | 174429 21,5–24,8 | 3,3 s |
+| `avraz-wear-sprayar-brun-rock.mp4` | Sprayar brun rock på galgen | 174429 46,5–50,0 | 3,5 s |
+| `avraz-wear-sprayar-brun-rock-2.mp4` | Sprayar brun rock på galgen, närmare kragen | 174429 49,8–51,5 | 1,7 s |
+| `avraz-wear-ler-mot-flaskan.mp4` | Tittar på flaskan och ler | 174429 58,0–62,0 | 4,0 s |
+| `avraz-wear-marinbla-sprayar.mp4` | Sprayar insidan och framsidan av mörkblå kavaj – **synlig spraydimma vid 4,3 s** | 174642 6,5–12,5 | 6,0 s |
+| `avraz-wear-beige-ler-mot-kameran.mp4` | Bär beige kavaj, ler menande mot kameran, sprayar insidan | 174832 14,0–17,0 | 3,0 s |
+| `avraz-wear-beige-luktar-och-sprayar.mp4` | Luktar på beige kavaj (fodret syns), sprayar den | 174832 31,0–36,5 | 5,5 s |
+| `avraz-wear-beige-over-axeln-ler.mp4` | Kavajen över axeln, ler mot kameran, går ut ur bild | 174832 45,5–48,5 | 3,0 s |
+
 ## Ljud
 | Fil | Beskrivning |
 |---|---|
