@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | v1 klar (text + spray-ljud – publiceras inte) – väntar på röst till v2 |
+| **Status** | v2 klar (röst: ElevenLabs Peter, inga ljudeffekter) – redo att publicera |
 | **Produkt** | WEAR (kavajer, rockar, kostymer) |
 | **Målgrupp** | Män och kvinnor som bär kavaj/rock till jobbet, 25–55 |
 | **Plattform & format** | Reels/TikTok 9:16, 23,7 s |
@@ -85,3 +85,4 @@ Klippen har inget användbart tal – bara rumsbrus (ca −50 LUFS) där sprayni
 | Version | Datum | Ändring | Fil |
 |---|---|---|---|
 | v1 | 2026-10-07 | Text i bild + spray-ljud, ingen röst, 23,7 s | `v1/reset-004-v1.mp4` |
+| v2 | 2026-10-07 | Röst (ElevenLabs Peter), klippt efter rösten, inga ljudeffekter. Hook direkt: sniff-testet + röst och text från första bildrutan. 23,4 s | `v2/reset-004-v2.mp4` |
