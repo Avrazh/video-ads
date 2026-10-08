@@ -10,6 +10,7 @@ Fyll i efter 3–7 dagar per annons. Hook rate = 3-sekunders visningar / visning
 | 004 | v2 – "Sluta kemtvätta dina kavajer." (Avraz egna klipp, röst: Peter, inga effekter) | | | | | | | | | | |
 | 005 | v3 – "Min svärmor kom på besök…" (HOME, efter Mother's Earth-förlagan, rörliga klipp, röst: Elin, ingen person i bild) | | | | | | | | | | |
 | 006 | v1 – "Det finns kläder som behöver tvättas… och kläder som är mitt emellan." (Avraz egen röst, WEAR) | | | | | | | | | | |
+| 007 | v1 – "POV: du öppnar gymväskan från i går" (Avraz montage, MOVE, musik i appen) | | | | | | | | | | |
 
 ## Lärdomar
 - 
