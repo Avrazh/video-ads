@@ -178,6 +178,11 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 |---|---|
 | `avraz-move-sprayar-traningsklader.mp4` | Träningskläder på handdukstorken sprayas med MOVE, flaskan i närbild på slutet. 19,5 s, utan text och ljud |
 
+### Avraz montage WEAR (Drive `video/`, InShot_20261009_001742578, 110hCA_O6o1g4t6YjTIi3NGmPSROMOc4p)
+| Fil | Innehåll |
+|---|---|
+| `avraz-wear-sprayar-plagg-pa-torken.mp4` | Kavajer, skjorta, stickat, jeans, teddyjacka, kostym på handdukstorken sprayas med WEAR, flaskan i närbild 32,6–36 s. Utan text och ljud |
+
 ## Ljud
 | Fil | Beskrivning |
 |---|---|

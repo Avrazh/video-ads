@@ -4,6 +4,7 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket). M
 
 ## ✅ OK att säga
 - **Standardformulering i annonser: "Tar bort dålig lukt och fräschar upp."** (Avraz beslut – produkten tar bort lukt och har en fräsch doft; använd inte "neutraliserar/maskerar inte" i text eller röst)
+- WEAR: "…och doftar som nytvättat." (doften Fresh Laundry – alltid "som", aldrig att plagget *blir* rent/nytvättat). Avraz använde den själv i sina WEAR-montage.
 - "Med COSMOS-certifierad luktbindare" (WEAR, MOVE)
 - "Färre tvättar" / "Tvätta mer sällan"
 - "Doften av nybäddat" / "hotellkänsla" (NIGHT – känsla, inte effekt)
