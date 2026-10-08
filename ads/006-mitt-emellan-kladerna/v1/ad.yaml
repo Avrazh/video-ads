@@ -1,0 +1,43 @@
+# v1: Avraz pratar själv (ur 4-minutersvideon 2026-10-07), vinkel "mitt emellan-kläderna". Ingen musik i filen – Avraz lägger på i appen. Inga ljudeffekter.
+# Tider i röstfilen = originalvideons tid − 183 s. Bilden följer samma tider så att läpparna synkar.
+# Bygg: python3 tools/build_ad.py ads/006-mitt-emellan-kladerna/v1/ad.yaml
+output: ads/006-mitt-emellan-kladerna/v1/reset-006-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.60}
+
+audio:
+  voiceover_parts:
+    - {file: &vo assets/audio/voiceover/avraz-006-grundaren.mp3, start: 11.10, end: 13.00}   # Det finns kläder som behöver tvättas.
+    - {silence: 0.20}
+    - {file: *vo, start: 13.11, end: 17.62}   # Men det finns också kläder där som egentligen är mitt emellan.
+    - {silence: 0.20}
+    - {file: *vo, start: 17.67, end: 20.30}   # Dem har man haft på sig bara en gång.
+    - {silence: 0.15}
+    - {file: *vo, start: 20.38, end: 21.85}   # Kanske luktar lite grann…
+    - {silence: 0.10}
+    - {file: *vo, start: 21.88, end: 24.55}   # …men det är ingen smuts egentligen.
+    - {silence: 0.35}
+    - {file: *vo, start: 1.19, end: 2.40}     # Reset Wear.
+    - {silence: 0.25}
+    - {file: *vo, start: 35.11, end: 39.05}   # Det är bara några sprayer så kan du ha det där plagget på dig.
+  loudness: -14
+
+segments:
+  - {source: &av assets/video/footage/avraz-wear-pratar-om-kladerna.mp4, start: 11.10, dur: 2.10,
+     text: "Det finns kläder som\nbehöver tvättas…", style: {text_size: 84}}
+  - {source: *av, start: 13.11, dur: 2.40, text: "…och kläder som är\nmitt emellan."}
+  - {image: assets/images/lifestyle/ai-wear-stol-med-klader.jpg, dur: 2.31, text: "…och kläder som är\nmitt emellan.", style: {text_y: 0.70}}
+  - {source: *av, start: 17.67, dur: 2.78, text: "Använda en gång."}
+  - {source: *av, start: 20.38, dur: 1.57, text: "Luktar lite…"}
+  - {source: *av, start: 21.88, dur: 3.02, text: "…men inte smutsiga."}
+  - {source: *av, start: 1.19, dur: 1.46, text: "Reset Wear", style: {text_size: 96}}
+  - {source: *av, start: 35.11, dur: 3.94, text: "Några sprayer – sen kan\ndu ha plagget på dig igen."}
+
+endcard:
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · för kavajer, jackor & stickat"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 3.0

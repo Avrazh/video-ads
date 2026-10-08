@@ -25,6 +25,7 @@
 | `ai-home-hund-i-soffan.jpg` | 1080×1920 (9:16) |
 | `ai-home-kudde-narbild.jpg` | 1122×1402 (stående) |
 | `ai-home-soffa.jpg` | 1080×1920 (9:16) |
+| `ai-wear-stol-med-klader.jpg` | 1080×1920 (9:16) – stolen med kläder + WEAR, utan text (beskuren ur grafik/ai-wear-you-know-this-chair.jpg) |
 | `ai-home-sten-svensk-flagga-narbild.jpg` | 1080×1920 (9:16) – närbild ur ai-home-sten-svensk-flagga (HOME-etiketten + flaggan) |
 | `ai-home-sten-svensk-flagga.jpg` | 1080×1920 (9:16) |
 | `ai-home-vardagsrum.jpg` | 1080×1920 (9:16) |
@@ -166,6 +167,11 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 |---|---|---|
 | `avraz-home-dorr-paket-pa-golvet.mp4` | Hand öppnar ytterdörren, Reset-paketet ligger på hallgolvet, närbild på kartongen | 20261007_152551 (1ZuuTijTsSDiFgnMytDaDgn7OdCu0QvK6), 9,3 s |
 | `avraz-home-selfie-med-paketet.mp4` | Avraz selfie utomhus med Reset-paketet, ler | 20261007_153231 (17YNVMNoVOPan1L1ulSPTwdXwoAh9a4dG), 3,7 s |
+
+### Avraz pratar vid klädställningen (Drive `video/`, 1RUTTdjs7My9L7NUe6QbbAnSrbczo7e05, 4 min, 8K)
+| Fil | Innehåll |
+|---|---|
+| `avraz-wear-pratar-om-kladerna.mp4` | Utdrag 3:03–3:44 (utan ljud): Reset Wear, "kläder mitt emellan", "några sprayer". Ljudet: `assets/audio/voiceover/avraz-006-grundaren.mp3` (samma tider) |
 
 ## Ljud
 | Fil | Beskrivning |
