@@ -9,6 +9,7 @@ Fyll i efter 3–7 dagar per annons. Hook rate = 3-sekunders visningar / visning
 | 002 | v2 – "Ingen vågar säga det till dig…" (luktmonstret) | | | | | | | | | | |
 | 004 | v2 – "Sluta kemtvätta dina kavajer." (Avraz egna klipp, röst: Peter, inga effekter) | | | | | | | | | | |
 | 005 | v3 – "Min svärmor kom på besök…" (HOME, efter Mother's Earth-förlagan, rörliga klipp, röst: Elin, ingen person i bild) | | | | | | | | | | |
+| 006 | v1 – "Det finns kläder som behöver tvättas… och kläder som är mitt emellan." (Avraz egen röst, WEAR) | | | | | | | | | | |
 
 ## Lärdomar
 - 

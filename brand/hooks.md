@@ -2,7 +2,7 @@
 
 Första 1–2 sekunderna avgör om någon stannar. Varje hook = bild + text i bild (+ första repliken).
 
-## Vinklar – översikt (14)
+## Vinklar – översikt (15)
 En **vinkel** är det övergripande argumentet; en **hook** är öppningen i en specifik video.
 
 | # | Vinkel | Kärnan | Exempel på hook | Status |
@@ -21,6 +21,7 @@ En **vinkel** är det övergripande argumentet; en **hook** är öppningen i en 
 | V12 | Deodorant för kläder | Positioneringen – aha-ögonblicket | "Du använder deo. Varför inte på dina kläder?" | Idé |
 | V13 | Miljö – färre tvättar | Varje tvätt du hoppar över sparar vatten, el, tid och slitage | "Den bästa tvätten är den du aldrig behöver köra." · "Mindre vatten. Mindre el. Mindre slitage. Samma fräscha kläder." | Idé |
 | V14 | Kemtvätt | Kavajer och rockar kemtvättas fast de bara luktar | "Sluta kemtvätta dina kavajer." · "Spara kemtvätten till fläckarna." | ✅ Annons 004 |
+| V15 | Mitt emellan-kläderna | Kläder som är använda en gång – inte smutsiga, inte rena (stolen) | "Det finns kläder som behöver tvättas… och kläder som är mitt emellan." | ✅ Annons 006 |
 
 **V13 – formulera konkret:** säg *vad* som sparas (vatten, el, tid, slitage) – aldrig generiska miljöord ("miljövänlig", "bättre för miljön", "hållbar", "klimatsmart", "grön"), se `brand/claims.md`.
 
