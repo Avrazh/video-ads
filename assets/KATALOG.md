@@ -173,6 +173,11 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 |---|---|
 | `avraz-wear-pratar-om-kladerna.mp4` | Utdrag 3:03–3:44 (utan ljud): Reset Wear, "kläder mitt emellan", "några sprayer". Ljudet: `assets/audio/voiceover/avraz-006-grundaren.mp3` (samma tider) |
 
+### Avraz montage MOVE (Drive `video/`, InShot_20261009_001209932, 151P6G47x-nIZFa5qbjxcZolZUBG8F2Cn)
+| Fil | Innehåll |
+|---|---|
+| `avraz-move-sprayar-traningsklader.mp4` | Träningskläder på handdukstorken sprayas med MOVE, flaskan i närbild på slutet. 19,5 s, utan text och ljud |
+
 ## Ljud
 | Fil | Beskrivning |
 |---|---|

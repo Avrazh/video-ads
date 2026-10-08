@@ -1,0 +1,24 @@
+# v1: Avraz montage – träningskläder på handdukstorken sprayas med MOVE. Tajt klippt (19,5 s → ca 10 s + slutbild).
+# Ingen musik i filen – Avraz lägger på trendande ljud i appen. Inga ljudeffekter.
+# Bygg: python3 tools/build_ad.py ads/007-gymvaskan/v1/ad.yaml
+output: ads/007-gymvaskan/v1/reset-007-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.13, text_size: 76}
+
+segments:
+  - {source: &m assets/video/footage/avraz-move-sprayar-traningsklader.mp4, start: 0.00, dur: 2.30,
+     text: "POV: du öppnar gymväskan\nfrån i går", style: {text_size: 70}}
+  - {source: *m, start: 3.00, dur: 1.60, text: "POV: du öppnar gymväskan\nfrån i går", style: {text_size: 70}}
+  - {source: *m, start: 6.00, dur: 1.40, text: "Några sprayer\nReset Move…"}
+  - {source: *m, start: 9.00, dur: 1.40, text: "Några sprayer\nReset Move…"}
+  - {source: *m, start: 17.50, dur: 0.90, text: "…och du är redo\nför nästa pass."}
+  - {source: *m, start: 18.40, dur: 1.10, text: "…och du är redo\nför nästa pass."}
+
+endcard:
+  packshot: assets/images/packshots/ai-move-narbild.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "MOVE · för träningskläder, skor & gymväskor"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 3.0
