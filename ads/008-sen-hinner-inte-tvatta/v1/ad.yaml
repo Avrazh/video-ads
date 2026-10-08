@@ -1,0 +1,26 @@
+# v1: Avraz montage – kavajer, jeans, stickat, kostym på handdukstorken sprayas med WEAR. Tajt klippt (36 s → ca 13 s + slutbild).
+# Ingen musik i filen – Avraz lägger på trendande ljud i appen. Inga ljudeffekter.
+# Bygg: python3 tools/build_ad.py ads/008-sen-hinner-inte-tvatta/v1/ad.yaml
+output: ads/008-sen-hinner-inte-tvatta/v1/reset-008-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.13, text_size: 76}
+
+segments:
+  - {source: &w assets/video/footage/avraz-wear-sprayar-plagg-pa-torken.mp4, start: 0.00, dur: 3.30,
+     text: "POV: du är sen och\nhinner inte tvätta", style: {text_size: 80}}
+  - {source: *w, start: 5.00, dur: 1.60, text: "Spraya. Häng. Klart."}
+  - {source: *w, start: 9.00, dur: 1.40, text: "Spraya. Häng. Klart."}
+  - {source: *w, start: 13.00, dur: 1.50, text: "Reset Wear tar bort\ndålig lukt…"}
+  - {source: *w, start: 19.00, dur: 1.00, text: "Reset Wear tar bort\ndålig lukt…"}
+  - {source: *w, start: 20.50, dur: 1.30, text: "…och doftar\nsom nytvättat."}
+  - {source: *w, start: 24.00, dur: 1.00, text: "…och doftar\nsom nytvättat."}
+  - {source: *w, start: 32.60, dur: 2.00, text: "…och doftar\nsom nytvättat."}
+
+endcard:
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · för kavajer, jeans & stickat"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 3.0
