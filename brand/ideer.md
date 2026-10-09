@@ -26,3 +26,15 @@ Idéer som är godkända av Avraz men inte inspelade än. När en idé görs: fl
 | 10–13 s | HOME-flaskan för första gången | Hedersplats i städskåpet |
 
 Fler idéer som finns i chatten men inte är gjorda: grundarvideo "Jag byggde ett företag på något alla gör" / "Det här började med en kavaj jag inte ville tvätta" (manus i 2026-10-08), huskur-karusell (bilder), favoritkavajen och "det du sparar" ur grundarvideon (se `ads/006-.../README.md`).
+
+## Från andra varumärken (Drive `video/other brands video`, analyserade 2026-10-09)
+| # | Video | Varför den fungerar | Reset-version |
+|---|---|---|---|
+| 1 | Febreze Pet, "hundpappa" (26 s, röst + text) | Lista med humor: "soffan är en brottningsring, en säng för tupplurar, ett bord för snacks" → därför luktar den | HOME: "Saker jag lärt mig som hundägare: soffan är inte bara för att sitta…" – stärker idé B |
+| 2 | Febreze Touch, rökig fåtölj (40 s, creator) | Före/efter-räddning: "en vän hittade en fåtölj de älskar – men den luktar rök" | **Loppisfyndet**: "Hittade den här på loppis… men den luktade källare" – WEAR (vintagejacka/Sellpy-fynd) eller HOME (fåtölj/pläd). Mycket svenskt |
+| 3 | Tvättkapslar (24 s) | Frågehook "har någon hittat ett enklare sätt?" + irritation → kommentarer | Visa det jobbiga gamla sättet (vädra jackan, jeans i frysen) med texten "Har någon ett enklare sätt?" – svaret kommer i slutet/kommentarerna |
+| 4 | "Sprayar min brors tvätt – prank 💀" (5 s, bara text) | Supersnabb, humor, ingen röst, ingen produktinfo | MOVE: "Sprayar min sambos gymväska så att hen luktar gott på gymmet – prank 💀" – kan filmas på 2 min |
+| 5 | Mormors vodkaknep (31 s, äldre kvinna pratar) | Huskur + nyfikenhet + personlighet: kläder, skor, madrass, soffa | Huskursserie: "Mormors knep mot lukt: vodka, bikarbonat, frysen… vi testade" → Reset sist. Inga påståenden om att huskurerna inte fungerar |
+| 6 | Febreze, mamma till fyra idrottare (25 s) | Sportfamilj: uniformer, ryggsäck, soffa, sportsäsong | Samma vinkel som 009 – nästa version med förälder som pratar i bild |
+
+**Mönster:** 4 av 6 är en person som pratar i bild (creator/UGC), produkten i handen, en lista med användningsområden och humor. Lukt syns inte – därför bär rösten/personen videon. Nästan alla är 20–30 s.
