@@ -81,8 +81,17 @@ def text_overlay(text, out, W, H, logo, style):
         tw = max(d.textlength(l, font=fnt) for l in lines)
         th = lh * len(lines)
         y0, pad = int(H * style.get('text_y', 0.27)), 34
-        d.rounded_rectangle(((W - tw) / 2 - pad, y0 - pad + 4, (W + tw) / 2 + pad, y0 + th + pad - 8), 28,
-                            fill=(0, 0, 0, style.get('box_opacity', 150)))
+        if style.get('box_opacity', 150):
+            d.rounded_rectangle(((W - tw) / 2 - pad, y0 - pad + 4, (W + tw) / 2 + pad, y0 + th + pad - 8), 28,
+                                fill=(0, 0, 0, style.get('box_opacity', 150)))
+        if style.get('text_shadow'):   # soft drop shadow instead of a box (Instagram-style caption)
+            sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+            sd = ImageDraw.Draw(sh)
+            for i, line in enumerate(lines):
+                sd.text((W / 2 + 2, y0 + i * lh + 3), line, font=fnt, fill=(0, 0, 0, 200), anchor='ma')
+            sh = sh.filter(ImageFilter.GaussianBlur(5))
+            im.alpha_composite(sh)
+            im.alpha_composite(sh)
         for i, line in enumerate(lines):
             d.text((W / 2, y0 + i * lh), line, font=fnt, fill='white', anchor='ma')
     im.save(out)

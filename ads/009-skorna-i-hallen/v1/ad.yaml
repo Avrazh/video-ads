@@ -1,0 +1,30 @@
+# v1: "ALLTSÅ!? Det fungerar"-formatet (förlaga @organiseramera) – Avraz sprayar sportskor i hallen med MOVE.
+# Liten vit text med skugga mitt i bilden, ingen ruta, ljusare "hemma"-färg. Ingen musik – trendande ljud läggs på i appen.
+# Bygg: python3 tools/build_ad.py ads/009-skorna-i-hallen/v1/ad.yaml
+output: ads/009-skorna-i-hallen/v1/reset-009-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.40, text_size: 62, box_opacity: 0, text_shadow: true}
+
+segments:
+  # HOOK – mitt i sprayningen
+  - {source: &s assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 8.30, dur: 2.00,
+     crop: &g "curves=all='0/0 0.25/0.34 0.6/0.74 1/1',colorbalance=rm=-0.03:bm=0.03,eq=saturation=1.05",
+     text: "ALLTSÅ!? Det fungerar"}
+  - {source: *s, start: 12.20, dur: 1.50, crop: *g, text: "ALLTSÅ!? Det fungerar"}
+  # BEVIS
+  - {source: *s, start: 3.40, dur: 1.80, crop: *g, text: "Skorna luktar inte!?"}
+  - {source: *s, start: 17.20, dur: 1.20, crop: *g, text: "Skorna luktar inte!?"}
+  # VARDAGEN
+  - {source: *s, start: 0.00, dur: 1.40, crop: *g, text: "Magi för en sportfamilj"}
+  - {source: *s, start: 21.80, dur: 1.70, crop: *g, text: "Magi för en sportfamilj"}
+  # PRODUKTEN – första gången etiketten syns
+  - {source: *s, start: 26.00, dur: 2.50, crop: *g, text: "Hedersplats i hallen", style: {text_y: 0.25}}
+
+endcard:
+  packshot: assets/images/packshots/ai-move-narbild.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "MOVE · för skor, träningskläder & väskor"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 2.5

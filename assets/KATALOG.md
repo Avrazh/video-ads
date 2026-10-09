@@ -178,6 +178,11 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 |---|---|
 | `avraz-move-sprayar-traningsklader.mp4` | Träningskläder på handdukstorken sprayas med MOVE, flaskan i närbild på slutet. 19,5 s, utan text och ljud |
 
+### Avraz sprayar sportskor i hallen (Drive `video/`, 20261009_143712, 1jG_wlq91fEPJffXnOkHju-iPRyblCi6A)
+| Fil | Innehåll |
+|---|---|
+| `avraz-move-sprayar-skor-i-hallen.mp4` | POV: översikt skorna i hallen (0–1,5 s), sprayar i vit sneaker (3–6), röd/svart fotbollssko (8–10,5), gröna skor (12–17), grå (17–21), svart sneaker (21–24,5), MOVE-flaskan med etiketten mot kameran (26–29). Komprimerad från 8K till 1080×1920, 29,4 s, bara rumsljud |
+
 ### Avraz montage WEAR (Drive `video/`, InShot_20261009_001742578, 110hCA_O6o1g4t6YjTIi3NGmPSROMOc4p)
 | Fil | Innehåll |
 |---|---|

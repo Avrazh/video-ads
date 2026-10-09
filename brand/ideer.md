@@ -9,7 +9,7 @@ Idéer som är godkända av Avraz men inte inspelade än. När en idé görs: fl
 
 **Inspelning (gäller båda):** mobilen i handen, nära och lite skakigt · dölj etiketten med handen tills sista bilden · överdriv förvåningen lite · 15–20 s råmaterial per rad · trendande ljud läggs på i appen, inga ljudeffekter.
 
-### Idé A – MOVE: "fotbollsfamiljen" · status: idé
+### Idé A – MOVE: "fotbollsfamiljen" · status: gjord som `ads/009-skorna-i-hallen` (v1)
 | Tid | Filma | Text |
 |---|---|---|
 | 0–3 s | Barnens fotbollsskor i hallen sprayas (handen över etiketten) | ALLTSÅ!? Det fungerar |
