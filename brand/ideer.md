@@ -38,3 +38,32 @@ Fler idéer som finns i chatten men inte är gjorda: grundarvideo "Jag byggde et
 | 6 | Febreze, mamma till fyra idrottare (25 s) | Sportfamilj: uniformer, ryggsäck, soffa, sportsäsong | Samma vinkel som 009 – nästa version med förälder som pratar i bild |
 
 **Mönster:** 4 av 6 är en person som pratar i bild (creator/UGC), produkten i handen, en lista med användningsområden och humor. Lukt syns inte – därför bär rösten/personen videon. Nästan alla är 20–30 s.
+
+## Format: "Kunskapshook" (valbajs-formatet)
+**Förlaga:** parfymskapare som börjar med något konstigt (någon skär i valbajs/ambra) → berättar en sann, spännande story → vänder till produkten ("det har jag inte, men…").
+**Recept:** 0–2 s konstig bild + "Det här är…"/"Visste du att…" → 2–15 s två–tre fakta, ny bild var 2–3 s → vändning ("…och därför…" / "det finns ett enklare sätt") → en mening om produkten: "Tar bort dålig lukt och fräschar upp." Passar grundaren som pratar i bild.
+**Regler:** allt ska vara sant – kolla markerade fakta innan inspelning. Inga påståenden om bakterier, hälsa eller "molekylnivå" om Reset (berättelsen får förklara vetenskap, men Reset gör bara det `claims.md` tillåter).
+
+### Omgång 1
+| # | Hook | Story | Koppling | Kolla |
+|---|---|---|---|---|
+| K1 | Någon delar en ricinböna | Bönan innehåller ett av världens farligaste gifter – men av den pressas en olja som blir en av de bästa luktbindarna, används i deodoranter | Vår luktbindare – "en deodorant för kläderna" (alla) | ⚠️ Bekräfta att Polyfix ZRC = zinkricinoleat (ricinolja) och att giftet inte följer med i oljan |
+| K2 | Svettig träningströja | Färsk svett luktar nästan inget – lukten uppstår när hudens bakterier bryter ner den, därför luktar tröjan värre dagen efter | MOVE: spraya direkt efter passet | Säg inte att Reset påverkar bakterier |
+| K3 | Någon kliver in genom dörren och sniffar | Hjärnan slutar registrera dofter du känner hela tiden – du känner inte ditt hems lukt, dina gäster gör det direkt | HOME: soffan, mattan · "tagga någon vars hem har en egen doft" | |
+| K4 | Jeans viks (frysvideon) | Levi's vd sa 2014 att hans jeans inte tvättats på ett år | WEAR: "men luktar de?" | ⚠️ Källa: Chip Bergh, Fortune 2014 |
+| K5 | Rymdklipp/tvättkorg | Rymdstationen har ingen tvättmaskin – kläderna bärs i flera dagar och slängs | WEAR/MOVE: färre tvättar sparar vatten, el och tid | |
+| K6 | Kavaj på galge | "Dry cleaning" är inte torrt – kläderna badar i flytande lösningsmedel i stället för vatten | WEAR (jfr 004): oftast luktar kavajen bara | |
+| K7 | Hotellsäng/lobby | Många hotellkedjor har en signaturdoft som sprids via ventilationen | NIGHT: hotellkänsla hemma | |
+| K8 | Någon luktar på nybäddat lakan | Luktsinnet går direkt till hjärnans minnes- och känslocentrum – en doft tar dig 20 år bakåt på en sekund | NIGHT/WEAR: vilken doft ska hemmet minnas? | |
+
+### Omgång 2 – nästan chockerande
+| # | Hook | Story | Koppling | Kolla |
+|---|---|---|---|---|
+| K9 | Tvättmaskinen snurrar, närbild på filtret | Syntetkläder släpper hundratusentals mikrofibrer per tvätt – tvätt av syntettextil är en av de största källorna till mikroplast i haven | WEAR/MOVE: varje tvätt du hoppar över är en tvätt mindre | ⚠️ Plymouth-studien 2016 (upp till ca 700 000 fibrer/maskin) och IUCN 2017 (ca 35 % av primär mikroplast) – nämn bara siffror med källa |
+| K10 | Någon luktar på en sko och grimaserar | När du känner lukten av något har små molekyler från det åkt in i näsan – du har bokstavligen en bit av skon i näsan | MOVE: ta bort lukten vid källan | |
+| K11 | Gasspis tänds | Naturgas luktar ingenting – man tillsätter ett illaluktande svavelämne så att du ska märka läckor. Samma typ av svavelämnen finns i svettlukt | MOVE/WEAR: därför luktar svett så starkt | ⚠️ Kolla om svensk stadsgas/naturgas luktsätts likadant |
+| K12 | Vaniljglass/parfymflaska | Parfym gjordes förr av djurkörtlar: mysk från hjortdjur, sibet från katter och bävergäll från bäverns doftkörtlar – som till och med använts som vaniljsmak | "Dofter har alltid varit konstigare än du tror – vår är enkel" (alla) | ⚠️ Bävergäll/castoreum som livsmedelsarom – säg "har använts", inte att det är vanligt i dag |
+| K13 | Kunglig porträttmålning | Hos 1600-talets kungligheter bytte man linneskjorta flera gånger om dagen i stället för att bada – man trodde att linnet "tvättade" kroppen | WEAR: "Vi har alltid fräschat upp kläder utan att tvätta dem" | ⚠️ Kolla historisk källa (Ludvig XIV) |
+| K14 | Någon borstar av en fot | Fötterna har en kvarts miljon svettkörtlar – fler per kvadratcentimeter än nästan någon annanstans på kroppen | MOVE: därför luktar skorna | ⚠️ Kolla siffran |
+| K15 | Begagnad soffa/jacka | Röklukt sätter sig i textilier och kan sitta kvar i månader – "tredjehandsrök" | HOME/WEAR: loppisfyndet (jfr #2 ovan) | Inga hälsopåståenden |
+| K16 | Ljusstråle i sovrummet, dammet syns | Du tappar tiotusentals hudceller i minuten – mycket av dem hamnar i sängen | NIGHT: fräscha upp mellan lakansbytena | Inga hälsopåståenden, ingenting om kvalster |
