@@ -12,6 +12,7 @@ Fyll i efter 3–7 dagar per annons. Hook rate = 3-sekunders visningar / visning
 | 006 | v1 – "Det finns kläder som behöver tvättas… och kläder som är mitt emellan." (Avraz egen röst, WEAR) | | | | | | | | | | |
 | 007 | v1 – "POV: du öppnar gymväskan från i går" (Avraz montage, MOVE, musik i appen) | | | | | | | | | | |
 | 008 | v1 – "POV: du är sen och hinner inte tvätta" (Avraz montage, WEAR, musik i appen) | | | | | | | | | | |
+| 009 | v1 – "ALLTSÅ!? Det fungerar" skorna i hallen (Avraz klipp, MOVE, @organiseramera-formatet, musik i appen) | | | | | | | | | | |
 
 ## Lärdomar
 - 
