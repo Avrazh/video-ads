@@ -209,3 +209,10 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 - `assets/references/landningssida-forslag.jpg` – förslag på landningssida ("Sluta tvätta det som inte är smutsigt…")
 - `assets/images/packshots/fraktkartong.png` – fraktkartong
 
+
+### AI: jorden som en fotboll (Drive `video/`, OpenArt 2026-10-11, för 010)
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `ai-fotboll-blir-jorden.mp4` | Fotboll svävar över ljust bord bredvid en sked och förvandlas till jorden (2,0–2,5 s). 4 s | openart-video_1791745128961… (1PhZlDNm-Ub_c0a3jr39YINRTJ3axhcHA), 720×1280 |
+| `ai-jordens-vatten-i-sked.mp4` | Jorden snurrar, haven lyfter i band och rinner ner i skeden, jorden blir torr och brun (5–8 s). 8 s | openart-video_1791744713919… (1Jp-lVZpD0R2goO-yJFqw0XbD6PfVVfDB), 720×1280 |
+| `ai-fotboll-jorden-vatten-sked-hopklippt.mp4` | De två ovan hopklippta med inzoomad övertoning, 1080×1920, 11,5 s, utan ljud | Claude |
