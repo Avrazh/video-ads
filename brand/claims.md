@@ -10,6 +10,7 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket). M
 - "Doften av nybäddat" / "hotellkänsla" (NIGHT – känsla, inte effekt)
 - "Made in Sweden" (om blandning och fyllning sker i Sverige)
 - Priser och paket enligt `brief.md`
+- Vattenhalt (Avraz, 2026-10-11): **HOME och NIGHT 95,7 % vatten · WEAR och MOVE 93,7 % vatten.** I röst: "över 95 procent" / "nästan 94 procent". Säg inte att de sista procenten verkar "på molekylnivå".
 - "Gillar du den inte får du pengarna tillbaka." – garantin finns (Avraz). Villkor (antal dagar) TODO – nämn inga dagar förrän de är bekräftade.
 
 ## ✅ Miljövinkeln (Avraz beslut – OK utan separat underlag när den är konkret)
