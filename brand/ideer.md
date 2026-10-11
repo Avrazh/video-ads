@@ -72,14 +72,22 @@ Fler idéer som finns i chatten men inte är gjorda: grundarvideo "Jag byggde et
 **Fakta (USGS "How Much Water is There on Earth?"):** allt vatten ≈ 1,39 miljarder km³ ≈ 0,13 % av jordens volym (1 083 miljarder km³). Skalat till en fotboll (22 cm): allt vatten ≈ 7 ml = **en halv matsked** (kula Ø 2,4 cm) · flytande sötvatten ≈ några droppar (Ø 5 mm) · **sötvatten i sjöar och floder ≈ ett sandkorn** (Ø 1 mm).
 **Koppling (vald 2026-10-11): "Det är inte mängden"** – jorden har bara en halv matsked vatten och håller ändå liv i planeten; Reset är 93,7–95,7 % vatten och det är de sista procenten som gör jobbet. Alternativ: ärlighetsvinkeln ("de flesta sprayer är mest vatten – ingen säger det") som leder till K1 Ricinbönan som del 2. Miljövinkeln (färre tvättar) kan ligga kvar i beskrivningen.
 
-| Tid | Bild | Röst/text |
-|---|---|---|
-| 0–2 s | Avraz håller fram en fotboll | "Om jorden var lika stor som den här fotbollen… hur mycket vatten skulle finnas på den?" |
-| 2–5 s | Snurrar bollen | "70 procent av ytan är hav. Så en hink? Nej." |
-| 5–9 s | Häller en halv matsked vatten på bollen | "Allt vatten på jorden – hav, is och moln – är ungefär en halv matsked." |
-| 9–13 s | Pipett, pytteliten droppe | "Och sötvattnet i alla sjöar och floder? En droppe stor som ett sandkorn." |
-| 13–16 s | Avraz håller fram WEAR-flaskan | "Och den här? Nästan 94 procent vatten." |
-| 16–20 s | Sprayar WEAR på en tröja | "Det är de sista procenten som gör jobbet. Reset tar bort dålig lukt – och fräschar upp." |
-| +2,5 s | Slutbild | Tar bort dålig lukt och fräschar upp · resetlabs.se |
+**Manus v2 (2026-10-11) – Avraz i bild, egen röst, ca 22 s + slutbild**
 
-Riktiga rekvisita, ingen AI. Fäst kommentar med källan (USGS) – folk kommer att räkna själva och kommentera.
+| Tid | Bild | Röst (talspråk) | Text i bild |
+|---|---|---|---|
+| 0–2,5 s | Närbild: matsked med vatten hålls bredvid en fotboll | "Allt vatten på jorden… får plats i den här skeden." | Allt vatten på jorden får plats i en matsked 🤯 |
+| 2,5–7 s | Häller skeden långsamt över bollen | "Om jorden var lika stor som en fotboll – alla hav, all is, alla moln – så blir det ungefär en halv matsked." | Om jorden var en fotboll… |
+| 7–9 s | Blick in i kameran | "Och det är inte ens det konstigaste." | — |
+| 9–13 s | Pipett, en pytteliten droppe på fingret | "Allt sötvatten i alla sjöar och floder… blir en droppe. Stor som ett sandkorn." | Sjöar + floder = ett sandkorn |
+| 13–16 s | Bollen i handen, lugnt | "Så lite vatten – och det håller liv i hela planeten." | — |
+| 16–19 s | Håller fram WEAR-flaskan | "Lite som den här. Reset är nästan 94 procent vatten…" | Nästan 94 % vatten |
+| 19–22 s | Sprayar på en tröja | "…det är de sista procenten som gör jobbet. Reset tar bort dålig lukt – och fräschar upp." | De sista procenten gör jobbet |
+| +2,5 s | Slutbild | — | Tar bort dålig lukt och fräschar upp · resetlabs.se |
+
+**Hook-varianter att A/B-testa (byt bara första repliken/texten):**
+- "Jorden är 70 procent vatten? Inte riktigt." – säger emot något alla lärt sig
+- "Gissa hur mycket vatten som finns på jorden… om den var en fotboll." – gissningslek, folk svarar i kommentarerna
+
+**Rekvisita:** fotboll (helst blå/vit), matsked, glas vatten, pipett (apotek), WEAR-flaska, en tröja. Ljust rum, mobilen på stativ i ögonhöjd, närbilder från handen.
+**Fäst kommentar:** "Källa: USGS – How Much Water is There on Earth? Räkna själv 👇"
