@@ -1,0 +1,12 @@
+# v1 (utkast): bara hooken – AI-klippen fotboll → jorden (OpenArt) + jordens vatten rinner ner i skeden, hopklippta
+# med inzoomad övertoning så att jorden ligger på samma plats (se README). Inget ljud än, ingen slutbild.
+# Bygg: python3 tools/build_ad.py ads/010-jorden-som-fotboll/v1/ad.yaml
+output: ads/010-jorden-som-fotboll/v1/reset-010-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.12, text_size: 66}
+
+segments:
+  - {source: &j assets/video/footage/ai-fotboll-jorden-vatten-sked-hopklippt.mp4, start: 0.00, dur: 3.70,
+     text: "Om jorden var lika stor\nsom en fotboll…"}
+  - {source: *j, start: 3.70, dur: 7.75, text: "…skulle allt vatten på jorden\nfå plats i en matsked"}
