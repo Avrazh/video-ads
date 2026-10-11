@@ -67,3 +67,19 @@ Fler idéer som finns i chatten men inte är gjorda: grundarvideo "Jag byggde et
 | K14 | Någon borstar av en fot | Fötterna har en kvarts miljon svettkörtlar – fler per kvadratcentimeter än nästan någon annanstans på kroppen | MOVE: därför luktar skorna | ⚠️ Kolla siffran |
 | K15 | Begagnad soffa/jacka | Röklukt sätter sig i textilier och kan sitta kvar i månader – "tredjehandsrök" | HOME/WEAR: loppisfyndet (jfr #2 ovan) | Inga hälsopåståenden |
 | K16 | Ljusstråle i sovrummet, dammet syns | Du tappar tiotusentals hudceller i minuten – mycket av dem hamnar i sängen | NIGHT: fräscha upp mellan lakansbytena | Inga hälsopåståenden, ingenting om kvalster |
+
+### K17 – "Jorden som en fotboll" (Avraz idé, 2026-10-11) · status: manusutkast
+**Fakta (USGS "How Much Water is There on Earth?"):** allt vatten ≈ 1,39 miljarder km³ ≈ 0,13 % av jordens volym (1 083 miljarder km³). Skalat till en fotboll (22 cm): allt vatten ≈ 7 ml = **en halv matsked** (kula Ø 2,4 cm) · flytande sötvatten ≈ några droppar (Ø 5 mm) · **sötvatten i sjöar och floder ≈ ett sandkorn** (Ø 1 mm).
+**Koppling:** färre tvättar (godkänt i `claims.md`) – *inte* "Reset är vattenbaserad" (inget underlag, och krockar med budskapet).
+
+| Tid | Bild | Röst/text |
+|---|---|---|
+| 0–2 s | Avraz håller fram en fotboll | "Om jorden var lika stor som den här fotbollen… hur mycket vatten skulle finnas på den?" |
+| 2–5 s | Snurrar bollen | "70 procent av ytan är hav. Så en hink? Nej." |
+| 5–9 s | Häller en halv matsked vatten på bollen | "Allt vatten på jorden – hav, is och moln – är ungefär en halv matsked." |
+| 9–13 s | Pipett, pytteliten droppe | "Och sötvattnet i alla sjöar och floder? En droppe stor som ett sandkorn." |
+| 13–17 s | Tvättmaskin som snurrar med en enda tröja | "Ändå kör vi tvättmaskinen för en tröja som bara luktar lite." |
+| 17–21 s | Sprayar WEAR på tröjan | "Reset tar bort dålig lukt och fräschar upp. Varje tvätt du hoppar över sparar vatten." |
+| +2,5 s | Slutbild | Tar bort dålig lukt och fräschar upp · resetlabs.se |
+
+Riktiga rekvisita, ingen AI. Fäst kommentar med källan (USGS) – folk kommer att räkna själva och kommentera.
