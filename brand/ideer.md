@@ -70,7 +70,7 @@ Fler idéer som finns i chatten men inte är gjorda: grundarvideo "Jag byggde et
 
 ### K17 – "Jorden som en fotboll" (Avraz idé, 2026-10-11) · status: manusutkast
 **Fakta (USGS "How Much Water is There on Earth?"):** allt vatten ≈ 1,39 miljarder km³ ≈ 0,13 % av jordens volym (1 083 miljarder km³). Skalat till en fotboll (22 cm): allt vatten ≈ 7 ml = **en halv matsked** (kula Ø 2,4 cm) · flytande sötvatten ≈ några droppar (Ø 5 mm) · **sötvatten i sjöar och floder ≈ ett sandkorn** (Ø 1 mm).
-**Koppling:** färre tvättar (godkänt i `claims.md`) – *inte* "Reset är vattenbaserad" (inget underlag, och krockar med budskapet).
+**Koppling (vald 2026-10-11): "Det är inte mängden"** – jorden har bara en halv matsked vatten och håller ändå liv i planeten; Reset är 93,7–95,7 % vatten och det är de sista procenten som gör jobbet. Alternativ: ärlighetsvinkeln ("de flesta sprayer är mest vatten – ingen säger det") som leder till K1 Ricinbönan som del 2. Miljövinkeln (färre tvättar) kan ligga kvar i beskrivningen.
 
 | Tid | Bild | Röst/text |
 |---|---|---|
@@ -78,8 +78,8 @@ Fler idéer som finns i chatten men inte är gjorda: grundarvideo "Jag byggde et
 | 2–5 s | Snurrar bollen | "70 procent av ytan är hav. Så en hink? Nej." |
 | 5–9 s | Häller en halv matsked vatten på bollen | "Allt vatten på jorden – hav, is och moln – är ungefär en halv matsked." |
 | 9–13 s | Pipett, pytteliten droppe | "Och sötvattnet i alla sjöar och floder? En droppe stor som ett sandkorn." |
-| 13–17 s | Tvättmaskin som snurrar med en enda tröja | "Ändå kör vi tvättmaskinen för en tröja som bara luktar lite." |
-| 17–21 s | Sprayar WEAR på tröjan | "Reset tar bort dålig lukt och fräschar upp. Varje tvätt du hoppar över sparar vatten." |
+| 13–16 s | Avraz håller fram WEAR-flaskan | "Och den här? Nästan 94 procent vatten." |
+| 16–20 s | Sprayar WEAR på en tröja | "Det är de sista procenten som gör jobbet. Reset tar bort dålig lukt – och fräschar upp." |
 | +2,5 s | Slutbild | Tar bort dålig lukt och fräschar upp · resetlabs.se |
 
 Riktiga rekvisita, ingen AI. Fäst kommentar med källan (USGS) – folk kommer att räkna själva och kommentera.
