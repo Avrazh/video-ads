@@ -216,3 +216,9 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 | `ai-fotboll-blir-jorden.mp4` | Fotboll svävar över ljust bord bredvid en sked och förvandlas till jorden (2,0–2,5 s). 4 s | openart-video_1791745128961… (1PhZlDNm-Ub_c0a3jr39YINRTJ3axhcHA), 720×1280 |
 | `ai-jordens-vatten-i-sked.mp4` | Jorden snurrar, haven lyfter i band och rinner ner i skeden, jorden blir torr och brun (5–8 s). 8 s | openart-video_1791744713919… (1Jp-lVZpD0R2goO-yJFqw0XbD6PfVVfDB), 720×1280 |
 | `ai-fotboll-jorden-vatten-sked-hopklippt.mp4` | De två ovan hopklippta med inzoomad övertoning, 1080×1920, 11,5 s, utan ljud | Claude |
+
+### AI: spray → droppe → makro (Drive `video/`, OpenArt + Avraz InShot 2026-10-12, för 011)
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `ai-move-spray-droppe-makro.mp4` | Hand sprayar MOVE på svart t-shirt, en droppe följs in i tyget, landar och lukten (grå-grön dimma) löses upp i gnister. 4 s | openart-video_1791817860067… (12F1CKsKG6bvkLGSFXERP4nNPZMYiYz4x), 720×1280 |
+| `ai-move-spray-makro-tshirt-inshot.mp4` | Avraz InShot-redigering: klippet ovan i slow motion + killen tar tröjan från galgen och har den på sig (8–16,7 s, text från 12,5 s). 1080×1920, 16,7 s | InShot_20261012_174600609 (1MRvMqls5tJNwBjK9ExgFZOmZYRtIvx7t) |
