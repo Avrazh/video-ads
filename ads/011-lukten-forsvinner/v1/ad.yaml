@@ -1,0 +1,26 @@
+# v1: Avraz egen InShot-redigering av AI-klippen (spray → droppe → makro → killen tar på tröjan), omklippt:
+# hook-text från första bildrutan, kortare makro, killen 3 s i stället för 7,5 s, slutbild MOVE. Ljud läggs på i appen.
+# Bygg: python3 tools/build_ad.py ads/011-lukten-forsvinner/v1/ad.yaml
+output: ads/011-lukten-forsvinner/v1/reset-011-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.12, text_size: 64, box_opacity: 0, text_shadow: true}
+
+segments:
+  # HOOK – sprayen och droppen
+  - {source: &v assets/video/footage/ai-move-spray-makro-tshirt-inshot.mp4, start: 0.00, dur: 3.20,
+     text: "Så här ser det ut när\nlukten försvinner…"}
+  # MAKRO – droppen landar
+  - {source: *v, start: 3.20, dur: 2.70, text: "Så här ser det ut när\nlukten försvinner…"}
+  - {source: *v, start: 5.90, dur: 1.20, text: "Borta.", style: {text_size: 96, text_y: 0.40}}
+  # KILLEN – tar tröjan, snap, tröjan på
+  - {source: *v, start: 8.00, dur: 0.90, text: "Ingen tvätt.", style: {text_y: 0.72}}
+  - {source: *v, start: 9.00, dur: 2.00, text: "Ingen tvätt.\nRedo för nästa pass.", style: {text_y: 0.72}}
+
+endcard:
+  packshot: assets/images/packshots/ai-move-narbild.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "MOVE · för träningskläder, skor & gymväskor"
+  cta: "Shoppa på resetlabs.se"
+  footer: "Made in Sweden"
+  duration: 2.5
