@@ -5,6 +5,12 @@ Repot används för att ta fram videoannonser för RESET tillsammans med Avraz. 
 ## Målet
 **Skapa videor som kan gå viralt** – det är när en video sprids som RESET säljer. Varje beslut (hook, manus, klippning, ljud, längd) ska bedömas efter: *stannar folk, tittar de klart, delar/taggar/kommenterar de?*
 
+**Varje video ska ha fyra delar (Avraz regel) – kontrollera alltid manus och klipp mot dem:**
+1. **Hook (0–3 s)** – varför ska jag stanna? Rörelse + nyfikenhet/igenkänning, text från första bildrutan.
+2. **Värde** – visa problemet (luktande skor, kläderna mittemellan, soffan efter hunden), lär ut något (kunskapshook) eller underhåll (humor, spänning).
+3. **Förtroende** – lukt syns inte, så beviset måste vara: en reaktion (någon luktar och blir förvånad), ett blindtest, grundaren i bild, sanna fakta (vattenhalt, Made in Sweden) eller pengarna-tillbaka-garantin.
+4. **CTA** – slutbild med resetlabs.se, "Länk i bion 👆" i beskrivningen, kod/knapp i annonser.
+
 Principer:
 - **Hooken avgör allt** – rörelse + nyfikenhet/igenkänning inom 0,5 s. Text i bild från första bildrutan.
 - **Igenkänning, humor eller överraskning** före produktinfo. Produkten är lösningen, inte huvudpersonen.
