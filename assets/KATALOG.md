@@ -227,6 +227,7 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `ref-soffa-djuptvatt-fabricleanlb.mp4` | Djuptvätt av grå soffa med skum + textilrengörare, tanken töms (22,6–30 s brunt vatten). Har egen caption "You probably didn't see this coming", "Wait for it…" (11–22 s) och "Read Caption" (25–30 s). 34,8 s | VID_20261023_155709_791 (@fabricleanlb, Avraz har tillstånd) |
+| `ref-soffa-djuptvatt-utan-text.mp4` | Samma som ovan, 0–30,5 s (skrubbning → tanken töms), **all text, emojis och @FABRICLEANLB/Instagram-ikoner borttagna** (OpenCV-inpainting, `tools/extra/ta_bort_text_soffa.py`). Svaga spår kan synas där texten låg. 1080×1920, utan ljud | Claude |
 | `stock-soffa-familj-popcorn.mp4` | Familj med två barn och popcorn i mörk soffa | Pexels 6336598 |
 | `stock-soffa-barn-hoppar.mp4` | Två flickor hoppar i ljusgrå soffa | Pexels 7159501 |
 | `stock-soffa-hund-svart.mp4` | Kvinna klappar svart hund på blå filt | Pexels 7297318 |
