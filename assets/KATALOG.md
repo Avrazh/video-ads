@@ -222,3 +222,17 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 |---|---|---|
 | `ai-move-spray-droppe-makro.mp4` | Hand sprayar MOVE på svart t-shirt, en droppe följs in i tyget, landar och lukten (grå-grön dimma) löses upp i gnister. 4 s | openart-video_1791817860067… (12F1CKsKG6bvkLGSFXERP4nNPZMYiYz4x), 720×1280 |
 | `ai-move-spray-makro-tshirt-inshot.mp4` | Avraz InShot-redigering: klippet ovan i slow motion + killen tar tröjan från galgen och har den på sig (8–16,7 s, text från 12,5 s). 1080×1920, 16,7 s | InShot_20261012_174600609 (1MRvMqls5tJNwBjK9ExgFZOmZYRtIvx7t) |
+
+### 012 Soffan mellan gångerna (Drive-mapp 1PmoyCC8yst0MxUVQ9x-yYCm95LzogRtA, 2026-10-25) – alla 1080×1920, utan ljud
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `ref-soffa-djuptvatt-fabricleanlb.mp4` | Djuptvätt av grå soffa med skum + textilrengörare, tanken töms (22,6–30 s brunt vatten). Har egen caption "You probably didn't see this coming", "Wait for it…" (11–22 s) och "Read Caption" (25–30 s). 34,8 s | VID_20261023_155709_791 (@fabricleanlb, Avraz har tillstånd) |
+| `stock-soffa-familj-popcorn.mp4` | Familj med två barn och popcorn i mörk soffa | Pexels 6336598 |
+| `stock-soffa-barn-hoppar.mp4` | Två flickor hoppar i ljusgrå soffa | Pexels 7159501 |
+| `stock-soffa-hund-svart.mp4` | Kvinna klappar svart hund på blå filt | Pexels 7297318 |
+| `stock-soffa-par-chips.mp4` | Par i soffa med chips | Pexels 7579908 |
+| `stock-soffa-barn-popcorn-film.mp4` | Mamma och barn med popcorn, filmkväll | Pexels 6336595 |
+| `stock-soffa-kuddkrig.mp4` | Kuddkrig i ljus soffa, olika scener | Pexels 8122888 |
+| `stock-soffa-mamma-barn-ligger.mp4` | Mamma och barn ligger i grå soffa (beskuren från liggande) | Pexels 7394103 |
+
+Övriga klipp i Drive-mappen (inte importerade): 13431190/13431198 (bebis i grå soffa), 6336589 (par med mobiler), 6952660 (barn hoppar i gul soffa), 7150167 (kalas i soffa), 7159506 (barn ligger i soffa), 7214645 (kvinna äter nudlar i soffa), 7280803 (kvinna läser med hund), 8434081 (kanin i soffa), 8498663 (två hundar), 8500927 (barn i björndräkter), 8511008 (kvinna dansar i soffa).

@@ -1,0 +1,42 @@
+# v1: hook = djuptvätt-videon (@fabricleanlb, Avraz har tillstånd) → stopp på det bruna vattnet → vardagen i soffan
+# (Pexels-klipp) → "vad gör du mellan gångerna?" → HOME. Röst: Elin (ElevenLabs), 15 % snabbare, kortade pauser.
+# Vår text ligger ovanför originalets egen caption ("You probably didn't see this coming").
+# Bygg: python3 tools/build_ad.py ads/012-soffan-mellan-gangerna/v1/ad.yaml
+output: ads/012-soffan-mellan-gangerna/v1/reset-012-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.085, text_size: 60, box_opacity: 0, text_shadow: true}
+
+audio:
+  voiceover: assets/audio/voiceover/reset-012-soffa-elin-snabbare.mp3
+  loudness: -15
+
+segments:
+  # HOOK – djuptvätten (originalet)
+  - {source: &o assets/video/footage/ref-soffa-djuptvatt-fabricleanlb.mp4, start: 0.30, dur: 2.50,
+     text: "Den här soffan såg helt ren ut…", style: {text_y: 0.075, text_size: 56}}
+  - {source: *o, start: 6.60, dur: 1.80, text: "…tills vi djuptvättade den.", style: {text_y: 0.075, text_size: 56}}
+  - {source: *o, start: 23.10, dur: 2.30, text: "Titta vad som kom ut!", style: {text_y: 0.075, text_size: 56}}
+  # STOPP – det bruna vattnet fryser
+  - {image: assets/images/stills/soffa-brunt-vatten-fryst.jpg, dur: 2.30,
+     text: "Storstädning gör man kanske\n1 gång om året…", style: {text_y: 0.40, text_size: 66}}
+  # VARDAGEN
+  - {source: assets/video/footage/stock-soffa-familj-popcorn.mp4, start: 4.00, dur: 1.10, text: "…men soffan används\nvarje dag."}
+  - {source: assets/video/footage/stock-soffa-barn-hoppar.mp4, start: 1.00, dur: 1.20, text: "…men soffan används\nvarje dag."}
+  - {source: assets/video/footage/stock-soffa-hund-svart.mp4, start: 3.00, dur: 0.80, text: "Hunden."}
+  - {source: assets/video/footage/stock-soffa-par-chips.mp4, start: 4.00, dur: 0.90, text: "Snacksen."}
+  - {source: assets/video/footage/stock-soffa-barn-popcorn-film.mp4, start: 5.00, dur: 0.90, text: "Filmkvällarna."}
+  - {source: assets/video/footage/stock-soffa-kuddkrig.mp4, start: 0.40, dur: 1.30, text: "Vad gör du\nmellan gångerna?"}
+  - {source: assets/video/footage/stock-soffa-mamma-barn-ligger.mp4, start: 1.00, dur: 1.20, text: "Vad gör du\nmellan gångerna?"}
+  # HOME
+  - {image: assets/images/lifestyle/ai-home-hand-sprayar-kudde.jpg, dur: 3.30, focus: [0.6, 0.5],
+     text: "Reset Home tar bort dålig lukt\noch fräschar upp."}
+  - {image: assets/images/lifestyle/ai-home-sten-svensk-flagga.jpg, dur: 1.50, text: "Tillverkad i Sverige"}
+
+endcard:
+  packshot: assets/images/lifestyle/ai-home-kudde-narbild.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "60 dagars pengarna-tillbaka-garanti"
+  cta: "Shoppa på resetlabs.se"
+  footer: "HOME · Made in Sweden"
+  duration: 4.30
