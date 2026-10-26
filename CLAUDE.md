@@ -15,6 +15,21 @@ Repot används för att ta fram videoannonser för RESET tillsammans med Avraz. 
 
 **Videons ordning (framlänges):** hook → förväntan → belöning → förtroende → CTA. Kontrollera alltid manus och klipp mot alla sex punkterna.
 
+**Analysera en video (Avraz mall) – alltid så här när en video ska bedömas:**
+Titta igenom hela videon bild för bild (kontaktark + tider) och betygsätt viralitetspotentialen efter hur väl den följer strukturen:
+
+| Pelare | Fråga | Betyg |
+|---|---|---|
+| **Belöning** | Vad ska tittaren uppleva – och levererar *Reset* det (inte någon annan sak i bild)? | x/10 |
+| **Förväntan** | Vad får dem att vilja nå dit – håller den öppna frågan hela vägen? | x/10 |
+| **Hook** | Vad får dem att sluta scrolla – kommer den starkaste bilden först? | x/10 |
+| **Delbarhet** | Vad får dem att skicka den vidare – finns en utlösare ("tagga…", "det där är du")? | x/10 |
+
+- Varje betyg med ett konkret **varför** (med tider i sekunder).
+- Avsluta med **Viralitetspotential: x/10** (helhetsbedömning, inte medelvärde) och de 3–5 viktigaste förbättringarna.
+- Notera separat (påverkar försäljning, inte viralitet): förtroende (bevis/reaktion/garanti) och CTA.
+- Var ärlig: hitta kärnproblemet först (t.ex. 012 – belöningen visade *smuts*, men HOME tar bort *lukt*).
+
 Principer:
 - **Hooken avgör allt** – rörelse + nyfikenhet/igenkänning inom 0,5 s. Text i bild från första bildrutan.
 - **Igenkänning, humor eller överraskning** före produktinfo. Produkten är lösningen, inte huvudpersonen.
