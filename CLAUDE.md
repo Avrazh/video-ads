@@ -29,6 +29,7 @@ Principer:
 - `brand/claims.md` – tillåtna och förbjudna påståenden (följ alltid)
 - `brand/hooks.md` – hook-bank
 - `brand/beskrivningar.md` – allmän TikTok/Reels-beskrivning, hashtags och profiltext
+- `brand/strategi.md` – kärninsikten och den virala strategin (belöning, förväntan, hook, delbarhet)
 - `brand/ideer.md` – idébank: godkända idéer som inte är inspelade än
 - `results/log.md` – vad som fungerat
 
