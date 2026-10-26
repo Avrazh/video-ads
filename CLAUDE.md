@@ -5,11 +5,15 @@ Repot används för att ta fram videoannonser för RESET tillsammans med Avraz. 
 ## Målet
 **Skapa videor som kan gå viralt** – det är när en video sprids som RESET säljer. Varje beslut (hook, manus, klippning, ljud, längd) ska bedömas efter: *stannar folk, tittar de klart, delar/taggar/kommenterar de?*
 
-**Varje video ska ha fyra delar (Avraz regel) – kontrollera alltid manus och klipp mot dem:**
-1. **Hook (0–3 s)** – varför ska jag stanna? Rörelse + nyfikenhet/igenkänning, text från första bildrutan.
-2. **Värde** – det tittaren får ut av att titta *även om hen aldrig köper* (test: "var de här sekunderna värda det?"). Fyra sorter: **igenkänning** ("det där är jag" – luktande skor, kläderna mittemellan, soffan efter hunden), **kunskap** ("det visste jag inte" – kunskapshooks), **nytta/tips** ("det ska jag testa" – en rutin, ett knep), **underhållning** (humor, chock, spänning). Att bara visa problemet är uppbyggnad, inte värde – följ upp med något tittaren tar med sig. Bäst: minst två sorter, t.ex. igenkänning + tips.
-3. **Förtroende** – lukt syns inte, så beviset måste vara: en reaktion (någon luktar och blir förvånad), ett blindtest, grundaren i bild, sanna fakta (vattenhalt, Made in Sweden) eller pengarna-tillbaka-garantin.
-4. **CTA** – slutbild med resetlabs.se, "Länk i bion 👆" i beskrivningen, kod/knapp i annonser.
+**Planera varje video baklänges – från belöningen (Avraz + brodern):**
+1. **Belöning** – vad ska tittaren uppleva? (chock, aha, skratt, ett tips). Belöningen är värdet: det tittaren får ut *även om hen aldrig köper* (test: "var de här sekunderna värda det?"). Fyra sorter: **igenkänning** ("det där är jag"), **kunskap** ("det visste jag inte"), **nytta/tips** ("det ska jag testa"), **underhållning** (humor, chock, spänning). Att bara visa problemet är uppbyggnad, inte belöning. Bäst: minst två sorter, t.ex. igenkänning + tips.
+2. **Förväntan** – vad får dem att vilja nå dit? En öppen fråga i början som besvaras först i slutet ("vänta…", "vad kom ut?", "vilken sko har jag sprejat?"). Håller kvar folk → tittartid.
+3. **Hook (0–3 s)** – vad får dem att sluta scrolla? Rörelse + nyfikenhet/igenkänning, text från första bildrutan.
+4. **Delbarhet** – vem skickar man den till, och varför? ("tagga din sambo", "visste du det här?!", något att säga emot). Kan vi inte svara är idén inte färdig.
+5. **Förtroende** – lukt syns inte, så beviset måste vara: en reaktion (någon luktar och blir förvånad), ett blindtest, grundaren i bild, sanna fakta (vattenhalt, Made in Sweden) eller 60 dagars pengarna-tillbaka-garanti.
+6. **CTA** – slutbild med resetlabs.se, "Länk i bion 👆" i beskrivningen, kod/knapp i annonser.
+
+**Videons ordning (framlänges):** hook → förväntan → belöning → förtroende → CTA. Kontrollera alltid manus och klipp mot alla sex punkterna.
 
 Principer:
 - **Hooken avgör allt** – rörelse + nyfikenhet/igenkänning inom 0,5 s. Text i bild från första bildrutan.
