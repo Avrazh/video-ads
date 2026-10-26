@@ -91,3 +91,58 @@ Fler idéer som finns i chatten men inte är gjorda: grundarvideo "Jag byggde et
 
 **Rekvisita:** fotboll (helst blå/vit), matsked, glas vatten, pipett (apotek), WEAR-flaska, en tröja. Ljust rum, mobilen på stativ i ögonhöjd, närbilder från handen.
 **Fäst kommentar:** "Källa: USGS – How Much Water is There on Earth? Räkna själv 👇"
+
+## Från strategin "tvätta inte det som bara luktar" (`brand/strategi.md`, 2026-10-26) – planerade baklänges
+### S1 – "Varför tvättar jag ens den här?" (WEAR) · status: idé (favorit)
+| Steg | Innehåll |
+|---|---|
+| Belöning | Aha: "jag tvättar kläder som inte är smutsiga" + tips: spraya och häng → redo igen |
+| Förväntan | Han luktar på t-shirten vid tvättmaskinen och tvekar – in eller inte? |
+| Hook | Blick in i kameran: "Varför tvättar jag ens den här?" |
+| Delbarhet | "Tagga någon som tvättar allt efter en gång" + debatt i kommentarerna |
+| Förtroende | Någon annan luktar efteråt och blir förvånad · 60 dagars garanti |
+| CTA | Slutbild WEAR · resetlabs.se |
+
+### S2 – "Jag har slutat tvätta de flesta av mina kläder" (WEAR) · status: idé
+| Steg | Innehåll |
+|---|---|
+| Belöning | Överraskning + bekräftelse: "jag tvättar när det är smutsigt, inte när det bara luktar" |
+| Förväntan | Provokationen – tittaren vill veta varför (och tycka till) |
+| Hook | Grundaren i bild, rakt in i kameran: "Jag har slutat tvätta de flesta av mina kläder." |
+| Delbarhet | Kontrovers – folk delar för att debattera |
+| Förtroende | Grundaren själv + vad han gör i stället (sprayar, hänger) · garanti |
+| CTA | Slutbild WEAR · resetlabs.se |
+OBS: landa ärligt – RESET ersätter inte tvätt.
+
+### S3 – Hoodie-experimentet (WEAR/MOVE) · status: idé
+| Steg | Innehåll |
+|---|---|
+| Belöning | Tillfredsställelse + upptäckt: hoodien klarar blindtestet |
+| Förväntan | "Dag 1… dag 2… dag 3" – kommer den att lukta? |
+| Hook | "Jag hade samma hoodie i 3 dagar utan att tvätta den." |
+| Delbarhet | "Skicka till den som byter tröja varje dag" / den som aldrig byter |
+| Förtroende | **Blindtest:** en vän luktar på två hoodies (en sprayad) och väljer |
+| CTA | Slutbild WEAR · resetlabs.se |
+OBS: 3 dagar, inte 7 – lova inget vi inte kan visa.
+
+### S4 – Stolen i sovrummet (WEAR) · status: idé
+| Steg | Innehåll |
+|---|---|
+| Belöning | Igenkänning + tips: stolen töms – spraya, häng in, klart |
+| Förväntan | "Du vet stolen där kläderna hamnar som inte är rena men inte smutsiga?" → vart leder det? |
+| Hook | Inzoomning på en överlastad stol |
+| Delbarhet | "Det där är ju du!" – skickas till sambon/rumskompisen |
+| Förtroende | Någon luktar på ett plagg från stolen före/efter · garanti |
+| CTA | Slutbild WEAR · resetlabs.se |
+(Byggd på samma vinkel som 006 Mitt emellan-kläderna – men med stolen som bild.)
+
+### S5 – Paret som bråkar om hoodien (WEAR) · status: idé
+| Steg | Innehåll |
+|---|---|
+| Belöning | Humor + lösning: båda får rätt |
+| Förväntan | Vem vinner bråket? |
+| Hook | "Den här ska tvättas." – "Den är ju HELT fin!" |
+| Delbarhet | "Det här är så vi!" – skickas till partnern |
+| Förtroende | Den skeptiska luktar efter sprayen och ger sig |
+| CTA | Slutbild WEAR · resetlabs.se |
+Kan göras som sketch (skådespelare OK om det är tydligt spelat) eller med Avraz och partner. Samtycke från alla i bild.
