@@ -1,0 +1,29 @@
+# v1 UTKAST: Avraz animation (Gemini, 16:9) + ElevenLabs-röst. Animationen visas hel mitt i bild på suddig bakgrund,
+# hook överst, undertexter under bilden. OBS: rösten 12,4–20,2 s påstår att Reset "deaktiverar bakterier" – får inte
+# publiceras (claims.md). Ny rad ska spelas in; undertexten visar redan den tillåtna formuleringen.
+# Bygg: python3 tools/build_ad.py ads/013-svett-luktar-inte/v1/ad.yaml
+output: ads/013-svett-luktar-inte/v1/reset-013-v1-utkast.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.74, text_size: 64, box_opacity: 160}
+
+audio:
+  voiceover: assets/audio/voiceover/reset-013-svett-bakterie-utkast.mp3
+  loudness: -15
+
+segments:
+  - {source: &a assets/video/footage/ai-anim-bakterie-svett-reset.mp4, start: 0.00, dur: 2.30, fit: blur, crop: "crop=920:720:180:0",
+     text: "Visste du att svett\ninte luktar?", style: {text_y: 0.17, text_size: 80}}
+  - {source: *a, start: 2.30, dur: 3.40, fit: blur, crop: "crop=920:720:180:0", text: "En bakterie som\nälskar svett…"}
+  - {source: *a, start: 5.70, dur: 3.60, fit: blur, crop: "crop=920:720:180:0", text: "Det är inte svetten\nsom luktar…"}
+  - {source: *a, start: 9.30, dur: 3.00, fit: blur, crop: "crop=920:720:180:0", text: "…det är bakteriernas\nbajs!"}
+  - {source: *a, start: 12.30, dur: 4.00, fit: blur, crop: "crop=920:720:180:0", text: "Reset har en luktbindare\nsom fångar luktämnena…"}
+  - {source: *a, start: 16.30, dur: 3.70, fit: blur, crop: "crop=920:720:180:0", text: "Tar bort dålig lukt\noch fräschar upp."}
+
+endcard:
+  packshot: assets/images/packshots/ai-move-narbild.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "MOVE · för träningskläder, skor & gymväskor"
+  cta: "Shoppa på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 2.6
