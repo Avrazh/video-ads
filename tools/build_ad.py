@@ -104,6 +104,50 @@ def fitted(d, text, style, size, maxw, min_size=40):
     return font(style, size)
 
 
+def endcard_minimal(ec, W, H, logo, out):
+    """Clean, light end card: dark logo, packshot in a rounded frame, calm typography. Rendered still (no zoom)."""
+    bgc, ink, soft = (243, 239, 234), (24, 24, 26), (110, 106, 100)
+    im = Image.new('RGBA', (W, H), bgc + (255,))
+    d = ImageDraw.Draw(im)
+    y = int(H * 0.10)
+    if logo is not None:
+        lg = scaled(logo, int(W * 0.42))
+        dark = Image.new('RGBA', lg.size, ink + (255,))
+        dark.putalpha(lg.getchannel('A'))
+        im.alpha_composite(dark, ((W - lg.width) // 2, y))
+        y += lg.height + int(H * 0.04)
+    pack = Image.open(path(ec['packshot'])).convert('RGB')
+    fw, fh = int(W * 0.62), int(H * 0.40)
+    s = max(fw / pack.width, fh / pack.height)
+    p = pack.resize((int(pack.width * s) + 1, int(pack.height * s) + 1), Image.LANCZOS)
+    fx, fy = ec.get('packshot_focus', (0.5, 0.5))
+    left, top = int((p.width - fw) * fx), int((p.height - fh) * fy)
+    p = p.crop((left, top, left + fw, top + fh))
+    mask = Image.new('L', (fw, fh), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, fw - 1, fh - 1), 36, fill=255)
+    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle(((W - fw) // 2 + 6, y + 14, (W + fw) // 2 + 6, y + fh + 14), 36, fill=(0, 0, 0, 60))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))
+    im.paste(p, ((W - fw) // 2, y), mask)
+    y += fh + int(H * 0.045)
+    d = ImageDraw.Draw(im)
+    if ec.get('tagline'):
+        d.text((W / 2, y), ec['tagline'], font=fitted(d, ec['tagline'], 'bold', 64, W * 0.86), fill=ink, anchor='ma')
+        y += 92
+    if ec.get('offer'):
+        d.text((W / 2, y), ec['offer'], font=fitted(d, ec['offer'], 'medium', 42, W * 0.86), fill=soft, anchor='ma')
+        y += 90
+    if ec.get('cta'):
+        f = font('semibold', 46)
+        bw, bh = int(d.textlength(ec['cta'], font=f)) + 110, 100
+        d.rounded_rectangle(((W - bw) / 2, y, (W + bw) / 2, y + bh), 50, fill=ink)
+        d.text((W / 2, y + bh / 2), ec['cta'], font=f, fill=bgc, anchor='mm')
+        y += bh + 44
+    if ec.get('footer'):
+        d.text((W / 2, y), ec['footer'], font=font('medium', 34), fill=soft, anchor='ma')
+    im.convert('RGB').save(out)
+
+
 def endcard_image(ec, W, H, logo, out):
     pack = Image.open(path(ec['packshot'])).convert('RGB')
     # Background: the packshot blown up, blurred and darkened
@@ -210,12 +254,14 @@ def build(spec_file):
         ec = spec.get('endcard')
         if ec:
             img = os.path.join(tmp, 'end.png')
-            endcard_image(ec, W, H, logo, img)
+            minimal = ec.get('style') == 'minimal'
+            (endcard_minimal if minimal else endcard_image)(ec, W, H, logo, img)
             dur = ec.get('duration', 4)
             out = os.path.join(tmp, 'pend.mp4')
-            ffmpeg('-loop', '1', '-framerate', '30', '-t', str(dur), '-i', img, '-vf',
-                   f"zoompan=z='1+0.0006*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps=30,format=yuv420p",
-                   '-c:v', 'libx264', '-crf', '18', out)
+            # minimal: perfectly still with a short fade-in (zoompan rounds to whole pixels and looks shaky)
+            vf = (f"scale={W}:{H},fps=30,fade=t=in:st=0:d=0.35:color=0xF3EFEA,format=yuv420p" if minimal else
+                  f"zoompan=z='1+0.0006*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps=30,format=yuv420p")
+            ffmpeg('-loop', '1', '-framerate', '30', '-t', str(dur), '-i', img, '-vf', vf, '-c:v', 'libx264', '-crf', '18', out)
             parts.append(out)
             total += dur
         lst = os.path.join(tmp, 'list.txt')

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | v1 UTKAST – får inte publiceras förrän röstens sista rad är ersatt |
+| **Status** | **v2 klar att publicera** (v1 = utkast med otillåten röstrad, publicera inte) |
 | **Produkt** | MOVE |
 | **Format** | 9:16, 22,6 s (20 s + slutbild) |
 | **Material** | Avraz animation (Gemini, 1280×720, beskuren och lagd på suddig bakgrund) + ElevenLabs-röst |
@@ -38,3 +38,20 @@ Reservrad om uttalet blir svenskt: `Ri-sett har en luktbindare…`
 | 20,0–22,6 | Slutbild MOVE | 60 dagars garanti · resetlabs.se |
 
 Underlag att bekräfta: att Polyfix ZRC fungerar genom att binda luktämnen (TODO i `claims.md`).
+
+## v2 (2026-10-27) – klar
+- Ny röst: ElevenLabs Peter med godkänt manus (`assets/audio/voiceover/reset-013-svett-bakterie-peter.mp3`, 20,4 s):
+  "Visste du att svett faktiskt inte luktar? Det här är en bakterie… och den älskar svett. Den äter upp svetten… och sen gör den nummer två. Det är bakteriernas bajs som luktar. Reset Move har en luktbindare som fångar luktämnena… så den tar bort dålig lukt – och fräschar upp."
+- Animationen tidsjusterad efter rösten (början saktad) så att "nummer två" landar när bajset dyker upp.
+- Undertexter ordagrant efter rösten.
+- Ny minimalistisk, stillastående slutbild (`endcard.style: minimal`) – den gamla inzoomningen skakade.
+
+| Tid | Animation | Text |
+|---|---|---|
+| 0–3,5 | Svettdroppen | Visste du att svett faktiskt inte luktar? |
+| 3,5–7,3 | Bakterien äter | Det här är en bakterie… och den älskar svett. |
+| 7,3–11,0 | Bakterien lyser, går, bajsar | Den äter upp svetten… och sen gör den nummer två. |
+| 11,0–13,6 | Luktmolnen | Det är bakteriernas bajs som luktar! |
+| 13,6–17,4 | Reset-molekylen städar | Reset Move har en luktbindare som fångar luktämnena… |
+| 17,4–20,4 | Fräscht, glad bakterie | …så den tar bort dålig lukt och fräschar upp. |
+| 20,4–23,2 | Slutbild (ljus, minimal) | Tar bort dålig lukt och fräschar upp. · resetlabs.se · 60 dagars garanti |
