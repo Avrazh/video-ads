@@ -1,0 +1,43 @@
+# v1 lång (~58 s): grundaren vid klädstället, egen röst. Hook → problem → kemtvätt → kunskap (svett luktar inte) → Reset Labs → hur → ärlig avslutning.
+# Bygg: python3 tools/build_ad.py ads/014-kavajerna-grundaren/v1/lang.yaml
+output: ads/014-kavajerna-grundaren/v1/reset-014-v1-lang.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.64, text_size: 52, box_opacity: 165}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/video/footage/avraz-kavaj-hook.mp4, start: 1.35, end: 4.02}
+    - {file: assets/video/footage/avraz-kavaj-hook.mp4, start: 4.69, end: 8.46}
+    - {file: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 1.04, end: 5.57}
+    - {file: assets/video/footage/avraz-kavaj-kemtvatt.mp4, start: 1.15, end: 5.92}
+    - {file: assets/video/footage/avraz-kavaj-svett-luktar-inte.mp4, start: 0.84, end: 5.56}
+    - {file: assets/video/footage/avraz-kavaj-svett-luktar-inte.mp4, start: 7.05, end: 15.13}
+    - {file: assets/video/footage/avraz-kavaj-svett-luktar-inte.mp4, start: 15.13, end: 20.95}
+    - {file: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 21.33, end: 27.62}
+    - {file: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 33.36, end: 35.75}
+    - {file: assets/video/footage/avraz-kavaj-sprayar.mp4, start: 1.9, end: 10.26}
+    - {file: assets/video/footage/avraz-kavaj-mellan-tvattarna.mp4, start: 1.2, end: 5.03}
+
+segments:
+  - {source: assets/video/footage/avraz-kavaj-hook.mp4, start: 1.35, dur: 2.67, text: "Jag tvättar inte mina kavajer.", style: {text_size: 76}}
+  - {source: assets/video/footage/avraz-kavaj-hook.mp4, start: 4.69, dur: 3.77, text: "Inte du heller?\nHur håller vi dem fräscha?"}
+  - {source: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 1.04, dur: 4.53, text: "För att när jag tvättar –\nminst en gång i veckan –\nså är de här plaggen utanför."}
+  - {source: assets/video/footage/avraz-kavaj-kemtvatt.mp4, start: 1.15, dur: 4.77, text: "Jag tog den här kostymen\ntill kemtvätten. Det tog tid\noch det kostade mycket."}
+  - {source: assets/video/footage/avraz-kavaj-svett-luktar-inte.mp4, start: 0.84, dur: 4.72, text: "Det som egentligen luktar\npå dina kläder…\när inte svetten."}
+  - {source: assets/video/footage/avraz-kavaj-svett-luktar-inte.mp4, start: 7.05, dur: 8.08, text: "Det som luktar är bakterierna\nsom byggs upp och älskar svett."}
+  - {source: assets/video/footage/avraz-kavaj-svett-luktar-inte.mp4, start: 15.13, dur: 5.82, text: "De äter – och avföringen\nfrån bakterierna är det\nsom luktar egentligen."}
+  - {source: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 21.33, dur: 6.29, text: "På Reset Labs, under ett års tid\nmed kemister, har vi tillverkat\nden här sprayen."}
+  - {source: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 33.36, dur: 2.39, text: "Den tar bort dålig lukt."}
+  - {source: assets/video/footage/avraz-kavaj-sprayar.mp4, start: 1.9, dur: 8.36, text: "Några sprayer på kavajen\neller jackan som vi inte tvättar.\nOch så låter den torka\ni två minuter."}
+  - {source: assets/video/footage/avraz-kavaj-mellan-tvattarna.mp4, start: 1.2, dur: 3.83, text: "Det här ersätter inte tvätten,\nutan det är mellan tvättarna."}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · för kavajer, jackor och stickat"
+  cta: "resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 3.0
