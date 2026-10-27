@@ -22,7 +22,7 @@ Kräver `ffmpeg`, Python 3 med `Pillow` och `PyYAML`, samt typsnittet Inter.
 | `audio.sfx` | **Används inte** – Avraz regel: aldrig ljudeffekter i videorna. Finns kvar så att äldre versioner kan byggas om: lista med `{file, at, volume}` (sekunder, dB) |
 | `audio.loudness` | Mål i LUFS (−16) |
 | `segments` | Lista med scener, se nedan |
-| `endcard` | `packshot`, `tagline`, `offer`, `cta`, `footer`, `duration` |
+| `endcard` | `packshot`, `tagline`, `offer`, `cta`, `footer`, `duration`, `style: minimal` (ljus, stillastående slutbild med mörk logga och produktbild i ram – rekommenderas; standard är mörk bakgrund med inzoomning), `packshot_focus: [x, y]` |
 
 ### Scener
 - **Videoklipp:** `source`, `start`, `dur` (sekunder ur källan), valfritt `out` (visningstid, längre = slow motion), `crop` (ffmpeg `crop=w:h:x:y` i källans pixlar), `blur` (lista med `[x, y, w, h]` att sudda), `text`.

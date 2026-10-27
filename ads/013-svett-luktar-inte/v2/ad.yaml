@@ -1,0 +1,29 @@
+# v2: ny röst (ElevenLabs Peter, godkänt manus) – animationen klippt och tidsjusterad efter rösten så att
+# "nummer två" landar när bajset dyker upp. Undertexter ordagrant efter rösten. Ny minimalistisk, stillastående slutbild.
+# Bygg: python3 tools/build_ad.py ads/013-svett-luktar-inte/v2/ad.yaml
+output: ads/013-svett-luktar-inte/v2/reset-013-v2.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.74, text_size: 60, box_opacity: 160}
+
+audio:
+  voiceover: assets/audio/voiceover/reset-013-svett-bakterie-peter.mp3
+  loudness: -15
+
+segments:
+  - {source: &a assets/video/footage/ai-anim-bakterie-svett-reset.mp4, start: 0.00, dur: 2.30, out: 3.50, fit: blur,
+     crop: &c "crop=920:720:180:0", text: "Visste du att svett\nfaktiskt inte luktar?", style: {text_y: 0.17, text_size: 80}}
+  - {source: *a, start: 2.30, dur: 2.40, out: 3.80, fit: blur, crop: *c, text: "Det här är en bakterie…\noch den älskar svett."}
+  - {source: *a, start: 4.70, dur: 3.60, out: 3.70, fit: blur, crop: *c, text: "Den äter upp svetten…\noch sen gör den nummer två."}
+  - {source: *a, start: 8.30, dur: 2.60, fit: blur, crop: *c, text: "Det är bakteriernas\nbajs som luktar!"}
+  - {source: *a, start: 12.00, dur: 4.00, out: 3.80, fit: blur, crop: *c, text: "Reset Move har en luktbindare\nsom fångar luktämnena…"}
+  - {source: *a, start: 16.00, dur: 4.00, out: 3.00, fit: blur, crop: *c, text: "…så den tar bort dålig lukt\noch fräschar upp."}
+
+endcard:
+  style: minimal
+  packshot: assets/images/packshots/ai-move-narbild.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "MOVE · för träningskläder, skor och gymväskor"
+  cta: "resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 2.80

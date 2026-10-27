@@ -243,3 +243,4 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 |---|---|---|
 | `ai-anim-bakterie-svett-reset.mp4` | Animation (gullig turkos bakterie på stickat tyg): äter svettdroppe (2–5 s), bajsar, luktmoln (7–12 s), Reset-molekyl städar (12–16 s), glad bakterie (16–20 s). 1280×720 (16:9), 20 s | gemini_generated_video_dac7524e.mp4 (1njIRg3AfgLttzWbERkDzaXr3Be0Ao1dC) |
 | `../../audio/voiceover/reset-013-svett-bakterie-utkast.mp3` | ElevenLabs-röst 20,6 s. ⚠️ Sista raden (12,4–20,2 s) påstår att Reset deaktiverar bakterier – får inte publiceras | ElevenLabs_2026-10-27T14_03_07 (1x5Txypvwea95WijOqm93fzWN2ElT4YNr) |
+| `../../audio/voiceover/reset-013-svett-bakterie-peter.mp3` | ElevenLabs Peter, godkänt manus (svett luktar inte → bakteriebajs → luktbindaren), 20,4 s | ElevenLabs_2026-10-27T15_43_41_Peter (1Q1sdl6DQs5m7frGbnL7zRJh3ekBfQtTd) |
