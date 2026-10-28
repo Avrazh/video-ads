@@ -244,3 +244,15 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 | `ai-anim-bakterie-svett-reset.mp4` | Animation (gullig turkos bakterie på stickat tyg): äter svettdroppe (2–5 s), bajsar, luktmoln (7–12 s), Reset-molekyl städar (12–16 s), glad bakterie (16–20 s). 1280×720 (16:9), 20 s | gemini_generated_video_dac7524e.mp4 (1njIRg3AfgLttzWbERkDzaXr3Be0Ao1dC) |
 | `../../audio/voiceover/reset-013-svett-bakterie-utkast.mp3` | ElevenLabs-röst 20,6 s. ⚠️ Sista raden (12,4–20,2 s) påstår att Reset deaktiverar bakterier – får inte publiceras | ElevenLabs_2026-10-27T14_03_07 (1x5Txypvwea95WijOqm93fzWN2ElT4YNr) |
 | `../../audio/voiceover/reset-013-svett-bakterie-peter.mp3` | ElevenLabs Peter, godkänt manus (svett luktar inte → bakteriebajs → luktbindaren), 20,4 s | ElevenLabs_2026-10-27T15_43_41_Peter (1Q1sdl6DQs5m7frGbnL7zRJh3ekBfQtTd) |
+
+### 014 Kavajerna – grundaren (Drive `video/Husby`, 2026-10-27) – utdrag med ljud, 1080×1920
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `avraz-kavaj-hook.mp4` | Avraz lutar sig nära kameran: "Jag tvättar inte mina kavajer. Inte du heller, hur håller vi dem fräscha?" (0–9 s) | 20261027_125942 0–9 s |
+| `avraz-kavaj-svett-luktar-inte.mp4` | Vid klädstället med flaskan: svett luktar inte, bakteriernas avföring gör det (0,8–21 s) | 125942 131–153 s |
+| `avraz-kavaj-mellan-tvattarna.mp4` | "Det här ersätter inte tvätten, utan det är mellan tvättarna." | 125942 238–244 s |
+| `avraz-kavaj-utanfor-reset-labs.mp4` | Visar kavajer, "plaggen är utanför" (1–5,6 s), håller upp flaskan "På Reset Labs, under ett års tid med kemister…" (21–36 s). OBS: 36–37 s "molekylnivå/neutralisera" – använd inte | 20261027_130426 12–49 s |
+| `avraz-kavaj-sprayar.mp4` | Sprayar brun kavaj: "Några sprayer… låter den torka i två minuter" | 130426 96–107 s |
+| `avraz-kavaj-kemtvatt.mp4` | Håller upp brun kostym: "Jag tog den här kostymen till kemtvätten. Det tog tid och det kostade mycket." | 20261027_130743 51–58 s |
+
+Övrigt i Husby-mappen (ej importerat): 121936–123140 = Avraz sprayar och vilar i grå hörnsoffa (HOME-material, 43–64 s vardera), 125942/130426/130743 = hela talklippen (4,5 / 1,8 / 2,6 min), 20261027_121613.jpg.
