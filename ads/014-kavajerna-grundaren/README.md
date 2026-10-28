@@ -34,3 +34,9 @@ Kort version: samma utan kemtvätt och kunskapsdelen (15,7–34,3).
 
 ## Bedömning
 Founder-annons: stark hook (ansikte nära kameran + provokation), äkta person, ärlighet ("ersätter inte tvätten") och tydlig användning. Risk: lång – den korta testar om tempot vinner över kunskapsdelen.
+
+## v2 (2026-10-28)
+Feedback på v1: rösten klipptes mitt i meningar och var otydlig ibland; andra halvan behövde mer effekter.
+- **Rösten:** varje mening har nu marginal före/efter (inga avhuggna ord). "Ersätter inte tvätten" börjar tidigare, "Den tar bort dålig lukt" slutar senare. Den stakande bakteriemeningen ersatt med den rena tagningen "Bakterierna byggs upp och älskar svett."
+- **Effekter i andra halvan (lång):** inzoomning på "är inte svetten" → klipp till bakterieanimationen (bakterien äter svett, avföring, luktmoln) medan Avraz förklarar → inzoomning på flaskan vid "den här sprayen" → Reset-molekylen tar bort lukten vid "Den tar bort dålig lukt" → makrodroppe i slow motion vid "låter den torka" → inzoomning på "ersätter inte tvätten".
+- **Kort:** samma röstfixar, inzoomningar och makrodroppen (utan kunskapsdelen).

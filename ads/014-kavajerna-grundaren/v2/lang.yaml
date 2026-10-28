@@ -1,0 +1,44 @@
+# v2 lång: mjukare röstklipp (marginal före/efter), renare kunskapsdel, effekter i andra halvan: bakterieanimation, Reset-molekylen, inzoomning på flaskan, makrodroppe i slow motion, inzoomningar.
+# Bygg: python3 tools/build_ad.py ads/014-kavajerna-grundaren/v2/lang.yaml
+output: ads/014-kavajerna-grundaren/v2/reset-014-v2-lang.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.64, text_size: 52, box_opacity: 165}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/video/footage/avraz-kavaj-hook.mp4, start: 1.2, end: 4.2}
+    - {file: assets/video/footage/avraz-kavaj-hook.mp4, start: 4.55, end: 8.6}
+    - {file: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 0.9, end: 5.75}
+    - {file: assets/video/footage/avraz-kavaj-kemtvatt.mp4, start: 1.05, end: 6.05}
+    - {file: assets/video/footage/avraz-kavaj-svett-luktar-inte.mp4, start: 0.7, end: 5.7}
+    - {file: assets/video/footage/avraz-kavaj-svett-luktar-inte.mp4, start: 10.9, end: 21.1}
+    - {file: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 21.2, end: 27.8}
+    - {file: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 33.25, end: 35.62}
+    - {file: assets/video/footage/avraz-kavaj-sprayar.mp4, start: 1.85, end: 10.4}
+    - {file: assets/video/footage/avraz-kavaj-mellan-tvattarna.mp4, start: 0.62, end: 5.25}
+
+segments:
+  - {source: assets/video/footage/avraz-kavaj-hook.mp4, start: 1.2, dur: 3.0, text: "Jag tvättar inte mina kavajer.", style: {text_size: 72}}
+  - {source: assets/video/footage/avraz-kavaj-hook.mp4, start: 4.55, dur: 4.05, text: "Inte du heller?\nHur håller vi dem fräscha?"}
+  - {source: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 0.9, dur: 4.85, text: "För att när jag tvättar –\nminst en gång i veckan –\nså är de här plaggen utanför."}
+  - {source: assets/video/footage/avraz-kavaj-kemtvatt.mp4, start: 1.05, dur: 5.0, text: "Jag tog den här kostymen\ntill kemtvätten. Det tog tid\noch det kostade mycket."}
+  - {source: assets/video/footage/avraz-kavaj-svett-luktar-inte.mp4, start: 0.7, dur: 5.0, crop: "crop=iw/1.18:ih/1.18:(iw-iw/1.18)/2:(ih-ih/1.18)*0.25", text: "Det som egentligen luktar\npå dina kläder…\när inte svetten."}
+  - {source: assets/video/footage/ai-anim-bakterie-svett-reset.mp4, start: 2.3, dur: 4.6, fit: blur, crop: "crop=920:720:180:0", text: "Bakterierna byggs upp\noch älskar svett.", style: {text_y: 0.74}}
+  - {source: assets/video/footage/ai-anim-bakterie-svett-reset.mp4, start: 6.9, dur: 5.6, fit: blur, crop: "crop=920:720:180:0", text: "De äter – och avföringen\nfrån bakterierna är det\nsom luktar egentligen.", style: {text_y: 0.74}}
+  - {source: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 21.2, dur: 4.6, text: "På Reset Labs, under ett års tid\nmed kemister, har vi tillverkat\nden här sprayen."}
+  - {source: assets/video/footage/avraz-kavaj-utanfor-reset-labs.mp4, start: 25.8, dur: 2.0, crop: "crop=675:1200:289:264", text: "På Reset Labs, under ett års tid\nmed kemister, har vi tillverkat\nden här sprayen."}
+  - {source: assets/video/footage/ai-anim-bakterie-svett-reset.mp4, start: 12.2, dur: 2.37, fit: blur, crop: "crop=920:720:180:0", text: "Den tar bort dålig lukt.", style: {text_y: 0.74, text_size: 64}}
+  - {source: assets/video/footage/avraz-kavaj-sprayar.mp4, start: 1.85, dur: 4.6, text: "Några sprayer på kavajen\neller jackan som vi inte tvättar."}
+  - {source: assets/video/footage/ai-move-spray-droppe-makro.mp4, start: 2.1, dur: 1.9, out: 3.95, text: "Och så låter den torka\ni två minuter.", style: {text_y: 0.7}}
+  - {source: assets/video/footage/avraz-kavaj-mellan-tvattarna.mp4, start: 0.62, dur: 4.63, crop: "crop=iw/1.18:ih/1.18:(iw-iw/1.18)/2:(ih-ih/1.18)*0.25", text: "Det här ersätter inte tvätten,\nutan det är mellan tvättarna.", style: {text_size: 58}}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · för kavajer, jackor och stickat"
+  cta: "resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 3.0
