@@ -1,0 +1,19 @@
+# 015 v1: hela klippet med fast headline i mitten, slutbild med 4-paketet.
+# Bygg: python3 tools/build_ad.py ads/015-ulltrojan-och-kappan/v1/ad.yaml
+output: ads/015-ulltrojan-och-kappan/v1/reset-015-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.42, text_size: 62, box_opacity: 165}
+
+segments:
+  - {source: assets/video/footage/fri-kvinna-ulltroja-kappa.mp4, start: 0, dur: 14.6, text: "Ulltröjan och kappan\nmår bäst av att\ninte tvättas."}
+
+endcard:
+  style: minimal
+  packshot: assets/images/packshots/ai-4-pack-lika-stora.jpg
+  packshot_size: [0.88, 0.31]
+  tagline: "Fräscha upp dem med Reset i stället."
+  offer: "Tar bort dålig lukt och fräschar upp."
+  cta: "Handla nu på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 3.0

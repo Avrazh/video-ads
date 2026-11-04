@@ -117,7 +117,8 @@ def endcard_minimal(ec, W, H, logo, out):
         im.alpha_composite(dark, ((W - lg.width) // 2, y))
         y += lg.height + int(H * 0.04)
     pack = Image.open(path(ec['packshot'])).convert('RGB')
-    fw, fh = int(W * 0.62), int(H * 0.40)
+    pw, ph = ec.get('packshot_size', (0.62, 0.40))   # frame as share of width/height; wider for landscape packshots
+    fw, fh = int(W * pw), int(H * ph)
     s = max(fw / pack.width, fh / pack.height)
     p = pack.resize((int(pack.width * s) + 1, int(pack.height * s) + 1), Image.LANCZOS)
     fx, fy = ec.get('packshot_focus', (0.5, 0.5))
