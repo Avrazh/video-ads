@@ -11,6 +11,7 @@
 | `ai-3-pack-staende.jpg` | 1080×1920 (9:16) |
 | `ai-3-pack-sten.jpg` | 1536×1024 (liggande) |
 | `ai-4-pack-alla-fyra.jpg` | 1536×1024 (liggande) |
+| `ai-4-pack-lika-stora.jpg` | 1536×1024 (liggande), alla fyra flaskor lika stora på sten – Avraz favorit för slutbild (Drive 1f879WiAoLEEyuQEE9YyeSbE1YgztepaM) |
 | `ai-move-narbild.jpg` | 1122×1402 (stående) |
 | `ai-move-rosa-staende.jpg` | 1080×1920 (9:16) |
 | `fraktkartong.png` | 929×773 (liggande) |
@@ -256,3 +257,5 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 | `avraz-kavaj-kemtvatt.mp4` | Håller upp brun kostym: "Jag tog den här kostymen till kemtvätten. Det tog tid och det kostade mycket." | 20261027_130743 51–58 s |
 
 Övrigt i Husby-mappen (ej importerat): 121936–123140 = Avraz sprayar och vilar i grå hörnsoffa (HOME-material, 43–64 s vardera), 125942/130426/130743 = hela talklippen (4,5 / 1,8 / 2,6 min), 20261027_121613.jpg.
+
+| `assets/video/footage/fri-kvinna-ulltroja-kappa.mp4` | Kvinna plockar fram vit ullkofta och grå kappa vid soffan, 14,6 s, utan ljud. Fritt att använda (Avraz). Drive 1G1BB3KMzdlvBrZyx7Lm6jEc_4KP8kCJV, nedskalad från 4K |
