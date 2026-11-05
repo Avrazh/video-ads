@@ -182,6 +182,7 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 ### Avraz sprayar sportskor i hallen (Drive `video/`, 20261009_143712, 1jG_wlq91fEPJffXnOkHju-iPRyblCi6A)
 | Fil | Innehåll |
 |---|---|
+| `avraz-strumpfot-pa-taget-loafers.mp4` | Strumpfot gungar på tåget, loafers bredvid på golvet (hook "ta av dig skorna"). 1080×1920, 3,8 s | Drive Reset move: InShot_20261105_142310584 (1Jv3iWKTQSqYu4y10BZ1Vn_w64Y-M4WMn) |
 | `avraz-move-sprayar-skor-i-hallen.mp4` | POV: översikt skorna i hallen (0–1,5 s), sprayar i vit sneaker (3–6), röd/svart fotbollssko (8–10,5), gröna skor (12–17), grå (17–21), svart sneaker (21–24,5), MOVE-flaskan med etiketten mot kameran (26–29). Komprimerad från 8K till 1080×1920, 29,4 s, bara rumsljud |
 
 ### Avraz montage WEAR (Drive `video/`, InShot_20261009_001742578, 110hCA_O6o1g4t6YjTIi3NGmPSROMOc4p)
