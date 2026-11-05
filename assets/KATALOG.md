@@ -259,3 +259,14 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 Övrigt i Husby-mappen (ej importerat): 121936–123140 = Avraz sprayar och vilar i grå hörnsoffa (HOME-material, 43–64 s vardera), 125942/130426/130743 = hela talklippen (4,5 / 1,8 / 2,6 min), 20261027_121613.jpg.
 
 | `assets/video/footage/fri-kvinna-ulltroja-kappa.mp4` | Kvinna plockar fram vit ullkofta och grå kappa vid soffan, 14,6 s, utan ljud. Fritt att använda (Avraz). Drive 1G1BB3KMzdlvBrZyx7Lm6jEc_4KP8kCJV, nedskalad från 4K |
+
+## Annons 016 – Hanen i tvättstugan (Drive 1-I816_uVCLlz-me1Z6E2hTio5k5K39fV, 2026-11-05)
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `assets/video/footage/stock-tvattstuga-kille-stirrar.mp4` | Kille i vit skjorta och jeans vid industritorktumlare, kameran åker in (0–8), närbild där han stirrar in i kameran (8–16), åker ut. Mittbeskuren 9:16 från 4K liggande, 25,5 s | Drive 1qKtTPy3o-cXk_7aBpr2ffQk4S2yRK1gd (stock) |
+| `assets/video/footage/stock-tvattstuga-kille-lakan.mp4` | Samma kille bär en stor hög lakan och slänger i vagnen (0–6), står i jeans (6–11), går ut. 13,6 s | Pexels 8756955 |
+| `assets/video/footage/stock-jeans-hog-olika-tvattar.mp4` | Hög med jeans i olika tvättar (mörk → blek), ett par mörka jeans landar på toppen vid 4,1 s. 7,5 s | Pexels 6961606 |
+| `assets/video/footage/avraz-wear-sprayar-jeans-motljus.mp4` | Avraz sprejar Wear på mörka jeans på klädställning i motljus, synligt sprejmoln (4–10, 14–17). Nedskalad från 8K, 20,3 s | 20261105_132230 (1GiAbx9vxPruum_Jv-HoxtNVhYYJPsLlt) |
+| `assets/audio/voiceover/reset-016-hanen-elin.mp3` | ElevenLabs Elin, "Hanen i sitt naturliga habitat"-manuset, 34,5 s | 1H10nTdT8Vw0Wc17OREcBDLPSiqsIMNa1 |
+
+Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga och läser, 25 s) – bra till uppföljaren "Honan".

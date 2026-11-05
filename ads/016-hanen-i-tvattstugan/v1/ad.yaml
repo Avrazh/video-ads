@@ -1,0 +1,49 @@
+# 016 v1: Hanen i tvättstugan – naturdokumentär med Elin-rösten.
+# Bygg: python3 tools/build_ad.py ads/016-hanen-i-tvattstugan/v1/ad.yaml
+output: ads/016-hanen-i-tvattstugan/v1/reset-016-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.64, text_size: 54, box_opacity: 165}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 0.0, end: 4.2}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 4.85, end: 6.05}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 6.35, end: 8.0}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 8.2, end: 11.2}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 11.6, end: 12.35}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 12.55, end: 13.9}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 14.28, end: 15.15}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 15.6, end: 18.4}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 18.8, end: 24.2}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 24.6, end: 26.8}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 27.1, end: 28.15}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 28.3, end: 29.45}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 29.85, end: 32.95}
+    - {file: assets/audio/voiceover/reset-016-hanen-elin.mp3, start: 33.2, end: 34.5}
+    - {silence: 0.6}
+
+segments:
+  - {source: assets/video/footage/stock-tvattstuga-kille-stirrar.mp4, start: 0.0, dur: 7.29, out: 4.2, text: "Här ser vi hanen…\ni sitt naturliga habitat.", style: {text_size: 66}}
+  - {source: assets/video/footage/stock-tvattstuga-kille-stirrar.mp4, start: 5.67, dur: 1.62, out: 1.2, text: "Tvättstugan.", style: {text_size: 66}}
+  - {source: assets/video/footage/stock-tvattstuga-kille-lakan.mp4, start: 0.0, dur: 1.65, text: "Han tvättar allt."}
+  - {source: assets/video/footage/stock-tvattstuga-kille-lakan.mp4, start: 1.65, dur: 3.75, text: "Tröjorna, lakanen,\nhanddukarna… allt."}
+  - {source: assets/video/footage/stock-tvattstuga-kille-stirrar.mp4, start: 8.6, dur: 1.35, text: "Utom en sak.", style: {text_size: 66}}
+  - {source: assets/video/footage/stock-tvattstuga-kille-lakan.mp4, start: 7.2, dur: 0.87, crop: "crop=iw/2.2:ih/2.2:(iw-iw/2.2)/2:ih*0.47", text: "Jeansen.", style: {text_size: 96, text_y: 0.3}}
+  - {source: assets/video/footage/stock-tvattstuga-kille-stirrar.mp4, start: 10.2, dur: 2.8, crop: "crop=iw/1.25:ih/1.25:(iw-iw/1.25)/2:(ih-ih/1.25)*0.05", text: "För han vet något\nsom de andra inte vet…"}
+  - {source: assets/video/footage/stock-jeans-hog-olika-tvattar.mp4, start: 0.3, dur: 5.4, text: "Varje tvätt sliter på tyget,\noch färgen bleknar\nlite för varje gång.", style: {text_y: 0.3}}
+  - {source: assets/video/footage/avraz-wear-sprayar-jeans-motljus.mp4, start: 0.6, dur: 2.2, text: "Så i stället gör han så här."}
+  - {source: assets/video/footage/avraz-wear-sprayar-jeans-motljus.mp4, start: 3.4, dur: 2.2, text: "Några sprayer,\noch så får de torka."}
+  - {source: assets/video/footage/avraz-wear-sprayar-jeans-motljus.mp4, start: 14.6, dur: 3.1, text: "Reset tar bort dålig lukt\noch fräschar upp."}
+  - {source: assets/video/footage/stock-tvattstuga-kille-stirrar.mp4, start: 13.2, dur: 1.9, crop: "crop=iw/1.25:ih/1.25:(iw-iw/1.25)/2:(ih-ih/1.25)*0.05", text: "Fascinerande.\nTagga hanen i ditt hem!", style: {text_size: 60}}
+
+endcard:
+  style: minimal
+  packshot: assets/images/packshots/ai-4-pack-lika-stora.jpg
+  packshot_size: [0.88, 0.31]
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · för jeans, kavajer och stickat"
+  cta: "resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 3.0
