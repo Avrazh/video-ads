@@ -236,7 +236,8 @@ def assemble_voiceover(parts, out):
             trim = f'atrim=start={start}' + (f':end={part["end"]}' if 'end' in part else '')
             fade = f',afade=t=out:st={part["end"] - start - 0.015}:d=0.015' if 'end' in part else ''
             chains.append(f'[{k}:a]{trim},asetpts=PTS-STARTPTS,aresample=48000,'
-                          f'aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.015{fade}[p{k}]')
+                          f'aformat=sample_rates=48000:channel_layouts=mono,afade=t=in:d=0.015{fade}'
+                          f'{",atempo=" + str(part["tempo"]) if "tempo" in part else ""}[p{k}]')
         labels.append(f'[p{k}]')
     chains.append(f'{"".join(labels)}concat=n={len(parts)}:v=0:a=1[out]')
     ffmpeg(*inputs, '-filter_complex', ';'.join(chains), '-map', '[out]', out)

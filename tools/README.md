@@ -17,7 +17,7 @@ Kräver `ffmpeg`, Python 3 med `Pillow` och `PyYAML`, samt typsnittet Inter.
 | `logo` | PNG med transparent bakgrund – visas litet överst och stort på slutbilden |
 | `style` | Valfritt: `text_size` (78), `text_y` (0.27 = andel av höjden), `watermark` (true), `watermark_y`, `box_opacity` |
 | `audio.voiceover` | Voiceover-fil; `voiceover_delay` i sekunder; `voiceover_end` klipper slutet |
-| `audio.voiceover_parts` | I stället för `voiceover`: röst ihopklippt av delar, t.ex. `[{file: sv.mp3, end: 10.25}, {file: en.mp3, start: 0.1, end: 1.0}, {silence: 0.2}, {file: sv.mp3, start: 11.45}]` – för att korta pauser eller klippa in engelska produktnamn |
+| `audio.voiceover_parts` (del kan ha `tempo: 1.15` = snabbare utan tonhöjdsändring; videons längd = (end−start)/tempo) | I stället för `voiceover`: röst ihopklippt av delar, t.ex. `[{file: sv.mp3, end: 10.25}, {file: en.mp3, start: 0.1, end: 1.0}, {silence: 0.2}, {file: sv.mp3, start: 11.45}]` – för att korta pauser eller klippa in engelska produktnamn |
 | `audio.music` | Musikfil (loopas, tonas ut i slutet); `music_volume` i dB (−18) |
 | `audio.sfx` | **Används inte** – Avraz regel: aldrig ljudeffekter i videorna. Finns kvar så att äldre versioner kan byggas om: lista med `{file, at, volume}` (sekunder, dB) |
 | `audio.loudness` | Mål i LUFS (−16) |

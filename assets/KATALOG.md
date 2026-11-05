@@ -273,3 +273,15 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga och läser, 25 s) – bra till uppföljaren "Honan".
 
 | `assets/audio/voiceover/reset-017-skorna-peter.mp3` | ElevenLabs Peter, "Vågar du ta av dig skorna… inför andra? – 5 tips", 30,9 s | Drive Reset move (152I2eb2N6CIWy-ZQjS-YnhyHZAbefEUL) |
+
+## Annons 017 – nytt material (Drive Reset move, 2026-11-05)
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `assets/video/footage/stock-sneakers-vadras-i-graset.mp4` | Ett par vita sneakers ligger i höstgräs under himlen ("låt dem vädra ute"). 23 s | Pexels 14737924 |
+| `assets/video/footage/stock-kvinna-kostym-stopphand.mp4` | Kvinna i blå kostym håller upp handen mot kameran ("stopp") 0–4 s, sedan står hon i bild. 8 s | Pexels 10548046 |
+| `assets/video/footage/stock-kvinna-telefon-handen-mot-kameran.mp4` | Kvinna i telefon, sätter handen mot kameran med äcklad min (8–13 s). Turkos bakgrund. 20,8 s | Pexels 8717405 |
+| `assets/video/footage/stock-provar-skor-pa-banken.mp4` | Folk sitter på en bänk och provar/knyter skor, vita strumpor. 16,2 s | Pexels 7334478 |
+| `assets/video/footage/stock-knyter-vita-sneakers.mp4` | Närbild: knyter vita sneakers på parkettgolv. 9,7 s | Pexels 8992070 |
+| `assets/video/footage/ai-bikarbonat-halls-i-sko.mp4` | AI (Gemini): bikarbonat hälls ur paket ner i en sko, dammar. Mittbeskuren 9:16 från 1280×720, 10 s | gemini_generated_video_5b8a6592 |
+| `assets/images/lifestyle/ai-move-tidningspapper-i-loparskor.jpg` | AI: hand stoppar tidningspapper i grå löparskor, 1122×1402 | Tidningspapper i löparskor.png |
+| `assets/images/lifestyle/ai-move-sula-lyfts-ur-loparsko.jpg` | AI: iläggssula lyfts ur grå löparsko, 1122×1402 | Avtagbar iläggssula lyfts ur löparskon.png |
