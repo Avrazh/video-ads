@@ -20,3 +20,10 @@ Med Peter-rösten (`assets/audio/voiceover/reset-017-skorna-peter.mp3`, ElevenLa
 ## v3
 Peter-rösten 15 % snabbare (`tempo: 1.15`), en bild per tips: vädra (sneakers i gräset), sula, tidningspapper, bikarbonat (rösten säger bara "Fyra," tills nya raden finns), stopphand på "Eller…", knyter skorna på "Klart". Hook: strumpfoten + kvinna som håller upp handen på "…inför andra?". 29,8 s inkl. slutbild.
 Saknas: ny röstrad "Fyra, häll i bikarbonat." och en äkta luktreaktion efter sprejen (förtroende).
+
+## v4
+Ny Peter-röst (`reset-017-skorna-peter-v2.mp3`, 38,9 s): "Fyra, häll i bikarbonat", "Känn själv… helt fräscht", CTA "Beställ ditt kit idag" + 60 dagars garanti (webbadressen bara i text). 15 % snabbare.
+- Fem fingrar (kvinnan som håller upp handen) på "Här är fem tips", stopphanden på "nummer fem".
+- Sprejen: AI-klippet med en sko + makro där luktmolnet försvinner (i stället för hallklippet).
+- Slutbild: fyrpacket, "Beställ på resetlabs.se", under CTA-rösten. 34,5 s totalt.
+Saknas: äkta luktreaktion till "Känn själv… helt fräscht" (nu AI-skon).

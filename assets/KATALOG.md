@@ -285,3 +285,4 @@ Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga oc
 | `assets/video/footage/ai-bikarbonat-halls-i-sko.mp4` | AI (Gemini): bikarbonat hälls ur paket ner i en sko, dammar. Mittbeskuren 9:16 från 1280×720, 10 s | gemini_generated_video_5b8a6592 |
 | `assets/images/lifestyle/ai-move-tidningspapper-i-loparskor.jpg` | AI: hand stoppar tidningspapper i grå löparskor, 1122×1402 | Tidningspapper i löparskor.png |
 | `assets/images/lifestyle/ai-move-sula-lyfts-ur-loparsko.jpg` | AI: iläggssula lyfts ur grå löparsko, 1122×1402 | Avtagbar iläggssula lyfts ur löparskon.png |
+| `assets/audio/voiceover/reset-017-skorna-peter-v2.mp3` | ElevenLabs Peter, 017 v2-manus med bikarbonat, "Känn själv", CTA + garanti, 38,9 s | Drive Reset move (1x4H-n0L52Kp4WyWd0wcf5n8DwPvn4s0W) |
