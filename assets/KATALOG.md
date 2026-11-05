@@ -271,3 +271,5 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 | `assets/audio/voiceover/reset-016-hanen-elin.mp3` | ElevenLabs Elin, "Hanen i sitt naturliga habitat"-manuset, 34,5 s | 1H10nTdT8Vw0Wc17OREcBDLPSiqsIMNa1 |
 
 Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga och läser, 25 s) – bra till uppföljaren "Honan".
+
+| `assets/audio/voiceover/reset-017-skorna-peter.mp3` | ElevenLabs Peter, "Vågar du ta av dig skorna… inför andra? – 5 tips", 30,9 s | Drive Reset move (152I2eb2N6CIWy-ZQjS-YnhyHZAbefEUL) |
