@@ -16,3 +16,7 @@ Text i bild, trendande ljud läggs på i appen. Tips 1–4 visas som text över 
 
 ## v2
 Med Peter-rösten (`assets/audio/voiceover/reset-017-skorna-peter.mp3`, ElevenLabs, 30,9 s), texterna ordagrant efter rösten. Pauser kortade till 0,2 s. Bilder utan flaska i slow motion/inzoomning så att lösningen inte syns före tips 5. Sista bilden loopar tillbaka till tåget med "Skicka till den vars skor du känner lukten av härifrån." 34,7 s inkl. slutbild.
+
+## v3
+Peter-rösten 15 % snabbare (`tempo: 1.15`), en bild per tips: vädra (sneakers i gräset), sula, tidningspapper, bikarbonat (rösten säger bara "Fyra," tills nya raden finns), stopphand på "Eller…", knyter skorna på "Klart". Hook: strumpfoten + kvinna som håller upp handen på "…inför andra?". 29,8 s inkl. slutbild.
+Saknas: ny röstrad "Fyra, häll i bikarbonat." och en äkta luktreaktion efter sprejen (förtroende).

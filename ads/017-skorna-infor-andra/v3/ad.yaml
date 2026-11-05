@@ -1,0 +1,61 @@
+# 017 v3: Peter-rösten 15 % snabbare, snabba bildbyten som matchar varje tips (vädra, sula, tidning, bikarbonat).
+# Tips 4: rösten säger bara "Fyra," – ny rad "Fyra, häll i bikarbonat." klipps in när den finns.
+# Bygg: python3 tools/build_ad.py ads/017-skorna-infor-andra/v3/ad.yaml
+output: ads/017-skorna-infor-andra/v3/reset-017-v3.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.42, text_size: 64, box_opacity: 170}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 0.0, end: 1.75, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 2.05, end: 2.85, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 3.3, end: 6.65, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 6.85, end: 8.9, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 9.3, end: 11.45, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 11.8, end: 13.7, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 13.95, end: 16.2, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 16.45, end: 17.06, tempo: 1.15}
+    - {silence: 1.05}
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 19.15, end: 21.27, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 21.5, end: 24.07, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 24.3, end: 27.66, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-017-skorna-peter.mp3, start: 27.95, end: 30.65, tempo: 1.15}
+    - {silence: 0.15}
+    - {silence: 1.8}
+
+segments:
+  - {source: assets/video/footage/avraz-strumpfot-pa-taget-loafers.mp4, start: 0.0, dur: 1.67, text: "Vågar du ta av dig skorna…", style: {text_y: 0.3, text_size: 70}}
+  - {source: assets/video/footage/stock-kvinna-telefon-handen-mot-kameran.mp4, start: 8.4, dur: 0.85, text: "…inför andra?", style: {text_y: 0.8, text_size: 76}}
+  - {source: assets/video/footage/stock-provar-skor-pa-banken.mp4, start: 0.5, dur: 3.06, text: "Här är fem tips som hjälper\nmot dåligt luktande skor.", style: {text_y: 0.22}}
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 0.0, dur: 1.4, out: 1.93, text: "Nummer 5 tar 5 sekunder."}
+  - {source: assets/video/footage/stock-sneakers-vadras-i-graset.mp4, start: 2.0, dur: 2.02, text: "1. Låt dem vädra ute.", style: {text_y: 0.22}}
+  - {image: assets/images/lifestyle/ai-move-sula-lyfts-ur-loparsko.jpg, dur: 1.8, text: "2. Ta ur sulorna.", style: {text_y: 0.22}}
+  - {image: assets/images/lifestyle/ai-move-tidningspapper-i-loparskor.jpg, dur: 2.11, text: "3. Stoppa in\ntidningspapper.", style: {text_y: 0.22}}
+  - {source: assets/video/footage/ai-bikarbonat-halls-i-sko.mp4, start: 2.0, dur: 1.58, text: "4. Häll i bikarbonat.", style: {text_y: 0.45}}
+  - {source: assets/video/footage/stock-kvinna-kostym-stopphand.mp4, start: 0.3, dur: 1.99, text: "Eller… så skippar du\nallt det där.", style: {text_y: 0.7}}
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 3.4, dur: 2.38, text: "5. Två sprayer\ni varje sko."}
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 12.4, dur: 3.07, text: "Reset Move tar bort\ndålig lukt och fräschar upp.", style: {text_size: 58}}
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 26.6, dur: 1.1, text: "Klart. Spara den här\ntill efter nästa pass.", style: {text_y: 0.78, text_size: 56}}
+  - {source: assets/video/footage/stock-knyter-vita-sneakers.mp4, start: 1.0, dur: 1.4, text: "Klart. Spara den här\ntill efter nästa pass.", style: {text_y: 0.22, text_size: 56}}
+  - {source: assets/video/footage/avraz-strumpfot-pa-taget-loafers.mp4, start: 0.0, dur: 1.8, text: "Skicka till den vars skor\ndu känner lukten av härifrån.", style: {text_y: 0.3, text_size: 58}}
+
+endcard:
+  style: minimal
+  packshot: assets/images/packshots/ai-move-narbild.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "MOVE · för skor, gymväskor och träningskläder"
+  cta: "resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 3.0
