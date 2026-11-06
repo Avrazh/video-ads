@@ -1,0 +1,57 @@
+# 018 v1 A: lugn berättelse, en bild per mening, text i ruta. Elin 20 % snabbare.
+# Bygg: python3 tools/build_ad.py ads/018-snotvatt/v1/a-berattelse.yaml
+output: ads/018-snotvatt/v1/reset-018-v1-a-berattelse.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.62, text_size: 56, box_opacity: 150}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 0.0, end: 2.17, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 2.63, end: 4.31, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 4.94, end: 6.01, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 6.67, end: 10.8, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 11.26, end: 14.43, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 15.38, end: 17.79, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 18.24, end: 20.33, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 21.25, end: 25.89, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 26.62, end: 29.91, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 30.4, end: 31.62, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 32.24, end: 36.15, tempo: 1.2}
+    - {silence: 0.12}
+    - {silence: 1.6}
+    - {file: assets/audio/voiceover/reset-018-snotvatt-elin.mp3, start: 36.75, end: 38.6, tempo: 1.2}
+
+segments:
+  - {source: assets/video/footage/ref-snotvatt-ull-utan-text.mp4, start: 0.0, dur: 1.93, text: "Det här kallas snötvätt.", style: {text_size: 66}}
+  - {source: assets/video/footage/stock-faar-i-snon-ater-ho.mp4, start: 1.0, dur: 1.52, text: "En gammal nordisk tradition."}
+  - {source: assets/video/footage/stock-aldre-kvinna-virkar-ulltroja.mp4, start: 0.0, dur: 1.01, text: "Så gjorde mormor."}
+  - {source: assets/video/footage/ref-snotvatt-ull-utan-text.mp4, start: 4.3, dur: 3.56, text: "Hon bar ut ullen i kall, torr snö\noch fräschade upp den,"}
+  - {source: assets/video/footage/stock-hander-viker-ulltrojor.mp4, start: 4.0, dur: 2.76, text: "utan tvättmaskin och utan\natt slita på plaggen."}
+  - {source: assets/video/footage/stock-regn-mot-fonster.mp4, start: 2.0, dur: 2.13, text: "Men vad gör man när\nsnön inte kommer,"}
+  - {source: assets/video/footage/stock-regnig-stadsgata-natt.mp4, start: 1.0, dur: 1.86, text: "eller kommer alldeles för sent?"}
+  - {source: assets/video/footage/stock-kvinna-haller-graddvit-ulltroja.mp4, start: 5.0, dur: 3.99, text: "Så vi tog den gamla tanken,\noch gjorde något nytt,\nhär i Sverige."}
+  - {source: assets/video/footage/avraz-wear-sprayar-plagg-pa-torken.mp4, start: 18.0, dur: 1.0, out: 2.86, text: "Reset Wear tar bort dålig lukt\noch fräschar upp.", style: {text_size: 58}}
+  - {source: assets/video/footage/stock-kvinna-luktar-pa-ulltroja.mp4, start: 7.3, dur: 1.14, text: "Utan att tvätta."}
+  - {source: assets/video/footage/stock-kvinna-ulltroja-rutig-jacka-vinter.mp4, start: 0.0, dur: 3.38, text: "Samma smarta idé…\nför vintrar med och utan snö."}
+  - {source: assets/video/footage/stock-kvinna-skrattar-i-snofall.mp4, start: 0.5, dur: 1.6, text: "Visste du att man snötvättade ull?\nSkicka till någon som\nhar mormors ulltröja.", style: {text_size: 54}}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · Made in Sweden"
+  cta: "Beställ på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 2.74
