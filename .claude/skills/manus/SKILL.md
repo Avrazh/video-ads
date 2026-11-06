@@ -9,6 +9,7 @@ Läs först `brand/regler.md` (hela) och `brand/claims.md`. Kolla `brand/ideer.m
 
 ## Steg
 1. **Förstå uppdraget:** produkt (Move/Wear/Night/Home), material som redan finns (Drive-mappen, `assets/KATALOG.md`), och vad Avraz vill få fram.
+   **Osäker eller ingen färdig idé** (bara en produkt, ett problem eller ett tema)? Ge först **2–3 korta idéförslag** – för varje: belöning (vilka sorter), hook, delningsutlösare och uppskattad viralitetspotential x/10, plus din rekommendation. Låt Avraz välja, och gå sedan vidare till steg 2 med den valda idén.
 2. **Planera baklänges** – fyll i tabellen:
 
    | Steg | Innehåll |
