@@ -291,3 +291,16 @@ Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga oc
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `assets/video/footage/ref-snotvatt-ull-utan-text.mp4` | Kvinna i rosa lägger ut ulltröjor i snön och skakar dem (Island), 9,2 s. Instagram-text, @-namn, låtnamn och ikon borttagna (`tools/extra/ta_bort_text_snotvatt.py`), Instagram-slutbilden bortklippt. Lätt smet i fönstret uppe till höger – zooma in något. Avraz har rätt att använda klippet | VID_20261105_152350_742 (1CY_em24V026VSx1giUOwUrp1MJOZsu-3) |
+| `assets/audio/voiceover/reset-018-snotvatt-elin.mp3` | ElevenLabs Elin, snötvätt-manuset, 38,8 s | 1UEYlpmIjHXmnmkZFqHtar_uGEa31vbpO |
+| `assets/video/footage/stock-aldre-kvinna-virkar-ulltroja.mp4` | Äldre kvinna virkar/vecklar ut gräddvit ulltröja vid fönster ("mormor") | Pexels (Ull-mappen) |
+| `assets/video/footage/stock-hander-viker-ulltrojor.mp4` | Händer viker ulltröjor, närbild | Pexels |
+| `assets/video/footage/stock-faar-tittar-in-i-kameran.mp4` | Fårflock tittar in i kameran | Pexels |
+| `assets/video/footage/stock-faar-i-snon-ater-ho.mp4` | Ulliga får i snön äter hö | Pexels 13269053 |
+| `assets/video/footage/stock-kvinna-lastar-industritvatt.mp4` | Kvinna lastar en industritvättmaskin | Pexels |
+| `assets/video/footage/stock-kvinna-luktar-pa-ulltroja.mp4` | Kvinna håller upp gräddvit ulltröja och luktar (~7,5 s) | Pexels |
+| `assets/video/footage/stock-kvinna-skrattar-i-snofall.mp4` | Kvinna i beige kappa skrattar i snöfall | Pexels 6466667 |
+| `assets/video/footage/stock-kvinna-ulltroja-rutig-jacka-vinter.mp4` | Kvinna i ljusblå ulltröja och rutig jacka i vinterlandskap (20 s) | Pexels 10453489 |
+| `assets/video/footage/stock-kvinna-haller-graddvit-ulltroja.mp4` | Kvinna håller gräddvit kabelstickad tröja på galge, ler | Pexels 9141954 |
+| `assets/video/footage/stock-regnig-stadsgata-natt.mp4` | Regnig stadsgata på kvällen, person med röd paraply | Pexels 20642980 |
+| `assets/video/footage/stock-regn-mot-fonster.mp4` | Regndroppar mot fönster (10 s) | Pexels 12921944 |
+| `assets/video/footage/stock-tjock-vit-stickad-troja-narbild.mp4` | Tjock vit stickad tröja, händer i närbild | Pexels 6646743 |
