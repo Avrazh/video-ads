@@ -15,3 +15,7 @@
 - **A berättelse** (`a-berattelse.yaml`): en bild per mening, lugnare.
 - **B snabb** (`b-snabb.yaml`): hook med skakningen, fåren som tittar in i kameran, två bilder per lång mening, kontrast industritvätt.
 "Så gjorde mormor": äldre kvinna som virkar en ulltröja (byt till mormor + barnbarn-klippet när det finns).
+
+## v2 (bygger på v1 B, Avraz favorit)
+- "Så gjorde mormor" + början av "Hon bar ut ullen…": mormor stickar med barnbarnet (`stock-mormor-stickar-med-barnbarn.mp4`), sedan bär hon ut tröjorna i snön.
+- "En gammal nordisk tradition": tröjorna i snön framför det nordiska huset (tillfälligt – byts mot Avraz nya klipp). Fåren borttagna.
