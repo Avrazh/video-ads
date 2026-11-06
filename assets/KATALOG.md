@@ -305,3 +305,4 @@ Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga oc
 | `assets/video/footage/stock-regn-mot-fonster.mp4` | Regndroppar mot fönster (10 s) | Pexels 12921944 |
 | `assets/video/footage/stock-tjock-vit-stickad-troja-narbild.mp4` | Tjock vit stickad tröja, händer i närbild | Pexels 6646743 |
 | `assets/video/footage/stock-mormor-stickar-med-barnbarn.mp4` | Mormor stickar med barnbarnet i soffan, mamma bredvid (0–6 s bäst). 15 s | Pexels 6531990 (Ull-mappen) |
+| `assets/video/footage/stock-roda-stugor-vinter-frusen-back.mp4` | Röda svenska stugor i snö, frusen bäck och bro (10 s) | Pexels 15268447 (Ull-mappen) |

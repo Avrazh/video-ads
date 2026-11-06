@@ -19,3 +19,6 @@
 ## v2 (bygger på v1 B, Avraz favorit)
 - "Så gjorde mormor" + början av "Hon bar ut ullen…": mormor stickar med barnbarnet (`stock-mormor-stickar-med-barnbarn.mp4`), sedan bär hon ut tröjorna i snön.
 - "En gammal nordisk tradition": tröjorna i snön framför det nordiska huset (tillfälligt – byts mot Avraz nya klipp). Fåren borttagna.
+
+## v3
+Som v2, men "En gammal nordisk tradition" = röda stugor i vinterlandskap med frusen bäck (`stock-roda-stugor-vinter-frusen-back.mp4`). 30,5 s.
