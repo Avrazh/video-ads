@@ -1,0 +1,29 @@
+---
+name: manus
+description: Skriv en ny RESET-videoidé och ElevenLabs-manus enligt vår mall (belöning → förväntan → hook → delbarhet → förtroende → CTA) och manusreglerna. Använd när Avraz vill ha en idé, ett koncept, ett manus, en röst-text eller en inspelningslista.
+---
+
+# /manus – från idé till ElevenLabs-text
+
+Läs först `brand/regler.md` (hela) och `brand/claims.md`. Kolla `brand/ideer.md` och `brand/hooks.md` så att idén inte redan finns. Svara på svenska, kort.
+
+## Steg
+1. **Förstå uppdraget:** produkt (Move/Wear/Night/Home), material som redan finns (Drive-mappen, `assets/KATALOG.md`), och vad Avraz vill få fram.
+2. **Planera baklänges** – fyll i tabellen:
+
+   | Steg | Innehåll |
+   |---|---|
+   | 1. Belöning | Vilka minst två sorter (igenkänning, kunskap, nytta, underhållning)? Levererar *Reset* belöningen? |
+   | 2. Förväntan | Den öppna frågan i början – var besvaras den? |
+   | 3. Hook (0–3 s) | Bild med rörelse + text från första bildrutan |
+   | 4. Delbarhet | Utlösaren i bild ("Skicka till…", "Tagga…", "Visste du…?") |
+   | 5. Förtroende | Reaktion, blindtest, grundaren, fakta, garanti |
+   | 6. CTA | Röst: "Beställ … idag." Text: resetlabs.se |
+
+3. **Skriv manuset** rad för rad med bild och röst (tabell: tid · bild · röst · text i bild). Sikta på 20–30 s.
+4. **Kontrollera mot manusreglerna** (`regler.md` §3): fråga först, det tittaren försökt, löfte inom 5 s, myt som vänds, konkret tal, numrerade steg, levande verb, "spara/skicka + skäl", ny anledning att stanna var 5–10 s. Säg vilka som används och vilka som saknas.
+5. **Kontrollera förbuden** (`regler.md` §5, `claims.md`): "Tar bort dålig lukt och fräschar upp", inget pris, ingen webbadress i rösten, ingen "Just reset", inga miljöord, inga hälsopåståenden, Reset syns inte före sin tur.
+6. **ElevenLabs-text** i ett kodblock, talspråk, produktnamn inne i meningen, + fonetisk reservrad (`Ri-sett Moov …` / `Ri-sett Wär …`) + inställningar.
+7. **Inspelningslista:** vad som redan finns (fil i `assets/` eller Drive) och vad Avraz behöver filma eller hämta (1–3 s per klipp, 9:16, ingen flaska före lösningen, ingen text i bild).
+8. **Uppskattat betyg** (belöning, förväntan, hook, delbarhet → viralitetspotential x/10) och vad som kan höja det.
+9. **Vänta på godkännande** innan något redigeras. Erbjud att spara idén i `brand/ideer.md`.

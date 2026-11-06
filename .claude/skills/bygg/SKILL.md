@@ -1,0 +1,42 @@
+---
+name: bygg
+description: Bygg en RESET-videoannons från Avraz material på Google Drive – hämta klipp och ElevenLabs-röst, importera till assets, skriv ad.yaml, klipp med tools/build_ad.py, granska kontaktark och ljud, committa, slå ihop PR och skicka videon. Använd när Avraz ber om en video, en ny version eller en ändring i en annons.
+---
+
+# /bygg – från Drive till färdig video
+
+Läs `brand/regler.md` §4–§6 och `tools/README.md`. Svara på svenska.
+
+## 1. Hämta material
+- Hitta nya filer: Drive `search_files` med `parentId = '<mapp-id>'` eller `modifiedTime > '<tid>'` (mappar i CLAUDE.md).
+- Ladda ner till scratchpad (en ny mapp per hämtning). Stora filer: hämta `uuid` ur HTML-svaret och lägg till `&uuid=`.
+- Titta på allt: kontaktark per klipp (`fps=N/längd,scale,tile=8x1`, `pad` något större än skalan). Notera vad varje klipp visar och vid vilka sekunder.
+- Kolla rättigheter (vattenmärken, @-namn). Ta bort andras text bara om Avraz har rätten (`tools/extra/ta_bort_text_*.py`, OpenCV-inpainting).
+
+## 2. Importera
+- Bara det som används → `assets/video/footage/<namn>.mp4`, 1080×1920 H.264 (`scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920`, crf 21, `-an`, 30 fps). Korta långa klipp. Röst → `assets/audio/voiceover/reset-NNN-….mp3`.
+- Namn: `avraz-…` (egna), `stock-…` (Pexels), `ai-…` (AI), `ref-…` (andras). Lägg till en rad i `assets/KATALOG.md` (innehåll, tider, källa/Drive-id).
+
+## 3. Rösten
+- Dela i fraser: `ffmpeg -i röst.mp3 -af silencedetect=n=-35dB:d=0.2 -f null -` + manuset (tal-till-text om det finns).
+- `audio.voiceover_parts`: en del per fras `{file, start, end, tempo: 1.15–1.2}` + `{silence: 0.12–0.2}` mellan. Längden på varje bild = (end − start)/tempo + paus.
+- Texten i bild = rösten **ordagrant**, en textrad per fras.
+
+## 4. ad.yaml
+- Ny mapp `ads/NNN-namn/vX/` (ändra aldrig en levererad version). Gärna ett litet Python-skript som räknar längderna och skriver yaml.
+- Segment: `{source, start, dur, out?, crop?, text, style?}` eller `{image, dur, text}`. `out` ≠ `dur` ger slow motion/snabbare.
+- Bild per fras, ny bild var 1–2 s, bilden matchar ordet, ingen flaska före lösningen, text över tom yta (`style: {text_y: …}`).
+- Slutbild: `endcard: {style: minimal, packshot, packshot_size?, tagline: "Tar bort dålig lukt och fräschar upp.", offer, cta, footer: "60 dagars pengarna-tillbaka-garanti", duration}`. CTA-rösten får ligga över slutbilden.
+- Stil: `{watermark: false, text_y: 0.62, text_size: 56–64, box_opacity: 150–170}`. Aldrig `audio.sfx`.
+
+## 5. Bygg och granska
+- `python3 tools/build_ad.py ads/NNN-…/vX/ad.yaml`
+- Kontaktark av hela videon (fps 1,5–2) – läs det: rätt bild på rätt ord, ingen text över ansikten/produkt, inga oönskade plagg/flaskor, läsbar text.
+- Ljud: `ffmpeg -i v.mp4 -af ebur128 -f null -` → ca −15 LUFS.
+- Fixa och bygg om tills det stämmer.
+
+## 6. Leverera
+- README i `ads/NNN-…/` (koncept, mallen ifylld, vad varje version ändrar).
+- Git: arbeta på den angivna grenen, `git fetch origin main && git checkout -B <gren> origin/main` före ändringar; commit med attribution-raderna; push; skapa PR och slå ihop (merge) med `expectedHeadSha`; synka grenen mot main igen.
+- Skicka videon med `SendUserFile` (komprimera med crf 25 om filen är över ~30 MB).
+- Svara kort: tabell med tid · bild · röst, vad som ändrats, vad som saknas (klipp att filma), och PR-länken.

@@ -1,0 +1,76 @@
+# RESET – regelboken för våra videor
+
+Alla regler för idé, manus, klippning och annonser på ett ställe. Lagliga påståenden står i `claims.md` (följ alltid).
+Skills som använder reglerna: `/manus`, `/analysera`, `/bygg` (`.claude/skills/`).
+
+## 1. Målet
+**Skapa videor som kan gå viralt** – det är när en video sprids som RESET säljer. Varje beslut (hook, manus, klippning, ljud, längd) bedöms efter: *stannar folk, tittar de klart, delar/taggar/kommenterar de?*
+Kärninsikt (se `strategi.md`): **folk tvättar kläder som inte är smutsiga – de luktar bara inte fräscht längre.** Tittarens vana är huvudpersonen, RESET den oväntade lösningen.
+
+## 2. Mallen – planera baklänges, spela framlänges
+| # | Steg | Fråga | Krav |
+|---|---|---|---|
+| 1 | **Belöning** | Vad ska tittaren uppleva – och levererar *Reset* det? | Värde även om hen aldrig köper. Fyra sorter: **igenkänning** ("det där är jag"), **kunskap** ("det visste jag inte"), **nytta/tips** ("det ska jag testa"), **underhållning** (humor, chock, spänning). Minst två sorter. Att bara visa problemet är uppbyggnad, inte belöning |
+| 2 | **Förväntan** | Vad får dem att vilja nå dit? | En öppen fråga i början som besvaras först i slutet ("vänta…", "nummer 5 tar 5 sekunder") |
+| 3 | **Hook (0–3 s)** | Vad får dem att sluta scrolla? | Rörelse + nyfikenhet/igenkänning inom 0,5 s, text från första bildrutan, starkaste bilden först |
+| 4 | **Delbarhet** | Vem skickar man den till, och varför? | En utlösare i bild: "skicka till…", "tagga…", "visste du…?", något att säga emot. Kan vi inte svara är idén inte färdig |
+| 5 | **Förtroende** | Varför ska de tro på det? | Lukt syns inte: en äkta reaktion, ett blindtest, grundaren i bild, sanna fakta (vattenhalt, Made in Sweden), 60 dagars garanti |
+| 6 | **CTA** | Vad ska de göra nu? | Slutbild med resetlabs.se, "Länk i bion 👆" i beskrivningen, kod/knapp i annonser |
+
+**Videons ordning:** hook → förväntan → belöning → förtroende → CTA. Kontrollera alltid manus och klipp mot alla sex.
+
+## 3. Manusregler – så håller vi kvar folk (från fruktflugevideon, 2026-11-06)
+1. **Börja med tittarens problem som en fråga**, inte med produkten. ("Varför luktar skorna fortfarande efter tvätten?")
+2. **Beskriv det tittaren redan försökt** – och att det inte hjälpte. Igenkänning + "de förstår mig".
+3. **Lova resultatet inom 5 s:** "Så här blir du av med … på riktigt."
+4. **Vänd en myt:** "Det är inte X som luktar – det är Y." Tidig överraskande sanning = första belöningen.
+5. **Ett konkret tal eller en bild som chockar** gör problemet akut. Talet måste stämma (`claims.md`).
+6. **Förtroende kort, efter hooken:** vem vi är på 2–3 s ("Jag har tagit fram Reset med kemister i Sverige").
+7. **Numrera stegen** ("3 steg", "5 tips") – tittaren vet att det finns mer. Reset är sista, bästa steget.
+8. **Svara på tittarens nästa tanke** med en liten överraskning mitt i: "Och ja, det gäller även …"
+9. **Levande verb och bilder** ("äter upp", "sitter kvar i tyget") i stället för abstrakta ord.
+10. **Avsluta med "spara/skicka" + ett skäl:** "Spara den här till nästa gång skorna luktar."
+11. **En ny anledning att stanna var 5–10 s:** fråga, löfte, fakta, tal, nästa steg. Kolla manuset rad för rad.
+
+## 4. Klipp- och bildregler
+- **Kort och snabbt:** 7–30 s, ny bild var 1–2 s, inga döda sekunder. Slutet får gärna loopa mot början.
+- **Bilden matchar ordet:** det som sägs syns samtidigt (t.ex. fem fingrar exakt på "fem tips", bikarbonat på "häll i bikarbonat").
+- **Lösningen syns inte före sin tur:** ingen flaska i bild under tipsen/problemet – Reset kommer när rösten säger det.
+- **Reset ska leverera belöningen** – inte något annat i bild (lärdom 012: smutsigt vatten visade *smuts*, men HOME tar bort *lukt*).
+- **Början ger sammanhang** för den som inte känner till grejen – utan att tappa tempo.
+- **Fungerar utan ljud** (text) men bättre med ljud. Texten i bild följer rösten **ordagrant**.
+- **Text får inte täcka ansikten eller produkten.** Läsbar mot ljus bakgrund (använd textruta).
+- **Igenkänning, humor eller överraskning före produktinfo.** Produkten är lösningen, inte huvudpersonen.
+- **Volym och test slår perfektion:** gärna två varianter (t.ex. lugn/snabb) – mät hook rate (3 s), tittartid, delningar, gör mer av det som vinner (`results/log.md`).
+
+## 5. Avraz regler för annonser
+- **Effekten formuleras alltid "Tar bort dålig lukt och fräschar upp."** I röst: "Reset tar bort dålig lukt – och fräschar upp." Aldrig "neutraliserar", "maskerar inte", "binder lukten", "molekylnivå".
+- **Inget pris i videon** – varken i bild eller röst.
+- **Rösten läser aldrig upp webbadressen** – den står bara i text på slutbilden ("Beställ ditt kit idag" i röst, "resetlabs.se" i text).
+- **Ingen "Don't wash. Just reset." / "Just reset" i svenska annonser** – avsluta på svenska.
+- **Aldrig ljudeffekter** (`audio.sfx`), inte heller i videor utan röst. Trendande ljud läggs på i appen.
+- **Inga riktiga foton på produkten** i slutbilder/packshots – bara AI-bilder. Avraz egna filmade klipp där han sprejar är OK.
+- **Miljövinkeln konkret:** färre tvättar sparar vatten, el, tid och slitage. Aldrig "miljövänlig", "hållbar", "bättre för miljön".
+- **Andra varumärken får synas** – påminn om att *betalda* annonser kan nekas när tredjepartsloggor syns tydligt.
+- **Rättigheter:** använd bara klipp vi har rätt till (egna, Pexels, eller Avraz bekräftade rätt). Ta bort andras text/vattenmärken bara när rätten finns.
+- **Inga hälso- eller bakteriepåståenden om Reset** (se `claims.md`). Kunskap om *varför* det luktar är OK.
+- **Redigera inte förrän idén är godkänd** när Avraz ber om en idé; när han ber om en video – bygg direkt.
+
+## 6. ElevenLabs-manus
+- **Talspråk:** hela meningar, kommatecken och "…" i stället för punkt efter varje ord. Inga eller få `<break>`-taggar – Claude kortar pauserna i klippningen (`voiceover_parts`, `tempo`).
+- **Produktnamn på engelska och inne i meningen:** "Reset Wear tar bort dålig lukt, och fräschar upp." Skriv aldrig namnen i versaler. Ge alltid en fonetisk reservrad: `Ri-sett Wär …` / `Ri-sett Moov …`.
+- **Utan pris och utan webbadress.**
+- **Inställningar:** hastighet 1,0–1,05, stabilitet 40–45, likhet 75, stil 0–15. Rösten blir ofta långsam – Claude snabbar upp 15–20 % (`tempo: 1.15–1.2`).
+- **Ordval:** svenska ord som ElevenLabs kan läsa fel (t.ex. "snötvätt") skrivs tydligt; ge en reservrad.
+
+## 7. Analysmallen (Avraz)
+Titta igenom hela videon bild för bild (kontaktark + tider) och betygsätt:
+
+| Pelare | Fråga | Betyg |
+|---|---|---|
+| **Belöning** | Vad ska tittaren uppleva – och levererar *Reset* det? | x/10 |
+| **Förväntan** | Vad får dem att vilja nå dit – håller den öppna frågan hela vägen? | x/10 |
+| **Hook** | Vad får dem att sluta scrolla – kommer den starkaste bilden först? | x/10 |
+| **Delbarhet** | Vad får dem att skicka den vidare – finns en utlösare? | x/10 |
+
+Varje betyg med ett konkret **varför** (tider i sekunder). Avsluta med **Viralitetspotential: x/10** (helhetsbedömning, inte medelvärde) och de 3–5 viktigaste förbättringarna. Notera separat förtroende och CTA. Hitta kärnproblemet först. Var ärlig.
