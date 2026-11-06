@@ -286,3 +286,8 @@ Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga oc
 | `assets/images/lifestyle/ai-move-tidningspapper-i-loparskor.jpg` | AI: hand stoppar tidningspapper i grå löparskor, 1122×1402 | Tidningspapper i löparskor.png |
 | `assets/images/lifestyle/ai-move-sula-lyfts-ur-loparsko.jpg` | AI: iläggssula lyfts ur grå löparsko, 1122×1402 | Avtagbar iläggssula lyfts ur löparskon.png |
 | `assets/audio/voiceover/reset-017-skorna-peter-v2.mp3` | ElevenLabs Peter, 017 v2-manus med bikarbonat, "Känn själv", CTA + garanti, 38,9 s | Drive Reset move (1x4H-n0L52Kp4WyWd0wcf5n8DwPvn4s0W) |
+
+## Ull / snötvätt (Drive Ull 1OqCkz-C6O0v_jJhcabpDJ6Ssbx6SZ6FS, 2026-11-06)
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `assets/video/footage/ref-snotvatt-ull-utan-text.mp4` | Kvinna i rosa lägger ut ulltröjor i snön och skakar dem (Island), 9,2 s. Instagram-text, @-namn, låtnamn och ikon borttagna (`tools/extra/ta_bort_text_snotvatt.py`), Instagram-slutbilden bortklippt. Lätt smet i fönstret uppe till höger – zooma in något. Avraz har rätt att använda klippet | VID_20261105_152350_742 (1CY_em24V026VSx1giUOwUrp1MJOZsu-3) |
