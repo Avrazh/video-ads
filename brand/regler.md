@@ -44,7 +44,7 @@ Kärninsikt (se `strategi.md`): **folk tvättar kläder som inte är smutsiga �
 - **Volym och test slår perfektion:** gärna två varianter (t.ex. lugn/snabb) – mät hook rate (3 s), tittartid, delningar, gör mer av det som vinner (`results/log.md`).
 
 ## 5. Avraz regler för annonser
-- **Effekten formuleras alltid "Tar bort dålig lukt och fräschar upp."** I röst: "Reset tar bort dålig lukt – och fräschar upp." Aldrig "neutraliserar", "maskerar inte", "binder lukten", "molekylnivå".
+- **Effekten (MOVE, WEAR, HOME) formuleras alltid "Tar bort dålig lukt och fräschar upp."** NIGHT har ingen luktborttagning: säg i stället "den härliga lavendeldoften, som många förknippar med lugn och harmoni" (se `claims.md`). I röst: "Reset tar bort dålig lukt – och fräschar upp." Aldrig "neutraliserar", "maskerar inte", "binder lukten", "molekylnivå".
 - **Inget pris i videon** – varken i bild eller röst.
 - **Rösten läser aldrig upp webbadressen** – den står bara i text på slutbilden ("Beställ ditt kit idag" i röst, "resetlabs.se" i text).
 - **Ingen "Don't wash. Just reset." / "Just reset" i svenska annonser** – avsluta på svenska.
