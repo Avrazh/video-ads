@@ -306,3 +306,20 @@ Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga oc
 | `assets/video/footage/stock-tjock-vit-stickad-troja-narbild.mp4` | Tjock vit stickad tröja, händer i närbild | Pexels 6646743 |
 | `assets/video/footage/stock-mormor-stickar-med-barnbarn.mp4` | Mormor stickar med barnbarnet i soffan, mamma bredvid (0–6 s bäst). 15 s | Pexels 6531990 (Ull-mappen) |
 | `assets/video/footage/stock-roda-stugor-vinter-frusen-back.mp4` | Röda svenska stugor i snö, frusen bäck och bro (10 s) | Pexels 15268447 (Ull-mappen) |
+
+## Annons 019 – Klockan tre (Drive night-lavendel 1NWJaAtrxN_m2dRAJoRHIgjxAyN3gY9D6, 2026-11-07)
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `assets/audio/voiceover/reset-019-klockan-tre-elin.mp3` | ElevenLabs Elin, "Vaknar du också klockan tre"-manuset, 73 s | 1fNy5UT6wHk2BMkBOpWs_ViDb20NZ1s7G |
+| `assets/video/footage/ai-man-vaknar-klockan-0300.mp4` | AI: man vaknar, röd väckarklocka visar 03:00, gnuggar pannan (0–4), lägger sig (6–10) | gemini_generated_video_299fa9de |
+| `assets/video/footage/ai-anim-somncykler-vackarklocka-tankar.mp4` | AI-animation med svensk text: "1. Sömnen går i varv" (0–7), "Och ja, alla vaknar… Du minns det bara inte" (7–10), "Kroppens väckarklocka – startar redan på natten – är du stressad…" (10–15), "Och då börjar tankarna snurra" (15–20) | gemini_generated_video_473c503e |
+| `assets/video/footage/stock-man-ligger-vaken-i-sangen.mp4` | Man ligger vaken och tittar in i kameran | Pexels 8557595 |
+| `assets/video/footage/stock-vaggklocka-tickar-narbild.mp4` | Analog klocka tickar, närbild (4 s) | Pexels 11267667 |
+| `assets/video/footage/stock-morkt-sovrum-ljusstrimmor.mp4` | Mörkt sovrum, någon sover, ljusstrimmor | Pexels 7506000 |
+| `assets/video/footage/stock-kvinna-sover-vaknar-stracker-sig.mp4` | Kvinna sover lugnt (0–4), vaknar och sträcker på sig | Pexels 9787496 |
+| `assets/video/footage/stock-kvinna-havsbris-blatt.mp4` | Kvinna vid havet, blått, håret blåser ("svalt") | Pexels 7041996 |
+| `assets/video/footage/stock-eldslagor-narbild.mp4` | Eldslågor i närbild (12 s) ("för varmt") | Pexels 6753388 |
+| `assets/video/footage/stock-kvinna-kryper-ner-grona-lakan.mp4` | Ovanifrån: kvinna kryper ner i gröna lakan (15 s) | Pexels 6566841 |
+| `assets/images/lifestyle/ai-brinnande-sang-nordiskt-sovrum.jpg` | AI: brinnande säng i nordiskt sovrum ("du har för varmt"), 1122×1402 | Brinnande säng i nordiskt sovrum.png |
+
+Ej importerat: gemini_generated_video_b98f91c3 (man sover, väckarklocka 03:00, liggande 16:9).
