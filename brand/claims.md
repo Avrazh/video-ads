@@ -8,6 +8,9 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket). M
 - "Med COSMOS-certifierad luktbindare" (WEAR, MOVE)
 - "Färre tvättar" / "Tvätta mer sällan"
 - "Doften av nybäddat" / "hotellkänsla" (NIGHT – känsla, inte effekt)
+- **NIGHT och lavendel** (primär doft sedan nov 2026): beskriv doften och historien, aldrig effekten på kroppen.
+  - OK: "Night doftar lavendel." · "Doften du kryper ner i." · "En del av kvällsrutinen." · "Lavendel har fått sitt namn från latinets *lavare* – att tvätta." · "Romarna hade lavendel i badvattnet och tvätten." · "Mormor hade lavendelpåsar i linneskåpet." · "En kvällsdoft i generationer."
+  - Inte: "lavendel lugnar", "sänker stress", "hjälper dig sova/somna", "studier visar att lavendel…" (en hänvisning till forskning i vår annons räknas som vårt påstående), "håller malen borta".
 - "Made in Sweden" (om blandning och fyllning sker i Sverige)
 - Priser och paket enligt `brief.md`
 - Vattenhalt (Avraz, 2026-10-11): **HOME och NIGHT 95,7 % vatten · WEAR och MOVE 93,7 % vatten.** I röst: "över 95 procent" / "nästan 94 procent". Säg inte att de sista procenten verkar "på molekylnivå".

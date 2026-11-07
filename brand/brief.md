@@ -13,7 +13,7 @@
 | Variant | Storlek | Doft | Användning | Pris |
 |---|---|---|---|---|
 | HOME | 200 ml | Fresh Cucumber | Soffor, kuddar, gardiner | 249 kr |
-| NIGHT | 100 ml | White Tea | Lakan, örngott, linne | ingår i paket |
+| NIGHT | 100 ml | **Lavendel** (primär doft, från nov 2026; tidigare White Tea) | Lakan, örngott, linne | ingår i paket |
 | WEAR | 100 ml | Fresh Laundry | Jackor, jeans, stickat | ingår i paket |
 | MOVE | 100 ml | Ginger Sandalwood | Skor, träningskläder, gymväskor, kepsar | ingår i paket |
 
