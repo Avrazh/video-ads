@@ -146,3 +146,9 @@ OBS: 3 dagar, inte 7 – lova inget vi inte kan visa.
 | Förtroende | Den skeptiska luktar efter sprayen och ger sig |
 | CTA | Slutbild WEAR · resetlabs.se |
 Kan göras som sketch (skådespelare OK om det är tydligt spelat) eller med Avraz och partner. Samtycke från alla i bild.
+
+## ⏸ Parkerad (Avraz, 2026-11-07): "Så gör du Reset hemma" – radikal transparens
+**Koncept:** Intervju (frågeställare bakom kameran, Avraz i bild). Avraz visar ärligt hur man gör Reset hemma: Polyfix (COSMOS-certifierad, bara i 25 kg-säckar), PEG-40, textilparfym, väga/blanda/testa – med ungefärliga råvarukostnader i kronor (Avraz undantag; vårt pris visas inte). Poängen: det går, men det blir dyrare per flaska och tar tid ("det tog oss ett år med kemister"). Pizza-jämförelsen: man kan baka hemma, men ibland köper man av någon som gjort det i åratal. Slut med omvänd psykologi: "Gör absolut inte så här – klick, klick, klart. Köp inte av mig om du vill göra den hemma. Det går 😉".
+- **Svaret på "varför avslöjar du din hemlighet?"** (sårbart, i slutet): "Ärligt? Jag har funderat mycket på det. Allt vi köper borde vi köpa för att det är dyrare eller tar längre tid att göra själv. Bröd. Pizza. En klippning… Om det vore billigare och enklare att göra själv och jag inte sa det – då skulle jag lura dig. Så jag visar det. Det går. Men vi har lagt ett år och mycket pengar på det här, så att du slipper. Det tycker jag borde gälla allt som säljs."
+- **Kvar att göra:** fyll i råvarukostnader, filma intervjun + råvaror + process + skärminspelning av köpet (sudda priser), säkerhetstext vid blandning.
+- Uppskattad viralitetspotential: 8/10 (ärligheten är ovanlig – kommentarer och delningar).
