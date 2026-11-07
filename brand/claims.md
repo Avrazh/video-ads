@@ -3,12 +3,13 @@
 Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket). Meta och TikTok granskar också.
 
 ## ✅ OK att säga
-- **Standardformulering i annonser: "Tar bort dålig lukt och fräschar upp."** (Avraz beslut – produkten tar bort lukt och har en fräsch doft; använd inte "neutraliserar/maskerar inte" i text eller röst)
+- **Standardformulering i annonser (MOVE, WEAR, HOME): "Tar bort dålig lukt och fräschar upp."** – **gäller inte NIGHT**, som saknar luktborttagning (Avraz, 2026-11-07) (Avraz beslut – produkten tar bort lukt och har en fräsch doft; använd inte "neutraliserar/maskerar inte" i text eller röst)
 - WEAR: "…och doftar som nytvättat." (doften Fresh Laundry – alltid "som", aldrig att plagget *blir* rent/nytvättat). Avraz använde den själv i sina WEAR-montage.
 - "Med COSMOS-certifierad luktbindare" (WEAR, MOVE)
 - "Färre tvättar" / "Tvätta mer sällan"
 - "Doften av nybäddat" / "hotellkänsla" (NIGHT – känsla, inte effekt)
-- **NIGHT och lavendel** (primär doft sedan nov 2026): beskriv doften och historien, aldrig effekten på kroppen.
+- **NIGHT och lavendel** (primär doft sedan nov 2026): NIGHT har **ingen luktborttagning** – säg aldrig "tar bort dålig lukt" om NIGHT. Beskriv doften och historien, aldrig effekten på kroppen.
+  - NIGHT-formulering: "den härliga lavendeldoften, som många förknippar med lugn och harmoni" (förknippning – OK; aldrig "som lugnar dig").
   - OK: "Night doftar lavendel." · "Doften du kryper ner i." · "En del av kvällsrutinen." · "Lavendel har fått sitt namn från latinets *lavare* – att tvätta." · "Romarna hade lavendel i badvattnet och tvätten." · "Mormor hade lavendelpåsar i linneskåpet." · "En kvällsdoft i generationer."
   - Inte: "lavendel lugnar", "sänker stress", "hjälper dig sova/somna", "studier visar att lavendel…" (en hänvisning till forskning i vår annons räknas som vårt påstående), "håller malen borta".
 - "Made in Sweden" (om blandning och fyllning sker i Sverige)

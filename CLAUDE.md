@@ -8,7 +8,7 @@ Planera baklänges: **Belöning → Förväntan → Hook → Delbarhet → Fört
 Kontrollera alltid manus och klipp mot alla sex – och mot manusreglerna i `brand/regler.md` §3.
 
 **Aldrig (Avraz regler, detaljer i `brand/regler.md` §5 och `brand/claims.md`):**
-- Effekten heter alltid **"Tar bort dålig lukt och fräschar upp."** – aldrig "neutraliserar", "maskerar inte", "binder lukten".
+- Effekten heter alltid **"Tar bort dålig lukt och fräschar upp."** (Move, Wear, Home) – aldrig "neutraliserar", "maskerar inte", "binder lukten". **Night har ingen luktborttagning** – där beskrivs lavendeldoften (se `brand/claims.md`).
 - Inget pris i videon. Rösten läser aldrig webbadressen. Ingen "Just reset" i svenska annonser.
 - Aldrig ljudeffekter. Inga riktiga produktfoton i packshots (bara AI-bilder). Inga generiska miljöord, inga hälsopåståenden.
 - Texten i bild följer rösten ordagrant. Ändra aldrig en levererad version – nya versioner i ny mapp `vX`.
