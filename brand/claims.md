@@ -5,7 +5,7 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket). M
 ## ✅ OK att säga
 - **Standardformulering i annonser (MOVE, WEAR, HOME): "Tar bort dålig lukt och fräschar upp."** – **gäller inte NIGHT**, som saknar luktborttagning (Avraz, 2026-11-07) (Avraz beslut – produkten tar bort lukt och har en fräsch doft; använd inte "neutraliserar/maskerar inte" i text eller röst)
 - WEAR: "…och doftar som nytvättat." (doften Fresh Laundry – alltid "som", aldrig att plagget *blir* rent/nytvättat). Avraz använde den själv i sina WEAR-montage.
-- "Med COSMOS-certifierad luktbindare" (WEAR, MOVE)
+- **COSMOS** (Avraz bekräftat 2026-11-07): luktborttagaren Polyfix är COSMOS-certifierad. OK: "Luktborttagaren vi använder, Polyfix, är COSMOS-certifierad." · "Med en COSMOS-certifierad luktborttagare." (MOVE, WEAR, HOME – inte NIGHT). Aldrig "Reset är COSMOS-certifierad" / "COSMOS-certifierad spray".
 - "Färre tvättar" / "Tvätta mer sällan"
 - "Doften av nybäddat" / "hotellkänsla" (NIGHT – känsla, inte effekt)
 - **NIGHT och lavendel** (primär doft sedan nov 2026): NIGHT har **ingen luktborttagning** – säg aldrig "tar bort dålig lukt" om NIGHT. Beskriv doften och historien, aldrig effekten på kroppen.
@@ -36,5 +36,5 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket). M
 ## Underlag vi har
 | Påstående | Underlag | Fil/länk |
 |---|---|---|
-| COSMOS-certifierad Polyfix ZRC 25 EC | TODO: intyg från Krahn | |
+| COSMOS-certifierad Polyfix ZRC 25 EC | Bekräftat av Avraz 2026-11-07 – spara intyget från Krahn | |
 | Luktneutralisering | TODO: tekniskt datablad Polyfix | |
