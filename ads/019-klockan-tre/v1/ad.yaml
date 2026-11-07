@@ -1,0 +1,81 @@
+# 019 v1: "Vaknar du också klockan tre?" – Reset Night (lavendel). Elin-rösten 20 % snabbare.
+# Animationen har svensk text inbränd – ingen egen text ovanpå där.
+# Bygg: python3 tools/build_ad.py ads/019-klockan-tre/v1/ad.yaml
+output: ads/019-klockan-tre/v1/reset-019-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.62, text_size: 58, box_opacity: 160}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 0.0, end: 2.62, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 3.12, end: 5.54, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 6.1, end: 6.85, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 7.18, end: 8.47, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 8.93, end: 10.65, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 11.01, end: 17.1, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 17.7, end: 27.86, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 28.24, end: 32.97, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 33.6, end: 40.54, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 40.71, end: 42.85, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 43.46, end: 45.74, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 45.97, end: 48.65, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 48.89, end: 52.16, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 52.5, end: 54.16, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 54.95, end: 57.36, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 57.62, end: 60.92, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 61.25, end: 63.59, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 63.74, end: 68.52, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 68.91, end: 70.85, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-019-klockan-tre-elin.mp3, start: 71.03, end: 73.07, tempo: 1.2}
+
+segments:
+  - {source: assets/video/footage/ai-man-vaknar-klockan-0300.mp4, start: 0.0, dur: 2.28, text: "Vaknar du också\nklockan tre på natten?", style: {text_y: 0.3, text_size: 70}}
+  - {source: assets/video/footage/stock-man-ligger-vaken-i-sangen.mp4, start: 0.5, dur: 2.12, text: "Du räknar hur många timmar\ndu har kvar…", style: {text_y: 0.72}}
+  - {source: assets/video/footage/stock-vaggklocka-tickar-narbild.mp4, start: 0.0, dur: 0.72, text: "Fyra…", style: {text_y: 0.72, text_size: 80}}
+  - {source: assets/video/footage/stock-vaggklocka-tickar-narbild.mp4, start: 1.0, dur: 1.18, text: "tre och en halv…", style: {text_y: 0.72, text_size: 80}}
+  - {source: assets/video/footage/stock-morkt-sovrum-ljusstrimmor.mp4, start: 1.0, dur: 1.53, text: "Det är inte slumpen.", style: {text_size: 66}}
+  - {source: assets/video/footage/stock-kvinna-sover-vaknar-stracker-sig.mp4, start: 3.0, dur: 5.18, text: "Det finns tre orsaker…\noch den tredje gör nästan alla,\nvarje kväll.", style: {text_y: 0.24}}
+  - {source: assets/video/footage/ai-anim-somncykler-vackarklocka-tankar.mp4, start: 0.0, dur: 7.3, out: 8.57}
+  - {source: assets/video/footage/ai-anim-somncykler-vackarklocka-tankar.mp4, start: 7.4, dur: 2.6, out: 4.04}
+  - {source: assets/video/footage/ai-anim-somncykler-vackarklocka-tankar.mp4, start: 10.0, dur: 5.0, out: 5.88}
+  - {source: assets/video/footage/ai-anim-somncykler-vackarklocka-tankar.mp4, start: 17.6, dur: 2.3, out: 1.88}
+  - {image: assets/images/lifestyle/ai-brinnande-sang-nordiskt-sovrum.jpg, dur: 2.0, text: "Tre. Du har för varmt.", style: {text_y: 0.8, text_size: 70}}
+  - {source: assets/video/footage/stock-kvinna-havsbris-blatt.mp4, start: 2.0, dur: 2.33, text: "Kroppen är som svalast\nrunt klockan fyra,", style: {text_y: 0.3}}
+  - {source: assets/video/footage/stock-eldslagor-narbild.mp4, start: 2.0, dur: 2.82, text: "och ett varmt rum eller ett\ntjockt täcke kan väcka dig."}
+  - {source: assets/video/footage/stock-morkt-sovrum-ljusstrimmor.mp4, start: 4.5, dur: 1.48, text: "Testa ett svalare sovrum.", style: {text_size: 66}}
+  - {source: assets/video/footage/ai-man-vaknar-klockan-0300.mp4, start: 6.5, dur: 2.11, text: "Klockan tre kan du inte styra.", style: {text_y: 0.3}}
+  - {source: assets/video/footage/stock-kvinna-kryper-ner-grona-lakan.mp4, start: 0.0, dur: 2.85, text: "Men du kan styra hur sängen\nkänns när du kryper ner.", style: {text_y: 0.24}}
+  - {source: assets/video/footage/ai-night-sprayar-sangen.mp4, start: 0.0, dur: 2.6, out: 2.05, text: "Två sprayer Reset Night\npå kudden,", style: {text_y: 0.24}}
+  - {image: assets/images/lifestyle/ai-night-nattduksbord-0300.jpg, dur: 2.04, text: "och den härliga lavendeldoften,\nsom många förknippar\nmed lugn och harmoni.", style: {text_y: 0.2}}
+  - {source: assets/video/footage/stock-kvinna-sover-vaknar-stracker-sig.mp4, start: 0.0, dur: 2.04, text: "och den härliga lavendeldoften,\nsom många förknippar\nmed lugn och harmoni.", style: {text_y: 0.68}}
+  - {source: assets/video/footage/ai-man-vaknar-klockan-0300.mp4, start: 2.0, dur: 1.72, text: "Tagga din\nklockan tre-kompis.", style: {text_y: 0.3, text_size: 70}}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-night-nattduksbord.jpg
+  tagline: "Doften av nybäddat – med lavendel."
+  offer: "NIGHT · för lakan, kuddar och sängkläder"
+  cta: "Beställ på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 3.1
