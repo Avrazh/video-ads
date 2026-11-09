@@ -6,6 +6,7 @@ Repot används för att ta fram videoannonser för RESET tillsammans med Avraz. 
 **Skapa videor som kan gå viralt.** Varje beslut bedöms efter: *stannar folk, tittar de klart, delar de?*
 Planera baklänges: **Belöning → Förväntan → Hook → Delbarhet → Förtroende → CTA.** Spela framlänges: hook → förväntan → belöning → förtroende → CTA.
 Kontrollera alltid manus och klipp mot alla sex – och mot manusreglerna i `brand/regler.md` §3.
+**Två typer av videor** (`brand/regler.md` §1b): *viral* (hela mallen, ca 70–80 %) och *varumärke/flöde* (ren och snygg för profilen, ca 20–30 %). Bestäm typ först.
 
 **Aldrig (Avraz regler, detaljer i `brand/regler.md` §5 och `brand/claims.md`):**
 - Effekten heter alltid **"Tar bort dålig lukt och fräschar upp."** (Move, Wear, Home) – aldrig "neutraliserar", "maskerar inte", "binder lukten". **Night har ingen luktborttagning** – där beskrivs lavendeldoften (se `brand/claims.md`).
