@@ -33,3 +33,10 @@ Kräver `ffmpeg`, Python 3 med `Pillow` och `PyYAML`, samt typsnittet Inter.
 - `style` per scen skriver över den globala stilen, t.ex. `style: {text_y: 0.56, watermark: false}` när texten annars hamnar på ett ansikte.
 
 Allt fylls ut till valt format (beskärs från mitten).
+
+### Mjuk video (mot skakningar/ryck)
+- `fps: 25` (överst i ad.yaml) – bygg i källans bildfrekvens. Pexels-klipp är ofta 25 fps; 25→30 dubblerar var femte bild och ser ryckigt ut. Standard 30.
+- Slow motion (`out` > `dur`) räknar nu fram mellanbilder (minterpolate) i stället för att upprepa bilder.
+- `stabilize: true` per segment – tvåpass-stabilisering (vidstab) för handhållna klipp.
+- Stillbilder zoomas i dubbel storlek och skalas ner – ingen pixelhackig inzoomning.
+- Proxyfiler: koda om **utan** `-r 30`, behåll källans fps.

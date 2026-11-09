@@ -14,7 +14,7 @@ Läs `brand/regler.md` §4–§6 och `tools/README.md`. Svara på svenska.
 - Kolla rättigheter (vattenmärken, @-namn). Ta bort andras text bara om Avraz har rätten (`tools/extra/ta_bort_text_*.py`, OpenCV-inpainting).
 
 ## 2. Importera
-- Bara det som används → `assets/video/footage/<namn>.mp4`, 1080×1920 H.264 (`scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920`, crf 21, `-an`, 30 fps). Korta långa klipp. Röst → `assets/audio/voiceover/reset-NNN-….mp3`.
+- Bara det som används → `assets/video/footage/<namn>.mp4`, 1080×1920 H.264 (`scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920`, crf 21, `-an`, **behåll källans fps** – tvinga inte 30). Korta långa klipp. Röst → `assets/audio/voiceover/reset-NNN-….mp3`.
 - Namn: `avraz-…` (egna), `stock-…` (Pexels), `ai-…` (AI), `ref-…` (andras). Lägg till en rad i `assets/KATALOG.md` (innehåll, tider, källa/Drive-id).
 
 ## 3. Rösten
@@ -28,6 +28,7 @@ Läs `brand/regler.md` §4–§6 och `tools/README.md`. Svara på svenska.
 - Bild per fras, ny bild var 1–2 s, bilden matchar ordet, ingen flaska före lösningen, text över tom yta (`style: {text_y: …}`).
 - Slutbild: `endcard: {style: minimal, packshot, packshot_size?, tagline: "Tar bort dålig lukt och fräschar upp.", offer, cta, footer: "60 dagars pengarna-tillbaka-garanti", duration}`. CTA-rösten får ligga över slutbilden.
 - Stil: `{watermark: false, text_y: 0.62, text_size: 56–64, box_opacity: 150–170}`. Aldrig `audio.sfx`.
+- Mot skakningar: `fps: 25` om källorna är 25 fps, `stabilize: true` på handhållna klipp, undvik kraftig slow motion (<0,6×).
 
 ## 5. Bygg och granska
 - `python3 tools/build_ad.py ads/NNN-…/vX/ad.yaml`
