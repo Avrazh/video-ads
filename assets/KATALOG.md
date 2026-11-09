@@ -323,3 +323,10 @@ Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga oc
 | `assets/images/lifestyle/ai-brinnande-sang-nordiskt-sovrum.jpg` | AI: brinnande säng i nordiskt sovrum ("du har för varmt"), 1122×1402 | Brinnande säng i nordiskt sovrum.png |
 
 Ej importerat: gemini_generated_video_b98f91c3 (man sover, väckarklocka 03:00, liggande 16:9).
+
+## Annons 020 – Stolen vann (Drive reset-stolen 1vyCr1or5KoO4FtkEhJTlu7co4MhJwPhW)
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `assets/video/footage/stock-kvinna-begravd-i-kladberg.mp4` | Kvinna begravd i ett klädberg, bara ansiktet syns, stirrar in i kameran (22,7 s) | Pexels 8454418 |
+| `assets/video/footage/stock-kvinna-tar-sig-ur-kladhog.mp4` | Kvinna i klädhög (kappa, stickat) 0–7, reser sig och tittar in i kameran 7–8,3, i underkläder efter ~8,3 (använd inte) | Pexels 8454427 |
+| `assets/images/lifestyle/ai-wear-hand-sprayar-skjortor-916.jpg` | 9:16-beskärning av `ai-wear-hand-sprayar-skjortor.jpg` (Wear-flaskan, utan engelsk skylt) | |
