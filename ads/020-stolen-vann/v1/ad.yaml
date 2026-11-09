@@ -1,0 +1,24 @@
+# 020 v1: "Hon har inte tvättat på två veckor." – Stolen i sovrummet, Reset Wear. Bara text (trendande ljud läggs på i appen).
+# Bygg: python3 tools/build_ad.py ads/020-stolen-vann/v1/ad.yaml
+output: ads/020-stolen-vann/v1/reset-020-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.14, text_size: 64, box_opacity: 160}
+
+segments:
+  - {source: assets/video/footage/stock-kvinna-begravd-i-kladberg.mp4, start: 1.0, dur: 2.5, text: "Hon har inte tvättat\npå två veckor.", style: {text_size: 72}}
+  - {source: assets/video/footage/stock-kvinna-tar-sig-ur-kladhog.mp4, start: 4.5, dur: 1.5, out: 2.5, text: "För rent för tvätten.\nFör använt för garderoben."}
+  - {source: assets/video/footage/stock-kvinna-tar-sig-ur-kladhog.mp4, start: 6.0, dur: 1.4, out: 2.5, text: "Hur tar hon sig ut?", style: {text_size: 70}}
+  - {source: assets/video/footage/ai-wear-sprayar-jeansjacka.mp4, start: 1.4, dur: 1.5, crop: "scale=1080:1920:flags=lanczos,unsharp=5:5:0.8", text: "2 sprayer Reset Wear.", style: {text_size: 70}}
+  - {image: assets/images/lifestyle/ai-wear-hand-sprayar-skjortor-916.jpg, dur: 1.0, text: "2 sprayer Reset Wear.", style: {text_size: 70}}
+  - {source: assets/video/footage/stock-kvinna-tar-sig-ur-kladhog.mp4, start: 7.2, dur: 0.9, out: 2.5, crop: "crop=640:1138:440:420", text: "Tar bort dålig lukt\noch fräschar upp."}
+  - {image: assets/images/lifestyle/ai-wear-stol-med-klader.jpg, dur: 2.5, text: "Tagga någon vars stol\nser ut så här", style: {text_y: 0.10}}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · för kläder som inte är smutsiga"
+  cta: "Beställ på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 3.0
