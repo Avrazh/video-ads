@@ -8,6 +8,7 @@ description: Betygsätt en RESET-video (egen, från en kreatör eller en referen
 Läs `brand/regler.md` §2–§5 och `brand/claims.md`. Svara på svenska.
 
 ## Steg
+0. **Vilken typ?** (`regler.md` §1b) *Viral* → hela analysmallen nedan. *Varumärke/flöde* → bedöm i stället: hur den ser ut i flödet (estetik, ren typografi, kvalitet), att budskapet och formuleringarna är rätt, och om loggan/CTA syns – betyg x/10 för "flödesvärde", ingen viralitetspoäng.
 1. **Hämta videon** (Drive-länk eller fil i repot) till scratchpad. `ffprobe` för längd/format.
 2. **Titta bild för bild:** kontaktark med tider, t.ex.
    `ffmpeg -i v.mp4 -vf "fps=2,scale=180:320,drawtext=text='%{pts\:hms}':fontcolor=yellow:fontsize=16:x=4:y=4,tile=10x6" -frames:v 1 ark.jpg`

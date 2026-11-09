@@ -8,6 +8,7 @@ description: Skriv en ny RESET-videoidé och ElevenLabs-manus enligt vår mall (
 Läs först `brand/regler.md` (hela) och `brand/claims.md`. Kolla `brand/ideer.md` och `brand/hooks.md` så att idén inte redan finns. Svara på svenska, kort.
 
 ## Steg
+0. **Bestäm typ** (`regler.md` §1b): *viral* (hela mallen) eller *varumärke/flöde* (ren och snygg – hoppa över krav på hook/belöning/delning, men följ förbuden). Fråga Avraz om det är oklart.
 1. **Förstå uppdraget:** produkt (Move/Wear/Night/Home), material som redan finns (Drive-mappen, `assets/KATALOG.md`), och vad Avraz vill få fram.
    **Osäker eller ingen färdig idé** (bara en produkt, ett problem eller ett tema)? Ge först **2–3 korta idéförslag** – för varje: belöning (vilka sorter), hook, delningsutlösare och uppskattad viralitetspotential x/10, plus din rekommendation. Låt Avraz välja, och gå sedan vidare till steg 2 med den valda idén.
 2. **Planera baklänges** – fyll i tabellen:

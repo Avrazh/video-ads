@@ -7,6 +7,15 @@ Skills som använder reglerna: `/manus`, `/analysera`, `/bygg` (`.claude/skills/
 **Skapa videor som kan gå viralt** – det är när en video sprids som RESET säljer. Varje beslut (hook, manus, klippning, ljud, längd) bedöms efter: *stannar folk, tittar de klart, delar/taggar/kommenterar de?*
 Kärninsikt (se `strategi.md`): **folk tvättar kläder som inte är smutsiga – de luktar bara inte fräscht längre.** Tittarens vana är huvudpersonen, RESET den oväntade lösningen.
 
+## 1b. Två typer av videor – bestäm typ först
+| Typ | Syfte | Regler | Andel | Mäts på |
+|---|---|---|---|---|
+| **Viral** | Räckvidd, nya följare, försäljning | Hela mallen (§2) och manusreglerna (§3) | ca 70–80 % | Hook rate (3 s), tittartid, delningar, sparningar, kommentarer |
+| **Varumärke/flöde** | Profilen ska se genomarbetad och trovärdig ut när någon klickar in från en viral video | Ren, snygg, rätt formulerad (§5, `claims.md`) – inget krav på hook, belöning eller delningsutlösare | ca 20–30 % | Hur flödet ser ut, profilbesök, klick till länken |
+
+Exempel: 020 Stolen vann = viral (följer mallen). 021 Ta. Använd. Häng tillbaka. = varumärke/flöde (minimalistisk loop, bara logga).
+Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
+
 ## 2. Mallen – planera baklänges, spela framlänges
 | # | Steg | Fråga | Krav |
 |---|---|---|---|
