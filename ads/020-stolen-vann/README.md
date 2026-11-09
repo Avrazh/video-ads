@@ -13,3 +13,6 @@
 
 ## v1 (18 s)
 Ingen helkroppsbild (Avraz) – uppresningen beskuren till ansikte/axlar och kapad före 8,3 s. Sprej: AI-klippet jeansjacka (uppskalat + skärpt) + AI-närbild på Wear-flaskan.
+
+## v2 (24,9 s)
+Med Elin-rösten (`assets/audio/voiceover/reset-020-stolen-elin.mp3`, 15 % snabbare). Stolen borttagen – bara hon som tar sig ut. Ärlig vinkel: "Det som bara luktar… två sprayer Reset Wear… Det som är smutsigt tvättar du." Nya närbilder (ögat öppnas, himlar med ögonen, stirrar). Sprejen: bara händerna. Mot skakningar: 25 fps, stabiliserade närbilder, mjuk slow motion, proxyfiler omkodade i 25 fps.

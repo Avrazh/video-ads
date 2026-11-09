@@ -1,0 +1,51 @@
+# 020 v2: med Elin-rösten (15 % snabbare), utan stolen – bara hon som tar sig ut. 25 fps (källorna är 25 fps),
+# stabiliserade handhållna närbilder och mjuk slow motion – mot skakningar.
+# Bygg: python3 tools/build_ad.py ads/020-stolen-vann/v2/ad.yaml
+output: ads/020-stolen-vann/v2/reset-020-v2.mp4
+format: "9:16"
+fps: 25
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.12, text_size: 62, box_opacity: 160}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/audio/voiceover/reset-020-stolen-elin.mp3, start: 0.0, end: 2.95, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-020-stolen-elin.mp3, start: 3.5, end: 7.55, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-020-stolen-elin.mp3, start: 7.95, end: 9.98, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-020-stolen-elin.mp3, start: 10.5, end: 12.65, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-020-stolen-elin.mp3, start: 13.05, end: 17.0, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-020-stolen-elin.mp3, start: 17.3, end: 19.72, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-020-stolen-elin.mp3, start: 20.3, end: 22.15, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-020-stolen-elin.mp3, start: 22.4, end: 24.6, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-020-stolen-elin.mp3, start: 24.95, end: 26.9, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-020-stolen-elin.mp3, start: 27.25, end: 29.25, tempo: 1.15}
+
+segments:
+  - {source: assets/video/footage/stock-kvinna-begravd-i-kladberg.mp4, start: 1.0, dur: 2.72, text: "Hon har inte tvättat\npå två veckor…", style: {text_size: 72}}
+  - {source: assets/video/footage/stock-kvinna-i-kladberg-ogat-narbild.mp4, start: 8.4, dur: 3.67, stabilize: true, text: "Men ärligt… hälften av högen\när inte ens smutsig."}
+  - {source: assets/video/footage/stock-kvinna-i-kladberg-inzoomning.mp4, start: 0.3, dur: 1.92, stabilize: true, text: "Den luktar bara inte\nfräscht längre."}
+  - {source: assets/video/footage/stock-kvinna-i-kladberg-inzoomning.mp4, start: 4.2, dur: 2.02, stabilize: true, text: "Så hur tar hon sig ut?", style: {text_size: 70}}
+  - {source: assets/video/footage/ai-wear-sprayar-jeansjacka.mp4, start: 0.6, dur: 3.58, crop: "crop=225:400:0:170,scale=1080:1920:flags=lanczos,unsharp=5:5:0.8", text: "Det som bara luktar…\ntvå sprayer Reset Wear."}
+  - {source: assets/video/footage/ai-wear-sprayar-jeansjacka.mp4, start: 5.75, dur: 2.25, crop: "crop=225:400:0:170,scale=1080:1920:flags=lanczos,unsharp=5:5:0.8", text: "Den tar bort dålig lukt\noch fräschar upp."}
+  - {source: assets/video/footage/stock-kvinna-tar-sig-ur-kladhog.mp4, start: 4.5, dur: 1.76, text: "Det som är smutsigt\ntvättar du."}
+  - {source: assets/video/footage/stock-kvinna-tar-sig-ur-kladhog.mp4, start: 6.9, dur: 1.2, out: 2.06, crop: "crop=640:1138:440:420", text: "Resten hänger du tillbaka\ni garderoben."}
+  - {source: assets/video/footage/stock-kvinna-i-kladberg-inzoomning.mp4, start: 7.0, dur: 1.85, stabilize: true, text: "Tagga någon som\nbor i en klädhög.", style: {text_size: 70}}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · för kläder som inte är smutsiga"
+  cta: "Beställ på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 3.04

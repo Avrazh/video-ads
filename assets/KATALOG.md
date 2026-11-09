@@ -330,3 +330,6 @@ Ej importerat: gemini_generated_video_b98f91c3 (man sover, väckarklocka 03:00, 
 | `assets/video/footage/stock-kvinna-begravd-i-kladberg.mp4` | Kvinna begravd i ett klädberg, bara ansiktet syns, stirrar in i kameran (22,7 s) | Pexels 8454418 |
 | `assets/video/footage/stock-kvinna-tar-sig-ur-kladhog.mp4` | Kvinna i klädhög (kappa, stickat) 0–7, reser sig och tittar in i kameran 7–8,3, i underkläder efter ~8,3 (använd inte) | Pexels 8454427 |
 | `assets/images/lifestyle/ai-wear-hand-sprayar-skjortor-916.jpg` | 9:16-beskärning av `ai-wear-hand-sprayar-skjortor.jpg` (Wear-flaskan, utan engelsk skylt) | |
+| `assets/video/footage/stock-kvinna-i-kladberg-inzoomning.mp4` | Kameran åker in mot henne i klädberget: blundar (0–3), tittar åt sidan (3–4), himlar med ögonen (~5), stirrar in i kameran i närbild (6–9). 25 fps | Pexels 8454420 |
+| `assets/video/footage/stock-kvinna-i-kladberg-ogat-narbild.mp4` | Extrem närbild, halva ansiktet bakom kappan, ögat öppnas ~9 s. 25 fps | Pexels 8454426 |
+| `assets/audio/voiceover/reset-020-stolen-elin.mp3` | ElevenLabs Elin, "Hon har inte tvättat på två veckor…", 29,4 s | 1zZXFGCFzACrt1XIR0I7SSujuE7HaOkQ6 |

@@ -185,6 +185,9 @@ def endcard_image(ec, W, H, logo, out):
     bg.convert('RGB').save(out)
 
 
+FPS = 30   # output frame rate; set per spec with `fps:` (use 25 for 25 fps sources to avoid judder)
+
+
 def build_segment(seg, i, W, H, logo, style, tmp):
     ov = os.path.join(tmp, f'ov{i}.png')
     text_overlay(seg.get('text', ''), ov, W, H, logo, {**style, **seg.get('style', {})})
@@ -194,11 +197,13 @@ def build_segment(seg, i, W, H, logo, style, tmp):
     cover = f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}'
     if 'image' in seg:
         # Still image with a slow push-in
-        frames = int(round(out_dur * 30))
-        ffmpeg('-loop', '1', '-framerate', '30', '-t', str(out_dur), '-i', path(seg['image']), '-loop', '1', '-i', ov,
+        frames = int(round(out_dur * FPS))
+        # zoom at 2x size, then scale down: avoids the 1-pixel jitter zoompan has at output size
+        big = f'scale={2*W}:{2*H}:force_original_aspect_ratio=increase,crop={2*W}:{2*H}:(iw-{2*W})*{fx}:(ih-{2*H})*{fy}'
+        ffmpeg('-loop', '1', '-framerate', str(FPS), '-t', str(out_dur), '-i', path(seg['image']), '-loop', '1', '-i', ov,
                '-filter_complex',
-               f"[0:v]{cover},zoompan=z='1+0.0008*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps=30,"
-               f"setsar=1,format=yuv420p[v0];[v0][1:v]overlay=0:0,format=yuv420p[v]",
+               f"[0:v]{big},zoompan=z='1+0.0008*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={2*W}x{2*H}:fps={FPS},"
+               f"scale={W}:{H}:flags=lanczos,setsar=1,format=yuv420p[v0];[v0][1:v]overlay=0:0,format=yuv420p[v]",
                '-map', '[v]', '-frames:v', str(frames), '-c:v', 'libx264', '-crf', '18', out)
         return out
     fl, cur = [], '0:v'
@@ -208,6 +213,15 @@ def build_segment(seg, i, W, H, logo, style, tmp):
         cur = f'm{j}'
     crop = seg.get('crop')
     speed = out_dur / seg['dur']
+    if seg.get('stabilize'):
+        # Two-pass vidstab on the used part of the clip (handheld footage)
+        trf = os.path.join(tmp, f'st{i}.trf')
+        ffmpeg('-ss', str(seg['start']), '-t', str(seg['dur'] + 0.1), '-i', path(seg['source']),
+               '-vf', f'vidstabdetect=shakiness=6:accuracy=15:result={trf}', '-f', 'null', '-')
+        crop = f'vidstabtransform=input={trf}:smoothing=20:zoom=4' + (',' + crop if crop else '')
+    # Slow motion: interpolate new frames instead of repeating them (repeated frames look jerky)
+    rate = (f'minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1' if speed > 1.05
+            else f'fps={FPS}')
     if seg.get('fit') == 'blur':
         # Whole frame visible at full width, centred (+ offset_y) on a blurred, darkened copy of itself
         dy = int(seg.get('offset_y', 0) * H)
@@ -215,7 +229,7 @@ def build_segment(seg, i, W, H, logo, style, tmp):
                  f'[bg][fg]overlay=0:(H-h)/2+{dy}')
     else:
         frame = cover
-    fl.append(f'[{cur}]{crop + "," if crop else ""}{frame},setsar=1,setpts=PTS*{speed:.4f},fps=30,'
+    fl.append(f'[{cur}]{crop + "," if crop else ""}{frame},setsar=1,setpts=PTS*{speed:.4f},{rate},'
               f'trim=duration={out_dur},format=yuv420p[v0];[v0][1:v]overlay=0:0,format=yuv420p[v]')
     ffmpeg('-ss', str(seg['start']), '-t', str(seg['dur'] + 0.1), '-i', path(seg['source']), '-loop', '1', '-i', ov,
            '-filter_complex', ';'.join(fl), '-map', '[v]', '-an', '-t', str(out_dur),
@@ -244,7 +258,9 @@ def assemble_voiceover(parts, out):
 
 
 def build(spec_file):
+    global FPS
     spec = yaml.safe_load(open(spec_file))
+    FPS = spec.get('fps', 30)
     W, H = FORMATS[spec.get('format', '9:16')]
     style = spec.get('style', {})
     logo = load_logo(spec)
@@ -261,9 +277,9 @@ def build(spec_file):
             dur = ec.get('duration', 4)
             out = os.path.join(tmp, 'pend.mp4')
             # minimal: perfectly still with a short fade-in (zoompan rounds to whole pixels and looks shaky)
-            vf = (f"scale={W}:{H},fps=30,fade=t=in:st=0:d=0.35:color=0xF3EFEA,format=yuv420p" if minimal else
-                  f"zoompan=z='1+0.0006*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps=30,format=yuv420p")
-            ffmpeg('-loop', '1', '-framerate', '30', '-t', str(dur), '-i', img, '-vf', vf, '-c:v', 'libx264', '-crf', '18', out)
+            vf = (f"scale={W}:{H},fps={FPS},fade=t=in:st=0:d=0.35:color=0xF3EFEA,format=yuv420p" if minimal else
+                  f"zoompan=z='1+0.0006*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},format=yuv420p")
+            ffmpeg('-loop', '1', '-framerate', str(FPS), '-t', str(dur), '-i', img, '-vf', vf, '-c:v', 'libx264', '-crf', '18', out)
             parts.append(out)
             total += dur
         lst = os.path.join(tmp, 'list.txt')
