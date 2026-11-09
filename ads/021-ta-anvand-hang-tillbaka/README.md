@@ -14,3 +14,6 @@ Byggs med eget skript (baklänges-delen stöds inte av `build_ad.py`): `python3 
 
 ## v1 (13,3 s)
 Framåt 1,15×, loggan 2,6 s på tom ställning (tonas in/ut), baklänges 1,35× ("spola tillbaka"). 25 fps, inget ljud (trendande ljud läggs på i appen).
+
+## v2 (13,3 s)
+Loggan + "Ta. Använd. Häng tillbaka." tonas in på den tomma ställningen och ligger kvar till slutet (även när han hänger tillbaka tröjan). Loggan flyttad högre upp (9 % från toppen) så den inte krockar med hans huvud. `python3 ads/021-ta-anvand-hang-tillbaka/v2/bygg.py`
