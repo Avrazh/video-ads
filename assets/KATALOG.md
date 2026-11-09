@@ -333,3 +333,4 @@ Ej importerat: gemini_generated_video_b98f91c3 (man sover, väckarklocka 03:00, 
 | `assets/video/footage/stock-kvinna-i-kladberg-inzoomning.mp4` | Kameran åker in mot henne i klädberget: blundar (0–3), tittar åt sidan (3–4), himlar med ögonen (~5), stirrar in i kameran i närbild (6–9). 25 fps | Pexels 8454420 |
 | `assets/video/footage/stock-kvinna-i-kladberg-ogat-narbild.mp4` | Extrem närbild, halva ansiktet bakom kappan, ögat öppnas ~9 s. 25 fps | Pexels 8454426 |
 | `assets/audio/voiceover/reset-020-stolen-elin.mp3` | ElevenLabs Elin, "Hon har inte tvättat på två veckor…", 29,4 s | 1zZXFGCFzACrt1XIR0I7SSujuE7HaOkQ6 |
+| `assets/audio/voiceover/reset-020-stolen-elin-v2.mp3` | ElevenLabs Elin, 020 v3-manuset (sprejmeningen omskriven, "doftar som nytvättat"), 29,9 s | 1xZdZI09_t0UlZZcSIZoZ_c9FFX5RF0qp |
