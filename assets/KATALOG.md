@@ -351,3 +351,6 @@ Ej importerat: gemini_generated_video_b98f91c3 (man sover, väckarklocka 03:00, 
 | `assets/audio/voiceover/reset-022-afterwork-elin.mp3` | ElevenLabs Elin, after work-manuset, 55,9 s | 1gYBcWSK_BNT01kkGOWvF7uB1Skk8ZXxP |
 
 Ej importerat: 6531528, 8888536 (gäng i rosa/gult), 7608905 (man i kostym), 7083630.
+| `assets/video/footage/stock-aw-rosa-har-skrattar-med-kompis.mp4` | Kvinna med rosa/blont kort hår skrattar med kompis i gul skjorta, röda muggar ("Sara"), 12 s | Pexels 8888536 |
+| `assets/video/footage/stock-aw-skaggig-man-kostym-ler.mp4` | Skäggig, flintskallig man i kostym ler vid middagsbord ("Ali") | Pexels 7608905 |
+| `assets/video/footage/stock-tvattstuga-kvinna-sitter-och-laser.mp4` | Kvinna i jeans sitter på golvet i tvättstuga framför maskinerna och läser, 12 s | Pexels 7619424 |
