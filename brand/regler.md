@@ -49,6 +49,7 @@ Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
 - **Början ger sammanhang** för den som inte känner till grejen – utan att tappa tempo.
 - **Fungerar utan ljud** (text) men bättre med ljud. Texten i bild följer rösten **ordagrant**.
 - **Text får inte täcka ansikten eller produkten.** Läsbar mot ljus bakgrund (använd textruta).
+- **Säker yta för Reels/TikTok:** text högst ~68 % av bredden, lite till vänster (knapparna sitter till höger), mellan ~13 % och ~72 % av höjden (beskrivningen täcker botten). Bryt raderna för hand – korta, jämna rader, inga ensamma ord. Slutbildens text och knapp ovanför ~75 % (`packshot_size`, `text_width` på slutbilden).
 - **Igenkänning, humor eller överraskning före produktinfo.** Produkten är lösningen, inte huvudpersonen.
 - **Volym och test slår perfektion:** gärna två varianter (t.ex. lugn/snabb) – mät hook rate (3 s), tittartid, delningar, gör mer av det som vinner (`results/log.md`).
 

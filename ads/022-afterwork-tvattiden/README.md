@@ -21,3 +21,6 @@ Sara = kvinnan med rosa hår som skrattar, Ali = skäggig man i kostym, "Tvätti
 
 ## v3 (44,8 s)
 Som v2 men all text på ~74 % av höjden (under ansiktena – händer/bord/glas), storlek 54, lite mjukare ruta. "Tvättiden." större (104) på 70 %.
+
+## v4 (44,8 s)
+Text inom säker yta för Reels/TikTok: högst 68 % av bredden, lite till vänster (bort från knapparna), på ~60 % av höjden (ovanför beskrivningsfältet), radbrytningar för hand. Slutbilden: mindre produktbild och smalare text så att knapp och garanti hamnar ovanför beskrivningen.

@@ -40,3 +40,7 @@ Allt fylls ut till valt format (beskärs från mitten).
 - `stabilize: true` per segment – tvåpass-stabilisering (vidstab) för handhållna klipp.
 - Stillbilder zoomas i dubbel storlek och skalas ner – ingen pixelhackig inzoomning.
 - Proxyfiler: koda om **utan** `-r 30`, behåll källans fps.
+
+### Säker yta för Reels/TikTok
+- `style: {text_width: 0.68, text_x: 0.46, text_y: 0.6}` – texten högst 68 % av bredden, lite till vänster (knapparna sitter till höger) och ovanför beskrivningsfältet (undvik under ~0,72).
+- Långa rader bryts automatiskt, även med manuella `\n`.
