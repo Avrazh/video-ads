@@ -335,3 +335,19 @@ Ej importerat: gemini_generated_video_b98f91c3 (man sover, väckarklocka 03:00, 
 | `assets/audio/voiceover/reset-020-stolen-elin.mp3` | ElevenLabs Elin, "Hon har inte tvättat på två veckor…", 29,4 s | 1zZXFGCFzACrt1XIR0I7SSujuE7HaOkQ6 |
 | `assets/audio/voiceover/reset-020-stolen-elin-v2.mp3` | ElevenLabs Elin, 020 v3-manuset (sprejmeningen omskriven, "doftar som nytvättat"), 29,9 s | 1xZdZI09_t0UlZZcSIZoZ_c9FFX5RF0qp |
 | `assets/video/footage/stock-man-tar-troja-fran-kladstallning.mp4` | Grå studio: blå tröja hänger ensam på vit klädställning (0–4), man kommer in, tar den, håller upp den (4–8), går ut (8–9,5), tom ställning (9,5–10,5). 25 fps | Pexels 9558216 (Drive reset-minimalist) |
+
+## Annons 022 – After work (Drive reset-afterwork 1xp3_u6t5BSNnlQA_ukk_AJL7m1uYWC2L), alla 25 fps
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `assets/video/footage/stock-aw-gang-skalar-ol.mp4` | Gäng skålar med öl vid bardisk | Pexels 5847922 |
+| `assets/video/footage/stock-aw-fest-dansgolv-rott.mp4` | Fest, dansgolv i rött ljus | Pexels 13111224 |
+| `assets/video/footage/stock-aw-kvinnor-skrattar-vid-bord.mp4` | Två kvinnor skrattar vid bord, dryck med sugrör ("Sara") | Pexels 7783126 |
+| `assets/video/footage/stock-aw-man-ler-med-ol-morkt.mp4` | Man ler med öl, mörk bar, färgljus ("Ali") | Pexels 6174527 |
+| `assets/video/footage/stock-aw-kvinna-vid-bardisk-funderar.mp4` | Kvinna vid bardisken, eftertänksam ("Johanna") | Pexels 3188950 |
+| `assets/video/footage/stock-aw-kille-bar-ol-skrattar.mp4` | Lockig kille bär ölglas till bordet, skrattar ("Marcus") | Pexels 5530029 |
+| `assets/video/footage/stock-aw-kvinna-skalar-champagne.mp4` | Kvinna ler (0–4), skålar i champagne ("Emma"), 20 s | Pexels 6396071 |
+| `assets/video/footage/stock-aw-killar-skalar-pub.mp4` | Killar skålar på pub (grön mössa) | Pexels 7083625 |
+| `assets/video/footage/stock-aw-tva-killar-skrattar-ol.mp4` | Två killar skrattar med öl | Pexels 5530014 |
+| `assets/audio/voiceover/reset-022-afterwork-elin.mp3` | ElevenLabs Elin, after work-manuset, 55,9 s | 1gYBcWSK_BNT01kkGOWvF7uB1Skk8ZXxP |
+
+Ej importerat: 6531528, 8888536 (gäng i rosa/gult), 7608905 (man i kostym), 7083630.
