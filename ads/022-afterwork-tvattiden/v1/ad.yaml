@@ -1,0 +1,63 @@
+# 022 v1: After work – "alla väntar på samma sak… Tvättiden." Elin-rösten 25 % snabbare. 25 fps.
+# Bygg: python3 tools/build_ad.py ads/022-afterwork-tvattiden/v1/ad.yaml
+output: ads/022-afterwork-tvattiden/v1/reset-022-v1.mp4
+format: "9:16"
+fps: 25
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.13, text_size: 56, box_opacity: 160}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 0.0, end: 3.9, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 4.7, end: 11.1, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 11.8, end: 17.5, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 18.25, end: 23.2, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 23.8, end: 27.92, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 28.6, end: 32.66, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 33.3, end: 37.46, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 37.85, end: 38.8, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 39.35, end: 42.48, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 43.25, end: 46.78, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 47.2, end: 49.35, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 49.98, end: 52.53, tempo: 1.25}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin.mp3, start: 52.98, end: 55.72, tempo: 1.25}
+    - {silence: 0.12}
+
+segments:
+  - {source: assets/video/footage/stock-aw-gang-skalar-ol.mp4, start: 1.5, dur: 1.62, text: "Fredag. After work.\nAlla skrattar…", style: {text_size: 68}}
+  - {source: assets/video/footage/stock-aw-fest-dansgolv-rott.mp4, start: 1.2, dur: 1.62, text: "Fredag. After work.\nAlla skrattar…", style: {text_size: 68}}
+  - {source: assets/video/footage/stock-aw-kvinnor-skrattar-vid-bord.mp4, start: 8.0, dur: 5.24, text: "Det här är Sara. Hon skrattar högst…\nmen hon har inte glömt söndag kväll."}
+  - {source: assets/video/footage/stock-aw-man-ler-med-ol-morkt.mp4, start: 4.0, dur: 4.68, text: "Ali säger att helgen är fri.\nDen är inte fri… han har en tid bokad."}
+  - {source: assets/video/footage/stock-aw-kvinna-vid-bardisk-funderar.mp4, start: 0.0, dur: 4.08, text: "Johanna har redan ställt ett larm.\nKlockan sju. Hon vet varför."}
+  - {source: assets/video/footage/stock-aw-kille-bar-ol-skrattar.mp4, start: 6.5, dur: 3.42, text: "Marcus försöker att inte tänka\npå det… det går sådär."}
+  - {source: assets/video/footage/stock-aw-kvinna-skalar-champagne.mp4, start: 0.3, dur: 3.37, text: "Emma har en plan. Hon ska vara\nförst… den här gången."}
+  - {source: assets/video/footage/stock-aw-killar-skalar-pub.mp4, start: 0.5, dur: 1.73, text: "De pratar inte om det. Men alla\nväntar på samma sak…"}
+  - {source: assets/video/footage/stock-aw-tva-killar-skrattar-ol.mp4, start: 2.5, dur: 1.72, text: "De pratar inte om det. Men alla\nväntar på samma sak…"}
+  - {source: assets/video/footage/stock-tvattstuga-kille-stirrar.mp4, start: 9.0, dur: 0.88, text: "Tvättiden.", style: {text_size: 96, text_y: 0.72}}
+  - {source: assets/video/footage/stock-kvinna-lastar-industritvatt.mp4, start: 5.0, dur: 2.62, text: "Men tänk om den inte behövde\nta hela söndagen?"}
+  - {source: assets/video/footage/ai-wear-sprayar-jeansjacka.mp4, start: 0.6, dur: 2.94, crop: "crop=225:400:0:170,scale=1080:1920:flags=lanczos,unsharp=5:5:0.8", text: "Det som bara luktar, fräschar du\nupp med Reset Wear."}
+  - {source: assets/video/footage/ai-wear-sprayar-jeansjacka.mp4, start: 2.6, dur: 1.84, crop: "crop=225:400:0:170,scale=1080:1920:flags=lanczos,unsharp=5:5:0.8", text: "Den tar bort dålig lukt\noch fräschar upp."}
+  - {source: assets/video/footage/stock-tvattstuga-kille-lakan.mp4, start: 0.5, dur: 2.16, text: "Tvätta bara det som verkligen\när smutsigt."}
+  - {source: assets/video/footage/stock-aw-tva-killar-skrattar-ol.mp4, start: 4.5, dur: 2.31, text: "Tagga kollegan som alltid\nhar en tvättid.", style: {text_size: 64}}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · färre tvättider"
+  cta: "Beställ på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  duration: 3.0

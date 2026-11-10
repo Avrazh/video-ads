@@ -1,0 +1,17 @@
+# 022 – After work: Tvättiden (Reset Wear)
+
+**Koncept:** kollegor på after work skrattar – men en mystisk röst antyder att alla väntar på samma sak. Ledtrådar per person (söndag kväll, en bokad tid, larm klockan sju, "vara först") → "Tvättiden." → Reset Wear: färre tvättider.
+
+| Steg | Innehåll |
+|---|---|
+| Belöning | Igenkänning + humor (tvättstugekulturen) |
+| Förväntan | Pusslet: vad väntar alla på? Ledtrådarna blir tydligare – svaret vid ~27 s |
+| Hook | Skål + fest + "Fredag. After work. Alla skrattar…" |
+| Delbarhet | "Tagga kollegan som alltid har en tvättid." |
+| Förtroende | Ärligt: "Tvätta bara det som verkligen är smutsigt." |
+| CTA | Slutbild Wear, "färre tvättider", resetlabs.se, 60 dagars garanti |
+
+Personer: Sara (kvinnor som skrattar), Ali (man med öl, mörkt), Johanna (kvinna vid bardisken), Marcus (killen som bär öl), Emma (kvinna som ler, champagne). "Tvättiden." = killen i tvättstugan från 016 som stirrar.
+Röst: Elin (`assets/audio/voiceover/reset-022-afterwork-elin.mp3`, 55,9 s), 25 % snabbare.
+
+## v1 (43,2 s)
