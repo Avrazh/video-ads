@@ -37,18 +37,19 @@ def font(style, size):
 
 
 def wrap(draw, text, fnt, maxw):
-    if '\n' in text:
-        return text.split('\n')
-    lines, cur = [], ''
-    for word in text.split():
-        t = (cur + ' ' + word).strip()
-        if draw.textlength(t, font=fnt) <= maxw:
-            cur = t
-        else:
-            lines.append(cur)
-            cur = word
-    lines.append(cur)
-    return lines
+    """Split on manual line breaks, then wrap any line that is still wider than maxw."""
+    out = []
+    for para in text.split('\n'):
+        cur = ''
+        for word in para.split():
+            t = (cur + ' ' + word).strip()
+            if cur and draw.textlength(t, font=fnt) > maxw:
+                out.append(cur)
+                cur = word
+            else:
+                cur = t
+        out.append(cur)
+    return out
 
 
 def load_logo(spec):
@@ -76,24 +77,26 @@ def text_overlay(text, out, W, H, logo, style):
     if text:
         size = style.get('text_size', 78)
         fnt = font('bold', size)
-        lines = wrap(d, text, fnt, int(W * 0.8))
+        # text_width: max share of the frame width (0.68 keeps clear of TikTok/Reels buttons); text_x: centre (0–1)
+        lines = wrap(d, text, fnt, int(W * style.get('text_width', 0.8)))
+        cx = W * style.get('text_x', 0.5)
         lh = int(size * 1.22)
         tw = max(d.textlength(l, font=fnt) for l in lines)
         th = lh * len(lines)
         y0, pad = int(H * style.get('text_y', 0.27)), 34
         if style.get('box_opacity', 150):
-            d.rounded_rectangle(((W - tw) / 2 - pad, y0 - pad + 4, (W + tw) / 2 + pad, y0 + th + pad - 8), 28,
+            d.rounded_rectangle((cx - tw / 2 - pad, y0 - pad + 4, cx + tw / 2 + pad, y0 + th + pad - 8), 28,
                                 fill=(0, 0, 0, style.get('box_opacity', 150)))
         if style.get('text_shadow'):   # soft drop shadow instead of a box (Instagram-style caption)
             sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
             sd = ImageDraw.Draw(sh)
             for i, line in enumerate(lines):
-                sd.text((W / 2 + 2, y0 + i * lh + 3), line, font=fnt, fill=(0, 0, 0, 200), anchor='ma')
+                sd.text((cx + 2, y0 + i * lh + 3), line, font=fnt, fill=(0, 0, 0, 200), anchor='ma')
             sh = sh.filter(ImageFilter.GaussianBlur(5))
             im.alpha_composite(sh)
             im.alpha_composite(sh)
         for i, line in enumerate(lines):
-            d.text((W / 2, y0 + i * lh), line, font=fnt, fill='white', anchor='ma')
+            d.text((cx, y0 + i * lh), line, font=fnt, fill='white', anchor='ma')
     im.save(out)
 
 
@@ -133,10 +136,10 @@ def endcard_minimal(ec, W, H, logo, out):
     y += fh + int(H * 0.045)
     d = ImageDraw.Draw(im)
     if ec.get('tagline'):
-        d.text((W / 2, y), ec['tagline'], font=fitted(d, ec['tagline'], 'bold', 64, W * 0.86), fill=ink, anchor='ma')
+        d.text((W / 2, y), ec['tagline'], font=fitted(d, ec['tagline'], 'bold', 64, W * ec.get('text_width', 0.86)), fill=ink, anchor='ma')
         y += 92
     if ec.get('offer'):
-        d.text((W / 2, y), ec['offer'], font=fitted(d, ec['offer'], 'medium', 42, W * 0.86), fill=soft, anchor='ma')
+        d.text((W / 2, y), ec['offer'], font=fitted(d, ec['offer'], 'medium', 42, W * ec.get('text_width', 0.86)), fill=soft, anchor='ma')
         y += 90
     if ec.get('cta'):
         f = font('semibold', 46)

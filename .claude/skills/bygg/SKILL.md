@@ -28,6 +28,7 @@ Läs `brand/regler.md` §4–§6 och `tools/README.md`. Svara på svenska.
 - Bild per fras, ny bild var 1–2 s, bilden matchar ordet, ingen flaska före lösningen, text över tom yta (`style: {text_y: …}`).
 - Slutbild: `endcard: {style: minimal, packshot, packshot_size?, tagline: "Tar bort dålig lukt och fräschar upp.", offer, cta, footer: "60 dagars pengarna-tillbaka-garanti", duration}`. CTA-rösten får ligga över slutbilden.
 - Stil: `{watermark: false, text_y: 0.62, text_size: 56–64, box_opacity: 150–170}`. Aldrig `audio.sfx`.
+- Säker yta (Reels/TikTok): `style: {text_width: 0.68, text_x: 0.46, text_y: 0.6}`, radbrytningar för hand; slutbilden `text_width: 0.64, packshot_size: [0.58, 0.28]`. Kontrollera en bildruta med röda marginaler (vänster 6 %, höger 16 %, botten 25 %).
 - Mot skakningar: `fps: 25` om källorna är 25 fps, `stabilize: true` på handhållna klipp, undvik kraftig slow motion (<0,6×).
 
 ## 5. Bygg och granska
