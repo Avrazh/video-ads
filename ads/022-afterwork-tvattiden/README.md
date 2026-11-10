@@ -15,3 +15,6 @@ Personer: Sara (kvinnor som skrattar), Ali (man med öl, mörkt), Johanna (kvinn
 Röst: Elin (`assets/audio/voiceover/reset-022-afterwork-elin.mp3`, 55,9 s), 25 % snabbare.
 
 ## v1 (43,2 s)
+
+## v2 (44,8 s)
+Sara = kvinnan med rosa hår som skrattar, Ali = skäggig man i kostym, "Tvättiden." + "hela söndagen" = kvinna i jeans som sitter på golvet i tvättstugan och läser (nytt klipp). Killen från 016 (stirrar/bär lakan) borttagen – "Tvätta bara det som är smutsigt" = kvinna som lastar industritvätt. Rösten 20 % snabbare.
