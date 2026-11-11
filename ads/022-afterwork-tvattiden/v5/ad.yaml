@@ -1,0 +1,63 @@
+# 022 v5: utan namn – snabbt bildspel med ansikten, "De här har en sak gemensamt… Tvättiden." Ny Elin-röst, 25 % snabbare.
+# Text inom säker yta för Reels/TikTok. 25 fps.
+# Bygg: python3 tools/build_ad.py ads/022-afterwork-tvattiden/v5/ad.yaml
+output: ads/022-afterwork-tvattiden/v5/reset-022-v5.mp4
+format: "9:16"
+fps: 25
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.60, text_size: 52, text_width: 0.68, text_x: 0.46, box_opacity: 140}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3, start: 0.0, end: 2.55, tempo: 1.25}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3, start: 3.0, end: 4.75, tempo: 1.25}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3, start: 5.45, end: 6.68, tempo: 1.25}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3, start: 7.15, end: 8.52, tempo: 1.25}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3, start: 8.85, end: 10.22, tempo: 1.25}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3, start: 10.8, end: 13.52, tempo: 1.25}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3, start: 14.05, end: 17.42, tempo: 1.25}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3, start: 17.85, end: 22.45, tempo: 1.25}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3, start: 22.85, end: 25.48, tempo: 1.25}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3, start: 25.88, end: 28.65, tempo: 1.25}
+    - {silence: 0.1}
+
+segments:
+  - {source: assets/video/footage/stock-aw-gang-skalar-ol.mp4, start: 1.5, dur: 0.54, text: "De här har en sak\ngemensamt."}
+  - {source: assets/video/footage/stock-aw-rosa-har-skrattar-med-kompis.mp4, start: 0.5, dur: 0.54, text: "De här har en sak\ngemensamt."}
+  - {source: assets/video/footage/stock-aw-skaggig-man-kostym-ler.mp4, start: 0.5, dur: 0.54, text: "De här har en sak\ngemensamt."}
+  - {source: assets/video/footage/stock-aw-kille-bar-ol-skrattar.mp4, start: 6.5, dur: 0.52, text: "De här har en sak\ngemensamt."}
+  - {source: assets/video/footage/stock-aw-kvinna-vid-bardisk-funderar.mp4, start: 0.5, dur: 0.5, text: "De väntar på något…"}
+  - {source: assets/video/footage/stock-aw-kvinna-skalar-champagne.mp4, start: 0.3, dur: 0.5, text: "De väntar på något…"}
+  - {source: assets/video/footage/stock-aw-killar-skalar-pub.mp4, start: 0.5, dur: 0.5, text: "De väntar på något…"}
+  - {source: assets/video/footage/stock-aw-man-ler-med-ol-morkt.mp4, start: 4.0, dur: 0.54, text: "Alla tänker på det."}
+  - {source: assets/video/footage/stock-aw-fest-dansgolv-rott.mp4, start: 1.2, dur: 0.54, text: "Alla tänker på det."}
+  - {source: assets/video/footage/stock-aw-tva-killar-skrattar-ol.mp4, start: 2.5, dur: 0.6, text: "Ingen pratar om det."}
+  - {source: assets/video/footage/stock-aw-kvinnor-skrattar-vid-bord.mp4, start: 8.0, dur: 0.6, text: "Ingen pratar om det."}
+  - {source: assets/video/footage/stock-tvattstuga-kvinna-sitter-och-laser.mp4, start: 1.0, dur: 1.2, text: "Tvättiden.", style: {text_size: 96}}
+  - {source: assets/video/footage/stock-tvattstuga-kvinna-sitter-och-laser.mp4, start: 4.0, dur: 2.28, text: "Men tänk om den kom\nlite mer sällan?"}
+  - {source: assets/video/footage/ai-wear-sprayar-jeansjacka.mp4, start: 0.6, dur: 2.8, crop: "crop=225:400:0:170,scale=1080:1920:flags=lanczos,unsharp=5:5:0.8", text: "Det som bara luktar,\nfräschar du upp\nmed Reset Wear."}
+  - {source: assets/video/footage/ai-wear-sprayar-jeansjacka.mp4, start: 3.2, dur: 1.89, crop: "crop=225:400:0:170,scale=1080:1920:flags=lanczos,unsharp=5:5:0.8", text: "Den tar bort dålig lukt,\nfräschar upp… och doftar\nsom nytvättat."}
+  - {source: assets/video/footage/ai-wear-sprayar-jeansjacka.mp4, start: 5.9, dur: 1.89, crop: "crop=225:400:0:170,scale=1080:1920:flags=lanczos,unsharp=5:5:0.8", text: "Den tar bort dålig lukt,\nfräschar upp… och doftar\nsom nytvättat."}
+  - {source: assets/video/footage/stock-kvinna-lastar-industritvatt.mp4, start: 5.0, dur: 2.2, text: "Tvätta bara det\nsom verkligen\när smutsigt."}
+  - {source: assets/video/footage/stock-aw-tva-killar-skrattar-ol.mp4, start: 4.5, dur: 2.32, text: "Tagga kollegan\nsom alltid har\nen tvättid."}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · doftar som nytvättat"
+  cta: "Beställ på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  text_width: 0.64
+  packshot_size: [0.58, 0.28]
+  duration: 3.0
