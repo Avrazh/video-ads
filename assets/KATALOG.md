@@ -354,3 +354,4 @@ Ej importerat: 6531528, 8888536 (gäng i rosa/gult), 7608905 (man i kostym), 708
 | `assets/video/footage/stock-aw-rosa-har-skrattar-med-kompis.mp4` | Kvinna med rosa/blont kort hår skrattar med kompis i gul skjorta, röda muggar ("Sara"), 12 s | Pexels 8888536 |
 | `assets/video/footage/stock-aw-skaggig-man-kostym-ler.mp4` | Skäggig, flintskallig man i kostym ler vid middagsbord ("Ali") | Pexels 7608905 |
 | `assets/video/footage/stock-tvattstuga-kvinna-sitter-och-laser.mp4` | Kvinna i jeans sitter på golvet i tvättstuga framför maskinerna och läser, 12 s | Pexels 7619424 |
+| `assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3` | ElevenLabs Elin, kort after work-manus utan namn, 28,8 s | 1SvUjtAWPElOsIi9nHPwbZ7fN5CcjcwjM |

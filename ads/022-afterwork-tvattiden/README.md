@@ -24,3 +24,6 @@ Som v2 men all text på ~74 % av höjden (under ansiktena – händer/bord/glas)
 
 ## v4 (44,8 s)
 Text inom säker yta för Reels/TikTok: högst 68 % av bredden, lite till vänster (bort från knapparna), på ~60 % av höjden (ovanför beskrivningsfältet), radbrytningar för hand. Slutbilden: mindre produktbild och smalare text så att knapp och garanti hamnar ovanför beskrivningen.
+
+## v5 (23,5 s)
+Nytt manus utan namn (ny Elin-röst `reset-022-afterwork-elin-v2.mp3`, 25 % snabbare): "De här har en sak gemensamt. De väntar på något… Alla tänker på det. Ingen pratar om det. Tvättiden. Men tänk om den kom lite mer sällan? … och doftar som nytvättat. Tvätta bara det som verkligen är smutsigt. Tagga kollegan som alltid har en tvättid." Snabbt bildspel med ett nytt ansikte ca var halvsekund de första 6 s. Text inom säker yta.
