@@ -27,3 +27,6 @@ Text inom säker yta för Reels/TikTok: högst 68 % av bredden, lite till vänst
 
 ## v5 (23,5 s)
 Nytt manus utan namn (ny Elin-röst `reset-022-afterwork-elin-v2.mp3`, 25 % snabbare): "De här har en sak gemensamt. De väntar på något… Alla tänker på det. Ingen pratar om det. Tvättiden. Men tänk om den kom lite mer sällan? … och doftar som nytvättat. Tvätta bara det som verkligen är smutsigt. Tagga kollegan som alltid har en tvättid." Snabbt bildspel med ett nytt ansikte ca var halvsekund de första 6 s. Text inom säker yta.
+
+## v6 (26,5 s)
+Som v5 plus två textrader (bara text, ingen ny röst): efter "Tvättiden." en konkret rad "Tvättstuga B. Söndag 07–10." (1,3 s, kvinnan i tvättstugan) så att igenkänningen blir skarpare, och efter taggningen "Eller den som aldrig tömmer maskinen." (1,7 s, killarna som skrattar) – en vassare delningsutlösare med två mottagare.
