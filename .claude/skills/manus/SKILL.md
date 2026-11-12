@@ -23,7 +23,7 @@ Läs först `brand/regler.md` (hela) och `brand/claims.md`. Kolla `brand/ideer.m
    | 6. CTA | Röst: "Beställ … idag." Text: resetlabs.se |
 
 3. **Skriv manuset** rad för rad med bild och röst (tabell: tid · bild · röst · text i bild). Sikta på 20–30 s.
-4. **Kontrollera mot manusreglerna** (`regler.md` §3): fråga först, det tittaren försökt, löfte inom 5 s, myt som vänds, konkret tal, numrerade steg, levande verb, "spara/skicka + skäl", ny anledning att stanna var 5–10 s. Säg vilka som används och vilka som saknas.
+4. **Kontrollera mot manusreglerna** (`regler.md` §3): fråga först, det tittaren försökt, löfte inom 5 s, myt som vänds, konkret tal, numrerade steg, levande verb, "spara/skicka + skäl", ny anledning att stanna var 5–10 s, fråga 2 direkt efter svaret på fråga 1 (regel 12). Säg vilka som används och vilka som saknas.
 5. **Kontrollera förbuden** (`regler.md` §5, `claims.md`): "Tar bort dålig lukt och fräschar upp", inget pris, ingen webbadress i rösten, ingen "Just reset", inga miljöord, inga hälsopåståenden, Reset syns inte före sin tur.
 6. **ElevenLabs-text** i ett kodblock, talspråk, produktnamn inne i meningen, + fonetisk reservrad (`Ri-sett Moov …` / `Ri-sett Wär …`) + inställningar.
 7. **Inspelningslista:** vad som redan finns (fil i `assets/` eller Drive) och vad Avraz behöver filma eller hämta (1–3 s per klipp, 9:16, ingen flaska före lösningen, ingen text i bild).
