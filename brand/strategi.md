@@ -37,3 +37,7 @@ Folk delar inte för att något är informativt, utan för att det knyter an til
 
 ## 5–6. Förtroende och CTA (vårt tillägg)
 Lukt syns inte – beviset är en reaktion, ett blindtest, grundaren i bild eller 60 dagars pengarna-tillbaka-garanti. Avsluta med slutbild resetlabs.se, "Länk i bion 👆", kod/knapp i annonser.
+
+
+## Sälj efteråt (2026-11-12)
+Folk köper inte produkten utan versionen av sig själva efteråt ("Nike säljer inte skor, Nike säljer motivation"). Reset säljer inte en spray – det säljer kavajen som alltid är redo, skorna du tar av dig utan en tanke och söndagen tillbaka. Känslan öppnar plånboken, logiken skriver kvittot. Se `regler.md` §3 regel 13.
