@@ -355,3 +355,11 @@ Ej importerat: 6531528, 8888536 (gäng i rosa/gult), 7608905 (man i kostym), 708
 | `assets/video/footage/stock-aw-skaggig-man-kostym-ler.mp4` | Skäggig, flintskallig man i kostym ler vid middagsbord ("Ali") | Pexels 7608905 |
 | `assets/video/footage/stock-tvattstuga-kvinna-sitter-och-laser.mp4` | Kvinna i jeans sitter på golvet i tvättstuga framför maskinerna och läser, 12 s | Pexels 7619424 |
 | `assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3` | ElevenLabs Elin, kort after work-manus utan namn, 28,8 s | 1SvUjtAWPElOsIi9nHPwbZ7fN5CcjcwjM |
+
+### 022 v7 After work (Drive `video/Reset After Work`, 2026-11-12)
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `assets/video/footage/stock-kvinna-finger-mot-lappar-hemlighet.mp4` | Kvinna i orange tröja, fingret mot läpparna, ler mot kameran ("hemlighet/knep"), lutar sig fram 4–9 s. 1080×1920, 25 fps, 12 s | Pexels 8627837 (1wA0gGLRVLrQyOewchZu5kMYywbc6zLj6) |
+| `assets/images/lifestyle/ref-bokningstavla-tvattstuga.jpg` | Klassisk bokningstavla med låscylindrar ("Tvättpass 1 07.00–10.00") på suddig mörk bakgrund, 1080×1920. Original bara 352×378 | bokningstavla1.webp (115ksFptlzjKkNSwnMUgBYZNEpUHSIy6L) – ⚠️ kolla källa/rättigheter |
+| `assets/audio/voiceover/reset-022-afterwork-elin-v3.mp3` | Elin, manus med "Det finns ett knep för att boka tvättstugan mer sällan", 34,7 s | ElevenLabs_2026-11-12T00_09_45 (1w-RrCBERK2s9tcC1YjY4xaLoExxoOCcK) |
+Ej importerat: Pexels 8943970 (familj vid fönster viskar), pexels-karola-g-8004807.jpg och pexels-yaroslav-shuraev-5085562.jpg (viskande vänninor).
