@@ -20,7 +20,7 @@ Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
 | # | Steg | Fråga | Krav |
 |---|---|---|---|
 | 1 | **Belöning** | Vad ska tittaren uppleva – och levererar *Reset* det? | Värde även om hen aldrig köper. Fyra sorter: **igenkänning** ("det där är jag"), **kunskap** ("det visste jag inte"), **nytta/tips** ("det ska jag testa"), **underhållning** (humor, chock, spänning). Minst två sorter. Att bara visa problemet är uppbyggnad, inte belöning |
-| 2 | **Förväntan** | Vad får dem att vilja nå dit? | En öppen fråga i början som besvaras först i slutet ("vänta…", "nummer 5 tar 5 sekunder") |
+| 2 | **Förväntan** | Vad får dem att vilja nå dit? | En öppen fråga i början som besvaras först i slutet ("vänta…", "nummer 5 tar 5 sekunder"). Besvaras fråga 1 tidigt måste fråga 2 öppnas direkt (se §3 regel 12) |
 | 3 | **Hook (0–3 s)** | Vad får dem att sluta scrolla? | Rörelse + nyfikenhet/igenkänning inom 0,5 s, text från första bildrutan, starkaste bilden först |
 | 4 | **Delbarhet** | Vem skickar man den till, och varför? | En utlösare i bild: "skicka till…", "tagga…", "visste du…?", något att säga emot. Kan vi inte svara är idén inte färdig |
 | 5 | **Förtroende** | Varför ska de tro på det? | Lukt syns inte: en äkta reaktion, ett blindtest, grundaren i bild, sanna fakta (vattenhalt, Made in Sweden), 60 dagars garanti |
@@ -40,6 +40,7 @@ Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
 9. **Levande verb och bilder** ("äter upp", "sitter kvar i tyget") i stället för abstrakta ord.
 10. **Avsluta med "spara/skicka" + ett skäl:** "Spara den här till nästa gång skorna luktar."
 11. **En ny anledning att stanna var 5–10 s:** fråga, löfte, fakta, tal, nästa steg. Kolla manuset rad för rad.
+12. **Fråga 2 direkt efter svaret på fråga 1:** när första frågan besvaras (avslöjandet) ska nästa öppna fråga eller löfte komma i samma andetag – högst ca 1 s senare, helst nästa mening. Annars finns inget kvar att vänta på och folk scrollar vidare. Exempel (022): "Tvättiden." → direkt "Det finns ett knep för att boka tvättstugan mer sällan." Svaret på fråga 2 kommer först några sekunder senare (Reset).
 
 ## 4. Klipp- och bildregler
 - **Kort och snabbt:** 7–30 s, ny bild var 1–2 s, inga döda sekunder. Slutet får gärna loopa mot början.
