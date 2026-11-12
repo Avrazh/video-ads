@@ -30,3 +30,6 @@ Nytt manus utan namn (ny Elin-röst `reset-022-afterwork-elin-v2.mp3`, 25 % snab
 
 ## v6 (26,5 s)
 Som v5 plus två textrader (bara text, ingen ny röst): efter "Tvättiden." en konkret rad "Tvättstuga B. Söndag 07–10." (1,3 s, kvinnan i tvättstugan) så att igenkänningen blir skarpare, och efter taggningen "Eller den som aldrig tömmer maskinen." (1,7 s, killarna som skrattar) – en vassare delningsutlösare med två mottagare.
+
+## v7 (29,2 s)
+Ny röst (`reset-022-afterwork-elin-v3.mp3`, 25 % snabbare) med fråga 2 direkt efter "Tvättiden." (regel 12): "Det finns ett knep för att boka tvättstugan mer sällan. Fråga dig själv: är det smutsigt… eller luktar det bara?" Bokningstavlan (låscylindrar) på "Tvättiden." + "Tvättstuga B. Söndag 07–10.", kvinna med fingret mot läpparna på knepet, Avraz som granskar en rock på "Är det smutsigt…", kvinna som luktar på ulltröja på "…eller luktar det bara?". Resten som v6.
