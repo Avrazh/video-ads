@@ -41,6 +41,15 @@ Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
 10. **Avsluta med "spara/skicka" + ett skäl:** "Spara den här till nästa gång skorna luktar."
 11. **En ny anledning att stanna var 5–10 s:** fråga, löfte, fakta, tal, nästa steg. Kolla manuset rad för rad.
 12. **Fråga 2 direkt efter svaret på fråga 1:** när första frågan besvaras (avslöjandet) ska nästa öppna fråga eller löfte komma i samma andetag – högst ca 1 s senare, helst nästa mening. Annars finns inget kvar att vänta på och folk scrollar vidare. Exempel (022): "Tvättiden." → direkt "Det finns ett knep för att boka tvättstugan mer sällan." Svaret på fråga 2 kommer först några sekunder senare (Reset).
+13. **Sälj efteråt, inte sprayen.** Beskriv inte vad Reset *är* – visa vad det *gör med dig*: hur livet känns efteråt. Måla upp bilden och låt tittaren leva i den några sekunder. **Känslan öppnar plånboken, logiken skriver kvittot:** känsla först, fakta (COSMOS, garanti, vattenhalt) efteråt som bekräftelse. Fråga för varje manus: *Vilket "efteråt" säljer den här videon?* Efteråt-bilden får aldrig bli ett hälsopåstående (Night: "nybäddad säng" – inte "du sover bättre").
+
+   | Produkt | Inte | Utan (efteråt) |
+   |---|---|---|
+   | Wear | En klädspray | Att kliva in i rummet i kavajen och veta att du luktar gott |
+   | Move | Skospray | Att ta av dig skorna hos svärmor utan en tanke |
+   | Home | Soffspray | Att gästen kliver in och säger "vad gott det luktar här" |
+   | Night | Lavendelspray | Känslan av en nybäddad säng – varje kväll |
+   | Reset | Färre tvättar | Söndagen tillbaka |
 
 ## 4. Klipp- och bildregler
 - **Kort och snabbt:** 7–30 s, ny bild var 1–2 s, inga döda sekunder. Slutet får gärna loopa mot början.
