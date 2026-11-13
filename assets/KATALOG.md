@@ -366,3 +366,8 @@ Ej importerat: Pexels 8943970 (familj vid fönster viskar), pexels-karola-g-8004
 
 ### 024 Lök i skorna (Drive `video/Reset move`, 2026-11-13)
 | `assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3` | Elin, "Du googlade luktande skor… Tips ett–sex… Beställ Reset Move idag.", 36,1 s | ElevenLabs_2026-11-13T19_00_41 (1CuZtPNna--_vZh9wNviWiOJ0L88DPj7G) |
+
+### Drive `video/ai videos` (1kZZLUwQNp1dfyf3AFfWGxeWT3sxMbL7y, 2026-11-13)
+| `assets/video/footage/ai-man-kavaj-i-tvattmaskin-tar-ut.mp4` | AI: man stoppar svart kavaj i tvättmaskinen (0–4 s), tar ut och håller upp den (5–7 s). 24 fps, 7 s | openart-video_1791066915428 (1YGr33IlvAvGVpAT6RpO5j6Yalbr7PjA7) |
+| `assets/video/footage/ai-kvinna-hall-sprayar-kavaj.mp4` | AI: kvinna i hallen tar fram mörk kavaj och sprayar den. Uppskalad från 484×846, 5 s | openart-cgt-20260929054317 (1688LkUFat7D8cA_TrgQKWS8oOhLUzpUE) |
+Ej importerat ännu: jeans i frysen (180HysV4…), kvinna sprayar sneakers (1tyFrTI…), UGC-kvinnor som pratar med flaskan (1SPAMUsk…, 1gkDSBHu… – använd inte som kundomdömen), kvinna med kavaj 16:9 (1DWkc0ha…), sedlar i tvättmaskinen (1pWBAk3r…, finns redan som `ai-pengar-snurrar-i-tvattmaskin.mp4`).

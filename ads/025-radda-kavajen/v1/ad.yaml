@@ -1,0 +1,35 @@
+# 025 v1: Rädda kavajen – "Kavajen luktar efter festen… så den åker i tvättmaskinen?" → STOPP → den är inte smutsig, den luktar bara → Reset Wear.
+# Bara text (ingen röst) – trendande ljud läggs på i appen. AI-klipp från Drive "ai videos" + Avraz egna kavajklipp. Text inom säker yta.
+# Bygg: python3 tools/build_ad.py ads/025-radda-kavajen/v1/ad.yaml
+output: ads/025-radda-kavajen/v1/reset-025-v1.mp4
+format: "9:16"
+fps: 25
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.60, text_size: 60, text_width: 0.68, text_x: 0.46, box_opacity: 140}
+
+segments:
+  # HOOK – inre mening: "Den luktar efter festen… måste jag tvätta den?"
+  - {source: assets/video/footage/ai-man-kavaj-i-tvattmaskin-tar-ut.mp4, start: 0.0, dur: 1.7, text: "Kavajen luktar\nefter festen…"}
+  - {source: assets/video/footage/ai-man-kavaj-i-tvattmaskin-tar-ut.mp4, start: 1.7, dur: 1.7, text: "…så den åker\ni tvättmaskinen?"}
+  - {source: assets/video/footage/stock-kvinna-kostym-stopphand.mp4, start: 0.2, dur: 1.3, text: "STOPP.", style: {text_size: 110}}
+  # SVARET + FRÅGA 2 direkt
+  - {source: assets/video/footage/ai-man-kavaj-i-tvattmaskin-tar-ut.mp4, start: 5.4, dur: 1.6, text: "Den är inte smutsig.\nDen luktar bara."}
+  - {source: assets/video/footage/ai-kvinna-hall-sprayar-kavaj.mp4, start: 0.0, dur: 1.8, text: "Så håller du den\nfräsch utan tvätt:"}
+  # LÖSNINGEN – Avraz egna klipp
+  - {source: assets/video/footage/avraz-wear-marinbla-sprayar.mp4, start: 3.4, dur: 1.8, text: "Två sprayer\nReset Wear."}
+  - {source: assets/video/footage/avraz-wear-beige-luktar-och-sprayar.mp4, start: 2.4, dur: 2.0, text: "Tar bort dålig lukt\noch fräschar upp."}
+  # EFTERÅT
+  - {source: assets/video/footage/avraz-wear-beige-over-axeln-ler.mp4, start: 0.6, dur: 2.0, text: "Kavajen är redo.\nIgen."}
+  # DELNING
+  - {source: assets/video/footage/stock-aw-skaggig-man-kostym-ler.mp4, start: 1.0, dur: 2.2, text: "Skicka till den som\ntvättar sin kavaj."}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · doftar som nytvättat"
+  cta: "Beställ på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  text_width: 0.64
+  packshot_size: [0.58, 0.28]
+  duration: 3.0
