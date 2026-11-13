@@ -29,3 +29,6 @@
 | 16,1–18,1 | Provar skor på bänken i strumpor | Nu tar jag av mig skorna var som helst. |
 | 18,1–20,1 | Knyter vita sneakers | Tagga den som har provat allt. |
 | 20,1–23,1 | Slutbild MOVE | |
+
+## v2 (25,6 s)
+Med Elin-röst (`reset-024-lok-i-skorna-elin.mp3`, 36,1 s) 30 % snabbare och korta pauser, så att tempot blir som i v1 (ny bild var ~1,5–2 s). Texten följer rösten ordagrant ("Du googlade 'luktande skor'…", "Och nu luktar skorna… lök och fot."). "Beställ Reset Move idag." ligger över slutbilden.

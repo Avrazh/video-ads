@@ -363,3 +363,6 @@ Ej importerat: 6531528, 8888536 (gäng i rosa/gult), 7608905 (man i kostym), 708
 | `assets/images/lifestyle/ref-bokningstavla-tvattstuga.jpg` | Klassisk bokningstavla med låscylindrar ("Tvättpass 1 07.00–10.00") på suddig mörk bakgrund, 1080×1920. Original bara 352×378 | bokningstavla1.webp (115ksFptlzjKkNSwnMUgBYZNEpUHSIy6L) – ⚠️ kolla källa/rättigheter |
 | `assets/audio/voiceover/reset-022-afterwork-elin-v3.mp3` | Elin, manus med "Det finns ett knep för att boka tvättstugan mer sällan", 34,7 s | ElevenLabs_2026-11-12T00_09_45 (1w-RrCBERK2s9tcC1YjY4xaLoExxoOCcK) |
 Ej importerat: Pexels 8943970 (familj vid fönster viskar), pexels-karola-g-8004807.jpg och pexels-yaroslav-shuraev-5085562.jpg (viskande vänninor).
+
+### 024 Lök i skorna (Drive `video/Reset move`, 2026-11-13)
+| `assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3` | Elin, "Du googlade luktande skor… Tips ett–sex… Beställ Reset Move idag.", 36,1 s | ElevenLabs_2026-11-13T19_00_41 (1CuZtPNna--_vZh9wNviWiOJ0L88DPj7G) |
