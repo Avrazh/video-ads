@@ -51,6 +51,15 @@ Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
    | Night | Lavendelspray | Känslan av en nybäddad säng – varje kväll |
    | Reset | Färre tvättar | Söndagen tillbaka |
 
+   **Hooken säger tittarens inre mening.** Skriv ner meningen tittaren tänker men aldrig säger högt, och börja videon med den (eller nära den) – då känns det som att videon läser tankarna. Fråga: *Vem vill tittaren vara – och hjälper Reset hen att bli det?* Träffa en tanke som redan finns; skapa aldrig skam eller rädsla som inte fanns (aldrig "du luktar" – Meta/TikTok stoppar också annonser som spelar på osäkerhet).
+
+   | Inre mening | Vem man vill vara | Så talar vi till det |
+   |---|---|---|
+   | "Luktar jag? Märker de det?" | Trygg nära andra | Kavajen som alltid är redo |
+   | "Jag hinner inte – tvättstugan igen…" | Har koll och tid över | Söndagen tillbaka |
+   | "Jag borde tvätta… men den är ju inte smutsig." | Gör smarta val, slösar inte | "Tvätta bara det som verkligen är smutsigt" |
+   | "Det ska vara fint när folk kommer hem till oss." | Den omtänksamma värden | "Vad gott det luktar här" |
+
 ## 4. Klipp- och bildregler
 - **Kort och snabbt:** 7–30 s, ny bild var 1–2 s, inga döda sekunder. Slutet får gärna loopa mot början.
 - **Bilden matchar ordet:** det som sägs syns samtidigt (t.ex. fem fingrar exakt på "fem tips", bikarbonat på "häll i bikarbonat").
