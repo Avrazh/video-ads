@@ -1,0 +1,38 @@
+# 024 v1: "POV: du googlade 'luktande skor'" – internets huskurer (lök, bikarbonat, tidningspapper, sulan, vädra) → "Tips 6 hittar du inte på Google" → Reset Move.
+# Bara text (ingen röst) – trendande ljud läggs på i appen. Allt material fanns redan. Text inom säker yta.
+# Bygg: python3 tools/build_ad.py ads/024-lok-i-skorna/v1/ad.yaml
+output: ads/024-lok-i-skorna/v1/reset-024-v1.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.60, text_size: 60, text_width: 0.68, text_x: 0.46, box_opacity: 140}
+
+segments:
+  # HOOK – inre mening: "jag har testat allt"
+  - {source: assets/video/footage/ai-hook-lok-i-skorna.mp4, start: 0.3, dur: 1.8, text: "POV: du googlade\n\"luktande skor\""}
+  - {source: assets/video/footage/ai-hook-lok-i-skorna.mp4, start: 4.2, dur: 1.5, text: "Tips 1:\nlök i skorna."}
+  - {source: assets/video/footage/ai-bikarbonat-halls-i-sko.mp4, start: 3.0, dur: 1.3, text: "Tips 2:\nbikarbonat."}
+  - {image: assets/images/lifestyle/ai-move-tidningspapper-i-loparskor.jpg, dur: 1.2, text: "Tips 3:\ntidningspapper."}
+  - {image: assets/images/lifestyle/ai-move-sula-lyfts-ur-loparsko.jpg, dur: 1.2, text: "Tips 4:\nta ut sulan."}
+  - {source: assets/video/footage/stock-sneakers-vadras-i-graset.mp4, start: 5.0, dur: 1.2, text: "Tips 5:\nvädra."}
+  - {source: assets/video/footage/ai-hook-lok-i-skorna.mp4, start: 5.8, dur: 1.7, text: "Nu luktar skorna\nlök OCH fot."}
+  # FRÅGA 2 direkt
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 0.0, dur: 1.6, text: "Tips 6 hittar du\ninte på Google."}
+  # LÖSNINGEN
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 3.2, dur: 1.7, text: "Två sprayer\nReset Move."}
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 8.3, dur: 1.5, text: "Tar bort dålig lukt\noch fräschar upp."}
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 26.0, dur: 1.4, text: "Tar bort dålig lukt\noch fräschar upp."}
+  # EFTERÅT
+  - {source: assets/video/footage/stock-provar-skor-pa-banken.mp4, start: 4.0, dur: 2.0, text: "Nu tar jag av mig\nskorna var som helst."}
+  # DELNING
+  - {source: assets/video/footage/stock-knyter-vita-sneakers.mp4, start: 1.2, dur: 2.0, text: "Tagga den som\nhar provat allt."}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-move-hand-sprayar-sneakers.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "MOVE · för skor och träningskläder"
+  cta: "Beställ på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  text_width: 0.64
+  packshot_size: [0.58, 0.28]
+  duration: 3.0
