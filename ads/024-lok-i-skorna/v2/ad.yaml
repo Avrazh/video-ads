@@ -1,0 +1,77 @@
+# 024 v2: med Elin-röst (reset-024-lok-i-skorna-elin.mp3), 30 % snabbare så att tempot blir som i v1. Texten följer rösten ordagrant.
+# Bygg: python3 tools/build_ad.py ads/024-lok-i-skorna/v2/ad.yaml
+output: ads/024-lok-i-skorna/v2/reset-024-v2.mp4
+format: "9:16"
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.60, text_size: 60, text_width: 0.68, text_x: 0.46, box_opacity: 140}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 0, end: 2.55, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 2.98, end: 3.84, tempo: 1.3}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 4.08, end: 5.32, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 5.75, end: 6.48, tempo: 1.3}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 6.8, end: 7.92, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 8.25, end: 9.08, tempo: 1.3}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 9.38, end: 10.42, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 10.8, end: 11.66, tempo: 1.3}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 11.97, end: 13.17, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 13.55, end: 14.36, tempo: 1.3}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 14.63, end: 15.31, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 15.71, end: 17.29, tempo: 1.3}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 17.66, end: 19.25, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 19.72, end: 22.33, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 22.74, end: 24.7, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 25.05, end: 26.6, tempo: 1.3}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 26.92, end: 27.97, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 28.43, end: 29.81, tempo: 1.3}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 30.16, end: 31.32, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 31.79, end: 33.81, tempo: 1.3}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3, start: 34.03, end: 35.92, tempo: 1.3}
+
+segments:
+  - {source: assets/video/footage/ai-hook-lok-i-skorna.mp4, start: 0.3, dur: 2.082, text: "Du googlade\n\"luktande skor\"…"}
+  - {source: assets/video/footage/ai-hook-lok-i-skorna.mp4, start: 4.2, dur: 1.795, text: "Tips 1:\nlök i skorna."}
+  - {source: assets/video/footage/ai-bikarbonat-halls-i-sko.mp4, start: 2.6, dur: 1.603, text: "Tips 2:\nbikarbonat."}
+  - {image: assets/images/lifestyle/ai-move-tidningspapper-i-loparskor.jpg, dur: 1.618, text: "Tips 3:\ntidningspapper."}
+  - {image: assets/images/lifestyle/ai-move-sula-lyfts-ur-loparsko.jpg, dur: 1.765, text: "Tips 4:\nta ut sulan."}
+  - {source: assets/video/footage/stock-sneakers-vadras-i-graset.mp4, start: 5.0, dur: 1.326, text: "Tips 5:\nvädra."}
+  - {source: assets/video/footage/ai-hook-lok-i-skorna.mp4, start: 5.2, dur: 2.618, text: "Och nu luktar skorna…\nlök och fot."}
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 0.0, dur: 2.128, text: "Tips 6 hittar du\ninte på Google."}
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 3.2, dur: 1.628, text: "Två sprayer\nReset Move."}
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 8.3, dur: 1.09, text: "Den tar bort dålig lukt…\noch fräschar upp."}
+  - {source: assets/video/footage/avraz-move-sprayar-skor-i-hallen.mp4, start: 26.0, dur: 1.09, text: "Den tar bort dålig lukt…\noch fräschar upp."}
+  - {source: assets/video/footage/stock-provar-skor-pa-banken.mp4, start: 4.0, dur: 2.134, text: "Nu tar jag av mig skorna…\nvar som helst."}
+  - {source: assets/video/footage/stock-knyter-vita-sneakers.mp4, start: 1.2, dur: 1.674, text: "Tagga den som\nhar provat allt."}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-move-hand-sprayar-sneakers.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "MOVE · för skor och träningskläder"
+  cta: "Beställ på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  text_width: 0.64
+  packshot_size: [0.58, 0.28]
+  duration: 3.0
