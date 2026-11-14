@@ -37,6 +37,7 @@ Kontrollera alltid manus och klipp mot alla sex – och mot manusreglerna i `bra
 - Lista filer: Drive-verktyget `search_files` med `parentId = '<mapp-id>'` (eller `modifiedTime > '…'`), alternativt
   `curl -sL "https://drive.google.com/embeddedfolderview?id=<mapp-id>"` och plocka `/file/d/<id>`.
 - Ladda ner: `curl -sL -o fil "https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t"` (stora filer: hämta `uuid` ur HTML-svaret och lägg till `&uuid=`).
+- **Ladda upp till Drive:** `python3 tools/drive_upload.py <mapp-id> fil.mp4=produkt_vinkel.mp4` (Apps Script-webbapp, se `tools/drive-upload/README.md`). Länken finns i Google-dokumentet **"RESET uppladdningslänk"** – läs det med Drive-verktyget och spara i `~/.reset_drive_upload_url` (aldrig i repot eller chatten). Färdiga videor → `Annonser/Video` (1oTg0H9sFLWFwf3GcYc-SNiFM9OWN10b3), namn `produkt_vinkel.mp4` (t.ex. `wear_rädda-kavajen.mp4`).
 - Importera bara det som används; 1080×1920 H.264, bilder max 1920 px. Notera allt i `assets/KATALOG.md`.
 
 ## Arbetsflöde
