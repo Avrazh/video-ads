@@ -64,6 +64,13 @@ function underRot(mappId) {
   return false;
 }
 
+// Körs aldrig – gör bara att Google ber om behörighet att SKAPA filer (inte bara läsa).
+// Kör den en gång i redigeraren (▶ Kör) för att godkänna den nya behörigheten.
+function godkannBehorighet() {
+  DriveApp.getRootFolder();
+  if (false) DriveApp.createFile('x', 'x');
+}
+
 function svar(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }
