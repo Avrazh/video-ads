@@ -40,5 +40,6 @@ Läs `brand/regler.md` §4–§6 och `tools/README.md`. Svara på svenska.
 ## 6. Leverera
 - README i `ads/NNN-…/` (koncept, mallen ifylld, vad varje version ändrar).
 - Git: arbeta på den angivna grenen, `git fetch origin main && git checkout -B <gren> origin/main` före ändringar; commit med attribution-raderna; push; skapa PR och slå ihop (merge) med `expectedHeadSha`; synka grenen mot main igen.
+- Ladda upp den godkända versionen till Drive `Annonser/Video` med `tools/drive_upload.py` (namn `produkt_vinkel.mp4`, se CLAUDE.md).
 - Skicka videon med `SendUserFile` (komprimera med crf 25 om filen är över ~30 MB).
 - Svara kort: tabell med tid · bild · röst, vad som ändrats, vad som saknas (klipp att filma), och PR-länken.
