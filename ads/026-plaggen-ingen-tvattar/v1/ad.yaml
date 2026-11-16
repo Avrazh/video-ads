@@ -1,0 +1,71 @@
+# 026 v1: Plaggen nästan ingen tvättar – vinterjackan, kappan, kavajen, ulltröjan, kostymen → "Men hur håller du dem fräscha?" → Reset Wear (COSMOS-certifierad luktborttagare).
+# Röst: Malin (reset-026-plaggen-malin.mp3), 20 % snabbare. Text inom säker yta.
+# Bygg: python3 tools/build_ad.py ads/026-plaggen-ingen-tvattar/v1/ad.yaml
+output: ads/026-plaggen-ingen-tvattar/v1/reset-026-v1.mp4
+format: "9:16"
+fps: 30
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.60, text_size: 54, text_width: 0.68, text_x: 0.46, box_opacity: 140}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 0, end: 2.35, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 2.75, end: 3.65, tempo: 1.2}
+    - {silence: 0.08}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 4.08, end: 4.72, tempo: 1.2}
+    - {silence: 0.08}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 5.0, end: 5.7, tempo: 1.2}
+    - {silence: 0.08}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 5.97, end: 6.75, tempo: 1.2}
+    - {silence: 0.08}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 7.03, end: 7.74, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 8.15, end: 9.9, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 10.17, end: 11.4, tempo: 1.2}
+    - {silence: 0.05}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 11.9, end: 14.0, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 14.37, end: 15.93, tempo: 1.2}
+    - {silence: 0.1}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 16.21, end: 17.6, tempo: 1.2}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 17.72, end: 19.94, tempo: 1.2}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 20.17, end: 22.45, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 22.68, end: 24.2, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 24.53, end: 27.17, tempo: 1.2}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-026-plaggen-malin.mp3, start: 27.43, end: 29.1, tempo: 1.2}
+
+segments:
+  - {source: assets/video/footage/stock-kvinna-ulltroja-rutig-jacka-vinter.mp4, start: 2.0, dur: 2.078, text: "Här är plaggen\nnästan ingen tvättar."}
+  - {source: assets/video/footage/stock-kvinna-ulltroja-rutig-jacka-vinter.mp4, start: 11.5, dur: 0.83, text: "Vinterjackan.", style: {text_size: 80}}
+  - {source: assets/video/footage/fri-kvinna-ulltroja-kappa.mp4, start: 9.3, dur: 0.613, text: "Kappan.", style: {text_size: 80}}
+  - {source: assets/video/footage/avraz-wear-sprayar-plagg-pa-torken.mp4, start: 4.2, dur: 0.663, text: "Kavajen.", style: {text_size: 80}}
+  - {source: assets/video/footage/stock-kvinna-haller-graddvit-ulltroja.mp4, start: 5.5, dur: 0.73, text: "Ulltröjan.", style: {text_size: 80}}
+  - {source: assets/video/footage/avraz-kavaj-kemtvatt.mp4, start: 2.4, dur: 0.712, text: "Kostymen.", style: {text_size: 80}}
+  - {source: assets/video/footage/fri-kvinna-ulltroja-kappa.mp4, start: 11.2, dur: 1.578, text: "Men hur håller du\ndem fräscha?"}
+  - {source: assets/video/footage/stock-kvinna-ulltroja-rutig-jacka-vinter.mp4, start: 14.5, dur: 1.075, text: "Vädra hjälper lite…"}
+  - {source: assets/video/footage/stock-kvinna-luktar-pa-ulltroja.mp4, start: 6.0, dur: 1.87, text: "…men lukten sitter\nkvar i tyget."}
+  - {source: assets/video/footage/avraz-wear-marinbla-sprayar.mp4, start: 3.3, dur: 1.4, text: "Två sprayer\nReset Wear."}
+  - {source: assets/video/footage/avraz-wear-beige-luktar-och-sprayar.mp4, start: 2.6, dur: 1.218, text: "Den tar bort\ndålig lukt…"}
+  - {source: assets/video/footage/avraz-wear-sprayar-plagg-pa-torken.mp4, start: 31.6, dur: 1.91, text: "…med en COSMOS-\ncertifierad\nluktborttagare…"}
+  - {source: assets/video/footage/avraz-wear-sprayar-och-luktar-gra-kavaj.mp4, start: 0.5, dur: 2.02, text: "…fräschar upp\noch doftar\nsom nytvättat."}
+  - {source: assets/video/footage/avraz-wear-beige-over-axeln-ler.mp4, start: 0.5, dur: 1.387, text: "Redo.\nVarje dag.", style: {text_size: 72}}
+  - {source: assets/video/footage/stock-kvinna-ulltroja-rutig-jacka-vinter.mp4, start: 4.6, dur: 2.32, text: "Skicka till den som\naldrig har tvättat\nsin vinterjacka."}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · COSMOS-certifierad luktborttagare"
+  cta: "Beställ på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  text_width: 0.64
+  packshot_size: [0.58, 0.28]
+  duration: 2.6
