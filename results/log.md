@@ -45,3 +45,27 @@ Rådata: `results/meta/2026-11-13_2026-11-19_annonser.csv`. Totalt spenderat 2 5
 - 84 % av spend gick till 45+ → testa videor för 45–65 (tradition, fina plagg, hemmet).
 
 **Nästa test:** ABO, lika budget per annons (~50 kr/dag i 3–4 dagar, ~1 000 exp. var): Molly, Wear Deodorant, Snötvätt, 026 Vinter, Night. Bredare målgrupp. Kolla kassan först.
+
+## 2026-11-16 – 2026-11-29 (Meta, kampanjbudget, 29 annonser)
+Rådata: `results/meta/2026-11-16_2026-11-29_annonser.csv`. Spend 5 901 kr · **11 köp** · CPA 536 kr · CPM 546 kr · 330 länkklick → 168 LP-visningar → 25 kundvagn → 11 köp.
+
+| Annons | Spend (kr) | Exp. | CTR | Kundvagn | Köp | CPA (kr) |
+|---|---|---|---|---|---|---|
+| **Wear "Deodorant för kläderna"** (extern) | 2 365 | 5 104 | 2,2 % | 13 | **7** | **338** |
+| Molly Sjöwall (Trybe, 4 sprayer) | 1 384 | 1 869 | **7,4 %** | 10 | 1 | 1 384 |
+| Ebba Wernlund (Trybe) | 540 | 860 | 2,1 % | – | 0 | – |
+| Wear_snötvätt (018 v3) | 473 | 794 | 2,5 % | 1 | 1 | 473 |
+| Wear Deodorant – Kit 3-pack | 425 | 868 | 1,8 % | – | 0 | – |
+| Reset_blackweek | 109 | 184 | 2,2 % | – | 0 | – |
+| Night_vaknarduklockan3 (019) | 72 | 127 | 2,4 % | – | 0 | – |
+| Åsa Wallenrud (Trybe 28/11, afaa017c) | 45 | 82 | 1,2 % | 1 | 1 | 45 |
+| Wear_tvättid (022 v6) | 6 | 15 | 6,7 % | – | 1 | 6 |
+| Wear_vinter (026) | 15 | 26 | – | – | – | – |
+
+**Lärdomar**
+- **Vinkeln "deodorant för kläderna" + en produkt (Wear, 249 kr) + konkreta plagg + tre enkla steg vinner** – samma video med Kit 3-pack sålde 0.
+- Molly: högst CTR men dyra köp → bra för räckvidd/nyfikenhet, inte för försäljning.
+- ~50 % av länkklicken når inte landningssidan → kolla laddtid i mobilen.
+- Kassan bättre: 44 % av kundvagnar blev köp (9 % förra perioden).
+- CPM fortfarande ~550 kr → bredda målgruppen.
+- Våra nya videor (026, 027) har knappt fått budget – testas i egen annonsuppsättning med lika budget.
