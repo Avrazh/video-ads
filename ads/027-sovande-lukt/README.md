@@ -29,3 +29,6 @@ Fenomenet ("permastink" på Reddit): ett plagg som inte luktar på morgonen bör
 | 20,5–22,9 | Slutbild WEAR | Beställ Reset Wear idag. |
 
 Obs: S3 visar en annan kvinna (mörkt hår) än S1/S2 – AI höll inte samma person.
+
+## v2 (22,9 s)
+Avraz bilder bortbytta (Avraz feedback: en man med herrkavajer hänger inte ihop med kvinnan och ulltröjan): "Spraya Reset Wear när du hänger in den" = AI-kvinna sprayar i hallen, "Den tar bort dålig lukt… och fräschar upp" = kvinna håller upp en gräddvit kabelstickad tröja och ler. "Redo igen" börjar efter att tröjan åkt över huvudet (det såg ut som att den gick in i henne).
