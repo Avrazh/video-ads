@@ -1,0 +1,60 @@
+# 027 v2: kvinna sprayar i stället för Avraz, tröjan klipps efter att den åkt över huvudet. v1: Sovande lukt – "Den luktade ju inte i morse…" → kroppsvärmen väcker lukten i tyget → Reset Wear. AI-klipp (Gemini, beskurna 16:9→9:16) + Avraz egna kavajklipp.
+# Röst: Malin (reset-027-sovande-lukt-malin.mp3), 15 % snabbare. Text inom säker yta.
+# Bygg: python3 tools/build_ad.py ads/027-sovande-lukt/v2/ad.yaml
+output: ads/027-sovande-lukt/v2/reset-027-v2.mp4
+format: "9:16"
+fps: 24
+logo: assets/brand/logo/reset-logo-vit-fran-v1.png
+style: {watermark: false, text_y: 0.60, text_size: 54, text_width: 0.68, text_x: 0.46, box_opacity: 140}
+
+audio:
+  loudness: -15
+  voiceover_parts:
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 0, end: 1.85, tempo: 1.15}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 2.27, end: 3.99, tempo: 1.15}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 4.37, end: 5.9, tempo: 1.15}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 6.03, end: 8.72, tempo: 1.15}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 9.0, end: 10.9, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 11.18, end: 14.47, tempo: 1.15}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 14.82, end: 17.02, tempo: 1.15}
+    - {silence: 0.12}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 17.29, end: 18.6, tempo: 1.15}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 18.78, end: 19.78, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 20.0, end: 20.8, tempo: 1.15}
+    - {silence: 0.06}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 21.03, end: 21.82, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 22.12, end: 25.03, tempo: 1.15}
+    - {silence: 0.15}
+    - {file: assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3, start: 25.33, end: 27.07, tempo: 1.15}
+
+segments:
+  - {source: assets/video/footage/ai-sov-kvinna-luktar-pa-ermen.mp4, start: 1.0, dur: 1.729, text: "Den luktade ju inte\ni morse…"}
+  - {source: assets/video/footage/ai-sov-morgon-tar-pa-trojan.mp4, start: 2.4, dur: 1.616, text: "I morse var\ntröjan fräsch."}
+  - {source: assets/video/footage/ai-sov-trojan-varms-upp-farg.mp4, start: 1.0, dur: 1.39, text: "Men när kroppen\nvärms upp…"}
+  - {source: assets/video/footage/ai-sov-trojan-varms-upp-farg.mp4, start: 2.39, dur: 2.459, text: "…vaknar lukten som\nsitter kvar i tyget."}
+  - {source: assets/video/footage/ai-sov-partiklar-vaknar-i-ull.mp4, start: 3.0, dur: 1.802, text: "Vi kallar det\nsovande lukt.", style: {text_size: 66}}
+  - {source: assets/video/footage/stock-kvinna-luktar-pa-ulltroja.mp4, start: 6.0, dur: 2.981, text: "Så hur håller du den\nfräsch, utan att tvätta\nden varje gång?"}
+  - {source: assets/video/footage/ai-kvinna-hall-sprayar-kavaj.mp4, start: 1.6, dur: 2.033, text: "Spraya Reset Wear\nnär du hänger in den."}
+  - {source: assets/video/footage/stock-kvinna-haller-graddvit-ulltroja.mp4, start: 5.0, dur: 2.219, text: "Den tar bort dålig lukt…\noch fräschar upp."}
+  - {source: assets/video/footage/ai-sov-morgon-tar-pa-trojan.mp4, start: 7.85, dur: 1.593, text: "Redo igen.\nNästa dag.", style: {text_size: 66}}
+  - {source: assets/video/footage/ai-sov-kvinna-luktar-pa-ermen.mp4, start: 7.3, dur: 2.68, text: "Skicka till den som\nluktar på tröjan\ninnan hen tar på den."}
+
+endcard:
+  style: minimal
+  packshot: assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+  tagline: "Tar bort dålig lukt och fräschar upp."
+  offer: "WEAR · doftar som nytvättat"
+  cta: "Beställ på resetlabs.se"
+  footer: "60 dagars pengarna-tillbaka-garanti"
+  text_width: 0.64
+  packshot_size: [0.58, 0.28]
+  duration: 2.4
