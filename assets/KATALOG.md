@@ -374,3 +374,10 @@ Ej importerat ännu: jeans i frysen (180HysV4…), kvinna sprayar sneakers (1tyF
 
 ### 026 Plaggen nästan ingen tvättar (Drive `Annons material/12 Röster`, 2026-11-16)
 | `assets/audio/voiceover/reset-026-plaggen-malin.mp3` | ElevenLabs Malin (Professional Commercial), "Här är plaggen nästan ingen tvättar…", 29,2 s | 1pwapv-AA4MJyK86VxzTwqpLZ74CIylkk |
+
+### 027 Sovande lukt (Drive `Annons material/heat activates odor` 1eKZZQtLRwBRpACo4RU6t93t6Sa0SuoMa, 2026-11-30) – Gemini, 16:9 beskuret till 9:16
+| `assets/video/footage/ai-sov-kvinna-luktar-pa-ermen.mp4` | Blond kvinna 45+ i gräddvit kabelstickad tröja luktar på ärmen (1–4 s), förvånad (5–7), ler lätt (7,5–10). 10 s | gemini_generated_video_ab30e1c9 (1b5_N25H_Xicx2RSh8IHTfNXMlmtGPtsQ) |
+| `assets/video/footage/ai-sov-morgon-tar-pa-trojan.mp4` | Samma kvinna i pyjamas tar tröjan från galgen, luktar (3,7 s), drar den över huvudet och ler (6–10). 10 s | gemini_generated_video_b2f7c184 (12yUQaZzeeeo_58UzMka8YWAUyL_Wx9uN) |
+| `assets/video/footage/ai-sov-trojan-varms-upp-farg.mp4` | Mörkhårig kvinna vid skrivbord, tröjan skiftar färg blå → grön → gul → orange ("värmekamera"). 10 s | gemini_generated_video_c2af968f (1Hiv4j-M6l-5hsu1YJWtYJX7TYuyw_KMO) |
+| `assets/video/footage/ai-sov-partiklar-vaknar-i-ull.mp4` | Makro på ull, lysande gyllene partiklar vaknar och stiger (2–9 s). 10 s | gemini_generated_video_2b036466 (1zvczuxwALiMuHibBsDvFG3SqdmP7wsnm) |
+| `assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3` | Malin, "Den luktade ju inte i morse… Vi kallar det sovande lukt…", 27,2 s | 1Jzs5Z9-hD7f-yW4GnoFA-a16iZvhbhlb |
