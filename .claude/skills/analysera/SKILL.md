@@ -21,7 +21,7 @@ Läs `brand/regler.md` §2–§5 och `brand/claims.md`. Svara på svenska.
    | Belöning | x/10 | Vad upplever tittaren – och levererar *Reset* det? Säljs ett "efteråt" (regel 13) eller bara en produkt? |
    | Förväntan | x/10 | Finns en öppen fråga, och håller den hela vägen? Öppnas fråga 2 direkt när fråga 1 besvaras? |
    | Hook | x/10 | Rörelse + text inom 0,5 s, starkaste bilden först? Säger den tittarens inre mening? |
-   | Delbarhet | x/10 | Finns en utlösare? |
+   | Delbarhet | x/10 | Finns en utlösare? Ger den tittaren lov att skryta (regel 14)? |
 
 5. **Viralitetspotential: x/10** – helhetsbedömning, inte medelvärde.
 6. **De 3–5 viktigaste förbättringarna**, konkreta och i prioritetsordning.

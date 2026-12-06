@@ -51,6 +51,7 @@ Saknas något – fråga innan du skriver.
 12. **Fråga 2 direkt efter svaret på fråga 1:** när första frågan besvaras ska nästa öppna fråga eller löfte komma i samma andetag (högst ca 1 s senare). Annars scrollar folk vidare.
 13. **Sälj efteråt, inte produkten.** Beskriv inte vad den *är* – visa hur livet känns *efteråt* och låt tittaren leva i bilden några sekunder. **Känslan öppnar plånboken, logiken skriver kvittot:** känsla först, fakta efteråt som bekräftelse. Fråga: *Vilket "efteråt" säljer den här videon?*
     - **Hooken säger tittarens inre mening:** skriv ner meningen tittaren tänker men aldrig säger högt, och börja videon med den. Fråga: *Vem vill tittaren vara – och hjälper vi hen att bli det?* Träffa en tanke som redan finns; skapa inte skam eller rädsla som inte fanns.
+14. **Ge tittaren lov att skryta.** Folk delar det som får dem att se bra ut. Fråga: *Vad säger det om tittaren att hen delar videon?* Formulera hooken så att den som delar säger något smickrande om sig själv ("Det finns något speciellt med folk som…"). Aldrig nedlåtande mot andra.
 
 ## 4. Klipp- och bildregler
 - **Kort och snabbt:** 7–30 s, ny bild var 1–2 s, inga döda sekunder. Slutet får gärna loopa mot början.
@@ -75,7 +76,7 @@ Saknas något – fråga innan du skriver.
 1. **Förstå uppdraget.** Osäker idé? Ge först **2–3 korta idéförslag** – för varje: belöning, hook, delningsutlösare, viralitetspotential x/10, och din rekommendation. Låt användaren välja.
 2. **Planera baklänges** – fyll i tabellen Belöning · Förväntan · Hook · Delbarhet · Förtroende · CTA · Efteråt.
 3. **Skriv manuset** rad för rad: tid · bild · röst · text i bild. Sikta på 20–30 s.
-4. **Kontrollera mot manusreglerna 1–13** – säg vilka som används och vilka som saknas.
+4. **Kontrollera mot manusreglerna 1–14** – säg vilka som används och vilka som saknas.
 5. **Kontrollera varumärkets egna regler** (§0).
 6. **Röst-text** i ett kodblock + reservrad + inställningar.
 7. **Inspelningslista:** vad som finns och vad som behöver filmas (1–3 s per klipp, 9:16, ingen text i bild).
