@@ -60,6 +60,17 @@ Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
    | "Jag borde tvätta… men den är ju inte smutsig." | Gör smarta val, slösar inte | "Tvätta bara det som verkligen är smutsigt" |
    | "Det ska vara fint när folk kommer hem till oss." | Den omtänksamma värden | "Vad gott det luktar här" |
 
+14. **Ge tittaren lov att skryta.** Folk delar inte det som är nyttigt – de delar det som får dem att se bra ut, som de kan bära som ett märke. Fråga: *Vad säger det om tittaren att hen delar den här videon?* Formulera hooken så att den som delar säger något smickrande om sig själv ("Det finns något speciellt med folk som…"). Aldrig nedlåtande mot andra.
+
+   | Identitet (märket) | Hook som ger lov att skryta |
+   |---|---|
+   | Jag tar hand om det jag äger | "Det finns något speciellt med folk som har samma kavaj i tio år." |
+   | Jag är smart, inte slösaktig | "Smarta människor tvättar inte det som inte är smutsigt." |
+   | Hos oss luktar det alltid gott | "Du vet de hemmen där det alltid luktar gott? De har en hemlighet." |
+   | Jag gör som mormor | "Mormor tvättade nästan aldrig ullen – och den höll i 40 år." |
+   | Jag tränar på riktigt | "Folk vars gymskor luktar har i alla fall varit på gymmet." |
+   | Jag har koll på söndagen | "Det finns två sorters människor på söndagar: de som tvättar och de som lever." |
+
 ## 4. Klipp- och bildregler
 - **Kort och snabbt:** 7–30 s, ny bild var 1–2 s, inga döda sekunder. Slutet får gärna loopa mot början.
 - **Bilden matchar ordet:** det som sägs syns samtidigt (t.ex. fem fingrar exakt på "fem tips", bikarbonat på "häll i bikarbonat").
