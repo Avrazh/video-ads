@@ -15,7 +15,7 @@ Under varje vinkel: *Våra videor* (egna annonser i `ads/`) och *Resultat* (Tryb
 | V05 | Lukten som kommer tillbaka | Wear · Move | Aktiv | 027 Sovande lukt (egen) |
 | V06 | Skorna och träningsgrejerna | Move · Wear | Aktiv | 024 Lök i skorna (egen) |
 | V07 | Sunday Reset | Home · Night · Wear | Aktiv | **Molly (Trybe): CTR 7,4 %, 10 i kundvagn, 1 köp** |
-| V08 | Gästerna kommer | Home · Move | Aktiv | – |
+| V08 | Gästerna kommer om 10 minuter | Home | Aktiv | – |
 | V09 | Hotellsängen | Night | Aktiv | 019 Klockan tre (egen) |
 | V10 | Soffan som aldrig tvättas | Home | Aktiv | – |
 | V11 | Luktprovet | Wear · Move · Night | Aktiv | – |
@@ -91,13 +91,27 @@ Under varje vinkel: *Våra videor* (egna annonser i `ads/`) och *Resultat* (Tryb
 **Visa:** Visa din rutin. Spraya den produkt videon handlar om som sista touch, till exempel soffa och kuddar (Home) eller sängkläder (Night).
 **Våra videor:** – · **Resultat:** Molly Sjöwall (Trybe, alla fyra sprayer): 13–19 nov 819 kr, CTR 4,1 %, 8 i kundvagn; 16–29 nov 1 384 kr, CTR 7,4 %, 10 i kundvagn, 1 köp. Hög uppmärksamhet, dyra köp – bra dörröppnare.
 
-## V08 · Gästerna kommer — Home · Move · *Aktiv*
-**Situation:** Du får gäster om tio minuter och vill att hemmet ska kännas fräscht.
-**Hook-exempel:**
-- "Vi får främmande om tio minuter!"
+## V08 · Gästerna kommer om 10 minuter — Home · *Aktiv (uppdaterad 2026-12-10)*
+**Situation:** Det plingar i telefonen: "Vi är där om tio minuter!" Du hinner inte städa på riktigt – bara det snabbaste. Sista steget, när allt annat är klart, är en spray på soffan och kuddarna så att det känns fräscht när gästerna sätter sig.
+
+**Hook-exempel (välj ett, spela gärna in alla tre):**
+- "Vi får gäster om tio minuter. Följ med!"
+- "Tio minuter innan gästerna kommer. Så här gör jag."
 - "Det sista jag gör innan gästerna kommer…"
 
-**Visa:** Spraya soffa, kuddar och gardiner (Home) eller skorna i hallen (Move). Visa att det går snabbt.
+**Visa (snabbt och lite stressigt, med glimten i ögat):**
+1. Visa telefonen eller säg det rakt in i kameran: "Tio minuter!"
+2. Snabbstäda i 3–4 korta klipp: plocka undan, rätta till filten, skaka kuddarna, torka av bordet, tänd ett ljus.
+3. **Sista steget:** ta fram **Reset Home**, säg att det här är det sista du gör. Spraya soffan, kuddarna och filten på 20–30 cm avstånd.
+4. Lukta på kudden och reagera ärligt: hur doftar det, hur känns det?
+5. Det ringer på dörren (eller du säger "De är här!") – sätt dig i soffan eller öppna dörren med ett leende.
+
+**Säg gärna:** varför du sprayar soffan i stället för att tvätta den (det går inte, eller det tar för lång tid), och hur doften är – lätt och fräsch, inte parfymig.
+
+**Avsluta:** med egna ord att Reset finns som fyra sprayer för olika saker, och att det blir billigare som paket.
+
+**Tips:** Klipp snabbt i början och sakta ner vid sprayen – det är där tittaren ska stanna. Låt rummet synas, gärna lite stökigt i början och fint i slutet. Videon handlar bara om Home (hallen och skorna med Move blir en egen video).
+
 **Våra videor:** `ads/005-svarmor-home` · **Resultat:** –
 
 ## V09 · Hotellsängen — Night · *Aktiv*
