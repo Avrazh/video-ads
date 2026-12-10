@@ -25,6 +25,7 @@ Kontrollera alltid manus och klipp mot alla sex – och mot manusreglerna i `bra
 - `brand/brief.md` – produkter, priser, målgrupper, ton
 - `brand/strategi.md` – kärninsikten och broderns virala strategi
 - `brand/hooks.md` – hook-bank · `brand/ideer.md` – idébank · `brand/beskrivningar.md` – beskrivningar, hashtags, profiltext
+- `brand/trybe/` – kreatörsbrief och vinkelbibliotek för Trybe (V01, V02 … – fasta id:n, uppdatera `logg.md` vid ändring)
 - `results/log.md` – vad som fungerat · `assets/KATALOG.md` – allt importerat material
 
 ## Google Drive – Avraz material
