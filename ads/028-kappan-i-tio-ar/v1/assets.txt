@@ -1,0 +1,9 @@
+assets/video/footage/ai-kvinna-hall-sprayar-kavaj.mp4
+assets/video/footage/ai-man-kavaj-i-tvattmaskin-tar-ut.mp4
+assets/video/footage/ai-sov-kvinna-luktar-pa-ermen.mp4
+assets/video/footage/ai-sov-partiklar-vaknar-i-ull.mp4
+assets/video/footage/avraz-wear-sprayar-plagg-pa-torken.mp4
+assets/video/footage/fri-kvinna-ulltroja-kappa.mp4
+assets/video/footage/stock-kvinna-ulltroja-rutig-jacka-vinter.mp4
+assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+assets/brand/logo/reset-logo-vit-fran-v1.png
