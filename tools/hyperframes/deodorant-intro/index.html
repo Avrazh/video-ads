@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      :root { --ink:#fff; --cream:#f3ede3; --accent:#e9d8b4; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#111; }
+      #root { position:relative; width:100%; height:100%; font-family: Inter, sans-serif; }
+      video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+      .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.05) 0%, rgba(0,0,0,.45) 55%, rgba(0,0,0,.15) 100%); }
+      .t { position:absolute; left:110px; width:800px; color:var(--ink); text-shadow:0 4px 24px rgba(0,0,0,.45); }
+      #s1 { top:560px; }
+      #s1-big { font-family:'Archivo Black', Inter, sans-serif; font-size:112px; line-height:.95; white-space:nowrap; letter-spacing:-.02em; }
+      #s1-big span { display:inline-block; }
+      #s1-sub { font-family:'Playfair Display', serif; font-style:italic; font-size:84px; margin-top:12px; color:var(--accent); }
+      #s2 { top:960px; }
+      .q { font-family:'Archivo Black', Inter, sans-serif; font-size:104px; line-height:1.12; position:relative; display:block; width:fit-content; }
+      .q .strike { position:absolute; left:-8px; right:-8px; top:54%; height:12px; background:#e45b4b; transform-origin:left center; }
+      #s3 { top:600px; }
+      .w { font-family:'Archivo Black', Inter, sans-serif; font-size:132px; line-height:1.05; display:block; }
+      #s3-brand { margin-top:28px; font-family:Inter, sans-serif; font-weight:700; font-size:46px; letter-spacing:.32em; color:var(--accent); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="9" data-width="1080" data-height="1920">
+      <video id="v1" class="clip" src="assets/v1.mp4" muted data-start="0" data-duration="2.6" data-media-start="2.5" data-track-index="0"></video>
+      <video id="v2" class="clip" src="assets/v2.mp4" muted data-start="2.6" data-duration="2.6" data-media-start="1.0" data-track-index="0"></video>
+      <video id="v3" class="clip" src="assets/v3.mp4" muted data-start="5.2" data-duration="3.8" data-media-start="4.5" data-track-index="0"></video>
+      <div id="shade" class="clip shade" data-start="0" data-duration="9" data-track-index="1"></div>
+
+      <div id="s1" class="clip t" data-start="0" data-duration="2.6" data-track-index="2">
+        <div id="s1-big"><span>DEO</span><span>DO</span><span>RANT</span></div>
+        <div id="s1-sub">för dina kläder.</div>
+      </div>
+
+      <div id="s2" class="clip t" data-start="2.6" data-duration="2.6" data-track-index="2">
+        <span class="q" id="q1">Tvätta?<i class="strike" id="k1"></i></span>
+        <span class="q" id="q2">Frysen?<i class="strike" id="k2"></i></span>
+        <span class="q" id="q3">Doftspray?<i class="strike" id="k3"></i></span>
+      </div>
+
+      <div id="s3" class="clip t" data-start="5.2" data-duration="3.8" data-track-index="2">
+        <span class="w" id="w1">Spraya.</span>
+        <span class="w" id="w2">Häng.</span>
+        <span class="w" id="w3">Klart.</span>
+        <div id="s3-brand">RESET WEAR</div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // Scen 1: ordet slår in i tre delar, underrubriken glider upp
+      tl.fromTo("#s1-big span", { y: 120, opacity: 0, scale: 1.25 }, { y: 0, opacity: 1, scale: 1, duration: 0.32, ease: "power4.out", stagger: 0.12 }, 0.05);
+      tl.fromTo("#s1-sub", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.55);
+      tl.fromTo("#v1", { scale: 1.12 }, { scale: 1, duration: 2.6, ease: "none" }, 0);
+      // Scen 2: tre alternativ poppar in och stryks över
+      ["1","2","3"].forEach((n, i) => {
+        const t = 2.7 + i * 0.75;
+        tl.fromTo("#q" + n, { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.22, ease: "power3.out" }, t);
+        tl.fromTo("#k" + n, { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: "power2.inOut" }, t + 0.38);
+      });
+      // Scen 3: ord för ord, sedan varumärket
+      ["1","2","3"].forEach((n, i) => {
+        tl.fromTo("#w" + n, { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.26, ease: "back.out(2)" }, 5.3 + i * 0.4);
+      });
+      tl.fromTo("#s3-brand", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 6.5);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
