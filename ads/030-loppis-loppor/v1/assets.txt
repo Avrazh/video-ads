@@ -1,0 +1,16 @@
+ads/030-loppis-loppor/v1/build/gammal-kladstall.mp4
+ads/030-loppis-loppor/v1/build/gammal-letar.mp4
+ads/030-loppis-loppor/v1/build/gammal-loppis-paris.mp4
+ads/030-loppis-loppor/v1/build/gammal-loppor.mp4
+ads/030-loppis-loppor/v1/build/gammal-paris.mp4
+ads/030-loppis-loppor/v1/build/loppor-farg.mp4
+assets/video/footage/ai-vinted-kvinna-luktar-pa-kappa.mp4
+assets/video/footage/ai-vinted-kvinna-sprayar-kappa.mp4
+assets/video/footage/ai-wear-hand-sprayar-kavaj-tshirt.mp4
+assets/video/footage/ai-wear-kvinna-sprayar-kappa-gar-ut.mp4
+assets/video/footage/stock-loppis-flygbild.mp4
+assets/video/footage/stock-mobil-scrollar-klader.mp4
+ads/030-loppis-loppor/v1/build/avatar-klippt.mp4
+ads/030-loppis-loppor/v1/build/voice.mp3
+assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+assets/brand/logo/reset-logo-vit-fran-v1.png

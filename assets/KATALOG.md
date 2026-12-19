@@ -400,3 +400,19 @@ Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckning
 | `assets/audio/voiceover/reset-029-vinted-elise.mp3` | Elise, "Drömfyndet från Vinted… som luktar någon annans garderob…", 33,8 s | 1NrbMVkZbhtlfgiTIcGF32NoUueupWpQR |
 - `video/footage/ai-vinted-kvinna-sprayar-kappa.mp4` – AI (Gemini, Avraz 2026-12-19), 10 s, beskuren 16:9→9:16 (x=520): kvinna hänger kamelkappan på klädställning (0–2 s), sprayar med RESET Wear (2–5 s), luktar och ler (6–10 s). Används i 029 v2.
 - `video/footage/ai-vinted-kvinna-kappa-spegel.mp4` – AI (Gemini, Avraz 2026-12-19), 10 s, beskuren 9:16 (x=760): samma kvinna tar på sig kappan framför helkroppsspegel och ler (2–10 s). Används i 029 v2.
+
+### 030 Loppis (2026-12-19)
+- `video/footage/ai-loppis-avatar-berattar.mp4` – HeyGen-avatar (via ElevenLabs), 39,6 s, kvinna i blå tröja berättar loppis-manuset rakt in i kameran, med ljud. Omkodad crf 27.
+- `video/footage/ai-wear-kvinna-sprayar-kappa-gar-ut.mp4` – AI, 29,8 s: kvinna i mörk kappa sprayar Reset Wear (0–6, 10–15 s), handen på bröstet och ler (6–8, 16–18 s), rättar till kappan och ler (24–27 s), vänder sig mot dörren (28–29 s).
+- `video/footage/ai-wear-hand-sprayar-kavaj-tshirt.mp4` – AI, 10 s: hand sprayar Reset Wear på kavaj och t-shirt på galge, etiketten syns.
+- `video/footage/stock-loppis-flygbild.mp4` – Pexels 11897061, ovanifrån stor loppis (beskuren 9:16).
+- `video/footage/stock-loppis-bord-narbild.mp4` – Pexels 17564402, närbild loppisbord.
+- `video/footage/stock-loppis-kvinna-provar-hatt.mp4` – Pexels 6120783, kvinna provar hatt vid klädställ.
+- `video/footage/stock-loppis-kladstall-utomhus.mp4` – Pexels 8177624, klädställ under tält (beskuren).
+- `video/footage/stock-loppis-kvinna-letar-klader.mp4` – Pexels 8177447, kvinna letar bland kläder på loppis (beskuren).
+- `video/footage/stock-loppis-park-roda-talt.mp4` – Pexels 12609712, loppis i park med röda tält (beskuren).
+- `video/footage/stock-hand-bladdrar-skjortor.mp4` – Pexels 8322525, hand bläddrar bland ljusa skjortor.
+- `video/footage/stock-mobil-scrollar-klader.mp4` – Pexels 4318554, hand scrollar bland kläder i mobilen.
+- `video/footage/stock-paris-eiffeltornet-gra-himmel.mp4` – Pexels 15338901, Eiffeltornet, grå himmel.
+- `images/lifestyle/stock-paris-eiffeltornet-sepia.jpg`, `stock-paris-eiffeltornet-svartvit.jpg`, `stock-paris-loppis-vinter.jpg` – Pexels (suzyhazelwood 8648412, delot 37767624, kokorevas 29731401).
+- `images/lifestyle/ref-loppor-forstoringsglas.png` – googlad bild, loppor under förstoringsglas. **Kontrollera rättigheter.**
