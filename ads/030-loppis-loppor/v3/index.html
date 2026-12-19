@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <!-- 030 v3 "Loppis kommer från ordet loppor" – genererad av make.py, ändra där. -->
+    <style>
+      :root { --ink:#fff; --accent:#ead9b5; --red:#e05a48; --night:#1c1a18; --cream:#f3ede3; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:var(--night); }
+      #root { position:relative; width:100%; height:100%; font-family:Inter, sans-serif; }
+      .media { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+      .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 38%, rgba(0,0,0,.55) 62%, rgba(0,0,0,.3) 100%); }
+      .t { position:absolute; left:132px; width:640px; color:var(--ink); text-shadow:0 4px 26px rgba(0,0,0,.6); }
+      .big { font-family:'Archivo Black', Inter, sans-serif; font-size:88px; line-height:1.0; }
+      .mid { font-family:'Archivo Black', Inter, sans-serif; font-size:60px; line-height:1.08; }
+      .serif { font-family:'Playfair Display', serif; font-style:italic; font-size:76px; color:var(--accent); margin-top:10px; }
+      .small { font-family:Inter, sans-serif; font-weight:700; font-size:44px; line-height:1.2; color:var(--accent); margin-top:16px; }
+      .hl { color:var(--accent); }
+      .w { display:block; }
+      #end { position:absolute; inset:0; background:var(--night); }
+      #end-img { position:absolute; left:320px; top:360px; width:440px; height:440px; object-fit:cover; border-radius:28px; }
+      #end-logo { position:absolute; left:390px; top:260px; width:300px; }
+      #end-txt { position:absolute; left:150px; width:620px; top:800px; text-align:center; color:var(--cream); }
+      #end-h { font-family:'Playfair Display', serif; font-style:italic; font-size:62px; }
+      #end-p { font-family:Inter, sans-serif; font-weight:700; font-size:36px; letter-spacing:.3em; color:var(--accent); margin-top:12px; }
+      #end-btn { display:inline-block; margin-top:26px; padding:16px 44px; border-radius:60px; background:var(--cream); color:var(--night); font-family:Inter, sans-serif; font-weight:700; font-size:38px; }
+      #end-g { font-family:Inter, sans-serif; font-size:28px; color:#cfc6b8; margin-top:10px; }
+      #end-off { font-family:Inter, sans-serif; font-weight:700; font-size:34px; color:var(--cream); margin-top:14px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="32.93" data-width="1080" data-height="1920">
+      <video id="av" class="clip media" src="assets/avatar-klippt.mp4" muted data-start="0" data-duration="29.527" data-media-start="0" data-track-index="0"></video>
+      <video id="b0" class="clip media" src="assets/loppor-farg.mp4" muted data-start="0" data-duration="0.95" data-media-start="0" data-track-index="1"></video>
+      <video id="b2" class="clip media" src="assets/gammal-paris.mp4" muted data-start="3.091" data-duration="1.891" data-media-start="0" data-track-index="1"></video>
+      <video id="b3a" class="clip media" src="assets/gammal-kladstall.mp4" muted data-start="4.982" data-duration="1.6" data-media-start="0" data-track-index="1"></video>
+      <video id="b3b" class="clip media" src="assets/gammal-letar.mp4" muted data-start="6.582" data-duration="1.6" data-media-start="0" data-track-index="1"></video>
+      <video id="b4" class="clip media" src="assets/gammal-loppor.mp4" muted data-start="9.065" data-duration="1.08" data-media-start="0" data-track-index="1"></video>
+      <video id="b5" class="clip media" src="assets/gammal-loppis-paris.mp4" muted data-start="10.145" data-duration="2.837" data-media-start="0" data-track-index="1"></video>
+      <video id="b6" class="clip media" src="assets/stock-loppis-flygbild.mp4" muted data-start="12.982" data-duration="1.673" data-media-start="1.0" data-track-index="1"></video>
+      <video id="b7" class="clip media" src="assets/stock-mobil-scrollar-klader.mp4" muted data-start="15.892" data-duration="1.708" data-media-start="2.0" data-track-index="1"></video>
+      <video id="b8" class="clip media" src="assets/ai-vinted-kvinna-luktar-pa-kappa.mp4" muted data-start="17.6" data-duration="1.673" data-media-start="2.7" data-track-index="1"></video>
+      <video id="b9" class="clip media" src="assets/ai-loppis-avatar-sprayar-kappa-gar-ut.mp4" muted data-start="19.273" data-duration="2.182" data-media-start="2.8" data-track-index="1"></video>
+      <video id="b10" class="clip media" src="assets/ai-loppis-avatar-sprayar-kappa-gar-ut.mp4" muted data-start="21.455" data-duration="1.127" data-media-start="7.6" data-track-index="1"></video>
+      <video id="b11" class="clip media" src="assets/ai-loppis-avatar-sprayar-kappa-gar-ut.mp4" muted data-start="22.582" data-duration="0.654" data-media-start="5.4" data-track-index="1"></video>
+      <video id="b12" class="clip media" src="assets/ai-loppis-avatar-sprayar-kappa-gar-ut.mp4" muted data-start="23.236" data-duration="0.946" data-media-start="0.3" data-track-index="1"></video>
+      <video id="b13" class="clip media" src="assets/ai-loppis-avatar-sprayar-kappa-gar-ut.mp4" muted data-start="24.182" data-duration="0.727" data-media-start="10.2" data-track-index="1"></video>
+      <video id="b15" class="clip media" src="assets/ai-loppis-avatar-sprayar-kappa-gar-ut.mp4" muted data-start="27.527" data-duration="2.0" data-media-start="16.6" data-track-index="1"></video>
+      <div id="shade" class="clip shade" data-start="0" data-duration="29.527" data-track-index="2"></div>
+      <div id="s0" class="clip t" style="top:1150px" data-start="0" data-duration="2.182" data-track-index="3">
+        <div class="mid" id="s0a">Loppis kommer från ordet <span class="hl">loppor.</span></div></div>
+      <div id="s1" class="clip t" style="top:1150px" data-start="2.182" data-duration="0.909" data-track-index="3">
+        <div class="big" id="s1a">Men varför?</div></div>
+      <div id="s2" class="clip t" style="top:1150px" data-start="3.091" data-duration="1.891" data-track-index="3">
+        <div class="big" id="s2a">Paris,<br><span class="hl">1800-talet.</span></div></div>
+      <div id="s3" class="clip t" style="top:1150px" data-start="4.982" data-duration="3.2" data-track-index="3">
+        <div class="mid" id="s3a">Lumpsamlare sålde gamla kläder utanför stadsmuren.</div></div>
+      <div id="s4" class="clip t" style="top:1070px" data-start="8.182" data-duration="4.8" data-track-index="3">
+        <div class="mid" id="s4a">Det sägs att de var så fulla av loppor…</div><div class="serif" id="s4b">att folk kallade det loppornas marknad.</div></div>
+      <div id="s6" class="clip t" style="top:1150px" data-start="12.982" data-duration="1.673" data-track-index="3">
+        <div class="mid" id="s6a">I dag är lopporna borta.</div></div>
+      <div id="s7" class="clip t" style="top:1150px" data-start="14.655" data-duration="2.945" data-track-index="3">
+        <div class="mid" id="s7a">Men en sak följer fortfarande med dina Vinted-fynd…</div></div>
+      <div id="s8" class="clip t" style="top:1150px" data-start="17.6" data-duration="1.673" data-track-index="3">
+        <div class="serif" id="s8a" style="font-size:84px">förra ägarens lukt.</div></div>
+      <div id="s9" class="clip t" style="top:1150px" data-start="19.273" data-duration="3.309" data-track-index="3">
+        <div class="mid" id="s9a">Reset Wear tar bort dålig lukt…</div><div class="small" id="s9b">och fräschar upp.</div></div>
+      <div id="s11" class="clip t" style="top:1090px" data-start="22.582" data-duration="2.327" data-track-index="3">
+        <div class="big"><span class="w" id="w1">Spraya.</span><span class="w" id="w2">Häng över natten.</span><span class="w" id="w3">Klart!</span></div></div>
+      <div id="s14" class="clip t" style="top:1150px" data-start="24.909" data-duration="2.618" data-track-index="3">
+        <div class="mid" id="s14a">Skicka till någon som aldrig går förbi en loppis.</div></div>
+      <div id="s15" class="clip t" style="top:1150px" data-start="27.527" data-duration="2.0" data-track-index="3">
+        <div class="mid" id="s15a">Beställ Reset Wear i paket idag,</div></div>
+      <div id="end" class="clip" data-start="29.527" data-duration="3.403" data-track-index="4">
+        <img id="end-logo" src="assets/reset-logo-vit-fran-v1.png" />
+        <img id="end-img" src="assets/ai-wear-flaska-pa-kavaj.jpg" />
+        <div id="end-txt"><div id="end-h">Deodorant för dina kläder.</div><div id="end-p">RESET WEAR</div><div id="end-off">Wear ingår i alla paket –<br>spara upp till 45 %</div>
+          <div id="end-btn">Beställ på resetlabs.se</div><div id="end-g">60 dagars pengarna-tillbaka-garanti</div></div></div>
+      <audio id="vo" class="clip" src="assets/voice.wav" data-start="0" data-duration="32.302" data-track-index="5"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const up = (sel, t, d=0.35, y=40) => tl.fromTo(sel, { y:y, opacity:0 }, { y:0, opacity:1, duration:d, ease:"power3.out" }, t);
+      const pop = (sel, t) => tl.fromTo(sel, { y:80, opacity:0, scale:1.15 }, { y:0, opacity:1, scale:1, duration:0.32, ease:"power4.out" }, t);
+      [["#b0",0,0.95],["#b2",3.091,1.891],["#b3a",4.982,1.6],["#b3b",6.582,1.6],["#b4",9.065,1.08],["#b5",10.145,2.837],["#b6",12.982,1.673],["#b7",15.892,1.708],["#b8",17.6,1.673],["#b9",19.273,2.182],["#b10",21.455,1.127],["#b11",22.582,0.654],["#b12",23.236,0.946],["#b13",24.182,0.727],["#b15",27.527,2.0]].forEach(([s,t,d]) => tl.fromTo(s, { scale:1.0 }, { scale:1.08, duration:d, ease:"none" }, t));
+      tl.fromTo("#b0", { scale:1.35 }, { scale:1.0, duration:0.95, ease:"power2.out" }, 0);
+      pop("#s0a", 0.03);
+      pop("#s1a", 2.182);
+      up("#s2a", 3.091, 0.5, 30);
+      pop("#s3a", 4.982);
+      pop("#s4a", 8.182); up("#s4b", 10.145);
+      pop("#s6a", 12.982);
+      pop("#s7a", 14.655);
+      up("#s8a", 17.6, 0.45, 30);
+      pop("#s9a", 19.273); up("#s9b", 21.455);
+      tl.fromTo("#w1", { y:60, opacity:0 }, { y:0, opacity:1, duration:0.24, ease:"back.out(2)" }, 22.582);
+      tl.fromTo("#w2", { y:60, opacity:0 }, { y:0, opacity:1, duration:0.24, ease:"back.out(2)" }, 23.236);
+      tl.fromTo("#w3", { y:60, opacity:0 }, { y:0, opacity:1, duration:0.24, ease:"back.out(2)" }, 24.182);
+      pop("#s14a", 24.909); pop("#s15a", 27.527);
+      tl.fromTo("#end-logo", { opacity:0, y:-30 }, { opacity:1, y:0, duration:0.4, ease:"power2.out" }, 29.627000000000002);
+      tl.fromTo("#end-img", { opacity:0, scale:0.92 }, { opacity:1, scale:1, duration:0.5, ease:"power3.out" }, 29.677);
+      up("#end-txt", 29.927, 0.45, 40);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
