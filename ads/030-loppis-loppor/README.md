@@ -24,3 +24,4 @@ Loppis kommer från ordet loppor. / Men varför? / Paris, 1800-talet. / Lumpsaml
 ## Att kolla
 - `ref-loppor-forstoringsglas.png` är googlad – kontrollera rättigheterna eller byt mot en AI-bild innan annonsen körs betalt.
 - Sprayklippet visar en annan kvinna än avataren.
+- **v2** – 32,8 s, −14,9 LUFS. Texten flyttad ner (top 1150 px) så att den hamnar på bröstet i stället för över munnen. Reset-delen (Reset Wear … Klart!) och "Beställ … idag," använder nu avatarens eget AI-klipp (`ai-loppis-avatar-sprayar-kappa-gar-ut`): hon sprayar kappan, tar på den, ler, knäpper den och går ut genom dörren. Slutbilden kommer på "och spara upp till 45 procent".

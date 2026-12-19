@@ -416,3 +416,4 @@ Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckning
 - `video/footage/stock-paris-eiffeltornet-gra-himmel.mp4` – Pexels 15338901, Eiffeltornet, grå himmel.
 - `images/lifestyle/stock-paris-eiffeltornet-sepia.jpg`, `stock-paris-eiffeltornet-svartvit.jpg`, `stock-paris-loppis-vinter.jpg` – Pexels (suzyhazelwood 8648412, delot 37767624, kokorevas 29731401).
 - `images/lifestyle/ref-loppor-forstoringsglas.png` – googlad bild, loppor under förstoringsglas. **Kontrollera rättigheter.**
+- `video/footage/ai-loppis-avatar-sprayar-kappa-gar-ut.mp4` – AI (Gemini, Avraz 2026-12-19), 20 s, samma kvinna som loppis-avataren: håller Reset Wear vid kappan på galge (0–2,5 s), sprayar (3–7 s), har kappan på, handen på bröstet och ler (7,5–10 s), knäpper och ler (10–12 s), går till dörren (12–15 s), öppnar och ler mot kameran (16–19 s). Uppskalad 720p → 1080×1920. Används i 030 v2.
