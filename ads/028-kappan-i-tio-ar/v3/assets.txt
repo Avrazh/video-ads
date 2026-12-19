@@ -1,0 +1,15 @@
+assets/video/footage/ai-sov-partiklar-vaknar-i-ull.mp4
+assets/images/lifestyle/ai-wear-hand-sprayar-skjortor-916.jpg
+assets/images/lifestyle/ai-wear-kavaj-pa-krok.jpg
+assets/images/lifestyle/ai-wear-kladhangare.jpg
+assets/images/lifestyle/stock-kvinna-granskar-rutig-kavaj.jpg
+assets/video/footage/stock-kvinna-gron-kappa-stolt-stad.mp4
+assets/video/footage/stock-kvinna-nasan-i-vit-trojan.mp4
+assets/video/footage/stock-kvinna-svart-kappa-stadsgata.mp4
+assets/video/footage/stock-kvinna-valjer-brun-kappa.mp4
+assets/video/footage/stock-person-vit-kappa-torg.mp4
+assets/video/footage/stock-stortvatteri-tvattsackar.mp4
+assets/video/footage/stock-stortvatteri-tvattvagn-bla.mp4
+assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+assets/brand/logo/reset-logo-vit-fran-v1.png
+ads/028-kappan-i-tio-ar/v3/build/voice.mp3
