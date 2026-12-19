@@ -35,3 +35,6 @@ Bygg: `python3 ads/028-kappan-i-tio-ar/v2/make.py && tools/hyperframes/render.sh
 | 23,2–25,4 | Kvinna i svart kappa på stadsgata | Och kappan är redo igen. Flera år till. |
 | 25,4–28,3 | Person i vit kappa över torget | Gillar du den inte? Behåll flaskan, och få pengarna tillbaka. |
 | 28,3–31,5 | Slutbild | Beställ Reset Wear idag. |
+
+## v3 (31,5 s)
+Som v2 men hemmaklippen bortbytta (Avraz: sämre kvalitet, hänger inte ihop): "Samma typ av ämne som i deodoranter…" = AI-makro med lysande partiklar i ullen; "Spraya. Häng. Klart." = tre AI-bilder i takt med orden (hand sprayar Wear, kavaj på krok, klädhängare). Bygg: `python3 ads/028-kappan-i-tio-ar/v3/make.py && tools/hyperframes/render.sh ads/028-kappan-i-tio-ar/v3`.
