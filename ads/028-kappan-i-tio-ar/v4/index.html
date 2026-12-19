@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <!-- 028 v4 "Kappan i flera år" – genererad av make.py, ändra där. -->
+    <style>
+      :root { --ink:#fff; --accent:#ead9b5; --red:#e05a48; --night:#1c1a18; --cream:#f3ede3; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:var(--night); }
+      #root { position:relative; width:100%; height:100%; font-family:Inter, sans-serif; }
+      .media { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+      .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 28%, rgba(0,0,0,.58) 60%, rgba(0,0,0,.25) 100%); }
+      .t { position:absolute; left:132px; width:640px; color:var(--ink); text-shadow:0 4px 26px rgba(0,0,0,.55); }
+      .big { font-family:'Archivo Black', Inter, sans-serif; font-size:88px; line-height:1.0; }
+      .mid { font-family:'Archivo Black', Inter, sans-serif; font-size:62px; line-height:1.08; }
+      .serif { font-family:'Playfair Display', serif; font-style:italic; font-size:76px; color:var(--accent); margin-top:10px; }
+      .small { font-family:Inter, sans-serif; font-weight:700; font-size:44px; line-height:1.2; color:var(--accent); margin-top:16px; }
+      .row { margin-bottom:14px; }
+      .q { font-family:'Archivo Black', Inter, sans-serif; font-size:66px; position:relative; display:inline-block; }
+      .a { display:block; font-family:Inter, sans-serif; font-weight:700; font-size:40px; color:var(--accent); }
+      .strike { position:absolute; left:-6px; right:-6px; top:52%; height:10px; background:var(--red); transform-origin:left center; }
+      .w { display:block; }
+      #end { position:absolute; inset:0; background:var(--night); }
+      #end-img { position:absolute; left:320px; top:360px; width:440px; height:440px; object-fit:cover; border-radius:28px; }
+      #end-logo { position:absolute; left:390px; top:260px; width:300px; }
+      #end-txt { position:absolute; left:150px; width:620px; top:820px; text-align:center; color:var(--cream); }
+      #end-h { font-family:'Playfair Display', serif; font-style:italic; font-size:62px; }
+      #end-p { font-family:Inter, sans-serif; font-weight:700; font-size:36px; letter-spacing:.3em; color:var(--accent); margin-top:12px; }
+      #end-btn { display:inline-block; margin-top:26px; padding:16px 44px; border-radius:60px; background:var(--cream); color:var(--night); font-family:Inter, sans-serif; font-weight:700; font-size:38px; }
+      #end-g { font-family:Inter, sans-serif; font-size:28px; color:#cfc6b8; margin-top:12px; }
+      #end-off { font-family:Inter, sans-serif; font-weight:700; font-size:34px; color:var(--cream); margin-top:14px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="32.56" data-width="1080" data-height="1920">
+      <video id="c1" class="clip media" src="assets/stock-kvinna-gron-kappa-stolt-stad.mp4" muted data-start="0" data-duration="4.223" data-media-start="0.0" data-track-index="0"></video>
+      <video id="c2" class="clip media" src="assets/stock-kvinna-nasan-i-vit-trojan.mp4" muted data-start="4.223" data-duration="1.713" data-media-start="0.3" data-track-index="0"></video>
+      <img id="c2b" class="clip media" src="assets/stock-kvinna-granskar-rutig-kavaj.jpg" data-start="5.936" data-duration="1.62" data-track-index="0" />
+      <video id="c3" class="clip media" src="assets/stock-stortvatteri-tvattsackar.mp4" muted data-start="7.556" data-duration="3.653" data-media-start="1.0" data-track-index="0"></video>
+      <video id="c4" class="clip media" src="assets/stock-stortvatteri-tvattvagn-bla.mp4" muted data-start="11.209" data-duration="2.93" data-media-start="4.0" data-track-index="0"></video>
+      <video id="c5" class="clip media" src="assets/stock-kvinna-valjer-brun-kappa.mp4" muted data-start="14.139" data-duration="2.625" data-media-start="2.0" data-track-index="0"></video>
+      <video id="c6" class="clip media" src="assets/ai-sov-partiklar-vaknar-i-ull.mp4" muted data-start="16.764" data-duration="4.802" data-media-start="1.5" data-track-index="0"></video>
+      <img id="c7a" class="clip media" src="assets/ai-wear-hand-sprayar-skjortor-916.jpg" data-start="21.566" data-duration="0.549" data-track-index="0" />
+      <img id="c7b" class="clip media" src="assets/ai-wear-kavaj-pa-krok.jpg" data-start="22.115" data-duration="0.412" data-track-index="0" />
+      <img id="c7c" class="clip media" src="assets/ai-wear-kladhangare.jpg" data-start="22.527" data-duration="0.647" data-track-index="0" />
+      <video id="c8" class="clip media" src="assets/stock-kvinna-svart-kappa-stadsgata.mp4" muted data-start="23.174" data-duration="2.347" data-media-start="2.0" data-track-index="0"></video>
+      <video id="c9" class="clip media" src="assets/stock-person-vit-kappa-torg.mp4" muted data-start="25.521" data-duration="2.813" data-media-start="0.5" data-track-index="0"></video>
+      <div id="shade" class="clip shade" data-start="0" data-duration="28.334" data-track-index="1"></div>
+      <div id="s1" class="clip t" style="top:880px" data-start="0" data-duration="4.223" data-track-index="2">
+        <div class="mid" id="s1a">Det finns något speciellt med folk som har samma kappa…</div><div class="serif" id="s1b">i flera år.</div></div>
+      <div id="s2" class="clip t" style="top:900px" data-start="4.223" data-duration="3.333" data-track-index="2">
+        <div class="mid" id="s2a">Men vad gör de när den luktar mat…</div><div class="small" id="s2b">rök… bussen?</div></div>
+      <div id="s3" class="clip t" style="top:660px" data-start="7.556" data-duration="6.583" data-track-index="2">
+        <div class="row" id="r1"><span class="q">Tvätta?<i class="strike" id="k1"></i></span> <span class="a">Det sliter.</span></div><div class="row" id="r2"><span class="q">Kemtvätt?<i class="strike" id="k2"></i></span> <span class="a">Dyrt.</span></div><div class="row" id="r3"><span class="q">Frysen?<i class="strike" id="k3"></i></span> <span class="a">Lukten sitter kvar.</span></div><div class="row" id="r4"><span class="q">Doftspray?<i class="strike" id="k4"></i></span> <span class="a">Den döljer bara.</span></div></div>
+      <div id="s4" class="clip t" style="top:880px" data-start="14.139" data-duration="2.625" data-track-index="2">
+        <div class="small" id="s4a" style="margin:0 0 8px">Hennes hemlighet:</div><div class="big" id="s4b">en deodorant…</div><div class="serif" id="s4c">för kläderna.</div></div>
+      <div id="s5" class="clip t" style="top:900px" data-start="16.764" data-duration="4.802" data-track-index="2">
+        <div class="mid" id="s5a">Samma typ av ämne som i deodoranter.</div><div class="small" id="s5b">Det binder lukten, i stället för att parfymera över den.</div></div>
+      <div id="s6" class="clip t" style="top:900px" data-start="21.566" data-duration="1.608" data-track-index="2">
+        <div class="big"><span class="w" id="w1">Spraya.</span><span class="w" id="w2">Häng.</span><span class="w" id="w3">Klart.</span></div></div>
+      <div id="s7" class="clip t" style="top:920px" data-start="23.174" data-duration="2.347" data-track-index="2">
+        <div class="mid" id="s7a">Och kappan är redo igen.</div><div class="serif" id="s7b">Flera år till.</div></div>
+      <div id="s8" class="clip t" style="top:900px" data-start="25.521" data-duration="2.813" data-track-index="2">
+        <div class="mid" id="s8a">Gillar du den inte?</div><div class="small" id="s8b">Behåll flaskan, och få pengarna tillbaka.</div></div>
+      <div id="end" class="clip" data-start="28.334" data-duration="4.226" data-track-index="3">
+        <img id="end-logo" src="assets/reset-logo-vit-fran-v1.png" />
+        <img id="end-img" src="assets/ai-wear-flaska-pa-kavaj.jpg" />
+        <div id="end-txt"><div id="end-h">Deodorant för dina kläder.</div><div id="end-p">RESET WEAR</div><div id="end-off">Wear ingår i alla paket –<br>spara upp till 45 %</div>
+          <div id="end-btn">Beställ på resetlabs.se</div><div id="end-g">60 dagars pengarna-tillbaka-garanti</div></div></div>
+      <audio id="vo" class="clip" src="assets/voice.mp3" data-start="0" data-duration="32.158" data-track-index="4"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const up = (sel, t, d=0.35, y=40) => tl.fromTo(sel, { y:y, opacity:0 }, { y:0, opacity:1, duration:d, ease:"power3.out" }, t);
+      const pop = (sel, t) => tl.fromTo(sel, { y:80, opacity:0, scale:1.15 }, { y:0, opacity:1, scale:1, duration:0.32, ease:"power4.out" }, t);
+      [["#c1",0,4.223],["#c2",4.223,1.713],["#c2b",5.936,1.62],["#c3",7.556,3.653],["#c4",11.209,2.93],["#c5",14.139,2.625],["#c6",16.764,4.802],["#c7a",21.566,0.549],["#c7b",22.115,0.412],["#c7c",22.527,0.647],["#c8",23.174,2.347],["#c9",25.521,2.813]].forEach(([s,t,d]) => tl.fromTo(s, { scale:1.0 }, { scale:1.07, duration:d, ease:"none" }, t));
+      pop("#s1a", 0.05); up("#s1b", 2.602);
+      pop("#s2a", 4.223); up("#s2b", 5.936);
+      [[1,7.556,8.106],[2,9.224,9.984],[3,10.644,11.209],[4,12.326,13.061]].forEach(([n,a,b]) => {
+        tl.fromTo("#r"+n, { x:-50, opacity:0 }, { x:0, opacity:1, duration:0.22, ease:"power3.out" }, a);
+        tl.fromTo("#k"+n, { scaleX:0 }, { scaleX:1, duration:0.2, ease:"power2.inOut" }, b);
+      });
+      up("#s4a", 14.139, 0.3, 30); pop("#s4b", 15.078); up("#s4c", 15.94);
+      pop("#s5a", 16.764); up("#s5b", 18.708);
+      tl.fromTo("#w1", { y:60, opacity:0 }, { y:0, opacity:1, duration:0.24, ease:"back.out(2)" }, 21.566);
+      tl.fromTo("#w2", { y:60, opacity:0 }, { y:0, opacity:1, duration:0.24, ease:"back.out(2)" }, 22.115);
+      tl.fromTo("#w3", { y:60, opacity:0 }, { y:0, opacity:1, duration:0.24, ease:"back.out(2)" }, 22.527);
+      pop("#s7a", 23.174); up("#s7b", 24.4);
+      pop("#s8a", 25.521); up("#s8b", 26.332);
+      tl.fromTo("#end-logo", { opacity:0, y:-30 }, { opacity:1, y:0, duration:0.4, ease:"power2.out" }, 28.434);
+      tl.fromTo("#end-img", { opacity:0, scale:0.92 }, { opacity:1, scale:1, duration:0.5, ease:"power3.out" }, 28.483999999999998);
+      up("#end-txt", 28.733999999999998, 0.45, 40);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
