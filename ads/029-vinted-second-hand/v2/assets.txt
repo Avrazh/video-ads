@@ -1,0 +1,6 @@
+assets/video/footage/ai-vinted-kvinna-kappa-spegel.mp4
+assets/video/footage/ai-vinted-kvinna-luktar-pa-kappa.mp4
+assets/video/footage/ai-vinted-kvinna-sprayar-kappa.mp4
+assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+assets/brand/logo/reset-logo-vit-fran-v1.png
+ads/029-vinted-second-hand/v2/build/voice.mp3
