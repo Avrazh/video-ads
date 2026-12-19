@@ -38,3 +38,6 @@ Bygg: `python3 ads/028-kappan-i-tio-ar/v2/make.py && tools/hyperframes/render.sh
 
 ## v3 (31,5 s)
 Som v2 men hemmaklippen bortbytta (Avraz: sämre kvalitet, hänger inte ihop): "Samma typ av ämne som i deodoranter…" = AI-makro med lysande partiklar i ullen; "Spraya. Häng. Klart." = tre AI-bilder i takt med orden (hand sprayar Wear, kavaj på krok, klädhängare). Bygg: `python3 ads/028-kappan-i-tio-ar/v3/make.py && tools/hyperframes/render.sh ads/028-kappan-i-tio-ar/v3`.
+
+## v4 (32,6 s) – paket-CTA
+Som v3, men sista raden byts mot "Beställ Reset Wear i paket idag, och spara upp till 45 procent." (Elise, ny tagning `reset-028-kappan-elise-v2-paket.mp3`, bara sista raden används). Slutbilden: "Wear ingår i alla paket – spara upp till 45 %" (Full set = 45 % enligt hemsidan, bekräftat av Avraz 2026-12-19). Testa mot v3 i Meta: ger paket-CTA fler eller färre köp?

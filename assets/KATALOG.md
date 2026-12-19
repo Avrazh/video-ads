@@ -393,3 +393,4 @@ Ej importerat ännu: jeans i frysen (180HysV4…), kvinna sprayar sneakers (1tyF
 | `assets/images/lifestyle/stock-kvinna-granskar-rutig-kavaj.jpg` | Kvinna granskar rutig kavaj på galge | Pexels 12911864 (15np8Tdr9b0dTbeICHhPvp2p6tyVG9Ikv) |
 | `assets/audio/voiceover/reset-028-kappan-elise.mp3` | ElevenLabs Elise, "Det finns något speciellt med folk som har samma kappa…", 40,4 s | 1N1td0qqSQUgJ9hCmczKzEfNbrI-VDRNn |
 Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckningsblock (2 st).
+| `assets/audio/voiceover/reset-028-kappan-elise-v2-paket.mp3` | Elise, ny tagning av 028 med CTA "Beställ Reset Wear i paket idag, och spara upp till 45 procent" (35,7–39,8 s), 39,9 s | 1_szlGlcFzHw79_Awif9zEv7pq5rHM1QI |
