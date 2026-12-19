@@ -394,3 +394,7 @@ Ej importerat ännu: jeans i frysen (180HysV4…), kvinna sprayar sneakers (1tyF
 | `assets/audio/voiceover/reset-028-kappan-elise.mp3` | ElevenLabs Elise, "Det finns något speciellt med folk som har samma kappa…", 40,4 s | 1N1td0qqSQUgJ9hCmczKzEfNbrI-VDRNn |
 Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckningsblock (2 st).
 | `assets/audio/voiceover/reset-028-kappan-elise-v2-paket.mp3` | Elise, ny tagning av 028 med CTA "Beställ Reset Wear i paket idag, och spara upp till 45 procent" (35,7–39,8 s), 39,9 s | 1_szlGlcFzHw79_Awif9zEv7pq5rHM1QI |
+
+### 029 Vinted (Drive `Annons material/00 Inkorg`, 2026-12-19)
+| `assets/video/footage/ai-vinted-kvinna-luktar-pa-kappa.mp4` | AI (Gemini): kvinna ~30 i grå stickad tröja packar upp kamelfärgad kappa ur kartong, ler (0–2 s), luktar på kragen (2,5–3,5), grimaserar (4–5), osäker (6), ler (7,5–10). 16:9 beskuren till 9:16, 24 fps, 10 s | gemini_generated_video_85f0befd (1kwtJkCSefzSyPY7JnK3eYkSoTZL2Udnr) |
+| `assets/audio/voiceover/reset-029-vinted-elise.mp3` | Elise, "Drömfyndet från Vinted… som luktar någon annans garderob…", 33,8 s | 1NrbMVkZbhtlfgiTIcGF32NoUueupWpQR |
