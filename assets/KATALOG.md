@@ -398,3 +398,5 @@ Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckning
 ### 029 Vinted (Drive `Annons material/00 Inkorg`, 2026-12-19)
 | `assets/video/footage/ai-vinted-kvinna-luktar-pa-kappa.mp4` | AI (Gemini): kvinna ~30 i grå stickad tröja packar upp kamelfärgad kappa ur kartong, ler (0–2 s), luktar på kragen (2,5–3,5), grimaserar (4–5), osäker (6), ler (7,5–10). 16:9 beskuren till 9:16, 24 fps, 10 s | gemini_generated_video_85f0befd (1kwtJkCSefzSyPY7JnK3eYkSoTZL2Udnr) |
 | `assets/audio/voiceover/reset-029-vinted-elise.mp3` | Elise, "Drömfyndet från Vinted… som luktar någon annans garderob…", 33,8 s | 1NrbMVkZbhtlfgiTIcGF32NoUueupWpQR |
+- `video/footage/ai-vinted-kvinna-sprayar-kappa.mp4` – AI (Gemini, Avraz 2026-12-19), 10 s, beskuren 16:9→9:16 (x=520): kvinna hänger kamelkappan på klädställning (0–2 s), sprayar med RESET Wear (2–5 s), luktar och ler (6–10 s). Används i 029 v2.
+- `video/footage/ai-vinted-kvinna-kappa-spegel.mp4` – AI (Gemini, Avraz 2026-12-19), 10 s, beskuren 9:16 (x=760): samma kvinna tar på sig kappan framför helkroppsspegel och ler (2–10 s). Används i 029 v2.
