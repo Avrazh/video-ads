@@ -1,0 +1,12 @@
+assets/video/footage/ai-sov-kvinna-luktar-pa-ermen.mp4
+assets/video/footage/ai-sov-partiklar-vaknar-i-ull.mp4
+assets/video/footage/ai-vinted-kvinna-luktar-pa-kappa.mp4
+assets/images/lifestyle/ai-wear-hand-sprayar-skjortor-916.jpg
+assets/images/lifestyle/ai-wear-kavaj-pa-krok.jpg
+assets/images/lifestyle/ai-wear-kladhangare.jpg
+assets/video/footage/stock-kvinna-gron-kappa-stolt-stad.mp4
+assets/video/footage/stock-kvinna-ulltroja-rutig-jacka-vinter.mp4
+assets/video/footage/stock-kvinna-valjer-brun-kappa.mp4
+assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+assets/brand/logo/reset-logo-vit-fran-v1.png
+ads/029-vinted-second-hand/v1/build/voice.mp3
