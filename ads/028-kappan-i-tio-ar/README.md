@@ -19,3 +19,19 @@ Kund: kvinna 45–64 som köper kvalitet. Inre mening: "Kappan luktar middag och
 ## v1 (27,2 s)
 `index.html` (Hyperframes) + `assets.txt`. Bygg: `tools/hyperframes/render.sh ads/028-kappan-i-tio-ar/v1`.
 Klipp: kvinna med kappa (fri), kvinna i vinterjacka (stock), AI-kvinna luktar på ärmen, AI tvättmaskin, AI ullpartiklar, Wear-flaskan (Avraz hand), AI-kvinna sprayar i hallen.
+
+## v2 (31,5 s) – med röst
+Röst: ElevenLabs **Elise** (`assets/audio/voiceover/reset-028-kappan-elise.mp3`), 18 % snabbare, fraser via silencedetect + tal-till-text. "I tio år" → **"i flera år"** (Avraz). Texten i bild följer rösten ordagrant. Nya stockklipp från Pexels (Inkorgen 2026-12-18).
+Bygg: `python3 ads/028-kappan-i-tio-ar/v2/make.py && tools/hyperframes/render.sh ads/028-kappan-i-tio-ar/v2`.
+
+| Tid | Bild | Röst = text |
+|---|---|---|
+| 0–4,0 | Kvinna i grön kappa i stan, stolt | Det finns något speciellt med folk som har samma kappa… i flera år. |
+| 4,0–7,2 | Kvinna med näsan i tröjan → granskar rutig kavaj | Men vad gör de när den luktar mat… rök… bussen? |
+| 7,2–14,0 | Stortvätteri: tvättsäckar, tvättvagn | Tvätta? Det sliter. Kemtvätt? Dyrt. Frysen? Lukten sitter kvar. Doftspray? Den döljer bara. (överstrukna) |
+| 14,0–16,8 | Kvinna väljer brun kappa | Hennes hemlighet: en deodorant… för kläderna. |
+| 16,8–21,4 | Wear-flaskan i närbild | Samma typ av ämne som i deodoranter. Det binder lukten, i stället för att parfymera över den. |
+| 21,4–23,2 | Kvinna sprayar i hallen (AI) | Spraya. Häng. Klart. |
+| 23,2–25,4 | Kvinna i svart kappa på stadsgata | Och kappan är redo igen. Flera år till. |
+| 25,4–28,3 | Person i vit kappa över torget | Gillar du den inte? Behåll flaskan, och få pengarna tillbaka. |
+| 28,3–31,5 | Slutbild | Beställ Reset Wear idag. |

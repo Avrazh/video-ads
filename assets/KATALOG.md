@@ -381,3 +381,15 @@ Ej importerat ännu: jeans i frysen (180HysV4…), kvinna sprayar sneakers (1tyF
 | `assets/video/footage/ai-sov-trojan-varms-upp-farg.mp4` | Mörkhårig kvinna vid skrivbord, tröjan skiftar färg blå → grön → gul → orange ("värmekamera"). 10 s | gemini_generated_video_c2af968f (1Hiv4j-M6l-5hsu1YJWtYJX7TYuyw_KMO) |
 | `assets/video/footage/ai-sov-partiklar-vaknar-i-ull.mp4` | Makro på ull, lysande gyllene partiklar vaknar och stiger (2–9 s). 10 s | gemini_generated_video_2b036466 (1zvczuxwALiMuHibBsDvFG3SqdmP7wsnm) |
 | `assets/audio/voiceover/reset-027-sovande-lukt-malin.mp3` | Malin, "Den luktade ju inte i morse… Vi kallar det sovande lukt…", 27,2 s | 1Jzs5Z9-hD7f-yW4GnoFA-a16iZvhbhlb |
+
+### 028 Kappan (Drive `Annons material/00 Inkorg`, 2026-12-18) – Pexels, 1080×1920 30 fps
+| `stock-kvinna-gron-kappa-stolt-stad.mp4` | Kvinna 45+ i grön kappa, paraply och röd väska, stolt i stan. 5 s | Pexels 12383868 (1USRTM2Ots77AMC0JBbRmrJpRNQpsaPXq) |
+| `stock-kvinna-nasan-i-vit-trojan.mp4` | Kvinna gömmer näsan i vit stickad tröja. 2,2 s | Pexels 6646810 (1ndmSd-iQGvME3GlU61t846lfqkCqPlDI) |
+| `stock-stortvatteri-tvattsackar.mp4` | Kvinna hanterar tvättsäckar på stortvätteri. 12 s (trimmad) | Pexels 8756821 (1zGvK3JBzkIJoow_6kEdmRg3nAhbGCPFQ) |
+| `stock-stortvatteri-tvattvagn-bla.mp4` | Tvättvagn med blå textilier, stortvätteri. 14 s (trimmad) | Pexels 8756631 (1GaFsEFqrtVufTsgOrouP8xM19rgXeeLQ) |
+| `stock-kvinna-valjer-brun-kappa.mp4` | Kvinna väljer brun kappa på klädställning. 10 s | Pexels 12908968 (1MIvkHV9a8R3uMNj_wxl1aM8xqcdpNW0r) |
+| `stock-kvinna-svart-kappa-stadsgata.mp4` | Kvinna i svart kappa går längs stadsgata. 14 s (trimmad) | Pexels 7223711 (1OoC8LWjxGhm20kHryiXCo1KEkxUmae5a) |
+| `stock-person-vit-kappa-torg.mp4` | Person i vit kappa går över stadstorg (16:9 beskuren till 9:16). 7,8 s | Pexels 11014545 (1r0T92_mJP0rjaoIfaQe5sySvgNtwCEKr) |
+| `assets/images/lifestyle/stock-kvinna-granskar-rutig-kavaj.jpg` | Kvinna granskar rutig kavaj på galge | Pexels 12911864 (15np8Tdr9b0dTbeICHhPvp2p6tyVG9Ikv) |
+| `assets/audio/voiceover/reset-028-kappan-elise.mp3` | ElevenLabs Elise, "Det finns något speciellt med folk som har samma kappa…", 40,4 s | 1N1td0qqSQUgJ9hCmczKzEfNbrI-VDRNn |
+Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckningsblock (2 st).
