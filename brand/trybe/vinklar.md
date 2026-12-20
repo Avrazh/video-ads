@@ -23,6 +23,7 @@ Under varje vinkel: *Våra videor* (egna annonser i `ads/`) och *Resultat* (Tryb
 | V13 | Julklappen | Kit | Utkast | – |
 | V14 | Kemtvätten | Wear | Utkast | – |
 | V15 | Resa med handbagage | Wear · Move | Utkast | – |
+| V16 | Hemmets lukt (restaurangkappan) | Wear · Home | Utkast | – |
 
 ---
 
@@ -175,3 +176,17 @@ Under varje vinkel: *Våra videor* (egna annonser i `ads/`) och *Resultat* (Tryb
 - "En vecka. Bara handbagage. Samma tröja tre dagar."
 
 **Visa:** Packa väskan, flaskorna i necessären, spraya tröjan och skorna på hotellrummet.
+
+## V16 · Hemmets lukt (restaurangkappan) — Wear · Home · *Utkast*
+**Situation:** Du kommer hem från middag och kappan luktar stekos. Insikten: soffan, gardinerna och kapporna samlar lukt i flera år – till slut blir det hemmets egen lukt, den du själv inte känner längre men alla gäster gör. (Från en referensvideo, 2026-12-20.)
+**Format:** talking head i hallen, rakt in i kameran. Sista meningen klipps mitt i så att videon loopar.
+**Hook-exempel:**
+- "Så här slipper jag att kappan luktar restaurang."
+- "Ditt hem har en egen lukt. Du känner den bara inte längre."
+
+**Manus (exakt):**
+> Så här slipper jag att kappan luktar restaurang. Vi kom precis hem från middag – och kappan luktar stekos. Det jag tror få vet är att soffan, gardinerna och kapporna samlar lukt i flera år. Och till slut blir det ditt hems lukt. Den du själv inte känner längre… men alla gäster gör. Det här är Reset. En svensk textilspray som tar bort dålig lukt och fräschar upp. Spraya på kappan, soffan och gardinerna. Låt torka. Kvar blir bara ett fräscht tyg. Så slipper du att hemmet får en egen lukt. Beställ Reset i paket idag, och spara upp till 45 procent. Så här slipper jag att kappan…
+
+**Visa:** Kappan av i hallen, lukta på kragen, peka på soffan och gardinerna, spraya kappan – soffan – gardinerna.
+**Undvik:** "tar bort all lukt", "neutraliserar" – säg bara "tar bort dålig lukt och fräschar upp".
+
