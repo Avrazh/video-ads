@@ -1,0 +1,17 @@
+assets/video/footage/ai-vinted-kvinna-kappa-spegel.mp4
+assets/video/footage/ai-vinted-kvinna-sprayar-kappa.mp4
+assets/video/footage/ref-snotvatt-ull-utan-text.mp4
+assets/video/footage/stock-aldre-kvinna-ullkappa-vintergata.mp4
+assets/video/footage/stock-aldre-och-ung-kvinna-ansikte.mp4
+assets/video/footage/stock-hand-haller-klader-borste.mp4
+assets/video/footage/stock-hander-syr-knapp-kappa.mp4
+assets/video/footage/stock-kappor-pa-tragalgar.mp4
+assets/video/footage/stock-kvinna-haller-kappa-spegel.mp4
+assets/video/footage/stock-kvinna-luddrulle-svart-troja.mp4
+assets/video/footage/stock-kvinna-luktar-pa-skjorta.mp4
+assets/video/footage/stock-mormor-stickar-med-barnbarn.mp4
+assets/video/footage/stock-snofall-stad-fran-balkong.mp4
+assets/video/footage/stock-stickad-ull-narbild.mp4
+assets/images/lifestyle/ai-wear-flaska-pa-kavaj.jpg
+assets/brand/logo/reset-logo-vit-fran-v1.png
+ads/031-mormors-kappa/v1/build/voice.mp3
