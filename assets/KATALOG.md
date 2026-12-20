@@ -417,3 +417,17 @@ Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckning
 - `images/lifestyle/stock-paris-eiffeltornet-sepia.jpg`, `stock-paris-eiffeltornet-svartvit.jpg`, `stock-paris-loppis-vinter.jpg` – Pexels (suzyhazelwood 8648412, delot 37767624, kokorevas 29731401).
 - `images/lifestyle/ref-loppor-forstoringsglas.png` – googlad bild, loppor under förstoringsglas. **Kontrollera rättigheter.**
 - `video/footage/ai-loppis-avatar-sprayar-kappa-gar-ut.mp4` – AI (Gemini, Avraz 2026-12-19), 20 s, samma kvinna som loppis-avataren: håller Reset Wear vid kappan på galge (0–2,5 s), sprayar (3–7 s), har kappan på, handen på bröstet och ler (7,5–10 s), knäpper och ler (10–12 s), går till dörren (12–15 s), öppnar och ler mot kameran (16–19 s). Uppskalad 720p → 1080×1920. Används i 030 v2.
+
+### 031 Mormors kappa (2026-12-20) – Pexels, nedladdade direkt via `pexels.com/download/video/<id>/`
+- `video/footage/stock-aldre-kvinna-ullkappa-vintergata.mp4` – Pexels 6873433, äldre kvinna i lång grå ullkappa går mot kameran på vintergata (nära 6–10 s).
+- `video/footage/stock-stickad-ull-narbild.mp4` – Pexels 7792713, extrem närbild på ljus stickad ull (beskuren, 12 s).
+- `video/footage/stock-kvinna-luktar-pa-skjorta.mp4` – Pexels 8071168, kvinna luktar på ljusblå skjorta (näsan i tyget 5,5–10 och 19–22 s).
+- `video/footage/stock-hand-haller-klader-borste.mp4` – Pexels 7876297, hand i stickad handske håller träborste, blå bakgrund (statisk).
+- `video/footage/stock-kvinna-luddrulle-svart-troja.mp4` – Pexels 6865221, kvinna använder luddrulle på svart tröja.
+- `video/footage/stock-kappor-pa-tragalgar.mp4` – Pexels 6459911, mörka kappor på trägalgar på klädstång (720p).
+- `video/footage/stock-snofall-stad-fran-balkong.mp4` – Pexels 35230746, snöfall över stadsgata sett från balkong.
+- `video/footage/stock-aldre-och-ung-kvinna-ansikte.mp4` – Pexels 8526629, halva ansikten av äldre och ung kvinna ihop.
+- `video/footage/stock-hander-syr-knapp-kappa.mp4` – Pexels 6459958, händer syr i knapp på svart kappa.
+- `video/footage/stock-mormor-stickar-med-barnbarn.mp4` – Pexels 5691197, mormor stickar med barnbarn i soffan (beskuren).
+- `video/footage/stock-kvinna-haller-kappa-spegel.mp4` – Pexels 6342210, ung kvinna håller upp kappa framför spegel.
+- `audio/voiceover/reset-031-mormor-elin.mp3` – ElevenLabs Elin, mormor-manuset, 47,5 s (Drive Inkorg/mormor 1kLwjcmuBw0Qkv7Uf8MkVEiGSwqxqaX5l).
