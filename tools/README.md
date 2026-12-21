@@ -44,3 +44,20 @@ Allt fylls ut till valt format (beskärs från mitten).
 ### Säker yta för Reels/TikTok
 - `style: {text_width: 0.68, text_x: 0.46, text_y: 0.6}` – texten högst 68 % av bredden, lite till vänster (knapparna sitter till höger) och ovanför beskrivningsfältet (undvik under ~0,72).
 - Långa rader bryts automatiskt, även med manuella `\n`.
+
+# Extra verktyg (installerade i miljön `video-ads`)
+Installeras av miljöns startskript i nya sessioner. Modeller laddas ner första gången (Whisper från `openaipublic.azureedge.net`, Demucs från `dl.fbaipublicfiles.com`, MediaPipe från `storage.googleapis.com`).
+
+| Verktyg | Användning | Exempel |
+|---|---|---|
+| **stable-ts** – ordtidsstämplar | När varje ord sägs → text i exakt takt med rösten, ord-för-ord-undertexter | `python3 -c "import stable_whisper as s; r=s.load_model('small').transcribe('röst.mp3',language='sv'); r.save_as_json('ord.json')"` |
+| **MediaPipe** – ansikten | Hitta personen i bild → beskärning till 9:16 som följer ansiktet | `FaceDetector` med `blaze_face_short_range.tflite` (storage.googleapis.com/mediapipe-models/…) |
+| **PySceneDetect** | Hitta klippen/scenbyten i långa klipp eller referensvideor | `scenedetect -i klipp.mp4 detect-adaptive list-scenes` |
+| **auto-editor** | Klipp bort tystnad i prat-rakt-in-i-kameran | `auto-editor in.mp4 --margin 0.15s -o ut.mp4` |
+| **rembg** | Ta bort bakgrund (frilagd flaska till packshots/bildannonser) | `rembg i bild.jpg frilagd.png` |
+| **Real-ESRGAN** | Skala upp AI-klipp/bilder 720p → 1080p+ (långsamt utan GPU, korta klipp) | `/opt/tools/realesrgan/realesrgan-ncnn-vulkan -i in.png -o ut.png -n realesr-animevideov3 -s 2` (video: dela i bilder med ffmpeg) |
+| **Demucs** | Separera röst från musik (t.ex. återanvända en kreatörs röst) | `demucs --two-stems=vocals ljud.wav` |
+| **ffmpeg-normalize** | Ljudnivå i ett steg | `ffmpeg-normalize in.wav -t -15 -o ut.wav` |
+| **ffmpeg vidstab** | Stabilisera skakiga mobilklipp (inbyggt i ffmpeg) | `vidstabdetect` sedan `vidstabtransform` |
+
+faster-whisper är installerat men kan inte hämta modeller (Hugging Face-CDN blockeras) – använd stable-ts.
