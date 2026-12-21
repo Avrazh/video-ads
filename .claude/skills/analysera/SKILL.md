@@ -5,7 +5,7 @@ description: Betygsätt en RESET-video (egen, från en kreatör eller en referen
 
 # /analysera – Avraz analysmall
 
-Läs `brand/regler.md` §2–§5 och `brand/claims.md`. Svara på svenska.
+Läs `brand/regler.md` §1–§4 och §7. Förbuden står i `CLAUDE.md`. Svara på svenska.
 
 ## Steg
 0. **Vilken typ?** (`regler.md` §1b) *Viral* → hela analysmallen nedan. *Varumärke/flöde* → bedöm i stället: hur den ser ut i flödet (estetik, ren typografi, kvalitet), att budskapet och formuleringarna är rätt, och om loggan/CTA syns – betyg x/10 för "flödesvärde", ingen viralitetspoäng.
@@ -25,5 +25,5 @@ Läs `brand/regler.md` §2–§5 och `brand/claims.md`. Svara på svenska.
 
 5. **Viralitetspotential: x/10** – helhetsbedömning, inte medelvärde.
 6. **De 3–5 viktigaste förbättringarna**, konkreta och i prioritetsordning.
-7. **Separat:** förtroende och CTA (påverkar försäljning), samt regelbrott mot `claims.md`/`regler.md` §5 (t.ex. "neutraliserar", pris, "Just reset", rättigheter till klipp).
+7. **Separat:** förtroende och CTA (påverkar försäljning), samt regelbrott mot förbuden i `CLAUDE.md` (t.ex. "neutraliserar", pris, "Just reset", rättigheter till klipp).
 8. Var ärlig och kort. Erbjud att bygga en förbättrad version (`/bygg`).

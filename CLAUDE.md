@@ -2,44 +2,99 @@
 
 Repot används för att ta fram videoannonser för RESET tillsammans med Avraz. Kommunicera på svenska.
 
-## Målet och mallen (kortversion – allt finns i `brand/regler.md`)
-**Skapa videor som kan gå viralt.** Varje beslut bedöms efter: *stannar folk, tittar de klart, delar de?*
-Planera baklänges: **Belöning → Förväntan → Hook → Delbarhet → Förtroende → CTA.** Spela framlänges: hook → förväntan → belöning → förtroende → CTA.
-Kontrollera alltid manus och klipp mot alla sex – och mot manusreglerna i `brand/regler.md` §3.
-**Två typer av videor** (`brand/regler.md` §1b): *viral* (hela mallen, ca 70–80 %) och *varumärke/flöde* (ren och snygg för profilen, ca 20–30 %). Bestäm typ först.
+## De fyra filerna
+Alla instruktioner står i fyra filer. Varje regel står bara på ett ställe.
 
-**Aldrig (Avraz regler, detaljer i `brand/regler.md` §5 och `brand/claims.md`):**
-- Effekten heter alltid **"Tar bort dålig lukt och fräschar upp."** (Move, Wear, Home) – aldrig "neutraliserar", "maskerar inte", "binder lukten". **Night har ingen luktborttagning** – där beskrivs lavendeldoften (se `brand/claims.md`).
-- Inget pris i videon. Rösten läser aldrig webbadressen. Ingen "Just reset" i svenska annonser.
-- Aldrig ljudeffekter. Inga riktiga produktfoton i packshots (bara AI-bilder). Inga generiska miljöord, inga hälsopåståenden.
-- Texten i bild följer rösten ordagrant. Ändra aldrig en levererad version – nya versioner i ny mapp `vX`.
+| Fil | Innehåll | När den läses |
+|---|---|---|
+| `CLAUDE.md` (den här) | Vad RESET är, alla förbud och påståenden, arbetsflödet, Drive, Pexels och teknik | Alltid – laddas automatiskt |
+| `brand/regler.md` | Hur man gör en bra video: mallen, manusregler, röstmanus, klippregler, analysmallen | När en video ska skrivas, byggas eller analyseras |
+| `brand/bank.md` | Idéer, hooks, vinklar och beskrivningstexter | Sök i den (`grep`) när du letar idé eller hook |
+| `results/logg.md` | Pågående uppgifter, **annonslistan** (allt som är gjort), dagliga Wear-loggen, Meta-resultat och lärdomar | I början av varje session och när något levereras |
 
-## Skills
-- `/manus` – från idé till färdig idéplan och ElevenLabs-text, kontrollerad mot mallen och reglerna.
-- `/analysera` – betygsätt en video enligt Avraz analysmall.
-- `/bygg` – hämta material från Drive, klipp med `tools/build_ad.py`, granska, committa och leverera.
+Övrigt är inte instruktioner: `brand/trybe/` (brief och vinklar som skickas till kreatörer), `assets/KATALOG.md` (materiallista – sök i den), `ads/NNN-…/README.md` (dokumentation per annons – läs bara den annons du arbetar med), `tools/README.md` (formatet för `ad.yaml`).
 
-## Läs först
-- `results/pagaende.md` – **pågående och öppna uppgifter** (läs i början av varje ny session)
-- `brand/regler.md` – **regelboken**: mallen, manusregler, klippregler, Avraz regler, ElevenLabs, analysmallen
-- `brand/claims.md` – tillåtna och förbjudna påståenden (följ alltid)
-- `brand/brief.md` – produkter, priser, målgrupper, ton
-- `brand/strategi.md` – kärninsikten och broderns virala strategi
-- `brand/hooks.md` – hook-bank · `brand/ideer.md` – idébank · `brand/beskrivningar.md` – beskrivningar, hashtags, profiltext
-- `brand/trybe/` – kreatörsbrief och vinkelbibliotek för Trybe (V01, V02 … – fasta id:n, uppdatera `logg.md` vid ändring)
-- `results/log.md` – vad som fungerat · `assets/KATALOG.md` – allt importerat material
+## Flödet
+1. **Vet vad RESET är** – den här filen.
+2. **Välj en idé** ur `brand/bank.md`. Kolla annonslistan i `results/logg.md` så att den inte redan är gjord.
+3. **Skriv manuset** med `brand/regler.md` (mallen, manusreglerna, röstmanus) och kontrollera mot förbuden nedan. Generera rösten.
+4. **Bygg** efter manuset och rösten: samla klipp, redigera, granska (`brand/regler.md` §4 och §7).
+5. **Logga:** en rad i annonslistan i `results/logg.md`; nya lärdomar till `regler.md`, nya idéer till `bank.md`.
+
+Skills: `/manus` (steg 2–3), `/bygg` (steg 4–5), `/analysera` (betygsätt en video).
+
+## RESET
+- **Företag:** Calm Home AB, Stockholm. Ägare: Avraz Hirori (VD) och hans bror (50/50).
+- **Varumärke:** RESET · resetlabs.se · Made in Sweden by ResetLabs. Engelska taglinen "Don't wash. Just reset." används **inte** i svenska annonser.
+- **Positionering:** deodorant för dina kläder. Polyfix™ med COSMOS-certifierad aktiv ingrediens.
+- **Kärninsikt:** folk tvättar kläder som inte är smutsiga – de luktar bara inte fräscht längre. Tittarens vana är huvudpersonen, RESET den oväntade lösningen. RESET ersätter inte tvätt: "Tvätta när det är smutsigt – inte när det bara luktar."
+
+| Produkt | Storlek | Doft | Används på | Pris |
+|---|---|---|---|---|
+| WEAR | 100 ml | Fresh Laundry | Jackor, kavajer, jeans, stickat, ull | 249 kr (säljs bäst ensam) |
+| MOVE | 100 ml | Ginger Sandalwood | Skor, träningskläder, gymväskor, kepsar | i paket |
+| HOME | 200 ml | Fresh Cucumber | Soffor, kuddar, gardiner | 249 kr |
+| NIGHT | 100 ml | Lavendel (sedan nov 2026) | Lakan, örngott, linne – **ingen luktborttagning** | i paket |
+
+Paket (oklart vilka priser som gäller – fråga Avraz innan pris används någonstans): 2-pack Move+Wear 299 kr · 3-pack 449/399 kr · 4-pack 599/549 kr. I video: bara "Spara upp till 45 % med paket" – aldrig kronor.
+
+**Målgrupper:** gymmaren (Move), kontorsarbetaren med kavaj och jeans (Wear), den som ofta har gäster (Home), den som vill ha hotellkänsla (Night). Meta-data: 84 % av spend gick till 45+ – videor för 45–65 (tradition, fina plagg, hemmet) är värda att testa.
+**Mål till årsskiftet 2026/27:** 1 000 ordrar = godkänt, 2 000 = jättebra. **UGC-plan:** ge bort ca 130 produkter till personer som gör videor (Trybe), med färdiga repliker.
+
+## Förbud och påståenden (gäller alltid, alla videotyper)
+Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); Meta och TikTok granskar också.
+
+**Effekten**
+- MOVE, WEAR, HOME: alltid **"Tar bort dålig lukt och fräschar upp."** Aldrig "neutraliserar", "maskerar inte", "binder lukten", "molekylnivå".
+- WEAR får också: "…och doftar som nytvättat." (alltid "som" – plagget *blir* aldrig rent).
+- **NIGHT har ingen luktborttagning** – säg aldrig "tar bort dålig lukt" om Night. Beskriv doften: "den härliga lavendeldoften, som många förknippar med lugn och harmoni". OK: "Night doftar lavendel." · "Doften du kryper ner i." · "En del av kvällsrutinen." · "Lavendel har fått sitt namn från latinets *lavare* – att tvätta." · "Mormor hade lavendelpåsar i linneskåpet." Inte: "lavendel lugnar", "sänker stress", "hjälper dig sova", "studier visar…", "håller malen borta".
+
+**Tillåtna fakta**
+- **COSMOS:** "Luktborttagaren vi använder, Polyfix, är COSMOS-certifierad." (Move, Wear, Home). Aldrig "Reset är COSMOS-certifierad" eller "COSMOS-certifierad spray".
+- **Vattenhalt:** Home och Night 95,7 %, Wear och Move 93,7 %. I röst: "över 95 procent" / "nästan 94 procent".
+- **Garanti:** "60 dagars pengarna-tillbaka-garanti" / "Gillar du den inte får du pengarna tillbaka – inom 60 dagar."
+- "Färre tvättar", "Tvätta mer sällan", "Made in Sweden", "Doften av nybäddat" / "hotellkänsla" (Night – känsla, inte effekt).
+- **Miljö – bara konkret:** "Färre tvättar = mindre vatten och el." · "Varje tvätt du hoppar över sparar vatten, el och tid." · "Kläderna håller längre när du tvättar mindre." · "Den bästa tvätten är den du aldrig behöver köra."
+
+**Aldrig**
+- Generiska miljöord: "miljövänlig", "bättre för miljön", "hållbar", "klimatsmart", "grön", "eko" (EU-förbud utan bevis).
+- Hälso- eller bakteriepåståenden om Reset (Night ger inte bättre sömn). Kunskap om *varför* det luktar är OK.
+- "Kliniskt bevisad", "ekologisk"/"naturlig" om hela produkten, Move på hud, exakta siffror utan källa ("50 liter per tvätt").
+- **Pris i videon** (varken bild eller röst). **Rösten läser aldrig webbadressen** – den står bara som text på slutbilden.
+- **"Just reset" / "Don't wash. Just reset."** i svenska annonser.
+- **Ljudeffekter** (`audio.sfx`) – inte heller i videor utan röst. Trendande ljud läggs på i appen.
+- **Riktiga produktfoton i packshots/slutbilder** – bara AI-bilder. Avraz egna klipp där han sprejar är OK.
+- Skam eller rädsla som inte redan fanns ("du luktar") – plattformarna stoppar också annonser som spelar på osäkerhet.
+- Ändra en levererad version – nya versioner i ny mapp `vX`.
+
+**Övrigt**
+- Texten i bild följer rösten **ordagrant**. Det rösten nämner syns i bild just då.
+- Andra varumärken får synas, men *betalda* annonser kan nekas när tredjepartsloggor syns tydligt.
+- Rättigheter: bara klipp vi har rätt till (egna, Pexels, eller där Avraz bekräftat rätten).
+- När Avraz ber om en **idé**: redigera inte förrän den är godkänd. Ber han om en **video**: bygg direkt.
+
+## Arbetsflöde
+- Ny annons: `ads/NNN-kort-namn/` (nästa lediga nummer) med `README.md` (koncept, mallen ifylld) och `v1/`.
+- Bygg: `python3 tools/build_ad.py ads/NNN-.../vX/ad.yaml` (format i `tools/README.md`) eller `make.py` med Hyperframes enligt `ads/033-lukta-inte-pa-skorna/v3/make.py` (`tools/hyperframes/README.md`). Granska med kontaktark innan leverans.
+- Stora filer: max ~50 MB per fil i git.
+- När något levereras eller testas: uppdatera `results/logg.md` (annonslistan, resultat).
+
+**Produktionsflöde:** Claude skriver manus och genererar rösten (`/manus`) → Avraz filmar eller hämtar klipp som saknas (egna, AI i OpenArt) och lägger dem i Drive → Claude hämtar, klipper och levererar (`/bygg`).
+AI-klipp (promptlistor till Avraz): 9:16, minst 720p, 5–10 s, en händelse per klipp, lugn kamera; flaskan med tydlig RESET-etikett i startbilden; ingen text i bilden; 2–3 varianter per scen.
+
+**Trybe (kreatörer):** `brand/trybe/brief.md` och `brand/trybe/vinklar.md` är originalen; PDF:erna i `brand/trybe/pdf/<datum>/` är exakt det som delades. Ny vinkel = nästa lediga id (V17 …); ändra aldrig ett gammalt id, pausa i stället. Skriv en rad i Trybe-ändringsloggen i `results/logg.md` och exportera ny PDF (pandoc) när den delas. Resultat per vinkel skrivs in i vinkelns kort.
 
 ## Google Drive – Avraz material
 - Mapp **branding**: https://drive.google.com/drive/folders/1BRJWZUcjb-Fqc3NvjX2t5-NYPbmcPNBI (delad med länk)
   - `video/` (1cfbd_VXVNYvcMVURBUzO0z65lXakc1Au) – nya klipp och annonser, med undermappar per tema (t.ex. `Reset move`, `Ull`)
   - `bilder/original` (1GGVuzi_lIo_5UCJqgmqQplBF3kZJzNJj), `bilder/generated` (14vnXuDU0CCBtTZr6wnwktAos3wY2WvOw)
-- **Struktur (uppdaterad 2026-12-18):** `Annonser` (1xx1STqRtDNsNWIx0NFc8Hm7k_QJdHo0a) → `Video` (1oTg0H9sFLWFwf3GcYc-SNiFM9OWN10b3, färdiga videor; undermapp `PUBLICERADE` 16deDgYEbGpmNdxmlbE2ixRfYwGnXyaPg), `Bilder` (1rd933R8pLqHXGNLijUCP9_MgICW4MVFc, färdiga bildannonser), `Briefs` (16uGCAjeBrtQt_2SVVE5U1-bXfZvD_YRQ, briefer till kreatörer), `To-Do List` (Google Sheet 14O9sX-Ag3j-zzwBZGqggMuO3oJUYDKlXgeULkLDCkkk), `Annons material` (1ZoLzSDCwFU4SrEcT-YghGOB42Bp2Q2Qc) – råmaterial sorterat efter **ämne**:
+- **Struktur (uppdaterad 2026-12-18):** `Annonser` (1xx1STqRtDNsNWIx0NFc8Hm7k_QJdHo0a) → `Video` (1oTg0H9sFLWFwf3GcYc-SNiFM9OWN10b3, färdiga videor; undermappar `PUBLICERADE` 16deDgYEbGpmNdxmlbE2ixRfYwGnXyaPg och `UTKAST – dagliga Wear` 1rXd0aWjWBiRgwmwCaX677hDb9e7mkgmA), `Bilder` (1rd933R8pLqHXGNLijUCP9_MgICW4MVFc, färdiga bildannonser), `Briefs` (16uGCAjeBrtQt_2SVVE5U1-bXfZvD_YRQ, briefer till kreatörer), `To-Do List` (Google Sheet 14O9sX-Ag3j-zzwBZGqggMuO3oJUYDKlXgeULkLDCkkk), `Annons material` (1ZoLzSDCwFU4SrEcT-YghGOB42Bp2Q2Qc) – råmaterial sorterat efter **ämne**:
   `00 Inkorg – allt nytt hamnar här` (1y_Gy42cC917-8figq2gbTJ0owS10NNZ7) · `02 Huskurer och myter` (1GO4_qMUyglz0zPElLKBKPZz0EJcxbGIs) · `03 Tvätt` (11jXlojaENK_NZMoEqI-kbBX-VhmctZpm) · `05 Kläder` (1tffAG702wZC7uMdDRL5vcivsoFAWOQIp) · `06 Träning och skor` (1J0R1NCzPuCYQHJ-nizLg_LJkuWXOXyl1) · `07 Sängen` (1_FCWkVmbBZSBJ7M02OWW--OmGrJ369Vr) · `08 Hemmet` (1Cld_Yx8n-jjXNbr9sxCCjM5O0QQBEB_Y) · `09 Grundaren och förtroende` (1-tWFSdUK_v5uoe5c-6zixRJzTSeyRJ1Y) · `10 Produkt – spray, flaskor, packshots` (1yeb8m0_HnA_B3N-Vd1nmXDUvUUfQvv5I) · `11 Folk och reaktioner – ansikten, skratt` (1f7ZhkfjO6njHqZhZsbgBVDQUTdhZkW8f) · `12 Röster – ElevenLabs` (1XHb_JTptR2HkEBM8J-VGga6A7LOxnVTd) · `13 Naturen` (1vMsSOTDxAN65x1-IQ5gXbAfBrtJSOul_) · `14 Resor och miljö` (1pZht0Fnyay-ukpU840WrEwlBl03Y3eme). (01 och 04 finns inte längre.)
   Nytt material: läs alltid `00 Inkorg` och de ämnesmappar Avraz nämner. Ett klipp i den mapp det passar bäst; allmänna klipp i 10/11. Filnamn: `källa-ämne-vad-som-händer.mp4` (avraz-/stock-/ai-/ref-).
 - Lista filer: Drive-verktyget `search_files` med `parentId = '<mapp-id>'` (eller `modifiedTime > '…'`), alternativt
   `curl -sL "https://drive.google.com/embeddedfolderview?id=<mapp-id>"` och plocka `/file/d/<id>`.
 - Ladda ner: `curl -sL -o fil "https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t"` (stora filer: hämta `uuid` ur HTML-svaret och lägg till `&uuid=`).
-- **Ladda upp till Drive:** `python3 tools/drive_upload.py <mapp-id> fil.mp4=produkt_vinkel.mp4` (Apps Script-webbapp, se `tools/drive-upload/README.md`). Länken finns i Google-dokumentet **"RESET uppladdningslänk"** – läs det med Drive-verktyget och spara i `~/.reset_drive_upload_url` (aldrig i repot eller chatten). Färdiga videor → `Annonser/Video` (1oTg0H9sFLWFwf3GcYc-SNiFM9OWN10b3), namn `produkt_vinkel.mp4` (t.ex. `wear_rädda-kavajen.mp4`).
+- **Ladda upp till Drive:** `python3 tools/drive_upload.py <mapp-id> fil.mp4=produkt_vinkel.mp4` (t.ex. `wear_rädda-kavajen.mp4`). Färdiga videor → `Annonser/Video`. Länken läses från miljövariabeln `DRIVE_UPLOAD_URL` (finns i miljön `video-ads`), annars från `~/.reset_drive_upload_url`, som kan fyllas från Google-dokumentet **"RESET uppladdningslänk"**. Skriv aldrig ut länken i repot eller chatten. Inställning: `tools/drive-upload/README.md`.
 - Importera bara det som används; 1080×1920 H.264, bilder max 1920 px. Notera allt i `assets/KATALOG.md`.
 
 ## Pexels – sök och ladda ner själv (utan API-nyckel)
@@ -49,23 +104,26 @@ Kontrollera alltid manus och klipp mot alla sex – och mot manusreglerna i `bra
 - **Importera:** som ovan, filnamn `stock-<ämne>-<vad-som-händer>.mp4` och "Pexels <ID>" i `assets/KATALOG.md`.
 - **Nätverk:** nedladdningen kräver att miljön tillåter `www.pexels.com` och `videos.pexels.com`. Blockeras de (`Host not in allowlist`/403 från proxyn) i en molnsession: föreslå att lägga till dem i miljön (personen godkänner). På egen dator behövs inget.
 - **HDR:** klipp i HLG/bt2020 (kolla `color_transfer` med ffprobe) tonmappas till SDR vid import – Hyperframes klarar inte HDR: `zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p`.
-- Videoverktyg (ordtidsstämplar, ansiktsbeskärning, uppskalning m.fl.): se `tools/README.md` – installeras om i nya miljöer.
-
-## Arbetsflöde
-- Ny annons: `ads/NNN-kort-namn/` (nästa lediga nummer) med README.md (koncept, mallen ifylld) och `v1/ad.yaml`.
-- Bygg: `python3 tools/build_ad.py ads/NNN-.../vX/ad.yaml` (se `tools/README.md`). Granska med kontaktark innan leverans.
-- Stora filer: max ~50 MB per fil i git.
-- Uppdatera hook-banken och `results/log.md` när något testas.
-
-## Produktionsflöde
-1. **Claude** skriver koncept, inspelningslista och ElevenLabs-manus (`/manus`).
-2. **Avraz** filmar/hämtar klipp (egna, Pexels, AI i OpenArt) och genererar rösten i ElevenLabs, laddar upp i Drive.
-3. **Claude** hämtar, klipper, lägger text, röst och slutbild (`/bygg`).
-
-AI-klipp (ge till Avraz i promptlistor): 9:16, minst 720p, 5–10 s, en händelse per klipp, lugn kamera; flaskan med tydlig RESET-etikett i startbilden; ingen text i bilden; 2–3 varianter per scen.
 
 ## Teknik och begränsningar
-- Format 9:16 1080×1920 standard; även 4:5, 1:1, 16:9. Text inom säkra ytor (ca 13–80 % av höjden).
-- Ljud normaliseras till ca −14 till −16 LUFS.
-- Claude kan inte höra ljud: använd manuset + silencedetect (och tal-till-text om det finns) för att dela rösten i fraser.
-- Claude kan inte generera realistiska filmade scener eller musik – be om klipp. **Rösten genererar Claude själv via ElevenLabs-API:t** (se `results/pagaende.md` och `brand/regler.md` §6).
+- Format 9:16 1080×1920 standard; även 4:5, 1:1, 16:9. Text inom säkra ytor (se `brand/regler.md` §4).
+- Ljud normaliseras till ca −15 LUFS (−14 till −16).
+- **Rösten genererar Claude själv** via ElevenLabs-API:t – inställningar i `brand/regler.md` §6. Nyckeln är en network secret för `api.elevenlabs.io`: skicka headern `xi-api-key: dummy`, proxyn byter in den riktiga.
+- Claude kan inte höra ljud: använd manuset + tal-till-text (stable-ts) och silencedetect för att dela rösten i fraser.
+- Claude kan inte generera realistiska filmade scener eller musik – be Avraz om klipp.
+
+**Extra verktyg** (installeras av miljöns startskript; modeller laddas ner första gången):
+
+| Verktyg | Användning | Exempel |
+|---|---|---|
+| **stable-ts** | Ordtidsstämplar, kontroll av rösten | `python3 -c "import stable_whisper as s; r=s.load_model('small').transcribe('röst.mp3',language='sv'); r.save_as_json('ord.json')"` |
+| **MediaPipe** | Hitta ansikten → beskärning till 9:16 | `FaceDetector` med `blaze_face_short_range.tflite` |
+| **PySceneDetect** | Scenbyten i långa klipp | `scenedetect -i klipp.mp4 detect-adaptive list-scenes` |
+| **auto-editor** | Klipp bort tystnad i tal | `auto-editor in.mp4 --margin 0.15s -o ut.mp4` |
+| **rembg** | Ta bort bakgrund | `rembg i bild.jpg frilagd.png` |
+| **Real-ESRGAN** | Skala upp 720p → 1080p+ | `/opt/tools/realesrgan/realesrgan-ncnn-vulkan -i in.png -o ut.png -n realesr-animevideov3 -s 2` |
+| **Demucs** | Separera röst från musik | `demucs --two-stems=vocals ljud.wav` |
+| **ffmpeg-normalize** | Ljudnivå | `ffmpeg-normalize in.wav -t -15 -o ut.wav` |
+| **ffmpeg vidstab** | Stabilisera skakiga klipp | `vidstabdetect` sedan `vidstabtransform` |
+
+faster-whisper kan inte hämta modeller (Hugging Face blockeras) – använd stable-ts.

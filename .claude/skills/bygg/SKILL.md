@@ -5,7 +5,7 @@ description: Bygg en RESET-videoannons från Avraz material på Google Drive –
 
 # /bygg – från Drive till färdig video
 
-Läs `brand/regler.md` §4–§6 och `tools/README.md`. Svara på svenska.
+Läs `brand/regler.md` §4, §6 och §7 och `tools/README.md`. Förbuden står i `CLAUDE.md`. Svara på svenska.
 
 ## 1. Hämta material
 - Hitta nya filer: Drive `search_files` med `parentId = '<mapp-id>'` eller `modifiedTime > '<tid>'` (mappar i CLAUDE.md).
@@ -19,7 +19,7 @@ Läs `brand/regler.md` §4–§6 och `tools/README.md`. Svara på svenska.
 
 ## 3. Rösten
 - Dela i fraser: `ffmpeg -i röst.mp3 -af silencedetect=n=-35dB:d=0.2 -f null -` + manuset (tal-till-text om det finns).
-- `audio.voiceover_parts`: en del per fras `{file, start, end, tempo: 1.15–1.2}` + `{silence: 0.12–0.2}` mellan. Längden på varje bild = (end − start)/tempo + paus.
+- `audio.voiceover_parts`: en del per fras `{file, start, end}` + `{silence: 0.12–0.2}` mellan. Snabba inte upp rösten (tempot sätts med ElevenLabs `speed`, `regler.md` §6) – korta bara pauserna. Längden på varje bild = (end − start) + paus.
 - Texten i bild = rösten **ordagrant**, en textrad per fras.
 
 ## 4. ad.yaml
@@ -38,7 +38,7 @@ Läs `brand/regler.md` §4–§6 och `tools/README.md`. Svara på svenska.
 - Fixa och bygg om tills det stämmer.
 
 ## 6. Leverera
-- README i `ads/NNN-…/` (koncept, mallen ifylld, vad varje version ändrar).
+- README i `ads/NNN-…/` (koncept, mallen ifylld, vad varje version ändrar) och en rad i annonslistan i `results/logg.md`.
 - Git: arbeta på den angivna grenen, `git fetch origin main && git checkout -B <gren> origin/main` före ändringar; commit med attribution-raderna; push; skapa PR och slå ihop (merge) med `expectedHeadSha`; synka grenen mot main igen.
 - Ladda upp den godkända versionen till Drive `Annonser/Video` med `tools/drive_upload.py` (namn `produkt_vinkel.mp4`, se CLAUDE.md).
 - Skicka videon med `SendUserFile` (komprimera med crf 25 om filen är över ~30 MB).
