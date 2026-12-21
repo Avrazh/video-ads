@@ -453,3 +453,17 @@ Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckning
 | `ai-wear-kvinna-sprayar-svart-kappa-gar-ut.mp4` | Sprayar svart kappa på galge (3–7), handen på bröstet och ler (7,5–10), knäpper, går till dörren och ler (12–19). 20 s | gemini_generated_video_1628d4b1 (10TRGRmxRwiFDe__2URymLYuhpyNjgjUl) |
 | `ai-wear-kvinna-luktar-troja-visar-flaskan.mp4` | Kvinna 50+ luktar på tröja och grimaserar (0–2), visar flaskan, sprayar, ler med flaskan mot kameran (13–16). 480p uppskalad, 16 s | VID-20261221-WA0002 (1uLDU5PTxyBsYemM1JXnp_TZ0RbusIuo7) |
 | `ai-wear-kvinna-luktar-handduk-sprayar.mp4` | Mörkhårig kvinna luktar på handduk (0–2), min (3,5–5), hänger upp, sprayar (11–15), ler med flaskan (15–16). 480p uppskalad, 16 s | VID-20261221-WA0003 (1QTmCOWmvGpA0zabsL3LGM02TLWjWytYF) |
+
+### Pexels – MOVE sport och skor (annons 033, 2026-12-21)
+Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `stock-move-man-torkar-svett-pannan.mp4` | Närbild svettig panna, handen torkar. 3 s | Pexels 5712806 (11,5–14,5 s) |
+| `stock-move-man-omkladningsrum-tar-av-troja.mp4` | Man i motljus tar av tröjan vid skåpen. 4 s | Pexels 6388879 (0–4 s) |
+| `stock-move-oppnar-gymskap.mp4` | Hand med svettband öppnar rött/vitt gymskåp. 5 s | Pexels 8053942 (1–6 s) |
+| `stock-move-fotter-i-sneakers-pa-banken.mp4` | Fötter i grå sneakers och randiga strumpor, sittande. 5,7 s | Pexels 7644257 |
+| `stock-move-knyter-vita-sneakers.mp4` | Knyter vita sneakers på trägolv (stående original). 4 s | Pexels 8995265 (1,5–5,5 s) |
+| `stock-move-knyter-loparsko-pa-banan.mp4` | Närbild knyter svart löparsko på löparbanan. 8 s | Pexels 8533112 (0–8 s) |
+| `stock-move-loparskor-springer-pa-gatan.mp4` | Låg vinkel, gröna löparskor springer på gatan. 7 s | Pexels 2910036 (2,5–9,5 s) |
+| `stock-move-lopare-pa-skogsvag.mp4` | Löpare på skogsväg bakifrån (stående). 9 s | Pexels 19771786 (0–9 s) |
+| `ai-move-man-luktar-pa-sko-1080.mp4` | `ai-move-man-luktar-pa-sko.mp4` uppskalad till 1080×1920 (lanczos + unsharp), 4 s | eget |
