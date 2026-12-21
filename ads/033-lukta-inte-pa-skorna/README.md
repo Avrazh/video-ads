@@ -21,9 +21,12 @@ Ingen röst, inga ljudeffekter, ingen musik (tyst fil – lägg plattformens mus
   - Rösten är 10 % snabbare. Klippen följer fraserna, och texten i bild är ordagrant rösten. 22,6 s, −15 LUFS.
   - Inställningar: eleven_multilingual_v2, stability 0,4, similarity 0,75, style 0,1, speed 1,05.
   - Drive: `move_lukta-aldrig-pa-loparskorna-v2.mp4`.
+- **v3** (2026-12-21): Peter med den nyare modellen **eleven_v4** (speed 1,2) – Avraz tyckte att v2-modellen lät sämre. Rösten snabbas inte upp i efterhand; bara pauserna mellan fraserna kortas. "…" är ersatt med kommatecken (gav långa pauser). Tagning c av 4, kontrollerad med tal-till-text. 23,2 s, −15 LUFS. Drive: `move_lukta-aldrig-pa-loparskorna-v3.mp4`.
 
 ### Rösttext (ElevenLabs)
-> Lukta aldrig på dina löparskor… Svett, omklädningsrummet, gymväskan… och samma skor igen. Lukten sitter kvar. Reset Move. Spraya, låt torka… klart. Tar bort dålig lukt, och fräschar upp. Reset Move, för skor, gymväskor och träningskläder. Spara upp till fyrtiofem procent med paket.
+> v3: Lukta aldrig på dina löparskor. Svett, omklädningsrummet, gymväskan, och samma skor igen. Lukten sitter kvar. Reset Move. Spraya, låt torka, klart. Tar bort dålig lukt, och fräschar upp. Reset Move, för skor, gymväskor och träningskläder. Spara upp till fyrtiofem procent med paket.
+>
+> v2: Lukta aldrig på dina löparskor… Svett, omklädningsrummet, gymväskan… och samma skor igen. Lukten sitter kvar. Reset Move. Spraya, låt torka… klart. Tar bort dålig lukt, och fräschar upp. Reset Move, för skor, gymväskor och träningskläder. Spara upp till fyrtiofem procent med paket.
 
 ## Pexels-källor (gratis licens)
 5712806 (svett) · 6388879 (omklädningsrum) · 8053942 (gymskåp) · 7644257 (fötter i sneakers) · 8995265 (knyter vita sneakers) · 8533112 (knyter löparsko på banan) · 2910036 (löparskor på gatan) · 19771786 (löpare på skogsväg)
