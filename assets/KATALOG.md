@@ -88,7 +88,7 @@
 | `ai-wear-you-know-this-chair.jpg` | 1080×1920 (9:16) |
 
 ## Egna annonsbilder (hooks)
-`assets/references/egna-annonsbilder/` – Tidigare annonsidéer med hook-text. Se `brand/hooks.md`.
+`assets/references/egna-annonsbilder/` – Tidigare annonsidéer med hook-text. Se `brand/bank.md` (avsnitt 1).
 
 | Fil | Storlek |
 |---|---|

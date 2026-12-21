@@ -1,20 +1,25 @@
 # RESET – regelboken för våra videor
 
-Alla regler för idé, manus, klippning och annonser på ett ställe. Lagliga påståenden står i `claims.md` (följ alltid).
+Hur man gör en bra video: mål, mallen, manusregler, röstmanus, klippregler och analysmallen.
+**Förbud och tillåtna påståenden står i `CLAUDE.md`** (gäller alltid). Idéer och hooks står i `bank.md`, resultat och lärdomar i `results/logg.md`.
 Skills som använder reglerna: `/manus`, `/analysera`, `/bygg` (`.claude/skills/`).
 
 ## 1. Målet
 **Skapa videor som kan gå viralt** – det är när en video sprids som RESET säljer. Varje beslut (hook, manus, klippning, ljud, längd) bedöms efter: *stannar folk, tittar de klart, delar/taggar/kommenterar de?*
-Kärninsikt (se `strategi.md`): **folk tvättar kläder som inte är smutsiga – de luktar bara inte fräscht längre.** Tittarens vana är huvudpersonen, RESET den oväntade lösningen.
+Kärninsikt (från Avraz bror, 2026-10-26): **folk tvättar kläder som inte är smutsiga – de luktar bara inte fräscht längre.** Det är vanan vi utmanar. De starkaste videorna visar inte bara sprayen – de får tittaren att ifrågasätta något hen gjort hela livet.
+- Gör **tittarens vana** till huvudpersonen de första sekunderna, inte flaskan. RESET kommer in som den oväntade lösningen.
+- Budskapet är inte "titta på den här fantastiska sprayen" utan: **"Du har löst det här problemet på det svåra sättet hela ditt liv."**
+- Ärligt landat: *"Tvätta när det är smutsigt – inte när det bara luktar."* RESET ersätter inte tvätt.
+- Tre lager: utmana vanan → debatt · visa problemet → igenkänning och delningar · avslöja lösningen → köpintresse. Kombinera dem utan att varje video känns som reklam.
 
 ## 1b. Två typer av videor – bestäm typ först
 | Typ | Syfte | Regler | Andel | Mäts på |
 |---|---|---|---|---|
 | **Viral** | Räckvidd, nya följare, försäljning | Hela mallen (§2) och manusreglerna (§3) | ca 70–80 % | Hook rate (3 s), tittartid, delningar, sparningar, kommentarer |
-| **Varumärke/flöde** | Profilen ska se genomarbetad och trovärdig ut när någon klickar in från en viral video | Ren, snygg, rätt formulerad (§5, `claims.md`) – inget krav på hook, belöning eller delningsutlösare | ca 20–30 % | Hur flödet ser ut, profilbesök, klick till länken |
+| **Varumärke/flöde** | Profilen ska se genomarbetad och trovärdig ut när någon klickar in från en viral video | Ren, snygg, rätt formulerad (förbuden i `CLAUDE.md`) – inget krav på hook, belöning eller delningsutlösare | ca 20–30 % | Hur flödet ser ut, profilbesök, klick till länken |
 
 Exempel: 020 Stolen vann = viral (följer mallen). 021 Ta. Använd. Häng tillbaka. = varumärke/flöde (minimalistisk loop, bara logga).
-Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
+Förbuden i `CLAUDE.md` gäller alltid, oavsett typ.
 
 ## 2. Mallen – planera baklänges, spela framlänges
 | # | Steg | Fråga | Krav |
@@ -28,12 +33,19 @@ Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
 
 **Videons ordning:** hook → förväntan → belöning → förtroende → CTA. Kontrollera alltid manus och klipp mot alla sex.
 
+**Exempel per steg (från strategin):**
+- **Belöning – aha-ögonblick som får dem att tänka om kring tvätt:** överraskning ("Vänta, tvättar jag kläder i onödan?") · upptäckt ("Jag visste inte att en sådan produkt fanns") · lättnad ("Äntligen en lösning för kläder som inte är smutsiga men inte doftar fräscht") · tillfredsställelse (vardagsproblem löst på sekunder) · bekräftelse ("Jag är inte ensam om att använda kläder mer än en gång!").
+- **Förväntan – en motsägelse, ett problem eller en obesvarad fråga:** motsägelsen ("Jag har slutat tvätta de flesta av mina kläder." → *Äckligt. Varför?*) · experimentet ("Jag hade samma hoodie i 3 dagar utan att tvätta den." → *Den kan inte lukta gott.*) · den oväntade lösningen ("En sak jag önskar att jag upptäckt innan 30." → *Vad?*) · det igenkännbara problemet ("Du vet stolen i sovrummet där kläderna hamnar som inte är rena men inte smutsiga?").
+- **Hook – visuellt överraskande eller provocerande:** favoriten är någon vid tvättmaskinen med en t-shirt som luktar, tittar in i kameran: **"Varför tvättar jag ens den här?"**
+- **Delbarhet – folk delar det som knyter an till relationer och identitet, inte det som är informativt:** igenkänning ("Det där är ju du!" → skickas till sambon) · kontrovers ("Att tvätta kläderna efter en användning är löjligt." → delas för att debattera) · upptäckt ("Du behöver den här!" → till den som tränar, reser eller hatar tvätt) · humor ("Det här är så vi!" – paret som bråkar om hoodien).
+- **Förtroende och CTA:** lukt syns inte – beviset är en reaktion, ett blindtest, grundaren i bild eller garantin. Slutbild med resetlabs.se, "Länk i bion 👆", kod/knapp i annonser.
+
 ## 3. Manusregler – så håller vi kvar folk (från fruktflugevideon, 2026-11-06)
 1. **Börja med tittarens problem som en fråga**, inte med produkten. ("Varför luktar skorna fortfarande efter tvätten?")
 2. **Beskriv det tittaren redan försökt** – och att det inte hjälpte. Igenkänning + "de förstår mig".
 3. **Lova resultatet inom 5 s:** "Så här blir du av med … på riktigt."
 4. **Vänd en myt:** "Det är inte X som luktar – det är Y." Tidig överraskande sanning = första belöningen.
-5. **Ett konkret tal eller en bild som chockar** gör problemet akut. Talet måste stämma (`claims.md`).
+5. **Ett konkret tal eller en bild som chockar** gör problemet akut. Talet måste stämma (tillåtna fakta i `CLAUDE.md`).
 6. **Förtroende kort, efter hooken:** vem vi är på 2–3 s ("Jag har tagit fram Reset med kemister i Sverige").
 7. **Numrera stegen** ("3 steg", "5 tips") – tittaren vet att det finns mer. Reset är sista, bästa steget.
 8. **Svara på tittarens nästa tanke** med en liten överraskning mitt i: "Och ja, det gäller även …"
@@ -73,7 +85,7 @@ Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
 
 ## 4. Klipp- och bildregler
 - **Kort och snabbt:** 7–30 s, ny bild var 1–2 s, inga döda sekunder. Slutet får gärna loopa mot början.
-- **Bilden matchar ordet:** det som sägs syns samtidigt (t.ex. fem fingrar exakt på "fem tips", bikarbonat på "häll i bikarbonat").
+- **Bilden matchar ordet:** det som sägs syns samtidigt (t.ex. fem fingrar exakt på "fem tips", bikarbonat på "häll i bikarbonat"). Gör en ordlista: varje sak rösten nämner ska synas i bild just då. Finns inget bra klipp – skriv om manuset hellre än att visa ett nästan-rätt klipp.
 - **Lösningen syns inte före sin tur:** ingen flaska i bild under tipsen/problemet – Reset kommer när rösten säger det.
 - **Reset ska leverera belöningen** – inte något annat i bild (lärdom 012: smutsigt vatten visade *smuts*, men HOME tar bort *lukt*).
 - **Början ger sammanhang** för den som inte känner till grejen – utan att tappa tempo.
@@ -81,30 +93,20 @@ Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
 - **Text får inte täcka ansikten eller produkten.** Läsbar mot ljus bakgrund (använd textruta).
 - **Säker yta för Reels/TikTok:** text högst ~68 % av bredden, lite till vänster (knapparna sitter till höger), mellan ~13 % och ~72 % av höjden (beskrivningen täcker botten). Bryt raderna för hand – korta, jämna rader, inga ensamma ord. Slutbildens text och knapp ovanför ~75 % (`packshot_size`, `text_width` på slutbilden).
 - **Igenkänning, humor eller överraskning före produktinfo.** Produkten är lösningen, inte huvudpersonen.
-- **Volym och test slår perfektion:** gärna två varianter (t.ex. lugn/snabb) – mät hook rate (3 s), tittartid, delningar, gör mer av det som vinner (`results/log.md`).
+- **Volym och test slår perfektion:** gärna två varianter (t.ex. lugn/snabb) – mät hook rate (3 s), tittartid, delningar, gör mer av det som vinner (`results/logg.md`).
 
-## 5. Avraz regler för annonser
-- **Effekten (MOVE, WEAR, HOME) formuleras alltid "Tar bort dålig lukt och fräschar upp."** NIGHT har ingen luktborttagning: säg i stället "den härliga lavendeldoften, som många förknippar med lugn och harmoni" (se `claims.md`). I röst: "Reset tar bort dålig lukt – och fräschar upp." Aldrig "neutraliserar", "maskerar inte", "binder lukten", "molekylnivå".
-- **Inget pris i videon** – varken i bild eller röst.
-- **Rösten läser aldrig upp webbadressen** – den står bara i text på slutbilden ("Beställ ditt kit idag" i röst, "resetlabs.se" i text).
-- **Ingen "Don't wash. Just reset." / "Just reset" i svenska annonser** – avsluta på svenska.
-- **Aldrig ljudeffekter** (`audio.sfx`), inte heller i videor utan röst. Trendande ljud läggs på i appen.
-- **Inga riktiga foton på produkten** i slutbilder/packshots – bara AI-bilder. Avraz egna filmade klipp där han sprejar är OK.
-- **Miljövinkeln konkret:** färre tvättar sparar vatten, el, tid och slitage. Aldrig "miljövänlig", "hållbar", "bättre för miljön".
-- **Andra varumärken får synas** – påminn om att *betalda* annonser kan nekas när tredjepartsloggor syns tydligt.
-- **Rättigheter:** använd bara klipp vi har rätt till (egna, Pexels, eller Avraz bekräftade rätt). Ta bort andras text/vattenmärken bara när rätten finns.
-- **Inga hälso- eller bakteriepåståenden om Reset** (se `claims.md`). Kunskap om *varför* det luktar är OK.
-- **Redigera inte förrän idén är godkänd** när Avraz ber om en idé; när han ber om en video – bygg direkt.
+## 5. Förbud och påståenden
+Flyttade till `CLAUDE.md` (avsnittet "Förbud och påståenden"), så att de alltid är laddade.
 
-## 6. ElevenLabs-manus
-- **Talspråk:** hela meningar, kommatecken och "…" i stället för punkt efter varje ord. Inga eller få `<break>`-taggar – Claude kortar pauserna i klippningen (`voiceover_parts`, `tempo`).
+## 6. Röstmanus (ElevenLabs)
+- **Talspråk:** hela meningar. Pauser görs med kommatecken – **inga "…"** och inga `<break>`-taggar (de ger långa, ojämna pauser).
 - **Produktnamn på engelska och inne i meningen:** "Reset Wear tar bort dålig lukt, och fräschar upp." Skriv aldrig namnen i versaler. Ge alltid en fonetisk reservrad: `Ri-sett Wär …` / `Ri-sett Moov …`.
-- **Utan pris och utan webbadress.**
-- **Inställningar:** hastighet 1,0–1,05, stabilitet 40–45, likhet 75, stil 0–15. Rösten blir ofta långsam – Claude snabbar upp 15–20 % (`tempo: 1.15–1.2`).
+- **Utan pris och utan webbadress.** CTA i röst: "Beställ … idag." – resetlabs.se står bara i text.
 - **Siffror alltid med bokstäver** (Avraz, 2026-12-21): "fyrtiofem procent", aldrig "45 %". Om ett tal ändå uttalas konstigt: prova "fyrtio-fem" eller skriv om meningen.
-- **Modell:** använd nyaste svenska modellen (`eleven_v4`, annars `eleven_v3`) – inte `eleven_multilingual_v2`, som Avraz tyckte lät sämre (033 v2). Sätt tempot med ElevenLabs `speed` (max 1,2) i stället för att snabba upp i efterhand, det ger renare ljud.
-- **Via API:** nyckeln ligger som network secret för `api.elevenlabs.io` i miljön `video-ads`; Claude genererar 2 tagningar och kontrollerar dem med tal-till-text.
 - **Ordval:** svenska ord som ElevenLabs kan läsa fel (t.ex. "snötvätt") skrivs tydligt; ge en reservrad.
+- **Inställningar (via API):** röst Peter (`oJEeOXECH9V31Oci9WHK`), modell `eleven_v4` (annars `eleven_v3` – aldrig `eleven_multilingual_v2`, som Avraz tyckte lät sämre), `language_code: sv`, stability 0.4, similarity_boost 0.75, style 0.1, **speed 1.2**. Endpoint `/v1/text-to-speech/<voice>/with-timestamps`, `output_format: mp3_44100_192`. Headern `xi-api-key: dummy` – proxyn byter in nyckeln. Mönster: `ads/033-lukta-inte-pa-skorna/v3/make.py`.
+- **Tempo:** sätts med `speed` – **snabba inte upp i efterhand** (ger sämre ljud). I klippningen kortas bara pauserna mellan fraserna.
+- **Kontroll:** gör 2 tagningar, kontrollera med tal-till-text (stable-ts) och välj den rena.
 
 ## 7. Analysmallen (Avraz)
 Titta igenom hela videon bild för bild (kontaktark + tider) och betygsätt:
