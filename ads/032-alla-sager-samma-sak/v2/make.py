@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """032 v2 – "Alla säger samma sak", v2: olika personer säger OLIKA saker (jackor, sambon, skor, gästerna,
 soffan, träningen) → kör där fem röster går ihop i 4×4 (pratbubblor på rutorna) → Carolina "Oavsett vad…"
-→ slutbild "Deodorant för dina kläder." Samma rutnät som v1 (Molly helbild → 3×3 → 4×4).
+→ slutbild "Deodorant för dina kläder." Samma rutnät som v1 (Saw helbild → 3×3 → 4×4).
 Kör: python3 ads/032-alla-sager-samma-sak/v2/make.py && tools/hyperframes/render.sh ads/032-alla-sager-samma-sak/v2
 """
 import os, re, subprocess
@@ -25,9 +25,9 @@ WHO = {MOLLY: 'molly', SAW: 'saw', CAROLINA: 'carolina', EBBA: 'ebba', SARA: 'sa
 # Replikerna i tur och ordning (fil, start, slut, text) – stable-ts medium + kreatörernas egna undertexter
 GAP = 0.15
 L = [
-    (MOLLY, 5.06, 8.45, 'Alla <span class="hl">jackor</span> som jag använder ofta men inte vill tvätta så ofta.'),
     (SAW, 0.00, 1.40, 'Jag tänkte att jag skulle <span class="hl">lura min sambo.</span>'),
     (CAROLINA, 0.08, 2.36, 'Har din sambo också <span class="hl">illaluktande löpskor?</span>'),
+    (MOLLY, 5.06, 8.45, 'Alla <span class="hl">jackor</span> som jag använder ofta men inte vill tvätta så ofta.'),
     (EBBA, 0.02, 3.20, 'Det sista jag gör innan mina <span class="hl">gäster</span> kommer är att se till att det luktar gott hemma.'),
     (SARA, 23.70, 27.58, 'Har det hänt en olycka i <span class="hl">soffan</span> och det fortfarande luktar, då är det bara att spraya på.'),
     (JOHANNA, 14.56, 18.16, 'Skorna eller <span class="hl">träningskläderna</span> kan absolut behöva fräschas upp efter ett pass.'),
@@ -120,18 +120,19 @@ tiles = []  # (id, fil, syns, 3×3, 4×4)
 def add_tile(tid, segs, at, p3, p4, crop=(0, 1, 0.5), size=(540, 960), crf=21):
     render(f't-{tid}.mp4', segs, size=size, crop=crop, crf=crf); tiles.append((tid, f't-{tid}.mp4', q(at), p3, p4))
 
-A_SAW, A_CAR = T[1] - 0.2, 3.9
-add_tile('molly', speaker_chain(MOLLY, 0, 5.06, 10.0), 0, (1, 1), (1, 1), size=(1080, 1920), crf=19)
-add_tile('saw', speaker_chain(SAW, A_SAW, 0.0, 2.0), A_SAW, (1, 0), (1, 0), crop=(0.2, 0.52, 0.5))
+FULL = 'saw'  # v2: Saw öppnar i helbild (ansikte + "Prank på sambon!"), sedan mitten av rutnätet
+A_CAR, A_MOL = q(T[1] - 0.08), q(T[2] - 0.25)
+add_tile('saw', speaker_chain(SAW, 0, 0.0, 2.0), 0, (1, 1), (1, 1), size=(1080, 1920), crf=19)
+add_tile('molly', speaker_chain(MOLLY, A_MOL, 5.06 - 0.25, 10.0), A_MOL, (1, 0), (1, 0))
 add_tile('avraz', fill_chain([('avraz-wear-ler-mot-flaskan.mp4', 0, 4.0), ('avraz-wear-sprayar-och-luktar-gra-kavaj.mp4', 0, 4.5),
                               ('avraz-wear-beige-ler-mot-kameran.mp4', 0, 3.0), ('avraz-wear-beige-luktar-och-sprayar.mp4', 0, 5.5),
-                              ('avraz-wear-beige-over-axeln-ler.mp4', 0, 3.0), ('avraz-wear-marinbla-sprayar.mp4', 0.5, 5.5)], 3.6), 3.6, (0, 2), (0, 3))
-add_tile('carolina', speaker_chain(CAROLINA, A_CAR, 17.2, 4.0), A_CAR, (0, 1), (0, 1), crop=(0.2, 0.8, 0.5))
-add_tile('kappa', fill_chain([('ai-wear-kvinna-sprayar-svart-kappa-gar-ut.mp4', 1.5, 18.4), ('ai-wear-kvinna-sprayar-svart-kappa-gar-ut.mp4', 2.5, 17)], 4.2), 4.2, (2, 0), (3, 0))
-add_tile('ebba', speaker_chain(EBBA, 4.5, 8.0, 4.0), 4.5, (2, 2), (3, 3), crop=(0.0, 0.62, 0.5))
-add_tile('sara', speaker_chain(SARA, 4.8, 6.5, 6.5), 4.8, (1, 2), (1, 3), crop=(0.0, 0.72, 0.5))
-add_tile('johanna', speaker_chain(JOHANNA, 5.1, 8.0, 5.5), 5.1, (0, 0), (0, 0), crop=(0.0, 0.76, 0.5))
-add_tile('handduk', fill_chain([('ai-wear-kvinna-luktar-handduk-sprayar.mp4', 0.0, 16.0), ('ai-wear-kvinna-luktar-troja-visar-flaskan.mp4', 0.0, 16.0)], 5.4), 5.4, (2, 1), (3, 1))
+                              ('avraz-wear-beige-over-axeln-ler.mp4', 0, 3.0), ('avraz-wear-marinbla-sprayar.mp4', 0.5, 5.5)], 1.75), 1.75, (0, 2), (0, 3))
+add_tile('carolina', speaker_chain(CAROLINA, A_CAR, 0.0, 4.0), A_CAR, (0, 1), (0, 1), crop=(0.2, 0.8, 0.5))
+add_tile('kappa', fill_chain([('ai-wear-kvinna-sprayar-svart-kappa-gar-ut.mp4', 1.5, 18.4), ('ai-wear-kvinna-sprayar-svart-kappa-gar-ut.mp4', 2.5, 17)], 2.0), 2.0, (2, 0), (3, 0))
+add_tile('ebba', speaker_chain(EBBA, 2.3, 8.0, 4.0), 2.3, (2, 2), (3, 3), crop=(0.0, 0.62, 0.5))
+add_tile('sara', speaker_chain(SARA, 2.6, 6.5, 6.5), 2.6, (1, 2), (1, 3), crop=(0.0, 0.72, 0.5))
+add_tile('johanna', speaker_chain(JOHANNA, 2.9, 8.0, 5.5), 2.9, (0, 0), (0, 0), crop=(0.0, 0.76, 0.5))
+add_tile('handduk', fill_chain([('ai-wear-kvinna-luktar-handduk-sprayar.mp4', 0.0, 16.0), ('ai-wear-kvinna-luktar-troja-visar-flaskan.mp4', 0.0, 16.0)], 3.2), 3.2, (2, 1), (3, 1))
 fill4 = [
     ('skor', (0, 2), [('trybe-okand-svarta-skor-utdrag.mp4', 3.6, 11.0)], (0, 1, 0.5)),
     ('soffa', (1, 2), [('ai-reakt-kvinna-soffa-skrattar-med-flaskan.mp4', 8.0, 12.0)], (0, 1, 0.5)),
@@ -157,16 +158,17 @@ ids = [x[0] for x in tiles]
 
 vids = []
 for i, (tid, f, at, p3, p4) in enumerate(tiles):
-    st = dict(left=0, top=0, width=1080, height=1920) if tid == 'molly' else (cell(4, *p4) if p3 is None else cell(3, *p3))
+    st = dict(left=0, top=0, width=1080, height=1920) if tid == FULL else (cell(4, *p4) if p3 is None else cell(3, *p3))
     vids.append(f'      <video id="{tid}" class="clip tile" src="assets/{f}" muted style="{css(st)}" '
                 f'data-start="{at}" data-duration="{q(DUR - at)}" data-media-start="0" data-track-index="{i}"></video>')
 
 caps = []
 for i, (f, a, b, txt) in enumerate(L + [FINAL]):
     at = T[i] if i < len(L) else TF
-    top = 1240 if i == 0 else 1180
-    caps.append(f'      <div id="c{i}" class="clip cap" style="top:{top}px" data-start="{at}" '
-                f'data-duration="{q(b - a + GAP)}" data-track-index="{30 + i}"><div class="pill" id="p{i}">{txt}</div></div>')
+    # replik 1: bred ruta exakt över Saws egen inbrända undertext (1440–1520 px)
+    st, ps = ("top:1392px;left:110px;width:860px", ' style="min-width:860px;text-align:center"') if i == 0 else ("top:1180px", '')
+    caps.append(f'      <div id="c{i}" class="clip cap" style="{st}" data-start="{at}" '
+                f'data-duration="{q(b - a + GAP)}" data-track-index="{30 + i}"><div class="pill" id="p{i}"{ps}>{txt}</div></div>')
 # Pratbubblor i kören – på respektive ruta i 4×4
 bubbles = []
 for i, (f, a, b, txt) in enumerate(CHORUS):
@@ -176,10 +178,10 @@ for i, (f, a, b, txt) in enumerate(CHORUS):
                    f'data-track-index="{45 + i}"><div class="bp" id="bp{i}">{txt}</div></div>')
 
 js = []; add = js.append
-add(f'tl.fromTo("#molly", {{scale:1.06}}, {{scale:1, duration:{GRID3}, ease:"none"}}, 0);')
-add(f'tl.to("#molly", {{ {props(cell(3, 1, 1))}, borderRadius:22, duration:0.55, ease:"power3.inOut" }}, {GRID3 - 0.1});')
+add(f'tl.fromTo("#{FULL}", {{scale:1.04}}, {{scale:1, duration:{GRID3}, ease:"none"}}, 0);')
+add(f'tl.to("#{FULL}", {{ {props(cell(3, 1, 1))}, borderRadius:22, duration:0.55, ease:"power3.inOut" }}, {GRID3 - 0.1});')
 for tid, f, at, p3, p4 in tiles:
-    if tid != 'molly':
+    if tid != FULL:
         add(f'tl.fromTo("#{tid}", {{scale:0.4, opacity:0}}, {{scale:1, opacity:1, duration:0.42, ease:"back.out(1.6)"}}, {at});')
 appear = {tid: at for tid, _, at, _, _ in tiles}
 def spot(who, a, b, dim=True):
@@ -228,7 +230,7 @@ html = f"""<!doctype html>
       #root {{ position:relative; width:100%; height:100%; font-family:Inter, sans-serif; }}
       #grid {{ position:absolute; inset:0; transform-origin:50% 50%; z-index:0; }}
       .tile {{ position:absolute; object-fit:cover; border-radius:22px; background:#2a2622; transform-origin:50% 50%; }}
-      #molly {{ border-radius:0; }}
+      #saw {{ border-radius:0; }}
       #veil {{ position:absolute; inset:0; z-index:40; background:radial-gradient(ellipse at 50% 45%, rgba(24,21,18,.88) 0%, rgba(24,21,18,.76) 70%, rgba(24,21,18,.62) 100%); }}
       .cap {{ position:absolute; left:132px; width:720px; z-index:60; }}
       .pill {{ display:inline-block; background:var(--cream); color:var(--ink); font-family:'Archivo Black', Inter, sans-serif;
