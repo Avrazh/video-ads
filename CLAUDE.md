@@ -20,6 +20,7 @@ Kontrollera alltid manus och klipp mot alla sex – och mot manusreglerna i `bra
 - `/bygg` – hämta material från Drive, klipp med `tools/build_ad.py`, granska, committa och leverera.
 
 ## Läs först
+- `results/pagaende.md` – **pågående och öppna uppgifter** (läs i början av varje ny session)
 - `brand/regler.md` – **regelboken**: mallen, manusregler, klippregler, Avraz regler, ElevenLabs, analysmallen
 - `brand/claims.md` – tillåtna och förbjudna påståenden (följ alltid)
 - `brand/brief.md` – produkter, priser, målgrupper, ton
@@ -67,4 +68,4 @@ AI-klipp (ge till Avraz i promptlistor): 9:16, minst 720p, 5–10 s, en händels
 - Format 9:16 1080×1920 standard; även 4:5, 1:1, 16:9. Text inom säkra ytor (ca 13–80 % av höjden).
 - Ljud normaliseras till ca −14 till −16 LUFS.
 - Claude kan inte höra ljud: använd manuset + silencedetect (och tal-till-text om det finns) för att dela rösten i fraser.
-- Claude kan inte generera realistiska filmade scener, röst eller musik – be om klipp och ElevenLabs-filer.
+- Claude kan inte generera realistiska filmade scener eller musik – be om klipp. **Rösten genererar Claude själv via ElevenLabs-API:t** (se `results/pagaende.md` och `brand/regler.md` §6).
