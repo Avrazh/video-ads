@@ -172,7 +172,7 @@ bubbles = []
 for i, (f, a, b, txt) in enumerate(CHORUS):
     c = cell(4, *pos4[WHO[f]])
     bubbles.append(f'      <div id="b{i}" class="clip bub" style="left:{round(c["left"]+10)}px;top:{round(c["top"]+c["height"]-150)}px;'
-                   f'width:{round(c["width"]+60)}px" data-start="{CT[i]}" data-duration="{q(TF - CT[i])}" '
+                   f'width:{round(c["width"]-20)}px" data-start="{CT[i]}" data-duration="{q(TF - CT[i])}" '
                    f'data-track-index="{45 + i}"><div class="bp" id="bp{i}">{txt}</div></div>')
 
 js = []; add = js.append
@@ -235,8 +235,8 @@ html = f"""<!doctype html>
                font-size:48px; line-height:1.12; padding:22px 30px; border-radius:26px; box-shadow:0 14px 40px rgba(0,0,0,.45); }}
       .hl {{ background:linear-gradient(180deg, transparent 58%, #e9c98f 58%); }}
       .bub {{ position:absolute; z-index:55; }}
-      .bp {{ display:inline-block; background:var(--cream); color:var(--ink); font-family:'Archivo Black', Inter, sans-serif; font-size:28px;
-             line-height:1.1; padding:12px 16px; border-radius:18px 18px 18px 4px; box-shadow:0 10px 26px rgba(0,0,0,.5); transform-origin:0% 100%; }}
+      .bp {{ display:inline-block; background:var(--cream); color:var(--ink); font-family:'Archivo Black', Inter, sans-serif; font-size:27px;
+             line-height:1.1; padding:11px 14px; border-radius:18px 18px 18px 4px; box-shadow:0 10px 26px rgba(0,0,0,.5); transform-origin:0% 100%; }}
       #end {{ position:absolute; inset:0; z-index:70; text-align:center; color:var(--cream); }}
       #end-logo {{ position:absolute; left:360px; top:520px; width:360px; }}
       #end-h {{ position:absolute; left:90px; width:900px; top:720px; font-family:'Playfair Display', serif; font-style:italic; font-size:84px; line-height:1.08; }}
