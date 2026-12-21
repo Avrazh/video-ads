@@ -101,6 +101,9 @@ Förbuden i §5 och `claims.md` gäller alltid, oavsett typ.
 - **Produktnamn på engelska och inne i meningen:** "Reset Wear tar bort dålig lukt, och fräschar upp." Skriv aldrig namnen i versaler. Ge alltid en fonetisk reservrad: `Ri-sett Wär …` / `Ri-sett Moov …`.
 - **Utan pris och utan webbadress.**
 - **Inställningar:** hastighet 1,0–1,05, stabilitet 40–45, likhet 75, stil 0–15. Rösten blir ofta långsam – Claude snabbar upp 15–20 % (`tempo: 1.15–1.2`).
+- **Siffror alltid med bokstäver** (Avraz, 2026-12-21): "fyrtiofem procent", aldrig "45 %". Om ett tal ändå uttalas konstigt: prova "fyrtio-fem" eller skriv om meningen.
+- **Modell:** använd nyaste svenska modellen (`eleven_v4`, annars `eleven_v3`) – inte `eleven_multilingual_v2`, som Avraz tyckte lät sämre (033 v2). Sätt tempot med ElevenLabs `speed` (max 1,2) i stället för att snabba upp i efterhand, det ger renare ljud.
+- **Via API:** nyckeln ligger som network secret för `api.elevenlabs.io` i miljön `video-ads`; Claude genererar 2 tagningar och kontrollerar dem med tal-till-text.
 - **Ordval:** svenska ord som ElevenLabs kan läsa fel (t.ex. "snötvätt") skrivs tydligt; ge en reservrad.
 
 ## 7. Analysmallen (Avraz)
