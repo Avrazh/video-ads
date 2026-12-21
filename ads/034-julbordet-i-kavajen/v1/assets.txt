@@ -1,0 +1,3 @@
+ads/034-julbordet-i-kavajen/v1/build/base.mp4
+ads/034-julbordet-i-kavajen/v1/build/voice.wav
+assets/brand/logo/reset-logo-vit-fran-v1.png
