@@ -29,3 +29,7 @@ Inga Night-repliker om lukt. Inga påståenden om att alla är kunder, eftersom 
 
 ## Versioner
 - **v1** – 20,7 s, −15,0 LUFS. Rutor förrenderade i `make.py` (inbrända undertexter bortzoomade där det går). Ljud: varje replik normaliserad till −16 LUFS och placerad på bildrutegränsen.
+- **v2** – 31,8 s, −15,0 LUFS. Avraz önskemål: inte fokus på "lifehack" utan olika personer som säger olika saker, rösterna går ihop på slutet, "deodorant för kläderna" sist.
+  - Ordning: Saw i helbild ("Jag tänkte att jag skulle lura min sambo.", egen rubrik "Prank på sambon!") → Carolina ("Har din sambo också illaluktande löpskor?") → Molly (jackorna) → Ebba (gästerna) → Sara (olycka i soffan) → Johanna (träningskläderna) → Saw ("Jag lovar, hen kommer tro att du har tvättat dom.").
+  - Kör i 4×4: fem röster med 0,32 s mellanrum (−19,5 LUFS var), pratbubblor på rutorna. Sedan Carolina ensam: "Oavsett vad…". Slutbild "Deodorant för dina kläder." (ingen kreatör säger "deodorant", därför bara som text).
+  - Sara och Layal var HLG-HDR och är omkodade till SDR (Hyperframes klarar inte HDR).

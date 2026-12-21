@@ -442,8 +442,8 @@ Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckning
 | `trybe-saw-nybaddat-kanslan.mp4` | Night: "Nybäddat-känslan", sprayar sängen (11–12). Inbrända undertexter. 15,2 s | reset__saW_Komp4 (1LQk65lS3ali695vHNlp4026g8NQXncv4) |
 | `trybe-carolina-illaluktande-lopskor.mp4` | "Har din sambo också illaluktande löpskor?" luktar på sko (0–3), gymväska, soffa, kudde, jacka, flaskor, "Oavsett vad du behöver fräscha upp så finns det en Reset för det" (13,9–17,0), dansar med skon (17–21). 21,6 s | reset_CarolinaM_Skorna (1lIQV-BOTAhWfj-1Ajf9Wy59RTczv70iR) |
 | `trybe-matilda-stressad-mamma.mp4` | "Stressad mamma": händer sprayar gardin, tröja (14–19), säng (20–24), sneakers (25–36). Rabatt-text på slutet. 39,2 s | reset_MatildaW_Komp4 (1HgseCY5GN5zIQX_gQ9uT9b4f8vo8W6jn) |
-| `trybe-sara-fyra-sprayer.mp4` | Sara går igenom alla fyra, sprayar säng/tröja/soffa/pojkvännens skor, tummen upp (36), kartongen (37–41). Inbrända undertexter. 41,5 s | reset_SaraJ_Komp4 (16ODHUTnoBoyiYDSXh5XnpE4YeteKN3r2) |
-| `trybe-layal-trott-pa-att-tvatta.mp4` | Bara händer + flaskor: skor (8–15), klädstång (16–22), soffa. Musik, inbrända texter. 29,8 s | reset_LayalE_Komp4 (1mp5uznGommto6qQCViyenOV-utFfiwTc) |
+| `trybe-sara-fyra-sprayer.mp4` | (HDR→SDR-tonmappad) Sara går igenom alla fyra, sprayar säng/tröja/soffa/pojkvännens skor, tummen upp (36), kartongen (37–41). Inbrända undertexter. 41,5 s | reset_SaraJ_Komp4 (16ODHUTnoBoyiYDSXh5XnpE4YeteKN3r2) |
+| `trybe-layal-trott-pa-att-tvatta.mp4` | (HDR→SDR-tonmappad) Bara händer + flaskor: skor (8–15), klädstång (16–22), soffa. Musik, inbrända texter. 29,8 s | reset_LayalE_Komp4 (1mp5uznGommto6qQCViyenOV-utFfiwTc) |
 | `trybe-okand-svarta-skor-utdrag.mp4` | Blond kvinna med svarta skor vid köksbordet, lyfter skon till näsan (~4–6). Utdrag 10–25 s ur 97 s | 1796119259738 (1fZOAk5-qLbq_lEoFHH2V_bAC7NProJJV) |
 
 ### AI-reaktioner (Drive `11 Folk och reaktioner` + Inkorgen, 2026-12-19/21)
