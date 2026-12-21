@@ -467,3 +467,4 @@ Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.
 | `stock-move-loparskor-springer-pa-gatan.mp4` | Låg vinkel, gröna löparskor springer på gatan. 7 s | Pexels 2910036 (2,5–9,5 s) |
 | `stock-move-lopare-pa-skogsvag.mp4` | Löpare på skogsväg bakifrån (stående). 9 s | Pexels 19771786 (0–9 s) |
 | `ai-move-man-luktar-pa-sko-1080.mp4` | `ai-move-man-luktar-pa-sko.mp4` uppskalad till 1080×1920 (lanczos + unsharp), 4 s | eget |
+| `assets/audio/voiceover/reset-033-v2-peter.mp3` | ElevenLabs Peter (oJEeOXECH9V31Oci9WHK), genererad via API: "Lukta aldrig på dina löparskor… Spara upp till fyrtiofem procent med paket.", 23,6 s. Tidsstämplar i `ads/033-lukta-inte-pa-skorna/v2/peter-alignment.json` | API 2026-12-21 |

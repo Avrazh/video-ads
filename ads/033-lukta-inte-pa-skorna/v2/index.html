@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <!-- 033 v2 "Lukta aldrig på dina löparskor" (Peter) – genererad av make.py, ändra där. -->
+    <style>
+      :root { --ink:#1c1a18; --cream:#f3ede3; --accent:#ead9b5; --night:#1c1a18; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:var(--night); }
+      #root { position:relative; width:100%; height:100%; overflow:hidden; font-family:Inter, sans-serif; }
+      #base { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; transform-origin:50% 50%; z-index:0; }
+      #veil { position:absolute; inset:0; z-index:40; background:radial-gradient(ellipse at 50% 45%, rgba(24,21,18,.86) 0%, rgba(24,21,18,.74) 70%, rgba(24,21,18,.6) 100%); }
+      .cap { position:absolute; left:90px; width:900px; text-align:center; z-index:60; }
+      .cap.hook { top:330px; }
+      .cap.w, .cap.brand { top:1180px; }
+      .pill { display:inline-block; background:var(--cream); color:var(--ink); font-family:'Archivo Black', Inter, sans-serif;
+               font-size:80px; line-height:1.08; padding:24px 38px; border-radius:26px; box-shadow:0 14px 40px rgba(0,0,0,.45); }
+      .sm .pill { font-size:66px; }
+      .hook .pill { font-size:92px; padding:26px 36px; }
+      .brand .pill { background:var(--night); color:var(--cream); letter-spacing:6px; }
+      .hl { background:linear-gradient(180deg, transparent 58%, #e9c98f 58%); }
+      #end { position:absolute; inset:0; z-index:70; text-align:center; color:var(--cream); }
+      #end-logo { position:absolute; left:360px; top:500px; width:360px; }
+      #end-h { position:absolute; left:90px; width:900px; top:700px; font-family:'Archivo Black', Inter, sans-serif; font-size:96px; letter-spacing:8px; }
+      #end-s { position:absolute; left:120px; width:840px; top:850px; font-family:'Playfair Display', serif; font-style:italic; font-size:54px; line-height:1.15; }
+      #end-rest { position:absolute; left:140px; width:800px; top:1060px; }
+      #end-off { font-family:Inter, sans-serif; font-weight:700; font-size:38px; color:var(--accent); }
+      #end-btn { display:inline-block; margin-top:26px; padding:18px 48px; border-radius:60px; background:var(--cream); color:var(--night); font-family:Inter, sans-serif; font-weight:700; font-size:40px; }
+      #end-g { font-family:Inter, sans-serif; font-size:30px; color:#ddd3c4; margin-top:16px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="22.6" data-width="1080" data-height="1920">
+      <video id="base" class="clip" src="assets/base.mp4" muted data-start="0" data-duration="22.6" data-media-start="0" data-track-index="0"></video>
+      <div id="c0" class="clip cap hook" data-start="0.0" data-duration="2.1" data-track-index="10"><div class="pill" id="p0">Lukta <span class="hl">aldrig</span> på dina löparskor…</div></div>
+      <div id="c1" class="clip cap w" data-start="2.1" data-duration="0.5667" data-track-index="11"><div class="pill" id="p1">Svett,</div></div>
+      <div id="c2" class="clip cap w sm" data-start="2.6667" data-duration="1.1" data-track-index="12"><div class="pill" id="p2">omklädningsrummet,</div></div>
+      <div id="c3" class="clip cap w" data-start="3.7667" data-duration="1.1" data-track-index="13"><div class="pill" id="p3">gymväskan…</div></div>
+      <div id="c4" class="clip cap w" data-start="4.8667" data-duration="1.7" data-track-index="14"><div class="pill" id="p4">och samma skor igen.</div></div>
+      <div id="c5" class="clip cap w" data-start="6.5667" data-duration="1.3333" data-track-index="15"><div class="pill" id="p5">Lukten <span class="hl">sitter kvar.</span></div></div>
+      <div id="c6" class="clip cap brand" data-start="7.9" data-duration="1.0333" data-track-index="16"><div class="pill" id="p6">Reset Move.</div></div>
+      <div id="c7" class="clip cap w" data-start="8.9333" data-duration="0.6333" data-track-index="17"><div class="pill" id="p7">Spraya,</div></div>
+      <div id="c8" class="clip cap w" data-start="9.5667" data-duration="1.0667" data-track-index="18"><div class="pill" id="p8">låt torka…</div></div>
+      <div id="c9" class="clip cap w" data-start="10.6333" data-duration="0.9" data-track-index="19"><div class="pill" id="p9">klart.</div></div>
+      <div id="c10" class="clip cap w" data-start="11.5333" data-duration="2.4" data-track-index="20"><div class="pill" id="p10">Tar bort dålig lukt<br>och <span class="hl">fräschar upp.</span></div></div>
+      <audio id="vo" class="clip" src="assets/voice.wav" data-start="0" data-duration="22.6" data-track-index="60"></audio>
+      <div id="veil" class="clip" data-start="13.9333" data-duration="8.6667" data-track-index="49"></div>
+      <div id="end" class="clip" data-start="13.9333" data-duration="8.6667" data-track-index="50">
+        <img id="end-logo" src="assets/reset-logo-vit-fran-v1.png" />
+        <div id="end-h">MOVE</div>
+        <div id="end-s">För skor, gymväskor<br>och träningskläder.</div>
+        <div id="end-rest"><div id="end-off">Spara upp till 45 % med paket</div>
+          <div id="end-cta"><div id="end-btn">Beställ på resetlabs.se</div><div id="end-g">60 dagars pengarna-tillbaka-garanti</div></div></div></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#p0", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 0.01);
+      tl.fromTo("#p1", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 2.11);
+      tl.fromTo("#p2", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 2.6767);
+      tl.fromTo("#p3", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 3.7767);
+      tl.fromTo("#p4", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 4.8767);
+      tl.fromTo("#p5", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 6.5767);
+      tl.fromTo("#p6", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 7.91);
+      tl.fromTo("#p7", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 8.943299999999999);
+      tl.fromTo("#p8", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 9.5767);
+      tl.fromTo("#p9", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 10.6433);
+      tl.fromTo("#p10", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 11.5433);
+      tl.fromTo("#p0", {rotation:-3}, {rotation:0, duration:0.4, ease:"power2.out"}, 0.01);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out"}, 0.0);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 2.1);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 2.6667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 3.7667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 4.8667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 5.7333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 6.5667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 7.3333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 7.9);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 8.9333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 9.5667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 10.1333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 10.6333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 11.5333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 12.2667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 13.0333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:9.1333, ease:"none", immediateRender:false}, 13.4667);
+      tl.fromTo("#veil", {opacity:0}, {opacity:1, duration:0.5, ease:"power2.out"}, 13.9333);
+      tl.fromTo("#end-logo", {opacity:0, y:-30}, {opacity:1, y:0, duration:0.4, ease:"power2.out"}, 14.0833);
+      tl.fromTo("#end-h", {opacity:0, scale:1.2}, {opacity:1, scale:1, duration:0.4, ease:"back.out(1.8)"}, 14.133299999999998);
+      tl.fromTo("#end-s", {opacity:0, y:30}, {opacity:1, y:0, duration:0.4, ease:"power3.out"}, 14.7667);
+      tl.fromTo("#end-off", {opacity:0, y:30}, {opacity:1, y:0, duration:0.4, ease:"power3.out"}, 17.9667);
+      tl.fromTo("#end-cta", {opacity:0, y:40}, {opacity:1, y:0, duration:0.4, ease:"power3.out"}, 19.1667);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
