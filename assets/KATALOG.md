@@ -431,3 +431,25 @@ Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckning
 - `video/footage/stock-mormor-stickar-med-barnbarn.mp4` – Pexels 5691197, mormor stickar med barnbarn i soffan (beskuren).
 - `video/footage/stock-kvinna-haller-kappa-spegel.mp4` – Pexels 6342210, ung kvinna håller upp kappa framför spegel.
 - `audio/voiceover/reset-031-mormor-elin.mp3` – ElevenLabs Elin, mormor-manuset, 47,5 s (Drive Inkorg/mormor 1kLwjcmuBw0Qkv7Uf8MkVEiGSwqxqaX5l).
+
+### Trybe Videos (Drive `Annons material/Trybe Videos` 1hYs9IYckoEF-gQd4r6rpoNM8CWeyiTwF, 2026-12-21) – med ljud, 1080×1920
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `trybe-molly-alla-fyra-sprayer.mp4` | Molly (blå tröja) visar alla fyra: "Här kommer ett lifehack till din Sunday reset" (0,2–2,7), sprayar jackor (4–9), "Det luktar så gott" (9,0–9,8), träningskläder, skor, soffa, säng, fyra flaskor (32–41). 41 s | reset_MollyS_Komp4 (1n58UTWO8IBVTVr7Q4fTz13v8lRIRKK8M) |
+| `trybe-johanna-arets-lifehack.mp4` | "Okej, det är definitivt årets lifehack" (0,2–3,1), "Du behöver inte tvätta lika ofta längre" (3,2–5,2), sedan alla fyra med händer/flaskor. Inbrända undertexter. 34,5 s | reset_JohannaI_Komp4 (19se9_PVx2z_WyR0x8KXANcgRkFV7GVuW) |
+| `trybe-ebba-innan-gasterna-kommer.mp4` | Home före gästerna: sprayar kudde/soffa/gardiner, "det luktar fräscht och nystädat" (13,4–14,6), "Och det här är verkligen ett lifehack" (14,9–16,3), sonen i soffan. Inbrända undertexter. 19,7 s | reset_EbbaW_Gästerna_kommer (1hdRhaHenXtC5Z3dWoeHbVWsIoDYwIK75) |
+| `trybe-saw-prank-pa-sambon.mp4` | "Prank på sambon": sprayar Wear på använda kläder, "som luktar nytvättat och jättegott" (12,4–14,1), viker tillbaka. Inbrända undertexter. 25,6 s | reset__saW_Luktprovet (1Wx6EBK4tdpSZsEEeLznQ-fuqRmQdman2) |
+| `trybe-saw-nybaddat-kanslan.mp4` | Night: "Nybäddat-känslan", sprayar sängen (11–12). Inbrända undertexter. 15,2 s | reset__saW_Komp4 (1LQk65lS3ali695vHNlp4026g8NQXncv4) |
+| `trybe-carolina-illaluktande-lopskor.mp4` | "Har din sambo också illaluktande löpskor?" luktar på sko (0–3), gymväska, soffa, kudde, jacka, flaskor, "Oavsett vad du behöver fräscha upp så finns det en Reset för det" (13,9–17,0), dansar med skon (17–21). 21,6 s | reset_CarolinaM_Skorna (1lIQV-BOTAhWfj-1Ajf9Wy59RTczv70iR) |
+| `trybe-matilda-stressad-mamma.mp4` | "Stressad mamma": händer sprayar gardin, tröja (14–19), säng (20–24), sneakers (25–36). Rabatt-text på slutet. 39,2 s | reset_MatildaW_Komp4 (1HgseCY5GN5zIQX_gQ9uT9b4f8vo8W6jn) |
+| `trybe-sara-fyra-sprayer.mp4` | Sara går igenom alla fyra, sprayar säng/tröja/soffa/pojkvännens skor, tummen upp (36), kartongen (37–41). Inbrända undertexter. 41,5 s | reset_SaraJ_Komp4 (16ODHUTnoBoyiYDSXh5XnpE4YeteKN3r2) |
+| `trybe-layal-trott-pa-att-tvatta.mp4` | Bara händer + flaskor: skor (8–15), klädstång (16–22), soffa. Musik, inbrända texter. 29,8 s | reset_LayalE_Komp4 (1mp5uznGommto6qQCViyenOV-utFfiwTc) |
+| `trybe-okand-svarta-skor-utdrag.mp4` | Blond kvinna med svarta skor vid köksbordet, lyfter skon till näsan (~4–6). Utdrag 10–25 s ur 97 s | 1796119259738 (1fZOAk5-qLbq_lEoFHH2V_bAC7NProJJV) |
+
+### AI-reaktioner (Drive `11 Folk och reaktioner` + Inkorgen, 2026-12-19/21)
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `ai-reakt-kvinna-soffa-skrattar-med-flaskan.mp4` | Blond kvinna i stickad kofta i soffan pratar och skrattar med flaskan (läppar rör sig). 720p uppskalad, 20 s | gemini_generated_video_36db8d1b (1H-g8si4zw65sBjYGAHzs0a8iO2JYY5g5) |
+| `ai-wear-kvinna-sprayar-svart-kappa-gar-ut.mp4` | Sprayar svart kappa på galge (3–7), handen på bröstet och ler (7,5–10), knäpper, går till dörren och ler (12–19). 20 s | gemini_generated_video_1628d4b1 (10TRGRmxRwiFDe__2URymLYuhpyNjgjUl) |
+| `ai-wear-kvinna-luktar-troja-visar-flaskan.mp4` | Kvinna 50+ luktar på tröja och grimaserar (0–2), visar flaskan, sprayar, ler med flaskan mot kameran (13–16). 480p uppskalad, 16 s | VID-20261221-WA0002 (1uLDU5PTxyBsYemM1JXnp_TZ0RbusIuo7) |
+| `ai-wear-kvinna-luktar-handduk-sprayar.mp4` | Mörkhårig kvinna luktar på handduk (0–2), min (3,5–5), hänger upp, sprayar (11–15), ler med flaskan (15–16). 480p uppskalad, 16 s | VID-20261221-WA0003 (1QTmCOWmvGpA0zabsL3LGM02TLWjWytYF) |

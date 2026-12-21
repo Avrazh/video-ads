@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .DS_Store
 ads/*/v*/build/
+ads/*/v*/.*hf-transaction*/
+ads/*/v*/work-*/
