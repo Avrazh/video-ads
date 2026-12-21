@@ -28,4 +28,4 @@ Inga Night-repliker om lukt. Inga påståenden om att alla är kunder, eftersom 
 - **AI** (`11 Folk och reaktioner` + Inkorgen): kvinna i soffan skrattar, sprayar svart kappa och går ut, luktar på tröja, luktar på handduk.
 
 ## Versioner
-- **v1** – 20,7 s. Rutor förrenderade i `make.py` (inbrända undertexter bortzoomade där det går). Ljud: varje replik normaliserad till −16 LUFS och placerad på bildrutegränsen.
+- **v1** – 20,7 s, −15,0 LUFS. Rutor förrenderade i `make.py` (inbrända undertexter bortzoomade där det går). Ljud: varje replik normaliserad till −16 LUFS och placerad på bildrutegränsen.
