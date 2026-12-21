@@ -17,6 +17,13 @@ Ingen röst, inga ljudeffekter, ingen musik (tyst fil – lägg plattformens mus
 - **v1** (2026-12-21): 18,6 s, 1080×1920, utan ljud. 16 klipp, slutbild från 14,6 s.
   - Hookbilden är AI-klippet (360×640) uppskalat med lanczos + skärpa. Real-ESRGAN var för långsam på CPU.
   - Drive: `move_lukta-aldrig-pa-loparskorna.mp4`.
+- **v2** (2026-12-21): samma bilder, nu med röst av **Peter** (ElevenLabs), genererad direkt via API:t. Tagning 1 av 2, kontrollerad med tal-till-text.
+  - Rösten är 10 % snabbare. Klippen följer fraserna, och texten i bild är ordagrant rösten. 22,6 s, −15 LUFS.
+  - Inställningar: eleven_multilingual_v2, stability 0,4, similarity 0,75, style 0,1, speed 1,05.
+  - Drive: `move_lukta-aldrig-pa-loparskorna-v2.mp4`.
+
+### Rösttext (ElevenLabs)
+> Lukta aldrig på dina löparskor… Svett, omklädningsrummet, gymväskan… och samma skor igen. Lukten sitter kvar. Reset Move. Spraya, låt torka… klart. Tar bort dålig lukt, och fräschar upp. Reset Move, för skor, gymväskor och träningskläder. Spara upp till fyrtiofem procent med paket.
 
 ## Pexels-källor (gratis licens)
 5712806 (svett) · 6388879 (omklädningsrum) · 8053942 (gymskåp) · 7644257 (fötter i sneakers) · 8995265 (knyter vita sneakers) · 8533112 (knyter löparsko på banan) · 2910036 (löparskor på gatan) · 19771786 (löpare på skogsväg)
