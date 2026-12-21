@@ -41,6 +41,15 @@ Kontrollera alltid manus och klipp mot alla sex – och mot manusreglerna i `bra
 - **Ladda upp till Drive:** `python3 tools/drive_upload.py <mapp-id> fil.mp4=produkt_vinkel.mp4` (Apps Script-webbapp, se `tools/drive-upload/README.md`). Länken finns i Google-dokumentet **"RESET uppladdningslänk"** – läs det med Drive-verktyget och spara i `~/.reset_drive_upload_url` (aldrig i repot eller chatten). Färdiga videor → `Annonser/Video` (1oTg0H9sFLWFwf3GcYc-SNiFM9OWN10b3), namn `produkt_vinkel.mp4` (t.ex. `wear_rädda-kavajen.mp4`).
 - Importera bara det som används; 1080×1920 H.264, bilder max 1920 px. Notera allt i `assets/KATALOG.md`.
 
+## Pexels – sök och ladda ner själv (utan API-nyckel)
+- **Sök:** pexels.com svarar 403 på direkta besök, så sök i stället med verktyget **WebSearch** (`allowed_domains: ["pexels.com"]`, engelska sökord, t.ex. "pexels video woman smelling sweater"). Video-ID:t är siffrorna sist i länken `pexels.com/video/<namn>-<ID>/`. Varje sökning ger bara några träffar – sök flera gånger med olika ord.
+- **Ladda ner:** `curl -sL -o <ID>.mp4 "https://www.pexels.com/download/video/<ID>/"` (originalfilen). Lägg i en egen mapp i scratchpad.
+- **Granska innan import:** `ffprobe` (format, längd) + kontaktark (`ffmpeg … fps=1/2,tile=…`) och titta på det. Välj stående klipp när det går; liggande beskärs till 9:16.
+- **Importera:** som ovan, filnamn `stock-<ämne>-<vad-som-händer>.mp4` och "Pexels <ID>" i `assets/KATALOG.md`.
+- **Nätverk:** nedladdningen kräver att miljön tillåter `www.pexels.com` och `videos.pexels.com`. Blockeras de (`Host not in allowlist`/403 från proxyn) i en molnsession: föreslå att lägga till dem i miljön (personen godkänner). På egen dator behövs inget.
+- **HDR:** klipp i HLG/bt2020 (kolla `color_transfer` med ffprobe) tonmappas till SDR vid import – Hyperframes klarar inte HDR: `zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p`.
+- Videoverktyg (ordtidsstämplar, ansiktsbeskärning, uppskalning m.fl.): se `tools/README.md` – installeras om i nya miljöer.
+
 ## Arbetsflöde
 - Ny annons: `ads/NNN-kort-namn/` (nästa lediga nummer) med README.md (koncept, mallen ifylld) och `v1/ad.yaml`.
 - Bygg: `python3 tools/build_ad.py ads/NNN-.../vX/ad.yaml` (se `tools/README.md`). Granska med kontaktark innan leverans.
