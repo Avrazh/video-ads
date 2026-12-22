@@ -190,6 +190,83 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 |---|---|
 | `avraz-wear-sprayar-plagg-pa-torken.mp4` | Kavajer, skjorta, stickat, jeans, teddyjacka, kostym på handdukstorken sprayas med WEAR, flaskan i närbild 32,6–36 s. Utan text och ljud |
 
+## Drive `Annons material` – inventering 2026-12-22
+Alla videor under `Annons material` (utom Trybe Videos och 12 Röster) med Drive-namn efter namnbytet. Samma namn som i `assets/video/footage/` när klippet redan är importerat (kolumnen *I assets*). Pexels-klipp: Pexels-id i Innehåll. Ladda ner med Drive-id (se `CLAUDE.md`).
+Mappar: 00 Inkorg, 02 Huskurer och myter, 03 Tvätt, 05 Kläder, 06 Träning och skor, 07 Sängen, 08 Hemmet, 13 Naturen, 14 Resor och miljö, `Spray in action` (16XlpyRK77fwy21DT-KQsoihJHBgB2eLl, undermapp till Annons material).
+
+| Drive-namn | Mapp | Innehåll | Format | I assets | Drive-id |
+|---|---|---|---|---|---|
+| `stock-loppis-flygbild.mp4` | 00 Inkorg | Pexels 11897061. Ovanifrån över stor loppis, statisk. Liggande 4K | 3840×2160, 24.3 s | ja | 1RSxHdGHICf_HvAykoBJaV8HdV2m2IAxD |
+| `stock-loppis-park-roda-talt.mp4` | 00 Inkorg | Pexels 12609712. Loppis i park med röda tält, folk går förbi. Liggande | 1920×1080, 7.8 s | ja | 1OTvfngSNu45x3DRe37fjJwvuydCMyUwt |
+| `stock-paris-eiffeltornet-gra-himmel.mp4` | 00 Inkorg | Pexels 15338901. Eiffeltornet, grå himmel, statisk | 1080×1920, 7.7 s | ja | 1r0oxGuTZUrXixPzXmguSJJ6alDoYqyLh |
+| `stock-loppis-bord-narbild.mp4` | 00 Inkorg | Pexels 17564402. Närbild på loppisbord med antikviteter, hand plockar | 2160×3840, 6.7 s | ja | 1zmfOUtkSHgSt-nGaV5NOcoa5z_wrmcSP |
+| `stock-mobil-scrollar-klader.mp4` | 00 Inkorg | Pexels 4318554. Hand i rutig kavaj scrollar bland kläder i mobilen | 1080×1920, 20.0 s | ja | 1YgqK349R883_mBpSq0BxDJurYdQ6ZUn3 |
+| `stock-loppis-kvinna-provar-hatt.mp4` | 00 Inkorg | Pexels 6120783. Kvinna letar i klädhög, provar bucket hat (11–20 s), plockar röd tröja. 45 s | 2160×4096, 44.8 s | ja | 1-FDDUiySpq7tG_lW6QG2P8J-svTPnZal |
+| `stock-mobil-hand-fotograferar-saker.mp4` | 00 Inkorg | Pexels 7308291. Hand håller mobil och fotograferar saker på bord, ovanifrån. 720p | 720×1280, 7.4 s | – | 1w3b9M_wkBiBDe3SIHyg6qmnNttEaVsFE |
+| `stock-mobil-kvinna-fotograferar-saker-hemma.mp4` | 00 Inkorg | Pexels 7308301. Kvinna med hästsvans fotograferar saker vid bord, bakifrån. 720p | 720×1280, 7.5 s | – | 1y7RmUAPR7mky6WSLMmZjDmnys-XUi1iC |
+| `stock-loppis-kvinna-letar-klader.mp4` | 00 Inkorg | Pexels 8177447. Kvinna i hatt letar bland kläder på loppis. Liggande | 3840×2160, 9.0 s | ja | 11DaA0fcVmbbw_gJiTyCiyssO0Av3kKWf |
+| `stock-loppis-kladstall-utomhus.mp4` | 00 Inkorg | Pexels 8177624. Kameran åker längs klädställ under tält. Liggande | 3840×2160, 14.0 s | ja | 1oyD1uKAMT7BJsaYwPy46weDYScN3vaSv |
+| `stock-hand-bladdrar-skjortor.mp4` | 00 Inkorg | Pexels 8322525. Hand bläddrar bland ljusa skjortor på galgar | 2160×4096, 26.3 s | ja | 1EEEIvbZkl7GPPdoLHvKkOILIkMhQwuwF |
+| `ai-loppis-avatar-berattar.mp4` | 00 Inkorg | HeyGen-avatar via ElevenLabs. Kvinna i blå tröja berättar loppis-manuset in i kameran, med ljud. 40 s | 1080×1920, 39.6 s | ja | 1NHQwPRyaJcvjniqhYNtsC6vOQGhrmPjg |
+| `stock-eldslagor-narbild.mp4` | 02 | Pexels 6566841. Eldslågor i närbild, 45 s | 1440×2732, 44.9 s | ja | 1D6eT8J1mcE4c4oleAoZuFNBYhLz92qES |
+| `ai-kvinna-lagger-jeans-i-frysen.mp4` | 02 | AI (OpenArt). Kvinna viker jeans och lägger dem i frysen, ler. 720p | 720×1280, 8.0 s | ja | 1Gq5dD8t7FAqEZxvIGuA-FkJhWNY95i5_ |
+| `ai-hook-lok-i-skorna.mp4` | 02 | AI (OpenArt). Skär lök och stoppar halvorna i vita skor. 720p | 720×1280, 7.0 s | ja | 129q2eeLHyTZUziJBdtEqtUYIw_sqREVp |
+| `ai-move-lopband-tecknade-bakterier.mp4` | 02 | AI (OpenArt). Kvinna springer på löpband, tecknade bakterier dyker upp på svettig tröja (3,5–7 s). 720p | 720×1280, 7.0 s | – | 1dUBbuVkBv-CfD_Gu3Thwm4ztPogoTn8O |
+| `avraz-annons-000-jeans-i-frysen.mp4` | 02 | Färdig gammal annons: jeans i frysen → MOVE-packshot med text. 8,7 s | 1080×1920, 8.7 s | ja | 1CKTd4Br1KhpPO56FP1b3Y-uhUbuDacLD |
+| `avraz-annons-move-vitt-pulver-i-skor.mp4` | 02 | Färdig gammal annons: pulver i skor "Det finns ett enklare sätt" → MOVE-packshot. 13 s | 1080×1920, 13.0 s | – | 1BZcge4XH_MsTmZrJnZ4O0ycGnjBwtHpL |
+| `stock-tvatt-kvinna-sorterar-tvatt-i-korg.mp4` | 03 | Pexels 7267569. Kvinna i ljusgrön tröja sorterar tvätt i korg | 2160×3840, 10.0 s | – | 16mw__y0HATosalkTAoZ6hmSIBDYAXW_c |
+| `avraz-annons-001-spargris-tvattmaskin.mp4` | 03 | Färdig annons 001 v1: spargris, elmätare, tröja, jeans, slutbild med tre flaskor. 21 s | 1080×1920, 21.1 s | ja | 1nw9McE20sHgRiVBl0JevYfqZrXPCqEfJ |
+| `avraz-annons-001-spargris-tvattmaskin-kopia.mp4` | 03 | Dubblett av raden ovan (samma storlek) | 1080×1920, 21.1 s | ja | 1TNio5nN6ILOKYgTShgiO0CbQqxPBCpY- |
+| `ai-spargris-i-tvattmaskin.mp4` | 03 | AI (OpenArt). Spargris snurrar i tvättmaskin. Fel flaska sista ~1 s – använd 0–6 s. 720p | 720×1280, 7.0 s | ja | 1qjxfRNXOYoAfVPnUrhUSefVM1mDZOrBH |
+| `stock-tvatt-rutiga-plagg-pa-tvattlina.mp4` | 03 | Pexels 1295231. Rutiga plagg på tvättlina. Bara 640×360 | 640×360, 10.0 s | – | 1ybB7_RM1Pri9XPdUE2DM1O1bwEAZ2ebT |
+| `ai-pengar-snurrar-i-tvattmaskin.mp4` | 03 | AI (OpenArt). Sedlar snurrar i tvättmaskinen. 720p | 720×1280, 5.0 s | ja | 117J8_CX71VMYSQZGUbMMdb1wyz2bHgay |
+| `ai-tvatt-spargris-vatten-el-tshirts.mp4` | 03 | AI-montage (OpenArt): spargris, elmätare, vatten i trumma, tvättmedel, tröja, svarta t-shirts. 720p | 720×1280, 10.0 s | – | 1wIXoJz2m0e_wznvPtl8Ms90bQRaEkgSf |
+| `ai-tvatt-svart-kavaj-i-och-ur-tvattmaskin.mp4` | 03 | AI (OpenArt). Man stoppar svart kavaj i tvättmaskinen och tar ut den. 720p | 720×1280, 7.0 s | – | 1XjuySEA6RvKk9xcFch30grmnsn7fWrtQ |
+| `stock-klader-hand-valjer-gron-troja.mp4` | 05 | Pexels 9594845. Hand väljer ljusgrön tröja på galge, 34 s | 2160×4096, 33.9 s | – | 1edi3V3UmaDPkYeY3rj2OAwqKQDLYy1cD |
+| `stock-klader-jeans-hand-i-fickan.mp4` | 05 | Pexels 8995398. Midja i jeans, hand i fickan, kaffekopp | 2160×3840, 6.2 s | – | 1TXgmiBRzUHLEZyTy88f1aX72_x-qmTRA |
+| `stock-klader-jeans-vikta-i-stapel.mp4` | 05 | Pexels 6764149. Vikta jeans i stapel, statisk | 2160×3840, 10.9 s | – | 120PiSuZ6mZ4rOqYNPcTh8Irfkbo7SHnk |
+| `stock-klader-kvinna-antecknar-vid-kladstall-liggande.mp4` | 05 | Pexels 5743176. Kvinna antecknar vid klädställning. Liggande | 4096×2160, 13.5 s | – | 1ki8pbP8PB36qCmXixm3Ta0mR5Ajv2J_3 |
+| `stock-klader-kvinna-antecknar-vid-kladstall.mp4` | 05 | Pexels 5743183. Samma scen, stående | 2160×4096, 16.7 s | – | 1Ks5E55Eydm-U8-8KJS7nfQvpohyjJ5X- |
+| `stock-klader-kvinna-i-jeans-tar-pa-sko.mp4` | 05 | Pexels 8995394. Kvinna i jeans böjer sig och tar på vit sko i vardagsrum | 2160×3840, 14.8 s | – | 1Z-IHx1Bx6Thfdjeqz57Dg1NGsqEjQwhw |
+| `ai-wear-kvinna-sprayar-kappa-gar-ut.mp4` | 05 | AI. Kvinna i mörk kappa sprayar Wear, handen på bröstet, ler, går mot dörren. 35 s | 1080×1920, 34.9 s | ja | 1ex1anib_5EzUcHADMa4kjj4sA9tlpqqC |
+| `ai-vinted-kvinna-sprayar-kappa.mp4` | 05 | AI (Gemini). Kvinna sprayar kamelkappa på klädställning, luktar och ler. Liggande | 1280×720, 10.0 s | ja | 13e1VPHySRn93CDcXSQfFfXwgb5mHogaY |
+| `ai-vinted-kvinna-kappa-spegel.mp4` | 05 | AI (Gemini). Kvinna tar på sig kamelkappan framför spegel och ler. Liggande | 1280×720, 10.0 s | ja | 1aMANTqeK6KKl7fwgQ_3-wwt9BQgp2Xx9 |
+| `ai-move-kvinna-sprayar-sko-kavaj-jeans.mp4` | 06 | AI-montage (OpenArt): kvinna sprayar träningssko, kavaj, jeans, skor, tvättmaskin. 720p | 720×1280, 10.0 s | – | 1UfhnehX80sFirPPc3cehhzRhjLd5x8mo |
+| `ai-move-man-luktar-pa-sko-tar-fram-spray.mp4` | 06 | AI (OpenArt). Man luktar på träningssko, grimaserar, tar fram sprayen. Bara 360×640 | 360×640, 4.0 s | – | 1Fyx2VAEaXO1ehbW6ZbFnc8HRA9gdPh7b |
+| `stock-vaggklocka-tickar-narbild.mp4` | 07 | Pexels 11267667. Väckarklocka i mörker, timelapse, 4 s | 1080×1920, 4.1 s | ja | 1niGnHcTB0x1xkKWsxGuQ7JUKXSwl8dQw |
+| `stock-sang-hander-slatar-vita-lakan.mp4` | 07 | Pexels 4153241. Händer slätar ut vita sängkläder, 41 s | 1440×2732, 40.8 s | – | 1Y_MdML4enoIuNfgpGGQuZy5ap7QENNwn |
+| `stock-sang-kvinna-drar-upp-tacket.mp4` | 07 | Pexels 15519895. Kvinna i pyjamas kryper ner och drar upp täcket i mörkt sovrum | 2160×3840, 12.2 s | – | 1pbg0krVUUD84R22hDHYSQp_gtCbOBcId |
+| `stock-sang-kvinna-baddar-sang.mp4` | 07 | Pexels 10554785. Kvinna i gult bäddar säng vid fönster, barn kommer in. 31 s | 2160×4096, 30.8 s | – | 1r4qLdh4x8IOw1KaPww-yIEwI4dXRaPzk |
+| `stock-sang-kvinna-puffar-kudde.mp4` | 07 | Pexels 9786191. Kvinna puffar kudde vid sänggavel | 1440×2560, 16.2 s | – | 1y1VHTBDAGcJd_V-1mmBQ0UiyMIcD4MKQ |
+| `stock-sang-kvinna-kind-mot-vit-gardin.mp4` | 07 | Pexels 8334927. Kvinna smeker kinden bakom tunn vit gardin | 2160×4096, 19.8 s | – | 1w7O-oHWt9Ht94eAaDmFnty2qiIP2Cksg |
+| `ai-night-kvinna-sprayar-tacke-lagger-sig.mp4` | 07 | AI (OpenArt). Kvinna sprayar vitt täcke och lägger sig. Bara 360×640, etiketten syns inte tydligt | 360×640, 8.0 s | – | 1BTNo7eRIoBIXLkhoOjy-3v3F1Quq-WEj |
+| `stock-kvinna-sover-vaknar-stracker-sig.mp4` | 07 | Pexels 9787496. Kvinna sover (0–4 s), vaknar och sträcker på sig | 2160×3840, 11.1 s | ja | 14Pg1X3erOVKeiJnxLLvnrdicmxf8xYjS |
+| `stock-sang-kvinna-satter-upp-haret.mp4` | 07 | Pexels 10608526. Kvinna sitter i sängen vid fönstret och sätter upp håret, 62 s | 2160×4096, 61.8 s | – | 1kV4gtnGKEireBWBtn8uTm4YtdIaoazVH |
+| `stock-sang-kvinna-satter-upp-haret-kopia.mp4` | 07 | Dubblett av raden ovan | 2160×4096, 61.8 s | – | 1oHrwMQBGa246gdI_bw4wqAsfPh1a1Ok3 |
+| `ai-sang-person-vaknar-klockan-tre.mp4` | 07 | AI (Gemini). Person vaknar, klockan visar 03:00. Liggande | 1280×720, 10.0 s | – | 1UdMeVsERCU0YvsBiFplwYBI-0yHEJYHq |
+| `stock-kvinna-kryper-ner-grona-lakan.mp4` | 07 | Pexels 6753388. Ovanifrån: kvinna vänder sig under grönt täcke, 30 s | 2160×4096, 29.8 s | ja | 1sRdHh3ZVDjpmQXpBSa4SmL5380gfsuUi |
+| `ai-sang-man-vaknar-klockan-tre.mp4` | 07 | AI (Gemini). Man vaknar, klockan visar 03:00. 720p | 720×1280, 10.0 s | – | 1-0IEDEM1YBhNxHhRmACQDwE64fxteAih |
+| `stock-morkt-sovrum-ljusstrimmor.mp4` | 07 | Pexels 7506000. Person sover i säng vid tänd nattlampa | 2160×3840, 9.3 s | ja | 1d-SjVOjf2Yts-SQM6s40V0g2aj3ab0uh |
+| `stock-man-ligger-vaken-i-sangen.mp4` | 07 | Pexels 8557595. Man ligger vaken på kudden, varmt ljus | 2160×3840, 10.0 s | ja | 14hHno7UioISs8aLaLLhE-vTdrHSjzAPL |
+| `stock-hund-promenad-langs-kanal.mp4` | 08 | Pexels 12508635. Hund i koppel på promenad längs kanal, höst | 2160×3840, 17.1 s | – | 1ZR19ssww25imF2DeF9PKuzqPtizR_-D_ |
+| `stock-hund-slickar-tassen-i-soffan.mp4` | 08 | Pexels 19892845. Shiba ligger i soffan och slickar sig | 1080×1920, 15.6 s | – | 1g_dC3UldbpHD5lsUjo0nq8Zyw02zhCcc |
+| `stock-hund-vilar-huvudet-pa-soffan.mp4` | 08 | Pexels 19892886. Shiba vilar huvudet på soffkudde | 1080×1920, 17.7 s | – | 1Y5MYBi6yCyLdoupqrkTblKHs6nUvAFks |
+| `ai-home-kvinna-visar-sprayflaska-i-soffan.mp4` | 08 | AI (OpenArt). Kvinna i soffan visar sprayflaskan i selfie och sprayar. 720p | 720×1280, 7.0 s | – | 1OnfEsXwKZpbqBiL0WiOinXl4vfQUshIl |
+| `ai-home-hand-sprayar-soffkudde.mp4` | 08 | AI (för annons 005). Hand sprayar beige soffkudde. 720p | 720×1280, 6.0 s | – | 1KF30dRN4pfPSGVTN1JvfruzbKaFm1mm7 |
+| `stock-hund-vit-vilar-i-soffan.mp4` | 08 | Pexels 12024917. Vit hund vilar på grön filt i soffan | 1080×1920, 25.2 s | – | 1uqr91iaw-UtVFTHTWVuoQTJzoeYTd3DD |
+| `stock-kvinna-havsbris-blatt.mp4` | 13 | Pexels 7041996. Kvinna i vit jacka vid havet, håret blåser | 2160×3840, 14.1 s | ja | 1c9-8Se4J6gIMN9DE59dlVlBHL0tnfmo8 |
+| `stock-resor-balkong-pool-och-hav.mp4` | 14 | Pexels 14542221. Balkongutsikt över pool, palmer och turkost hav | 2160×3840, 15.4 s | – | 1VPtIDwQR3juVQzhc20c8b0QF5bdyYIl5 |
+| `stock-resor-barn-tappar-juice.mp4` | 14 | Pexels 12712665. Barn tappar upp juice vid frukostbuffé, 3,5 s | 2160×3840, 3.5 s | – | 1s4a-18O48NiZOcJLF0bMDhSTM0zRbFCN |
+| `stock-resor-frukostbuffe-restaurang.mp4` | 14 | Pexels 12712779. Frukostbuffé under hänglampor, 3 s | 2160×3840, 3.2 s | – | 1M5E_mEulBzYFrRe2g-bvItK3HWLPv7xK |
+| `stock-lavendel-hand-stryker-over-falt.mp4` | 14 | Pexels 19134724. Hand stryker över blommande lavendel | 1080×1920, 10.1 s | – | 1m-Es4qDTZCfBUdGhla4pPbNwtE4n3RDM |
+| `stock-resor-kvinna-dricker-te-vid-frukost.mp4` | 14 | Pexels 11901444. Kvinna dricker te vid dukat frukostbord | 1080×1920, 11.1 s | – | 1ZpqAvA0hwpo-5LvnPkeVwUilyNfKykQu |
+| `stock-lavendel-kvinna-pa-lavendelfalt.mp4` | 14 | Pexels 5102859. Kvinna i prickig klänning på lavendelfält, kvällsljus | 2160×3840, 18.2 s | – | 1yx7QtbQVq1Ebf7E4p9OQch1cgXY9bnBP |
+| `stock-resor-hotellrum-utsikt-berg-och-sjo.mp4` | 14 | Pexels 11459424. Från sovrummet ut på balkong med utsikt över berg och sjö | 2160×3840, 19.9 s | – | 1tHqsd857x92V2DsYHuJcosq8x-NMe9Hp |
+| `ai-home-hand-sprayar-soffa-och-sang.mp4` | Spray in action | AI. Hand sprayar Reset Home på soffa och sängkläder, etiketten syns. 15 s (bild bara 0–9 s) | 1080×1920, 15.1 s | – | 16adXI78lUE31gj8Im6eNIivuk9OObVqR |
+| `ai-wear-hand-sprayar-kavaj-tshirt.mp4` | Spray in action | AI. Hand sprayar Reset Wear på kavaj och t-shirt på galge, etiketten syns | 1080×1920, 10.1 s | ja | 1-la4BBdyJlCNVF8kE2vATgVNzeU9u1w- |
+| `ai-move-hand-sprayar-sneakers.mp4` | Spray in action | AI. Hand sprayar sneakers på dörrmatta. Liggande, bild bara 0–9 s | 1920×1080, 15.1 s | – | 1M7UUopH2wBekMGHhwBMUfLkZQBIFetlB |
+| `ai-wear-kvinna-sprayar-kappa-gar-ut-kopia.mp4` | Spray in action | Dubblett av nr 34 (samma fil i mappen Spray in action) | 1080×1920, 34.9 s | ja | 1ZX1PspkJsxRwMZ_7633EhjBulWxvMMrQ |
+
 ## Ljud
 | Fil | Beskrivning |
 |---|---|
@@ -318,8 +395,8 @@ Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga oc
 | `assets/video/footage/stock-morkt-sovrum-ljusstrimmor.mp4` | Mörkt sovrum, någon sover, ljusstrimmor | Pexels 7506000 |
 | `assets/video/footage/stock-kvinna-sover-vaknar-stracker-sig.mp4` | Kvinna sover lugnt (0–4), vaknar och sträcker på sig | Pexels 9787496 |
 | `assets/video/footage/stock-kvinna-havsbris-blatt.mp4` | Kvinna vid havet, blått, håret blåser ("svalt") | Pexels 7041996 |
-| `assets/video/footage/stock-eldslagor-narbild.mp4` | Eldslågor i närbild (12 s) ("för varmt") | Pexels 6753388 |
-| `assets/video/footage/stock-kvinna-kryper-ner-grona-lakan.mp4` | Ovanifrån: kvinna kryper ner i gröna lakan (15 s) | Pexels 6566841 |
+| `assets/video/footage/stock-eldslagor-narbild.mp4` | Eldslågor i närbild (12 s) ("för varmt") | Pexels 6566841 |
+| `assets/video/footage/stock-kvinna-kryper-ner-grona-lakan.mp4` | Ovanifrån: kvinna kryper ner i gröna lakan (15 s) | Pexels 6753388 |
 | `assets/images/lifestyle/ai-brinnande-sang-nordiskt-sovrum.jpg` | AI: brinnande säng i nordiskt sovrum ("du har för varmt"), 1122×1402 | Brinnande säng i nordiskt sovrum.png |
 
 Ej importerat: gemini_generated_video_b98f91c3 (man sover, väckarklocka 03:00, liggande 16:9).
