@@ -52,6 +52,7 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 **Tillåtna fakta**
 - **COSMOS:** "Luktborttagaren vi använder, Polyfix, är COSMOS-certifierad." (Move, Wear, Home). Aldrig "Reset är COSMOS-certifierad" eller "COSMOS-certifierad spray".
 - **Vattenhalt:** Home och Night 95,7 %, Wear och Move 93,7 %. I röst: "över 95 procent" / "nästan 94 procent".
+- **Testad och formulerad:** Reset är testad och formulerad av ett externt företag – "RESET is tested & formulated" är OK.
 - **Garanti:** "60 dagars pengarna-tillbaka-garanti" / "Gillar du den inte får du pengarna tillbaka – inom 60 dagar."
 - "Färre tvättar", "Tvätta mer sällan", "Made in Sweden", "Doften av nybäddat" / "hotellkänsla" (Night – känsla, inte effekt).
 - **Miljö – bara konkret:** "Färre tvättar = mindre vatten och el." · "Varje tvätt du hoppar över sparar vatten, el och tid." · "Kläderna håller längre när du tvättar mindre." · "Den bästa tvätten är den du aldrig behöver köra."
