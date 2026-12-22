@@ -26,7 +26,7 @@ Du får en produkt och kanske en vinkel eller ett tema. Saknas något väljer du
 
 ## Arbetsgång
 1. Välj typ (`regler.md` §1b), ingredienser och koncept. Planera baklänges med mallen.
-2. Skriv manuset enligt §3 och röstmanuset enligt §6. Kontrollera varje mening mot förbuden i `CLAUDE.md`. Är något tveksamt: skriv om det.
+2. Skriv manuset enligt §3 och röstmanuset enligt §6. **Välj rösten** ur röstbanken i §6 (passar manuset, inte samma som de två senaste annonserna). Kontrollera varje mening mot förbuden i `CLAUDE.md`. Är något tveksamt: skriv om det.
 3. **Räkna orden** i röstmanuset och uppskatta längden enligt §6. Är det över målet: korta innan du går vidare.
 4. Gör **ordlistan**: varje fras med uppskattad tid (från ordantalet), vad som ska synas i bild just då, och texten i bild (ordagrant som rösten). Beskriv bilden så tydligt att nästa steg kan hitta eller beställa den – men kolla inte vilket material som finns (inte `assets/KATALOG.md`, Drive eller Pexels). Det gör materialsteget. Tiderna ersätts med röstens riktiga tider när rösten genererats.
 
@@ -36,7 +36,7 @@ Du får en produkt och kanske en vinkel eller ett tema. Saknas något väljer du
   - **Annonsens namn**, produkt, målgrupp, vinkel, typ (viral eller varumärke)
   - mallen ifylld (belöning, förväntan, hook, delbarhet, förtroende, CTA)
   - varför just detta valdes (lärdomar, vad som inte är gjort), och vilka andra förslag du valde bort
-  - hela röstmanuset, exakt som det skickades till ElevenLabs
+  - hela röstmanuset, exakt som det ska skickas till ElevenLabs, och raden `**Röst:** Namn (voice_id) – varför`
   - **ordlistan** (tid · röst · bild · text i bild)
   - antal ord och uppskattad videolängd
   - uppskattat betyg x/10 och vad som kunde höja det
