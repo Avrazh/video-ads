@@ -130,7 +130,7 @@
 | `ai-gym-spray-luktmonster-forsvinner.mp4` | Vän sprayar ryggen, monstren försvinner, tummen upp | 720×1280, 7 s | Fortsättning på ovan |
 | `ai-pengar-snurrar-i-tvattmaskin.mp4` | Sedlar snurrar i tvättmaskinen | 720×1280, 5 s | Hook "du tvättar bort pengar" |
 | `ai-spargris-i-tvattmaskin.mp4` | Spargris i tvättmaskin (AI-version av v1) | 720×1280, 7 s | ⚠️ Fel flaska (blå etikett) sista ~1 s – använd 0–6 s |
-| `ai-kavaj-laggs-i-tvattmaskin.mp4` | Kavaj stoppas in i tvättmaskinen | 720×1280, 7 s | Hook "Tvättar du din kavaj?" |
+| `ai-kavaj-laggs-i-tvattmaskin.mp4` | Kavaj stoppas in i tvättmaskinen (0–3,5), en annan hand tar ut den och håller upp den (4,5–7). Samma fil som Drive 1XjuySEA6RvKk9xcFch30grmnsn7fWrtQ (`ai-tvatt-svart-kavaj-i-och-ur-tvattmaskin.mp4`), samma scen som `ai-man-kavaj-i-tvattmaskin-tar-ut.mp4` | 720×1280, 7 s | Hook "Tvättar du din kavaj?", 036 |
 | `ai-ugc-kvinna-pratar-wear-soffa.mp4` | UGC-stil: kvinna pratar i kameran med WEAR, sprayar soffan | 720×1280, 7 s | Läppar rör sig – kräver matchande röst |
 | `ai-wear-sprayar-jeansjacka.mp4` | Kvinna sprayar jeansjacka på klädställning | **360×640**, 8 s | Bra WEAR-scen, låg upplösning |
 | `ai-night-sprayar-sangen.mp4` | Kvinna sprayar och slätar till täcket | **360×640**, 8 s | NIGHT, låg upplösning |
@@ -540,7 +540,14 @@ Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckning
 | `ai-reakt-kvinna-soffa-skrattar-med-flaskan.mp4` | Blond kvinna i stickad kofta i soffan pratar och skrattar med flaskan (läppar rör sig). 720p uppskalad, 20 s | gemini_generated_video_36db8d1b (1H-g8si4zw65sBjYGAHzs0a8iO2JYY5g5) |
 | `ai-wear-kvinna-sprayar-svart-kappa-gar-ut.mp4` | Sprayar svart kappa på galge (3–7), handen på bröstet och ler (7,5–10), knäpper, går till dörren och ler (12–19). 20 s | Drive `05 Kläder`, samma namn (10TRGRmxRwiFDe__2URymLYuhpyNjgjUl) |
 | `ai-wear-kvinna-luktar-troja-visar-flaskan.mp4` | Kvinna 50+ luktar på tröja och grimaserar (0–2), visar flaskan, sprayar, ler med flaskan mot kameran (13–16). 480p uppskalad, 16 s | VID-20261221-WA0002 (1uLDU5PTxyBsYemM1JXnp_TZ0RbusIuo7) |
-| `ai-wear-kvinna-luktar-handduk-sprayar.mp4` | Mörkhårig kvinna luktar på handduk (0–2), min (3,5–5), hänger upp, sprayar (11–15), ler med flaskan (15–16). 480p uppskalad, 16 s | VID-20261221-WA0003 (1QTmCOWmvGpA0zabsL3LGM02TLWjWytYF) |
+| `ai-wear-kvinna-luktar-handduk-sprayar.mp4` | Mörkhårig kvinna luktar på handduk/stickat (0–2), min (3,5–5), hänger upp, sprayar (11–15), ler med flaskan (15–16). Flaskan står på bordet hela tiden – beskär till överdelen (y < 0,53) om den inte får synas. 480p uppskalad, 16 s | VID-20261221-WA0003 (1QTmCOWmvGpA0zabsL3LGM02TLWjWytYF) |
+
+### Pexels via Avraz (annons 036, 2026-12-22)
+Avraz skickade dem till 036 (beställning D och E). 1080×1920, utan ljud.
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `stock-par-kvinna-lutar-mot-hans-axel-ler.mp4` | Ungt par utomhus (vår): hon lutar huvudet mot hans axel och ler, han i mössa blundar. Utdrag 0–4 s, 23,976 fps | Pexels 5908392 (Drive 1Sm5SbbqD_57Rd--TyQh3p_fynVOpOc7D) |
+| `stock-tvatt-hander-lagger-in-klader-stanger-luckan.mp4` | Närbild på trumman: händer lägger in mörk tvätt (0–2,5), luckan stängs (3–4,5). Beskuren ur liggande 720p, 25 fps, 4,5 s | Pexels 4440711 (Drive 1LuMp0K_XFWUVrLwXf0TrEpJ2Np8SUxLF) |
 
 ### Pexels – MOVE sport och skor (annons 033, 2026-12-21)
 Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.
@@ -557,3 +564,4 @@ Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.
 | `ai-move-man-luktar-pa-sko-1080.mp4` | `ai-move-man-luktar-pa-sko.mp4` uppskalad till 1080×1920 (lanczos + unsharp), 4 s | eget |
 | `assets/audio/voiceover/reset-033-v2-peter.mp3` | ElevenLabs Peter (oJEeOXECH9V31Oci9WHK), genererad via API: "Lukta aldrig på dina löparskor… Spara upp till fyrtiofem procent med paket.", 23,6 s. Tidsstämplar i `ads/033-lukta-inte-pa-skorna/v2/peter-alignment.json` | API 2026-12-21 |
 | `assets/audio/voiceover/reset-033-v3-peter-v4.mp3` | ElevenLabs Peter, modell eleven_v4, speed 1,2, samma text som v2 men med kommatecken i stället för "…", 22,4 s. Tidsstämplar i `ads/033-lukta-inte-pa-skorna/v3/peter-alignment.json` | API 2026-12-21 |
+| `assets/audio/voiceover/reset-036-v1-peter-v4.mp3` | ElevenLabs Peter, eleven_v4, speed 1,2, 036-manuset "Varför tvättar jag ens den här? … Beställ Reset Wear idag.", 33,8 s rå (ca 29,4 s med kortade pauser). Tagning 2 av 2, kontrollerad med stable-ts. Tidsstämplar i `ads/036-varfor-tvattar-jag-ens/v1/peter-alignment.json` | API 2026-12-22, Drive 12 Röster (1jdzfT3uijlZL63W8nJ4JRVqhe1qigQqw) |

@@ -5,7 +5,8 @@
 **Målgrupp:** 45–65, den som tar hand om sina plagg (stickat, ull) och tvättar av ren vana. Meta: 84 % av spend går till 45+.
 **Vinkel:** Inte smutsigt – luktar bara (bank avsnitt 2), med "Deodorant för kläderna" som etikett och tre enkla steg.
 **Typ:** viral
-**Status:** manus – Avraz godkänner innan rösten genereras och produktionen börjar.
+**Status:** utkast (v1) 2026-12-22 – `v1/reset-036-v1.mp4`, 30,8 s, på Drive `UTKAST – dagliga Wear` som `wear_varfor-tvattar-jag-ens.mp4` (https://drive.google.com/file/d/1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5/view). Manuset godkänt av Avraz 2026-12-22. Avraz godkänner utkastet innan något publiceras.
+**Källa:** manuset skrevs av manusagenten i repot (PDF `2026-12-22_RESET-WEAR_Varför-tvättar-jag-ens-den-här_v1.pdf` i den här mappen).
 
 ## Koncept
 En man runt 55 står vid tvättmaskinen med sin stickade ulltröja på väg in i trumman. Han luktar på den, stannar upp och säger tittarens inre mening högt: "Varför tvättar jag ens den här?" Den har burits i fyra timmar. Den är inte smutsig, den luktar bara inte fräscht längre. I stället för tvätt: tre numrerade steg (häng upp, spraya, låt torka). Efteråt-bilden: samma kväll på middagen lutar sig partnern mot hans axel och ler. Landar ärligt: "Tvätta när det är smutsigt, inte när det bara luktar."
@@ -49,8 +50,85 @@ Fonetisk reservrad (om uttalet haltar): `Två, spraya med Ri-sett Wär, deodoran
 
 **Antal ord:** 82 → ca 34 s rå röst vid speed 1,2 och ca **29 s** när pauserna kortats (2,8 ord/s). Med slutbilden ca **30–31 s**.
 
-## Ordlista
-Tiderna är uppskattade från ordantalet (2,8 ord/s) och ersätts med röstens riktiga tider när rösten genererats. Ingen flaska i bild före 11,4 s.
+## Rösten (produktionsagenten 2026-12-22)
+- `v1/röst.mp3` = `assets/audio/voiceover/reset-036-v1-peter-v4.mp3` (Drive `12 Röster`, 1jdzfT3uijlZL63W8nJ4JRVqhe1qigQqw). Peter, `eleven_v4`, speed 1,2, inställningar enligt `regler.md` §6. Teckentider i `v1/peter-alignment.json`.
+- 2 tagningar (33,2 s och 33,8 s). **Tagning 2 vald:** stable-ts läste den ordagrant så när som på "Spröja" (spraya) och "Tvättar" (tvätta), som whisper-small hörde likadant i båda tagningarna. Tagning 1 lästes som "Buriten är fyra timmar". Avraz: lyssna på "spraya", "Reset Wear" och "Tvätta när" före godkännandet.
+- Rå röst 33,8 s. Med pauserna kortade till 0,16 s (silencedetect −35 dB, 0,2 s) blir rösten **29,4 s**, och med slutbilden ca **31 s**.
+
+## Ordlista (v1, byggd)
+Tiderna är annonsens: talsegmenten från silencedetect (−35 dB, 0,2 s) på rösten, alla pauser kortade till 0,16 s (`v1/make.py`). Ingen flaska i bild före 10,9 s ("Två").
+
+| Tid (s) | Röst | Bild | Text i bild |
+|---|---|---|---|
+| 0,0–3,7 | Varför tvättar jag ens den här? Burit den i fyra timmar. | **A** `ai-kavaj-laggs-i-tvattmaskin.mp4` 0–3,7: mannen stoppar kavajen i maskinen | överst, två rutor |
+| 3,7–7,0 | Den är inte smutsig, den luktar bara inte fräscht längre. | **B** `ai-wear-kvinna-luktar-handduk-sprayar.mp4` 1,8–5,1, beskuren till överdelen (flaskan på bordet syns inte): luktar på stickningen, ler, sedan tveksam min på "inte fräscht" | överst, två rutor |
+| 7,0–9,3 | Det finns ett enklare sätt, tre steg. | **C löst med A** 4,6–6,9: kavajen tas ut ur maskinen igen och hålls upp | överst |
+| 9,3–10,9 | Ett, häng upp tröjan. | `stock-man-tar-troja-fran-kladstallning.mp4` **baklänges** 7,2→5,0: tröjan hängs på ställningen | överst |
+| 10,9–13,1 | Två, spraya med Reset Wear, | B 11,0–13,2: samma kvinna sprayar den upphängda stickningen | mitten |
+| 13,1–14,5 | deodorant för kläderna. | `ai-wear-kvinna-luktar-troja-visar-flaskan.mp4` 10,2–11,6: sprayar tröjan på galgen | mitten |
+| 14,5–16,0 | Tre, låt torka. | `stock-man-tar-troja-fran-kladstallning.mp4` 0,2–1,7: tröjan hänger stilla | överst |
+| 16,0–18,4 | Reset Wear tar bort dålig lukt, | B 13,7–16,0: sprayar klart, ler med flaskan | mitten |
+| 18,4–19,3 | och fräschar upp. | `ai-sov-kvinna-luktar-pa-ermen.mp4` 7,4–8,4: ler i ulltröjan | mitten |
+| 19,3–22,2 | I kväll på middagen doftar den som nytvättat. | **D** `stock-par-kvinna-lutar-mot-hans-axel-ler.mp4` 0,3–3,2: hon lutar huvudet mot hans axel och ler | överst |
+| 22,2–25,3 | Tvätta när det är smutsigt, inte när det bara luktar. | **E** `stock-tvatt-hander-lagger-in-klader-stanger-luckan.mp4` 0,8–3,9: tvätt in i maskinen, luckan stängs | överst |
+| 25,3–27,7 | Tagga någon som tvättar allt efter en gång. | `stock-tvattstuga-kille-lakan.mp4` 0–2,4: kille bär en enorm famn tvätt | mitten |
+| 28,0–30,8 | Beställ Reset Wear idag. | Slutbild över `ai-wear-kvinna-luktar-troja-visar-flaskan.mp4` 12,9– (flaskan mot kameran, mörkad): logga, WEAR, "Tar bort dålig lukt och fräschar upp.", "Spara upp till 45 % med paket", "Beställ på resetlabs.se", "60 dagars pengarna-tillbaka-garanti" | – |
+
+**Val och varför (produktionsagenten):**
+- **A–E från Avraz** (2026-12-22). A (1XjuySEA…) är byte för byte samma fil som `ai-kavaj-laggs-i-tvattmaskin.mp4` och samma scen som `ai-man-kavaj-i-tvattmaskin-tar-ut.mp4` (025, 028) – scenen har alltså använts 2 gånger tidigare. B (1QTmCOWm…) fanns redan som `ai-wear-kvinna-luktar-handduk-sprayar.mp4` (032). D (Pexels 5908392) och E (Pexels 4440711) importerades nu.
+- **C behövs inte** (Avraz): "Det finns ett enklare sätt" visas med slutet av A, där kavajen tas ut ur maskinen igen – vanan avbryts, precis som konceptet säger.
+- **B beskuren** i 3,7–7,0 så att Wear-flaskan på bordet inte syns före "Två". B används också för steg två och "tar bort dålig lukt", så samma kvinna luktar, sprayar och ler.
+- **Text överst** där ansikten eller handlingen fyller mitten (A, B, ställningen, D, E); i mitten där överkroppen är tom. Säker yta: 734 px bred (68 %), vänster 130 px.
+- **Avvikelser från manusplanen** (Avraz valde klippen): hooken visar en kavaj, inte en ulltröja (rösten säger "den här", så det håller); "den här" är olika plagg i A och B; D är ett yngre par utomhus, inte en middag med levande ljus; E visar vanlig tvätt, inga synliga fläckar.
+- Ljud: rösten −16 LUFS i `voice.wav`; Hyperframes höjde till −13,3, så ljudet normaliserades efteråt till **−14,8 LUFS** (videon kopierad, `loudnorm I=-15`).
+
+## Betyg (analysmallen, `regler.md` §7) – v1
+| Pelare | Betyg | Varför |
+|---|---|---|
+| Belöning | 7/10 | Tipset levereras tydligt: tre numrerade steg 9,3–16,0 s där Reset är steg två, och "tar bort dålig lukt" med flaskan i bild (16,0). Men "doftar som nytvättat" (19,3) bärs av ett par som inte har något med tröjan eller middagen att göra. |
+| Förväntan | 7/10 | Frågan 0 s → halvt svar 3,7 s → "tre steg" 7,0 s håller till 16 s. Efter steg tre tappar den lite: 19–25 s är stämning och regel snarare än en ny fråga. |
+| Hook | 6/10 | Rörelse och text från första rutan (kavajen in i trumman), men ingen ansikte eller reaktion de första 3,7 s – bara armar. Den inre meningen får inget ansikte förrän B. |
+| Delbarhet | 7/10 | "Tagga någon som tvättar allt efter en gång" i röst och text med en tydlig bild (famnen tvätt, 25,3). |
+
+**Viralitetspotential: 6/10.** Kärnproblemet: berättelsen byter person och plagg (man med kavaj → kvinna med stickat → ung man → annan kvinna → ungt par), så jag-formen i hooken bär inte hela vägen.
+**Förtroende:** reaktionerna (leendet 16–19 s, paret 19–22 s) och det ärliga "Tvätta när det är smutsigt" (22–25); garantin i slutbilden. **CTA:** röst "Beställ Reset Wear idag." över slutbilden med "Beställ på resetlabs.se".
+
+**Förbättringar:** (1) en hook med ansikte – mannen som luktar på kavajen och tittar in i kameran (A-prompten ovan) eller filmad på riktigt; (2) en middagsbild 45–65 med levande ljus i stället för det unga paret; (3) E med synligt smutsiga kläder; (4) testa en 22-sekundersvariant utan "Tre, låt torka".
+
+## Kontroll v1 (förbuden, `CLAUDE.md`)
+- Texten i bild följer rösten ordagrant ✔ · "Reset Wear tar bort dålig lukt, och fräschar upp." ✔ · "doftar som nytvättat" ✔ · inga hälso-/bakteriepåståenden ✔ · ingen flaska i bild före "Två" (B beskuren) ✔ · inga kronor ✔ · slutbilden: "Spara upp till 45 % med paket", garantin ✔
+- Rättigheter: A och B AI-genererade av Avraz, D och E Pexels via Avraz ✔
+
+## Ordlista (produktionsagentens plan före bygget)
+| Tid (s) | Röst | Material |
+|---|---|---|
+| 0,0–3,5 | Varför tvättar jag ens den här? Burit den i fyra timmar. | beställning A |
+| 3,6–6,7 | Den är inte smutsig, den luktar bara inte fräscht längre. | beställning B |
+| 6,9–9,0 | Det finns ett enklare sätt, tre steg. | beställning C |
+| 9,2–19,1 | Steg ett–tre, "Reset Wear tar bort dålig lukt…" | befintliga klipp (se ovan) |
+| 19,2–25,0 | Middagen, "Tvätta när det är smutsigt…" | beställning D, E |
+| 25,2–slut | Tagga…, Beställ… | befintliga klipp |
+
+## Materialbeställning (2026-12-22) – levererad
+Avraz skickade A, B, D och E samma dag; C behövdes inte. Beställningen står kvar som underlag för en bättre hook (A-prompten) och middagsbild (D-prompten).
+
+**Sökt:** `assets/KATALOG.md` (tvättmaskin, trumma, tröja, ull, stickat, galge, middag, ljus, tvättkorg, luktar) · Drive `00 Inkorg` (tom), `03 Tvätt`, `05 Kläder`, `08 Hemmet`, `10 Produkt`, `11 Folk och reaktioner` (allt redan katalogiserat) · **Pexels gick inte att söka** i den här körningen (WebSearch saknas, pexels.com svarar 403). Sökord för nästa körning: "man smelling sweater laundry", "man washing machine sweater", "couple dinner candles smiling", "muddy clothes washing machine", "dirty laundry basket washing machine".
+
+Hooken bär annonsen och har jag-form med mansröst, så den måste visa **samma man runt 55** (A–C) och helst samma man i D. Ingen flaska i A–E (flaskan kommer först vid 10,7 s), så regeln om flaskan i startbilden gäller inte här. Alla: 9:16, minst 720p, 5–10 s, en händelse, lugn kamera, ingen text i bilden, 2–3 varianter per scen.
+
+| | Tid | Röst | Vad som ska synas | OpenArt-prompt |
+|---|---|---|---|---|
+| A | 0,0–3,5 | Varför tvättar jag ens den här? Burit den i fyra timmar. | Mannen vid maskinen med tröjan halvvägs in i trumman. Han stannar, luktar på den, tittar in i kameran och håller sedan upp den – inga fläckar. | "Vertical 9:16 video, 1080p, 6 seconds. A Scandinavian man around 55, short grey hair, stands in a bright home laundry room next to a white front-loading washing machine with the door open. He is pushing a grey cable-knit wool sweater into the drum, then stops halfway, lifts the sweater to his nose, smells it and looks straight into the camera with a slightly amused, questioning expression. Then he holds the sweater up in front of him and turns it – it is clean, no stains. Natural daylight, calm static camera at chest height, realistic, no text, no logos, no spray bottle." |
+| B | 3,6–6,7 | Den är inte smutsig, den luktar bara inte fräscht längre. | Närbild: handen stryker över stickningen, sedan näsan mot kragen och en liten tveksam min (inte äckel). | "Vertical 9:16 video, 1080p, 5 seconds. Close-up of the same Scandinavian man around 55 holding a grey cable-knit wool sweater. His hand slowly strokes the knit, then he brings the collar to his nose, sniffs and makes a small hesitant face – unsure, not disgusted. Soft window light, slow gentle push-in, shallow depth of field, realistic, no text, no logos, no spray bottle." |
+| C | 6,9–9,0 | Det finns ett enklare sätt, tre steg. | Han stänger maskinluckan – tom – och håller upp tre fingrar mot kameran med tröjan över armen. | "Vertical 9:16 video, 1080p, 5 seconds. The same Scandinavian man around 55 in a bright laundry room, a grey wool sweater draped over his arm. He closes the empty door of a white front-loading washing machine, turns to the camera with a confident small smile and holds up three fingers. Static camera, natural light, realistic, no text, no logos, no spray bottle." |
+| D | 19,2–21,9 | I kväll på middagen doftar den som nytvättat. | Kvällsmiddag med levande ljus. Han i ulltröjan; partnern lutar sig mot hans axel, luktar lätt och ler. | "Vertical 9:16 video, 1080p, 6 seconds. Evening dinner at home with candles on the table. A Scandinavian man around 55 wearing a grey cable-knit wool sweater sits next to his wife of the same age. She leans her head toward his shoulder, gently smells the sweater and smiles warmly; he smiles back. Warm candlelight, calm static camera, realistic, no text, no logos, no spray bottle." |
+| E | 22,05–25,0 | Tvätta när det är smutsigt, inte när det bara luktar. | Tvättkorg med riktigt smutsiga kläder (lerfläckar, matfläck) läggs in i maskinen. Kan också finnas på Pexels. | "Vertical 9:16 video, 1080p, 5 seconds. Close-up of hands loading clearly dirty clothes into a white front-loading washing machine: muddy children's trousers, a t-shirt with a big tomato sauce stain, muddy socks, taken from a laundry basket. Bright laundry room, calm static camera, realistic, no text, no logos, no spray bottle." |
+
+**Om A–C inte går att få fram:** föreslå för Avraz att hooken i stället filmas på riktigt (en man runt 55 hemma vid maskinen, mobilkamera, 3 tagningar) – det höjer också betyget (se förbättring 2 nedan). Manuset ändras inte utan Avraz.
+
+
+## Ordlista (manusagentens plan)
+Bildbeskrivningarna nedan gäller fortfarande. Tiderna var uppskattade (2,8 ord/s) – de riktiga står i ordlistan ovan.
 
 | Tid (s) | Röst | Bild | Text i bild |
 |---|---|---|---|
