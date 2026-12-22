@@ -85,7 +85,8 @@ Förbuden i `CLAUDE.md` gäller alltid, oavsett typ.
 
 ## 4. Klipp- och bildregler
 - **Kort och snabbt:** 7–30 s, ny bild var 1–2 s, inga döda sekunder. Slutet får gärna loopa mot början.
-- **Bilden matchar ordet:** det som sägs syns samtidigt (t.ex. fem fingrar exakt på "fem tips", bikarbonat på "häll i bikarbonat"). Gör en ordlista: varje sak rösten nämner ska synas i bild just då. Finns inget bra klipp – skriv om manuset hellre än att visa ett nästan-rätt klipp.
+- **Bilden matchar ordet:** det som sägs syns samtidigt (t.ex. fem fingrar exakt på "fem tips", bikarbonat på "häll i bikarbonat"). Gör en ordlista: varje sak rösten nämner ska synas i bild just då.
+- **Det bästa som finns** (Avraz, 2026-12-22): ordlistans bildbeskrivning är ett önskemål, inte ett krav. Kravet är bara att det **rösten säger** syns – säger rösten "ulltröjan" ska det vara en tröja, säger den "den här" räcker ett annat plagg. Välj i den här ordningen: (1) exakt som beskrivet, (2) samma handling med annan person, annat plagg eller annan miljö, (3) samma känsla eller situation. Byte av person mellan scener är OK om inte berättelsen hänger på att det är samma person. Bygg med det bästa som finns och skriv "bättre material vore …" i README:n. **Stanna och beställ bara** om inget når nivå (3) eller om bilden skulle säga emot rösten. Sök med `python3 tools/materialsok.py <ord> --ark ark.jpg` (synonymer, utan å/ä/ö-problem) och **titta på kontaktarket** – katalogtexten är kort.
 - **Lösningen syns inte före sin tur:** ingen flaska i bild under tipsen/problemet – Reset kommer när rösten säger det.
 - **Reset ska leverera belöningen** – inte något annat i bild (lärdom 012: smutsigt vatten visade *smuts*, men HOME tar bort *lukt*).
 - **Början ger sammanhang** för den som inte känner till grejen – utan att tappa tempo.

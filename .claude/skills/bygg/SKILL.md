@@ -11,6 +11,7 @@ Läs `brand/regler.md` §4, §6 och §7 och `tools/README.md`. Förbuden står i
 - Utgå från ett godkänt manus (`CLAUDE.md`, *Godkännande och feedback*): en manus-PDF i `Manus/Godkända för produktion` (1HeGBk4xS0y-1Ff05G8QnLzsgEYiCSKNi) – även från andra agenter (t.ex. ChatGPT) – eller ett manus Avraz själv ber dig bygga. Saknar PDF:en annonsmapp: skapa `ads/NNN-…/` (nästa lediga nummer), för över manuset till README:n och skriv källan (PDF-namnet). Kontrollera manuset mot förbuden i `CLAUDE.md` innan rösten görs.
 
 ## 1. Hämta material
+- Sök i biblioteket: `python3 tools/materialsok.py <ord> --ark ark.jpg` (synonymer, kontaktark – titta på det). Välj det bästa som finns (`regler.md` §4).
 - Variera materialet: `python3 tools/materialanvandning.py <sökord>` – välj hellre klipp som använts sällan och inte i de senaste annonserna.
 - Hitta nya filer: Drive `search_files` med `parentId = '<mapp-id>'` eller `modifiedTime > '<tid>'` (mappar i CLAUDE.md).
 - Ladda ner till scratchpad (en ny mapp per hämtning). Stora filer: hämta `uuid` ur HTML-svaret och lägg till `&uuid=`.
