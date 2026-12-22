@@ -6,6 +6,7 @@ Skills som använder reglerna: `/manus`, `/analysera`, `/bygg` (`.claude/skills/
 
 ## 1. Målet
 **Skapa videor som kan gå viralt** – det är när en video sprids som RESET säljer. Varje beslut (hook, manus, klippning, ljud, längd) bedöms efter: *stannar folk, tittar de klart, delar/taggar/kommenterar de?*
+**En video bedöms på uppmärksamheten, inte på köpen** (Avraz, 2026-12-22): hook rate, tittartid, delningar, sparningar och kommentarer. Köp och CAC beror också på pris, hemsida och förtroende på andra håll – döm aldrig ut en video för att den inte sålt.
 Kärninsikt (från Avraz bror, 2026-10-26): **folk tvättar kläder som inte är smutsiga – de luktar bara inte fräscht längre.** Det är vanan vi utmanar. De starkaste videorna visar inte bara sprayen – de får tittaren att ifrågasätta något hen gjort hela livet.
 - Gör **tittarens vana** till huvudpersonen de första sekunderna, inte flaskan. RESET kommer in som den oväntade lösningen.
 - Budskapet är inte "titta på den här fantastiska sprayen" utan: **"Du har löst det här problemet på det svåra sättet hela ditt liv."**

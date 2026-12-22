@@ -6,7 +6,7 @@
 **Vinkel:** Inte smutsigt – luktar bara (bank avsnitt 2), med "Deodorant för kläderna" som etikett och tre enkla steg.
 **Typ:** viral
 **Röst:** Peter (`oJEeOXECH9V31Oci9WHK`) – före röstbanken (2026-12-22).
-**Status:** utkast (v2) 2026-12-22 – `v2/reset-036-v2.mp4`, 30,8 s, på Drive `UTKAST – dagliga Wear` som `wear_varfor-tvattar-jag-ens_v2.mp4` (https://drive.google.com/file/d/1HaJIAs7z0QNG_zqmsfN5QWEsEDvOatQW/view). **Drive-id v2: 1HaJIAs7z0QNG_zqmsfN5QWEsEDvOatQW.** v1 (`v1/reset-036-v1.mp4`, Drive-id 1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5) ligger kvar i UTKAST. Manuset godkänt av Avraz 2026-12-22. Flyttas en video till `PUBLICERADE` är den godkänd.
+**Status:** utkast (v3) 2026-12-22 – `v3/reset-036-v3.mp4`, 30,7 s, på Drive `UTKAST – dagliga Wear` som `wear_varfor-tvattar-jag-ens_v3.mp4` (https://drive.google.com/file/d/1x2MHnVhZD33yp4kznye3VjSCAeAL_TSi/view). **Drive-id v3: 1x2MHnVhZD33yp4kznye3VjSCAeAL_TSi.** Tidigare: v2 `v2/reset-036-v2.mp4`, 30,8 s, på Drive `UTKAST – dagliga Wear` som `wear_varfor-tvattar-jag-ens_v2.mp4` (https://drive.google.com/file/d/1HaJIAs7z0QNG_zqmsfN5QWEsEDvOatQW/view). **Drive-id v2: 1HaJIAs7z0QNG_zqmsfN5QWEsEDvOatQW.** v1 (`v1/reset-036-v1.mp4`, Drive-id 1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5) ligger kvar i UTKAST. Manuset godkänt av Avraz 2026-12-22. Flyttas en video till `PUBLICERADE` är den godkänd.
 **Källa:** manuset skrevs av manusagenten i repot (PDF `2026-12-22_RESET-WEAR_Varför-tvättar-jag-ens-den-här_v1.pdf` i den här mappen).
 
 ## Koncept
@@ -231,3 +231,43 @@ Betyget når 6/10, men bild mot röst brister på ett ställe (punkt 1) – det 
 ## Kontroll v2 (förbuden, `CLAUDE.md`)
 - Texten följer rösten ordagrant ✔ · "Reset Wear tar bort dålig lukt, och fräschar upp." ✔ · "doftar som nytvättat" ✔ · inga hälso-/bakteriepåståenden ✔ · ingen flaska före "Två" (10,9 s) ✔ · inga kronor ✔ · slutbilden: "Spara upp till 45 % med paket", garantin ✔ · säkra ytor ✔
 - Rättigheter: Pexels 6270174 (fri licens), övrigt som v1 ✔
+
+## Avraz feedback – v3 (2026-12-22, i chatten)
+Avraz har lagt nya klipp i `00 Inkorg` som kan passa bättre och vill ha en v3. Creative Director har tittat på alla åtta (kontaktark och provbeskärningar). **Till: produktion** (`v3/`, v1 och v2 ändras inte). Samma manus och röst.
+
+1. **Krav – "I kväll på middagen doftar den som nytvättat" (19,3–22,2 s i v2):** byt till Pexels 5866485 (Drive 1xZ7s-stpkT1LHaajr8reLK-q1Kia7ExL, 1080×1920, 12,1 s). – I v2 har mannen t-shirt, så plagget som annonsen handlar om syns inte. Här sitter en man i **stickad tröja** vid middagsbordet hemma en kväll, med vänner som ler. – Börja ca 0,3 s (kvinnan bredvid honom ler mot honom 0,3–1,5 s). Beskär så att tröjan och leendena fyller bilden, ungefär `crop=720:1280:360:560`. Lägg texten så att den inte täcker ansikten eller tröjan.
+2. **Krav – "Tagga någon som tvättar allt efter en gång." (25,3–27,7 s i v2):** använd Drive 1kEMLlzYcy-weAuLopOgQ0utYNh0gjrwG (`uhd_25fps.mp4`, 1440×2560, 13,9 s) från 0 s på "Tagga någon": ett gäng i 60-årsåldern skrattar åt något på en mobil. – Visar själva taggningen, i målgruppens ålder; killen i industritvätten gör inte det. – Klipp gärna till famnen med tvätt (`stock-tvattstuga-kille-lakan.mp4`) på "som tvättar allt efter en gång", om båda bilderna hinner uppfattas (minst ca 1 s var).
+3. **Krav – "deodorant för kläderna" (ca 14,5 s):** texten ligger kvar när bilden redan bytt till ställningen. Lägg klippbytet och textbytet på samma bildruta.
+4. Övrigt lämnas som i v2.
+
+**Bortvalda ur inkorgen:** 3188892 (nyårsfest, stående skål – ingen middag) · 5617347 (middag i trädgård, liggande och för långt bort) · 6054230 (mörk middag med skål, ingen stickad tröja) · 7185678 (par 45–65 i stickat, bäst ålder – men de målar påskägg och äggen syns även beskuret) · 5908392 och 4440711 (redan i biblioteket; 5908392 underkändes i v1).
+
+## v3 – revision efter Avraz feedback (produktionen 2026-12-22)
+`v3/make.py` (kopia av v2 med ändringarna nedan), samma röst och samma tider. 1080×1920, 30,7 s, −14,8 LUFS på den färdiga filen (normaliserad efter Hyperframes med `loudnorm=I=-15:TP=-1.5`, videon kopierad – steget ligger inte i `make.py`). Drive-id: 1x2MHnVhZD33yp4kznye3VjSCAeAL_TSi.
+
+**Punkterna:**
+1. ✔ **Middagen (19,3–22,2 s)** – nu `stock-middag-vanner-man-stickad-troja-ler.mp4` (Pexels 5866485) 0,3–3,1 s: man i stickad, mönstrad tröja vid middagsbordet, vännerna ler. Beskuret `720:1280:360:440`, 120 px högre upp än föreslaget, så att texten får plats överst utan att täcka ansikten eller tröja. Nivå 2 (rätt plagg och situation, men sällskapet är runt 30). Det kostar lite: tröjans mönster ligger långt ner, till stor del i de nedersta 25 % där Reels/TikTok lägger beskrivningen. Kvinnan bredvid honom ler synligt i ca 1,5 s, sedan skyms hon; hon som serverar ler hela vägen.
+2. ✔ **"Tagga någon…" (25,3–27,7 s)** – `stock-vanner-60-plus-skrattar-at-mobil.mp4` 0–0,9 s på "Tagga någon som", sedan `stock-tvattstuga-kille-lakan.mp4` 0–1,6 s från ordet "tvättar" (26,2 s). Gänget syns 0,9 s, strax under riktmärket 1 s: bytet ligger på ordet "tvättar" så att bilden matchar. Samma text ligger kvar över båda.
+3. ✔ **Text och klippbyte (14,5 s)** – samma bildruta. Orsak: starttider som 14,4667 avrundades till rutan efter klippbytet. Alla texter startar nu en halv ruta tidigare, så felet är borta vid varje klippbyte; animationen börjar två rutor tidigare, så att texten syns redan på bytesrutan. Kontrollerat ruta för ruta vid alla byten.
+4. ✔ Övrigt som i v2. Kvar från v2: packshoten kommer 0,25 s före slutbilden, så "Tagga någon…" ligger ett ögonblick över flaskan (27,7–28,0 s).
+
+## Ordlista v3 (byggd) – bara ändringarna mot v2
+| Tid (s) | Röst | Bild | Text i bild |
+|---|---|---|---|
+| 19,3–22,2 | I kväll på middagen doftar den som nytvättat. | `stock-middag-vanner-man-stickad-troja-ler.mp4` 0,3–3,1 (nivå 2) | överst |
+| 25,3–26,2 | Tagga någon som | `stock-vanner-60-plus-skrattar-at-mobil.mp4` 0–0,9 (nivå 1) | mitten, hela meningen |
+| 26,2–27,7 | tvättar allt efter en gång. | `stock-tvattstuga-kille-lakan.mp4` 0–1,6 (nivå 2) | mitten, samma text |
+
+## Betyg v3 (analysmallen, `regler.md` §7, produktionens egen bedömning)
+| Pelare | Betyg | Varför |
+|---|---|---|
+| Belöning | 7/10 | Efteråt-bilden visar nu en stickad tröja på en middag (19,3 s) – plagget annonsen handlar om. Men ingen reagerar på doften, och tröjan är inte den som sprayades. |
+| Förväntan | 7/10 | Oförändrat: "tre steg" (7,0 s) håller till 16 s, sedan ingen ny fråga. |
+| Hook | 6/10 | Oförändrat: händer och maskin först, ansiktet kommer vid 1,8 s. |
+| Delbarhet | 7/10 | "Tagga någon" (25,3 s) visar själva handlingen i målgruppens ålder. Bilden är kort (0,9 s) och kommer sent. |
+
+**Viralitetspotential: 6/10** (som v2 – middagen och taggningen är bättre, men hooken, som avgör mest, är densamma). Viktigast framöver: (1) ansikte i första rutan, (2) samma person och plagg genom hela videon, (3) middag med 45–65-åringar, (4) kortare än 30 s. **Förtroende och CTA:** som v2.
+
+## Kontroll v3 (förbuden, `CLAUDE.md`)
+- Text ordagrant mot rösten ✔ (jämförd ord för ord med röstmanuset; "Beställ Reset Wear idag." hörs över slutbilden, som i v2) · ingen flaska före "Två" (10,9 s) ✔ · effektmeningen och "doftar som nytvättat" ✔ · inga kronor, inga hälsopåståenden ✔ · säkra ytor ✔ (kontrollerat med röda marginaler)
+- Rättigheter: Pexels 5866485 ✔. `uhd_25fps.mp4` kommer från Avraz inkorg; **Pexels-id är okänt**, så licensen är inte kontrollerad mot källan.

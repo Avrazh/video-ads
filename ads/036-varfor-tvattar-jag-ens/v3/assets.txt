@@ -1,0 +1,3 @@
+ads/036-varfor-tvattar-jag-ens/v3/build/base.mp4
+ads/036-varfor-tvattar-jag-ens/v3/build/voice.wav
+assets/brand/logo/reset-logo-vit-fran-v1.png
