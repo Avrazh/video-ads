@@ -95,7 +95,6 @@ En **vinkel** är det övergripande argumentet; en **hook** är öppningen i en 
 
 #### ⚠️ Använd inte utan underlag
 - "Det du inte ser på ditt örngott ser UV-ljuset." – antyder hygien/bakterieeffekt.
-- "RESET is tested & formulated" – kräver test att hänvisa till.
 - "Säker för alla tyger" / "safe for all fabrics" – kräver test.
 
 ## 2. Idéer
