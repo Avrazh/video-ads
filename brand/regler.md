@@ -96,6 +96,7 @@ Förbuden i `CLAUDE.md` gäller alltid, oavsett typ.
 - **Säker yta för Reels/TikTok:** text högst ~68 % av bredden, lite till vänster (knapparna sitter till höger), mellan ~13 % och ~72 % av höjden (beskrivningen täcker botten). Bryt raderna för hand – korta, jämna rader, inga ensamma ord. Slutbildens text och knapp ovanför ~75 % (`packshot_size`, `text_width` på slutbilden).
 - **Igenkänning, humor eller överraskning före produktinfo.** Produkten är lösningen, inte huvudpersonen.
 - **Volym och test slår perfektion:** gärna två varianter (t.ex. lugn/snabb) – mät hook rate (3 s), tittartid, delningar, gör mer av det som vinner (`results/logg.md`).
+- **Testa en sak i taget** (Avraz, 2026-12-22): när två versioner av samma video testas ändras bara en sak, t.ex. hooken – röst, resten av klippen, text och slutbild är lika. Samma budget och målgrupp, ca 1 000 exponeringar var. Annars vet vi inte vad som gjorde skillnaden. Gäller inte helt nya videor.
 
 ## 5. Förbud och påståenden
 Flyttade till `CLAUDE.md` (avsnittet "Förbud och påståenden"), så att de alltid är laddade.
