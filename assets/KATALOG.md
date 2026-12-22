@@ -267,6 +267,19 @@ Mappar: 00 Inkorg, 02 Huskurer och myter, 03 Tvätt, 05 Kläder, 06 Träning och
 | `ai-move-hand-sprayar-sneakers.mp4` | Spray in action | AI. Hand sprayar sneakers på dörrmatta. Liggande, bild bara 0–9 s | 1920×1080, 15.1 s | – | 1M7UUopH2wBekMGHhwBMUfLkZQBIFetlB |
 | `ai-wear-kvinna-sprayar-kappa-gar-ut-kopia.mp4` | Spray in action | Dubblett av nr 34 (samma fil i mappen Spray in action) | 1080×1920, 34.9 s | ja | 1ZX1PspkJsxRwMZ_7633EhjBulWxvMMrQ |
 
+## Drive `Annonser/Inpiration-andra brands` (11-nt1DKO8QjzQh3DBy3BEJWre8_9zlF3) – bara inspiration, klipps aldrig in
+Andra brands och kreatörers TikTok-videor, 576×1024 med TikTok-vattenstämpel. För idéer, format och hooks – inte material.
+
+| Drive-namn | Vad som händer | Drive-id |
+|---|---|---|
+| `ref-tiktok-klipper-upp-tvattkapslar.mp4` | Klipper upp tvättkapslar med sax och häller i burk, text "has anyone found an easier way?". 24 s | 14fCzHlA0BlD94WcplITxzvQc_t9uaQC6 |
+| `ref-tiktok-aldre-kvinna-vodka-pa-klader.mp4` | Äldre kvinna pratar in i kameran, sprayar vodka på klänning och madrass (huskur). 31 s | 1H1x8bs6IaBhRulHwmIsEg3hpMRmhh0WM |
+| `ref-febreze-man-sprayar-fatolj.mp4` | Febreze-partner: man med ful fåtölj, sprayar djupt i den, luktar, nöjd. Ordvis undertext. 40 s | 1IxWaJWvv0oKoK8s6-bjaFJiVeLWmi8jn |
+| `ref-febreze-pet-hundar-i-vit-soffa.mp4` | Febreze Pet: hundar och husse i vit soffa, frågor som text, sprayar till sist. 26 s | 1L7U_QyWOVCaNykJ8tkhTC3aBAUSd5nCX |
+| `ref-febreze-mamma-till-fyra-pojkar.mp4` | Febreze-partner: mamma till fyra idrottande pojkar sprayar soffa och sportkläder. 25 s | 1PDq6EPRxwcjbR-pMvV-ZdZd0T2kk317v |
+| `ref-mothers-earth-allrengoring-unboxing.mp4` | Mother's Earth: doftbilder (tall, fönster, kök) → glasflaska → unboxing av refill. 58 s | 1bD86xlPhBTCLpcqyDBN2LURYAg4sSSx9 |
+| `ref-tiktok-prank-sprayar-brorsans-tvatt.mp4` | Prank: sprayar broderns tvätt med textilspray, text i bild. 9 s | 1tOARrN7hkcKqpAKmZ2yKKTQTXGYOgH_R |
+
 ## Ljud
 | Fil | Beskrivning |
 |---|---|
