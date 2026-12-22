@@ -19,7 +19,6 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Plagget luktar inte på morgonen men efter några timmar ("sovande lukt") | Wear | "Den luktade ju inte i morse." | 027 |
 | Jeansen ska inte tvättas så ofta | Wear | "Hur håller jag dem fräscha?" | 035 |
 | Söndagen går åt till tvätt, tvättiden styr veckan | Wear | "Jag hinner inte – tvättstugan igen…" | 022 |
-| Kroppen får dusch och deo varje morgon – kavajen får ingenting | Wear | "Jag tar hand om mig själv… men kavajen?" | 036 |
 | Från gymmet direkt till jobbet eller mötet | Move/Wear | "Märker de att jag kommer från gymmet?" | |
 | Resa med handbagage – för få plagg, för många dagar | Wear | "Jag har bara två tröjor med mig." | |
 | Skorna luktar, man vågar inte ta av dem inför andra | Move | "Luktar jag? Märker de det?" | 003, 017, 024, 033 |
@@ -34,7 +33,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 ## 2. Vinklar – olika sätt att angripa problemet
 | Vinkel | Kärnan | Exempel | Gjort i |
 |---|---|---|---|
-| Deodorant för kläderna | Positioneringen – aha-ögonblicket. **Säljer bäst enligt Meta** (en produkt, konkreta plagg, tre steg) | "Du använder deo. Varför inte på kläderna?" | Wear Deodorant (extern), 028, 036 |
+| Deodorant för kläderna | Positioneringen – aha-ögonblicket. **Säljer bäst enligt Meta** (en produkt, konkreta plagg, tre steg) | "Du använder deo. Varför inte på kläderna?" | Wear Deodorant (extern), 028 |
 | Inte smutsigt – luktar bara | Kärnidén: du tvättar i onödan | "Dina jeans är inte smutsiga." | 006, 027 |
 | Det man inte kan tvätta | Kavajen, ullen, kappan, soffan – tvätt är inget alternativ | "Här är plaggen nästan ingen tvättar." | 026, 028 |
 | Huskur-myten | Det folk gör i dag fungerar dåligt | Bikarbonat, jeans i frysen, lök, banan | 003, 024 |
@@ -105,7 +104,6 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 - "Din väska luktar. De sa aldrig till dig." (`ai-hook-din-vaska-luktar.jpg`)
 - "Från gymmet. Till mötet. Ingen märker något." (`ai-move-from-the-gym-to-the-meeting.jpg`)
 - "Söndag. Tre timmar tvätt. Eller tio sekunder."
-- "Du duschar varje morgon, och tar deo. Men kavajen, när fick den något senast?" (036)
 
 **Lov att skryta** (regel 14)
 - "Det finns något speciellt med folk som har samma kavaj i tio år."
@@ -172,7 +170,6 @@ Mönster hos andra varumärken: 4 av 6 är en person som pratar i bild med produ
 - "Tagga din klockan tre-kompis." (019)
 - "Tagga hanen i ditt hem!" (016)
 - "Tagga den som har löparskorna i hallen." (033)
-- "Skicka till den som aldrig glömmer deon, men alltid kavajen." (036)
 - "Tagga någon som tvättar allt efter en gång."
 - "Skicka till den som aldrig har tvättat sin vinterjacka." (026)
 - "Skicka till någon som har ärvt en kappa." (031)
