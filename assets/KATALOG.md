@@ -192,22 +192,22 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 
 ## Drive `Annons material` – inventering 2026-12-22
 Alla videor under `Annons material` (utom Trybe Videos och 12 Röster) med Drive-namn efter namnbytet. Samma namn som i `assets/video/footage/` när klippet redan är importerat (kolumnen *I assets*). Pexels-klipp: Pexels-id i Innehåll. Ladda ner med Drive-id (se `CLAUDE.md`).
-Mappar: 00 Inkorg, 02 Huskurer och myter, 03 Tvätt, 05 Kläder, 06 Träning och skor, 07 Sängen, 08 Hemmet, 13 Naturen, 14 Resor och miljö, `Spray in action` (16XlpyRK77fwy21DT-KQsoihJHBgB2eLl, undermapp till Annons material).
+Mappar: 02 Huskurer och myter, 03 Tvätt, 05 Kläder, 06 Träning och skor, 07 Sängen, 08 Hemmet, 13 Naturen, 14 Resor och miljö, `Spray in action` (16XlpyRK77fwy21DT-KQsoihJHBgB2eLl, undermapp till Annons material).
 
 | Drive-namn | Mapp | Innehåll | Format | I assets | Drive-id |
 |---|---|---|---|---|---|
-| `stock-loppis-flygbild.mp4` | 00 Inkorg | Pexels 11897061. Ovanifrån över stor loppis, statisk. Liggande 4K | 3840×2160, 24.3 s | ja | 1RSxHdGHICf_HvAykoBJaV8HdV2m2IAxD |
-| `stock-loppis-park-roda-talt.mp4` | 00 Inkorg | Pexels 12609712. Loppis i park med röda tält, folk går förbi. Liggande | 1920×1080, 7.8 s | ja | 1OTvfngSNu45x3DRe37fjJwvuydCMyUwt |
-| `stock-paris-eiffeltornet-gra-himmel.mp4` | 00 Inkorg | Pexels 15338901. Eiffeltornet, grå himmel, statisk | 1080×1920, 7.7 s | ja | 1r0oxGuTZUrXixPzXmguSJJ6alDoYqyLh |
-| `stock-loppis-bord-narbild.mp4` | 00 Inkorg | Pexels 17564402. Närbild på loppisbord med antikviteter, hand plockar | 2160×3840, 6.7 s | ja | 1zmfOUtkSHgSt-nGaV5NOcoa5z_wrmcSP |
-| `stock-mobil-scrollar-klader.mp4` | 00 Inkorg | Pexels 4318554. Hand i rutig kavaj scrollar bland kläder i mobilen | 1080×1920, 20.0 s | ja | 1YgqK349R883_mBpSq0BxDJurYdQ6ZUn3 |
-| `stock-loppis-kvinna-provar-hatt.mp4` | 00 Inkorg | Pexels 6120783. Kvinna letar i klädhög, provar bucket hat (11–20 s), plockar röd tröja. 45 s | 2160×4096, 44.8 s | ja | 1-FDDUiySpq7tG_lW6QG2P8J-svTPnZal |
-| `stock-mobil-hand-fotograferar-saker.mp4` | 00 Inkorg | Pexels 7308291. Hand håller mobil och fotograferar saker på bord, ovanifrån. 720p | 720×1280, 7.4 s | – | 1w3b9M_wkBiBDe3SIHyg6qmnNttEaVsFE |
-| `stock-mobil-kvinna-fotograferar-saker-hemma.mp4` | 00 Inkorg | Pexels 7308301. Kvinna med hästsvans fotograferar saker vid bord, bakifrån. 720p | 720×1280, 7.5 s | – | 1y7RmUAPR7mky6WSLMmZjDmnys-XUi1iC |
-| `stock-loppis-kvinna-letar-klader.mp4` | 00 Inkorg | Pexels 8177447. Kvinna i hatt letar bland kläder på loppis. Liggande | 3840×2160, 9.0 s | ja | 11DaA0fcVmbbw_gJiTyCiyssO0Av3kKWf |
-| `stock-loppis-kladstall-utomhus.mp4` | 00 Inkorg | Pexels 8177624. Kameran åker längs klädställ under tält. Liggande | 3840×2160, 14.0 s | ja | 1oyD1uKAMT7BJsaYwPy46weDYScN3vaSv |
-| `stock-hand-bladdrar-skjortor.mp4` | 00 Inkorg | Pexels 8322525. Hand bläddrar bland ljusa skjortor på galgar | 2160×4096, 26.3 s | ja | 1EEEIvbZkl7GPPdoLHvKkOILIkMhQwuwF |
-| `ai-loppis-avatar-berattar.mp4` | 00 Inkorg | HeyGen-avatar via ElevenLabs. Kvinna i blå tröja berättar loppis-manuset in i kameran, med ljud. 40 s | 1080×1920, 39.6 s | ja | 1NHQwPRyaJcvjniqhYNtsC6vOQGhrmPjg |
+| `stock-loppis-flygbild.mp4` | 05 | Pexels 11897061. Ovanifrån över stor loppis, statisk. Liggande 4K | 3840×2160, 24.3 s | ja | 1RSxHdGHICf_HvAykoBJaV8HdV2m2IAxD |
+| `stock-loppis-park-roda-talt.mp4` | 05 | Pexels 12609712. Loppis i park med röda tält, folk går förbi. Liggande | 1920×1080, 7.8 s | ja | 1OTvfngSNu45x3DRe37fjJwvuydCMyUwt |
+| `stock-paris-eiffeltornet-gra-himmel.mp4` | 14 | Pexels 15338901. Eiffeltornet, grå himmel, statisk | 1080×1920, 7.7 s | ja | 1r0oxGuTZUrXixPzXmguSJJ6alDoYqyLh |
+| `stock-loppis-bord-narbild.mp4` | 05 | Pexels 17564402. Närbild på loppisbord med antikviteter, hand plockar | 2160×3840, 6.7 s | ja | 1zmfOUtkSHgSt-nGaV5NOcoa5z_wrmcSP |
+| `stock-mobil-scrollar-klader.mp4` | 05 | Pexels 4318554. Hand i rutig kavaj scrollar bland kläder i mobilen | 1080×1920, 20.0 s | ja | 1YgqK349R883_mBpSq0BxDJurYdQ6ZUn3 |
+| `stock-loppis-kvinna-provar-hatt.mp4` | 05 | Pexels 6120783. Kvinna letar i klädhög, provar bucket hat (11–20 s), plockar röd tröja. 45 s | 2160×4096, 44.8 s | ja | 1-FDDUiySpq7tG_lW6QG2P8J-svTPnZal |
+| `stock-mobil-hand-fotograferar-saker.mp4` | 11 | Pexels 7308291. Hand håller mobil och fotograferar saker på bord, ovanifrån. 720p | 720×1280, 7.4 s | – | 1w3b9M_wkBiBDe3SIHyg6qmnNttEaVsFE |
+| `stock-mobil-kvinna-fotograferar-saker-hemma.mp4` | 11 | Pexels 7308301. Kvinna med hästsvans fotograferar saker vid bord, bakifrån. 720p | 720×1280, 7.5 s | – | 1y7RmUAPR7mky6WSLMmZjDmnys-XUi1iC |
+| `stock-loppis-kvinna-letar-klader.mp4` | 05 | Pexels 8177447. Kvinna i hatt letar bland kläder på loppis. Liggande | 3840×2160, 9.0 s | ja | 11DaA0fcVmbbw_gJiTyCiyssO0Av3kKWf |
+| `stock-loppis-kladstall-utomhus.mp4` | 05 | Pexels 8177624. Kameran åker längs klädställ under tält. Liggande | 3840×2160, 14.0 s | ja | 1oyD1uKAMT7BJsaYwPy46weDYScN3vaSv |
+| `stock-hand-bladdrar-skjortor.mp4` | 05 | Pexels 8322525. Hand bläddrar bland ljusa skjortor på galgar | 2160×4096, 26.3 s | ja | 1EEEIvbZkl7GPPdoLHvKkOILIkMhQwuwF |
+| `ai-loppis-avatar-berattar.mp4` | 11 | HeyGen-avatar via ElevenLabs. Kvinna i blå tröja berättar loppis-manuset in i kameran, med ljud. 40 s | 1080×1920, 39.6 s | ja | 1NHQwPRyaJcvjniqhYNtsC6vOQGhrmPjg |
 | `stock-eldslagor-narbild.mp4` | 02 | Pexels 6566841. Eldslågor i närbild, 45 s | 1440×2732, 44.9 s | ja | 1D6eT8J1mcE4c4oleAoZuFNBYhLz92qES |
 | `ai-kvinna-lagger-jeans-i-frysen.mp4` | 02 | AI (OpenArt). Kvinna viker jeans och lägger dem i frysen, ler. 720p | 720×1280, 8.0 s | ja | 1Gq5dD8t7FAqEZxvIGuA-FkJhWNY95i5_ |
 | `ai-hook-lok-i-skorna.mp4` | 02 | AI (OpenArt). Skär lök och stoppar halvorna i vita skor. 720p | 720×1280, 7.0 s | ja | 129q2eeLHyTZUziJBdtEqtUYIw_sqREVp |
@@ -538,7 +538,7 @@ Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckning
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `ai-reakt-kvinna-soffa-skrattar-med-flaskan.mp4` | Blond kvinna i stickad kofta i soffan pratar och skrattar med flaskan (läppar rör sig). 720p uppskalad, 20 s | gemini_generated_video_36db8d1b (1H-g8si4zw65sBjYGAHzs0a8iO2JYY5g5) |
-| `ai-wear-kvinna-sprayar-svart-kappa-gar-ut.mp4` | Sprayar svart kappa på galge (3–7), handen på bröstet och ler (7,5–10), knäpper, går till dörren och ler (12–19). 20 s | gemini_generated_video_1628d4b1 (10TRGRmxRwiFDe__2URymLYuhpyNjgjUl) |
+| `ai-wear-kvinna-sprayar-svart-kappa-gar-ut.mp4` | Sprayar svart kappa på galge (3–7), handen på bröstet och ler (7,5–10), knäpper, går till dörren och ler (12–19). 20 s | Drive `05 Kläder`, samma namn (10TRGRmxRwiFDe__2URymLYuhpyNjgjUl) |
 | `ai-wear-kvinna-luktar-troja-visar-flaskan.mp4` | Kvinna 50+ luktar på tröja och grimaserar (0–2), visar flaskan, sprayar, ler med flaskan mot kameran (13–16). 480p uppskalad, 16 s | VID-20261221-WA0002 (1uLDU5PTxyBsYemM1JXnp_TZ0RbusIuo7) |
 | `ai-wear-kvinna-luktar-handduk-sprayar.mp4` | Mörkhårig kvinna luktar på handduk (0–2), min (3,5–5), hänger upp, sprayar (11–15), ler med flaskan (15–16). 480p uppskalad, 16 s | VID-20261221-WA0003 (1QTmCOWmvGpA0zabsL3LGM02TLWjWytYF) |
 
