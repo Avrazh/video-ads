@@ -24,7 +24,7 @@ Du får ett manus: ett annonsnummer, ett namn eller en PDF. Får du inget: lista
 
 ## Arbetsgång
 1. **Manuset.** Finns ingen annonsmapp (PDF från t.ex. ChatGPT): skapa `ads/NNN-…/` (nästa lediga nummer), för över manuset till README:n ordagrant och skriv källan (PDF-namnet). Kontrollera manuset mot förbuden i `CLAUDE.md`. Bryter det mot ett förbud: stanna och rapportera – bygg inte.
-2. **Rösten** (`/bygg` steg 3, `regler.md` §6). Finns `v1/röst.mp3` redan: använd den. Annars 2 tagningar, kontroll med stable-ts, välj en, ladda upp till `12 Röster` **en gång**. Uppdatera ordlistans tider i README från silencedetect.
+2. **Rösten** (`/bygg` steg 3, `regler.md` §6). Finns `v1/röst.mp3` redan: använd den. Annars med rösten som står på raden `**Röst:**` i README:n (saknas den, t.ex. i en PDF från ChatGPT: välj ur röstbanken i §6 och skriv raden), 2 tagningar, kontroll med stable-ts, välj en, ladda upp till `12 Röster` **en gång**. Uppdatera ordlistans tider i README från silencedetect.
 3. **Material** – för varje rad i ordlistan, i den här ordningen:
    - `assets/KATALOG.md` (`grep`) och Drive: först `00 Inkorg`, sedan ämnesmappen som passar.
    - Pexels enligt `CLAUDE.md`.

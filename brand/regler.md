@@ -104,7 +104,21 @@ Flyttade till `CLAUDE.md` (avsnittet "Förbud och påståenden"), så att de all
 - **CTA i röst:** "Beställ … idag."
 - **Siffror alltid med bokstäver** (Avraz, 2026-12-21): "fyrtiofem procent", aldrig "45 %". Om ett tal ändå uttalas konstigt: prova "fyrtio-fem" eller skriv om meningen.
 - **Ordval:** svenska ord som ElevenLabs kan läsa fel (t.ex. "snötvätt") skrivs tydligt; ge en reservrad.
-- **Inställningar (via API):** röst Peter (`oJEeOXECH9V31Oci9WHK`), modell `eleven_v4` (annars `eleven_v3` – aldrig `eleven_multilingual_v2`, som Avraz tyckte lät sämre), `language_code: sv`, stability 0.4, similarity_boost 0.75, style 0.1, **speed 1.2**. Endpoint `/v1/text-to-speech/<voice>/with-timestamps`, `output_format: mp3_44100_192`. Headern `xi-api-key: dummy` – proxyn byter in nyckeln. Mönster: `ads/033-lukta-inte-pa-skorna/v3/make.py`.
+- **Rösten varierar** (Avraz, 2026-12-22): välj den röst som passar manuset – man eller kvinna, ålder och ton efter målgrupp och berättelse (en kvinnlig röst passar ofta hemmet, Night och "jag"-berättelser med en kvinna i bild). Använd inte samma röst som i de två senaste annonserna om inte manuset kräver det (`grep -h '^\*\*Röst:' ads/*/README.md`). Manusförfattaren väljer rösten och skriver `**Röst:** Namn (voice_id) – varför` i README:n; produktionen använder den. Röstbanken (svenska röster i kontot, prov i Drive `12 Röster` som `röstprov-<namn>.mp3`):
+
+  | Röst | voice_id | Typ |
+  |---|---|---|
+  | Peter | `oJEeOXECH9V31Oci9WHK` | man, medelålder, skånsk, naturlig – den hittills mest använda |
+  | Robert | `Cu8zBLZATMEvxva2xzc3` | man, äldre, skånsk, lugn – 55+ |
+  | Magnus | `rnQGZ02KW5bdMteXp4DW` | man, medelålder, lugn och vänlig |
+  | Elias | `Kjeny11gi7eRow36ExYY` | man, medelålder, lugn och djup |
+  | Max | `JhAQDwsLijg4qbxGNQGH` | man, ung, Stockholm, varm |
+  | Evelina | `kPdGSxhZAqy4bmPAf9iJ` | kvinna, medelålder, Stockholm, lugn och tydlig – 45+ |
+  | Malin | `6t6kdi8hAnBYTTvzE62o` | kvinna, ung, reklamröst |
+  | Elin | `4Ct5uMEndw4cJ7q0Jx0l` | kvinna, ung, neutral och tydlig |
+
+  Tar Avraz bort eller lägger till en röst: ändra bara tabellen.
+- **Inställningar (via API):** den valda rösten, modell `eleven_v4` (annars `eleven_v3` – aldrig `eleven_multilingual_v2`, som Avraz tyckte lät sämre), `language_code: sv`, stability 0.4, similarity_boost 0.75, style 0.1, **speed 1.2**. Endpoint `/v1/text-to-speech/<voice>/with-timestamps`, `output_format: mp3_44100_192`. Headern `xi-api-key: dummy` – proxyn byter in nyckeln. Mönster: `ads/033-lukta-inte-pa-skorna/v3/make.py`.
 - **Tempo:** sätts med `speed` – **snabba inte upp i efterhand** (ger sämre ljud). I klippningen kortas bara pauserna mellan fraserna.
 - **När:** rösten genereras först när Avraz godkänt manuset (sparar ElevenLabs-krediter; se `CLAUDE.md`, *Godkännande och feedback*) – i `/bygg`, eller när han ber om rösten.
 - **Längd:** räkna orden innan rösten genereras. Vid speed 1.2 blir det ca 2,4 ord/s rå röst och ca 2,8 ord/s när pauserna kortats (mätt 2026-12-22: 80 ord = 33,6 s rå, ca 28 s färdig). 25 s färdig video ≈ 70 ord, 30 s ≈ 85 ord.
