@@ -5,7 +5,7 @@
 **Målgrupp:** 45–65, den som tar hand om sina plagg (stickat, ull) och tvättar av ren vana. Meta: 84 % av spend går till 45+.
 **Vinkel:** Inte smutsigt – luktar bara (bank avsnitt 2), med "Deodorant för kläderna" som etikett och tre enkla steg.
 **Typ:** viral
-**Status:** väntar på material (2026-12-22). Manuset godkänt av Avraz 2026-12-22. Rösten är klar (`v1/röst.mp3`). Hooken (0–9 s), middagen och de smutsiga kläderna saknas – se **Materialbeställning** nedan.
+**Status:** utkast (v1) 2026-12-22 – `v1/reset-036-v1.mp4`, 30,8 s, på Drive `UTKAST – dagliga Wear` som `wear_varfor-tvattar-jag-ens.mp4` (https://drive.google.com/file/d/1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5/view). Manuset godkänt av Avraz 2026-12-22. Avraz godkänner utkastet innan något publiceras.
 **Källa:** manuset skrevs av manusagenten i repot (PDF `2026-12-22_RESET-WEAR_Varför-tvättar-jag-ens-den-här_v1.pdf` i den här mappen).
 
 ## Koncept
@@ -55,27 +55,63 @@ Fonetisk reservrad (om uttalet haltar): `Två, spraya med Ri-sett Wär, deodoran
 - 2 tagningar (33,2 s och 33,8 s). **Tagning 2 vald:** stable-ts läste den ordagrant så när som på "Spröja" (spraya) och "Tvättar" (tvätta), som whisper-small hörde likadant i båda tagningarna. Tagning 1 lästes som "Buriten är fyra timmar". Avraz: lyssna på "spraya", "Reset Wear" och "Tvätta när" före godkännandet.
 - Rå röst 33,8 s. Med pauserna kortade till 0,16 s (silencedetect −35 dB, 0,2 s) blir rösten **29,4 s**, och med slutbilden ca **31 s**.
 
-## Ordlista
-Tiderna är **riktiga**: silencedetect på `v1/röst.mp3` med pauserna kortade till 0,16 s (annonsens tidslinje). Ingen flaska i bild före 10,7 s ("Två").
+## Ordlista (v1, byggd)
+Tiderna är annonsens: talsegmenten från silencedetect (−35 dB, 0,2 s) på rösten, alla pauser kortade till 0,16 s (`v1/make.py`). Ingen flaska i bild före 10,9 s ("Två").
 
+| Tid (s) | Röst | Bild | Text i bild |
+|---|---|---|---|
+| 0,0–3,7 | Varför tvättar jag ens den här? Burit den i fyra timmar. | **A** `ai-kavaj-laggs-i-tvattmaskin.mp4` 0–3,7: mannen stoppar kavajen i maskinen | överst, två rutor |
+| 3,7–7,0 | Den är inte smutsig, den luktar bara inte fräscht längre. | **B** `ai-wear-kvinna-luktar-handduk-sprayar.mp4` 1,8–5,1, beskuren till överdelen (flaskan på bordet syns inte): luktar på stickningen, ler, sedan tveksam min på "inte fräscht" | överst, två rutor |
+| 7,0–9,3 | Det finns ett enklare sätt, tre steg. | **C löst med A** 4,6–6,9: kavajen tas ut ur maskinen igen och hålls upp | överst |
+| 9,3–10,9 | Ett, häng upp tröjan. | `stock-man-tar-troja-fran-kladstallning.mp4` **baklänges** 7,2→5,0: tröjan hängs på ställningen | överst |
+| 10,9–13,1 | Två, spraya med Reset Wear, | B 11,0–13,2: samma kvinna sprayar den upphängda stickningen | mitten |
+| 13,1–14,5 | deodorant för kläderna. | `ai-wear-kvinna-luktar-troja-visar-flaskan.mp4` 10,2–11,6: sprayar tröjan på galgen | mitten |
+| 14,5–16,0 | Tre, låt torka. | `stock-man-tar-troja-fran-kladstallning.mp4` 0,2–1,7: tröjan hänger stilla | överst |
+| 16,0–18,4 | Reset Wear tar bort dålig lukt, | B 13,7–16,0: sprayar klart, ler med flaskan | mitten |
+| 18,4–19,3 | och fräschar upp. | `ai-sov-kvinna-luktar-pa-ermen.mp4` 7,4–8,4: ler i ulltröjan | mitten |
+| 19,3–22,2 | I kväll på middagen doftar den som nytvättat. | **D** `stock-par-kvinna-lutar-mot-hans-axel-ler.mp4` 0,3–3,2: hon lutar huvudet mot hans axel och ler | överst |
+| 22,2–25,3 | Tvätta när det är smutsigt, inte när det bara luktar. | **E** `stock-tvatt-hander-lagger-in-klader-stanger-luckan.mp4` 0,8–3,9: tvätt in i maskinen, luckan stängs | överst |
+| 25,3–27,7 | Tagga någon som tvättar allt efter en gång. | `stock-tvattstuga-kille-lakan.mp4` 0–2,4: kille bär en enorm famn tvätt | mitten |
+| 28,0–30,8 | Beställ Reset Wear idag. | Slutbild över `ai-wear-kvinna-luktar-troja-visar-flaskan.mp4` 12,9– (flaskan mot kameran, mörkad): logga, WEAR, "Tar bort dålig lukt och fräschar upp.", "Spara upp till 45 % med paket", "Beställ på resetlabs.se", "60 dagars pengarna-tillbaka-garanti" | – |
+
+**Val och varför (produktionsagenten):**
+- **A–E från Avraz** (2026-12-22). A (1XjuySEA…) är byte för byte samma fil som `ai-kavaj-laggs-i-tvattmaskin.mp4` och samma scen som `ai-man-kavaj-i-tvattmaskin-tar-ut.mp4` (025, 028) – scenen har alltså använts 2 gånger tidigare. B (1QTmCOWm…) fanns redan som `ai-wear-kvinna-luktar-handduk-sprayar.mp4` (032). D (Pexels 5908392) och E (Pexels 4440711) importerades nu.
+- **C behövs inte** (Avraz): "Det finns ett enklare sätt" visas med slutet av A, där kavajen tas ut ur maskinen igen – vanan avbryts, precis som konceptet säger.
+- **B beskuren** i 3,7–7,0 så att Wear-flaskan på bordet inte syns före "Två". B används också för steg två och "tar bort dålig lukt", så samma kvinna luktar, sprayar och ler.
+- **Text överst** där ansikten eller handlingen fyller mitten (A, B, ställningen, D, E); i mitten där överkroppen är tom. Säker yta: 734 px bred (68 %), vänster 130 px.
+- **Avvikelser från manusplanen** (Avraz valde klippen): hooken visar en kavaj, inte en ulltröja (rösten säger "den här", så det håller); "den här" är olika plagg i A och B; D är ett yngre par utomhus, inte en middag med levande ljus; E visar vanlig tvätt, inga synliga fläckar.
+- Ljud: rösten −16 LUFS i `voice.wav`; Hyperframes höjde till −13,3, så ljudet normaliserades efteråt till **−14,8 LUFS** (videon kopierad, `loudnorm I=-15`).
+
+## Betyg (analysmallen, `regler.md` §7) – v1
+| Pelare | Betyg | Varför |
+|---|---|---|
+| Belöning | 7/10 | Tipset levereras tydligt: tre numrerade steg 9,3–16,0 s där Reset är steg två, och "tar bort dålig lukt" med flaskan i bild (16,0). Men "doftar som nytvättat" (19,3) bärs av ett par som inte har något med tröjan eller middagen att göra. |
+| Förväntan | 7/10 | Frågan 0 s → halvt svar 3,7 s → "tre steg" 7,0 s håller till 16 s. Efter steg tre tappar den lite: 19–25 s är stämning och regel snarare än en ny fråga. |
+| Hook | 6/10 | Rörelse och text från första rutan (kavajen in i trumman), men ingen ansikte eller reaktion de första 3,7 s – bara armar. Den inre meningen får inget ansikte förrän B. |
+| Delbarhet | 7/10 | "Tagga någon som tvättar allt efter en gång" i röst och text med en tydlig bild (famnen tvätt, 25,3). |
+
+**Viralitetspotential: 6/10.** Kärnproblemet: berättelsen byter person och plagg (man med kavaj → kvinna med stickat → ung man → annan kvinna → ungt par), så jag-formen i hooken bär inte hela vägen.
+**Förtroende:** reaktionerna (leendet 16–19 s, paret 19–22 s) och det ärliga "Tvätta när det är smutsigt" (22–25); garantin i slutbilden. **CTA:** röst "Beställ Reset Wear idag." över slutbilden med "Beställ på resetlabs.se".
+
+**Förbättringar:** (1) en hook med ansikte – mannen som luktar på kavajen och tittar in i kameran (A-prompten ovan) eller filmad på riktigt; (2) en middagsbild 45–65 med levande ljus i stället för det unga paret; (3) E med synligt smutsiga kläder; (4) testa en 22-sekundersvariant utan "Tre, låt torka".
+
+## Kontroll v1 (förbuden, `CLAUDE.md`)
+- Texten i bild följer rösten ordagrant ✔ · "Reset Wear tar bort dålig lukt, och fräschar upp." ✔ · "doftar som nytvättat" ✔ · inga hälso-/bakteriepåståenden ✔ · ingen flaska i bild före "Två" (B beskuren) ✔ · inga kronor ✔ · slutbilden: "Spara upp till 45 % med paket", garantin ✔
+- Rättigheter: A och B AI-genererade av Avraz, D och E Pexels via Avraz ✔
+
+## Ordlista (produktionsagentens plan före bygget)
 | Tid (s) | Röst | Material |
 |---|---|---|
-| 0,0–1,6 | Varför tvättar jag ens den här? | **saknas** (beställning A) |
-| 1,7–3,5 | Burit den i fyra timmar. | **saknas** (beställning A, slutet av klippet) |
-| 3,6–6,7 | Den är inte smutsig, den luktar bara inte fräscht längre. | **saknas** (beställning B) |
-| 6,9–9,0 | Det finns ett enklare sätt, tre steg. | **saknas** (beställning C) |
-| 9,2–10,6 | Ett, häng upp tröjan. | `stock-man-tar-troja-fran-kladstallning.mp4` **baklänges** 8,0→4,2 s: mannen hänger tillbaka den blå tröjan på ställningen (2 ggr: 021, 035) |
-| 10,7–14,2 | Två, spraya med Reset Wear, deodorant för kläderna. | `ai-wear-kvinna-luktar-troja-visar-flaskan.mp4` 11–15 s: sprayar Wear på stickade plagg på galge (1 gång: 032). Reserv: `avraz-wear-sprayar-plagg-pa-torken.mp4` (beige stickat ca 17–19 s, flaskan i närbild 32,6–36 s; 4 ggr) |
-| 14,35–15,8 | Tre, låt torka. | `stock-man-tar-troja-fran-kladstallning.mp4` 0–3 s: tröjan hänger ensam och stilla |
-| 15,9–19,1 | Reset Wear tar bort dålig lukt, och fräschar upp. | `ai-sov-kvinna-luktar-pa-ermen.mp4` 7–10 s: kvinna i ulltröja ler lätt (3 ggr: 027, 028, 029), eller `ai-wear-kvinna-luktar-troja-visar-flaskan.mp4` 13–16 s: ler med flaskan (Reset levererar). Det är **inte** samma person som i hooken – raden är inte i jag-form, så det går. |
-| 19,2–21,9 | I kväll på middagen doftar den som nytvättat. | **saknas** (beställning D) |
-| 22,05–25,0 | Tvätta när det är smutsigt, inte när det bara luktar. | **saknas** (beställning E) |
-| 25,2–27,6 | Tagga någon som tvättar allt efter en gång. | `stock-tvattstuga-kille-lakan.mp4` 0–3 s: kille bär en enorm famn tvätt genom ett tvätteri (2 ggr: 016, 022) |
-| 27,7–29,4 (+ ca 1,5 s) | Beställ Reset Wear idag. | Slutbild: WEAR-packshot, "Tar bort dålig lukt och fräschar upp.", "Spara upp till 45 % med paket", "Beställ på resetlabs.se", "60 dagars pengarna-tillbaka-garanti" |
+| 0,0–3,5 | Varför tvättar jag ens den här? Burit den i fyra timmar. | beställning A |
+| 3,6–6,7 | Den är inte smutsig, den luktar bara inte fräscht längre. | beställning B |
+| 6,9–9,0 | Det finns ett enklare sätt, tre steg. | beställning C |
+| 9,2–19,1 | Steg ett–tre, "Reset Wear tar bort dålig lukt…" | befintliga klipp (se ovan) |
+| 19,2–25,0 | Middagen, "Tvätta när det är smutsigt…" | beställning D, E |
+| 25,2–slut | Tagga…, Beställ… | befintliga klipp |
 
-**Varför de här klippen:** de visar det rösten säger och har använts högst 4 gånger, och inget av dem flera gånger i de senaste annonserna (`tools/materialanvandning.py troja/ull/luktar/tvatt`). `stock-kvinna-luktar-pa-ulltroja.mp4` (5 ggr, senast 035) och `avraz-wear-beige-luktar-och-sprayar.mp4` (5 ggr) är bortvalda. Inget nytt behövde importeras: allt som används finns redan i `assets/video/footage/`.
+## Materialbeställning (2026-12-22) – levererad
+Avraz skickade A, B, D och E samma dag; C behövdes inte. Beställningen står kvar som underlag för en bättre hook (A-prompten) och middagsbild (D-prompten).
 
-## Materialbeställning (2026-12-22)
 **Sökt:** `assets/KATALOG.md` (tvättmaskin, trumma, tröja, ull, stickat, galge, middag, ljus, tvättkorg, luktar) · Drive `00 Inkorg` (tom), `03 Tvätt`, `05 Kläder`, `08 Hemmet`, `10 Produkt`, `11 Folk och reaktioner` (allt redan katalogiserat) · **Pexels gick inte att söka** i den här körningen (WebSearch saknas, pexels.com svarar 403). Sökord för nästa körning: "man smelling sweater laundry", "man washing machine sweater", "couple dinner candles smiling", "muddy clothes washing machine", "dirty laundry basket washing machine".
 
 Hooken bär annonsen och har jag-form med mansröst, så den måste visa **samma man runt 55** (A–C) och helst samma man i D. Ingen flaska i A–E (flaskan kommer först vid 10,7 s), så regeln om flaskan i startbilden gäller inte här. Alla: 9:16, minst 720p, 5–10 s, en händelse, lugn kamera, ingen text i bilden, 2–3 varianter per scen.
@@ -90,7 +126,6 @@ Hooken bär annonsen och har jag-form med mansröst, så den måste visa **samma
 
 **Om A–C inte går att få fram:** föreslå för Avraz att hooken i stället filmas på riktigt (en man runt 55 hemma vid maskinen, mobilkamera, 3 tagningar) – det höjer också betyget (se förbättring 2 nedan). Manuset ändras inte utan Avraz.
 
-**Nästa körning:** rösten och materialvalet ovan är klara. Titta i `00 Inkorg` efter A–E, importera dem (`ai-wear-man-…`), bygg `v1/make.py` enligt mönstret i 033 v3 med tiderna ovan och granska.
 
 ## Ordlista (manusagentens plan)
 Bildbeskrivningarna nedan gäller fortfarande. Tiderna var uppskattade (2,8 ord/s) – de riktiga står i ordlistan ovan.
