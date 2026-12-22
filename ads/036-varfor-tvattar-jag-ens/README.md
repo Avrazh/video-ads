@@ -176,3 +176,24 @@ Länk i bion 👆
 
 #resetlabs #tvättamindre #herrmode #mode #svensktiktok
 ```
+
+## Creative Director – video runda 1 (2026-12-22)
+**Beslut:** revision, till: produktion (`v2/`, v1 ändras inte)
+**Betyg:** belöning 6 · förväntan 7 · hook 5 · delbarhet 6 → 6/10
+**Granskat:** kontaktark (1 fps) och enskilda rutor vid 0,3, 6,5, 14,2–14,6, 18,4–19,3 och 29,5 s. 1080×1920, 30,8 s, −14,8 LUFS ✔. Texten följer rösten ordagrant ✔ (vid 14,4 s ligger "deodorant för kläderna" en bildruta in i nästa klipp – försumbart). Ingen flaska före "Två" (10,9 s) ✔. Förbuden ✔ (effektmeningen, "doftar som nytvättat", inga kronor, inga hälsopåståenden). Säkra ytor ✔.
+Betyget når 6/10, men bild mot röst brister på ett ställe (punkt 1) – det är revision oavsett betyg.
+
+**Varför betygen:**
+- *Belöning 6:* tipset med tre numrerade steg är tydligt (9,3–16,0 s) och Reset är steg två. Men efteråt-bilden – det som ska sälja (regel 13) – levereras inte: 19,3–22,2 s visar ingen middag och ingen tröja.
+- *Förväntan 7:* fråga 0 s → halvsvar 3,7 s → "tre steg" 7,0 s håller till 16 s. Efter 19 s finns ingen ny fråga, men det är manusets val, inte produktionens.
+- *Hook 5:* 0–3,7 s visar bara armar och en kavaj på väg in i maskinen – inget ansikte och ingen reaktion. Den starkaste bilden i videon (kvinnans tveksamma min, 6,0–7,0 s) kommer efter hookfönstret. Jag-formen har ingen avsändare.
+- *Delbarhet 6:* "Tagga någon som tvättar allt efter en gång" i röst och text (25,3 s) med en bild som passar (famnen med tvätt). Men killen i en industritvätt är inte "någon hemma hos dig" – mindre igenkänning för 45–65.
+
+**Feedback:**
+1. **19,3–22,2 s** – "I kväll på middagen doftar den som nytvättat" visar ett ungt par utomhus i mössa och jacka – ingen middag, ingen tröja. – Bilden säger emot rösten (`regler.md` §4 *Det bästa som finns*: rösten säger "middagen", bilden visar en promenad; nivå 3 "samma situation" nås inte) och målgruppen är 45–65 (lärdom publiken). – Biblioteket saknar middag (sökt `materialsok.py middag/ljus/par`). Sök på Pexels: "mature couple dinner candles smiling", "couple dinner table home evening", "woman leans on husband shoulder dinner". Godtagbart i ordning: (1) par 45–65 vid middagsbord, (2) vilket par/sällskap som helst vid ett middagsbord, (3) dukat bord med levande ljus + en person i stickad tröja som ler. Finns inget av det: beställ D-prompten ovan och låt v2 vänta – använd inte paret igen.
+2. **0,0–3,7 s** – hooken saknar ansikte. – Mallen §2 steg 3 (starkaste bilden först, nyfikenhet inom 0,5 s) och regel 13 (hooken säger tittarens inre mening – det behöver en människa som säger/tänker den). – Prova: A 0,0–1,8 s (kavajen på väg in i trumman, "Varför tvättar jag ens den här?") och sedan ett ansikte som luktar på ett plagg 1,8–3,7 s ("Burit den i fyra timmar"), t.ex. `avraz-wear-luktar-pa-brun-rock.mp4` (sniff-testet; senast 035 – kolla `materialanvandning.py luktar`) eller ett Pexels-klipp "man smelling jacket". Hittas inget bättre får A stå kvar – det är inte ett stoppskäl.
+3. **18,4–18,6 s** – "och fräschar upp" börjar med rynkad panna och sammanbiten min innan leendet kommer. – Iakttagelsen *En bild säger emot rösten* (036): en grimas på "fräschar upp" säger det motsatta. – Börja `ai-sov-kvinna-luktar-pa-ermen.mp4` ca 0,3 s senare (från ca 7,7 s) så att första rutan redan är leendet.
+4. **28,0–30,8 s, slutbilden** – flaskan ligger under den mörka tonen och syns knappt; etiketten går inte att läsa, och garantiraden är mycket liten. – Mallen §2 steg 6 (CTA) och manusets ordlista ("Reset Wear-flaskan (packshot) mot ljus bakgrund"); tittaren ska se vad hen ska köpa. – Använd ett tydligt WEAR-packshot (`10 Produkt`/`assets/images`) eller ljusa upp flaskan så att etiketten läses; gör garantiraden minst lika stor som "Spara upp till 45 % med paket".
+5. *Gärna, inte krav:* **9,3–10,9 och 14,5–16,0 s** – den grå studion med den unge mannen och ställningen bryter mot hemmiljön i resten. Hittar du ett hemmaklipp där en tröja hängs på galge/krok, ta det; annars står de kvar.
+
+**Bättre material vore** (för Avraz, ingen beställning nu): en filmad man ca 55 som säger hooken vid maskinen, och en middag 45–65 med levande ljus (D-prompten).
