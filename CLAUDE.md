@@ -27,7 +27,7 @@ Skills: `/manus` (steg 2–3), `/bygg` (steg 4–5), `/analysera` (betygsätt en
 - **Företag:** Calm Home AB, Stockholm. Ägare: Avraz Hirori (VD) och hans bror (50/50).
 - **Varumärke:** RESET · resetlabs.se · Made in Sweden by ResetLabs. Engelska taglinen "Don't wash. Just reset." används **inte** i svenska annonser.
 - **Positionering:** deodorant för dina kläder. Polyfix™ med COSMOS-certifierad aktiv ingrediens.
-- **Kärninsikt:** folk tvättar kläder som inte är smutsiga – de luktar bara inte fräscht längre. Tittarens vana är huvudpersonen, RESET den oväntade lösningen. RESET ersätter inte tvätt: "Tvätta när det är smutsigt – inte när det bara luktar."
+- **Kärninsikt:** folk tvättar kläder som inte är smutsiga – de luktar bara inte fräscht längre. Och mycket vill eller kan man inte tvätta alls: kavajen, ullkappan, skorna, soffan. RESET är för allt som man inte vill eller kan tvätta. Tittarens vana är huvudpersonen, RESET den oväntade lösningen. RESET ersätter inte tvätt: "Tvätta när det är smutsigt – inte när det bara luktar."
 
 | Produkt | Storlek | Doft | Används på | Pris |
 |---|---|---|---|---|
@@ -39,13 +39,13 @@ Skills: `/manus` (steg 2–3), `/bygg` (steg 4–5), `/analysera` (betygsätt en
 Paket (oklart vilka priser som gäller – fråga Avraz innan pris används någonstans): 2-pack Move+Wear 299 kr · 3-pack 449/399 kr · 4-pack 599/549 kr. I video: bara "Spara upp till 45 % med paket" – aldrig kronor.
 
 **Målgrupper:** gymmaren (Move), kontorsarbetaren med kavaj och jeans (Wear), den som ofta har gäster (Home), den som vill ha hotellkänsla (Night). Meta-data: 84 % av spend gick till 45+ – videor för 45–65 (tradition, fina plagg, hemmet) är värda att testa.
-**Mål till årsskiftet 2026/27:** 1 000 ordrar = godkänt, 2 000 = jättebra. **UGC-plan:** ge bort ca 130 produkter till personer som gör videor (Trybe), med färdiga repliker.
+**Mål till årsskiftet 2026/27:** 1 000 ordrar = godkänt, 2 000 = jättebra.
 
 ## Förbud och påståenden (gäller alltid, alla videotyper)
 Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); Meta och TikTok granskar också.
 
 **Effekten**
-- MOVE, WEAR, HOME: alltid **"Tar bort dålig lukt och fräschar upp."** Aldrig "neutraliserar", "maskerar inte", "binder lukten", "molekylnivå".
+- MOVE, WEAR, HOME: alltid **"Tar bort dålig lukt och fräschar upp."**
 - WEAR får också: "…och doftar som nytvättat." (alltid "som" – plagget *blir* aldrig rent).
 - **NIGHT har ingen luktborttagning** – säg aldrig "tar bort dålig lukt" om Night. Beskriv doften: "den härliga lavendeldoften, som många förknippar med lugn och harmoni". OK: "Night doftar lavendel." · "Doften du kryper ner i." · "En del av kvällsrutinen." · "Lavendel har fått sitt namn från latinets *lavare* – att tvätta." · "Mormor hade lavendelpåsar i linneskåpet." Inte: "lavendel lugnar", "sänker stress", "hjälper dig sova", "studier visar…", "håller malen borta".
 
@@ -57,19 +57,11 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 - **Miljö – bara konkret:** "Färre tvättar = mindre vatten och el." · "Varje tvätt du hoppar över sparar vatten, el och tid." · "Kläderna håller längre när du tvättar mindre." · "Den bästa tvätten är den du aldrig behöver köra."
 
 **Aldrig**
-- Generiska miljöord: "miljövänlig", "bättre för miljön", "hållbar", "klimatsmart", "grön", "eko" (EU-förbud utan bevis).
 - Hälso- eller bakteriepåståenden om Reset (Night ger inte bättre sömn). Kunskap om *varför* det luktar är OK.
-- "Kliniskt bevisad", "ekologisk"/"naturlig" om hela produkten, Move på hud, exakta siffror utan källa ("50 liter per tvätt").
-- **Pris i videon** (varken bild eller röst). **Rösten läser aldrig webbadressen** – den står bara som text på slutbilden.
-- **"Just reset" / "Don't wash. Just reset."** i svenska annonser.
-- **Ljudeffekter** (`audio.sfx`) – inte heller i videor utan röst. Trendande ljud läggs på i appen.
-- **Riktiga produktfoton i packshots/slutbilder** – bara AI-bilder. Avraz egna klipp där han sprejar är OK.
-- Skam eller rädsla som inte redan fanns ("du luktar") – plattformarna stoppar också annonser som spelar på osäkerhet.
-- Ändra en levererad version – nya versioner i ny mapp `vX`.
 
 **Övrigt**
 - Texten i bild följer rösten **ordagrant**. Det rösten nämner syns i bild just då.
-- Andra varumärken får synas, men *betalda* annonser kan nekas när tredjepartsloggor syns tydligt.
+- Andra varumärken får synas.
 - Rättigheter: bara klipp vi har rätt till (egna, Pexels, eller där Avraz bekräftat rätten).
 - När Avraz ber om en **idé**: redigera inte förrän den är godkänd. Ber han om en **video**: bygg direkt.
 
@@ -79,10 +71,14 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 - Stora filer: max ~50 MB per fil i git.
 - När något levereras eller testas: uppdatera `results/logg.md` (annonslistan, resultat).
 
-**Produktionsflöde:** Claude skriver manus och genererar rösten (`/manus`) → Avraz filmar eller hämtar klipp som saknas (egna, AI i OpenArt) och lägger dem i Drive → Claude hämtar, klipper och levererar (`/bygg`).
-AI-klipp (promptlistor till Avraz): 9:16, minst 720p, 5–10 s, en händelse per klipp, lugn kamera; flaskan med tydlig RESET-etikett i startbilden; ingen text i bilden; 2–3 varianter per scen.
+**Produktionsflöde** (samma för en session, den dagliga uppgiften och framtida agenter – varje steg lämnar sitt resultat i repot så att nästa steg kan ta över):
+1. **Manus och röst** (`/manus`): idé ur `bank.md` → manus enligt `regler.md` → röst via ElevenLabs. Lämnar: manus, ljudfil och ordlista (vilken bild som behövs när).
+2. **Material:** sök först i `assets/KATALOG.md` och Drive, sedan Pexels. Saknas en bild: skriv om manuset hellre än att visa ett nästan-rätt klipp, och lista det som saknas med en OpenArt-prompt till Avraz (9:16, minst 720p, 5–10 s, en händelse per klipp, lugn kamera, flaskan med tydlig RESET-etikett i startbilden, ingen text i bilden, 2–3 varianter per scen).
+3. **Bygg** (`/bygg`): klipp efter röstens fraser, texter ordagrant, slutbild.
+4. **Granska** (`/analysera`, `regler.md` §7): kontaktark, förbuden, ljud. Fel → tillbaka till steg 2 eller 3.
+5. **Leverera som utkast:** PR mot main, video till Drive, rad i annonslistan i `results/logg.md`. **Avraz godkänner innan något publiceras.**
 
-**Trybe (kreatörer):** `brand/trybe/brief.md` och `brand/trybe/vinklar.md` är originalen; PDF:erna i `brand/trybe/pdf/<datum>/` är exakt det som delades. Ny vinkel = nästa lediga id (V17 …); ändra aldrig ett gammalt id, pausa i stället. Skriv en rad i Trybe-ändringsloggen i `results/logg.md` och exportera ny PDF (pandoc) när den delas. Resultat per vinkel skrivs in i vinkelns kort.
+**Trybe:** brief och vinklar till kreatörer står i `brand/trybe/` (ändra aldrig ett vinkel-id, logga ändringar i `results/logg.md` avsnitt 5).
 
 ## Google Drive – Avraz material
 - Mapp **branding**: https://drive.google.com/drive/folders/1BRJWZUcjb-Fqc3NvjX2t5-NYPbmcPNBI (delad med länk)
