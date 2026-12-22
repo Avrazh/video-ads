@@ -4,6 +4,8 @@ Det gemensamma minnet mellan sessioner. Läs **Pågående** och **Annonsregistre
 Senast uppdaterad 2026-12-22.
 
 ## Pågående och öppna uppgifter
+- **Schemalagt i Buffer** (2026-12-22, svensk tid, Instagram och TikTok; så görs det: `creative-director.md` §5): 031 ons 23 dec 12.00 · E04 tors 24 dec 21.00 · 034 fre 25 dec 11.00 · 033 v3 lör 26 dec 11.00 · 032 v2 sön 27 dec 15.00. Första gången via Buffer – kontrollera att alla gick ut. **E04** säger "spara nästan 45 %" om 4-packet: stämmer vid 549 kr, inte vid 599 kr – väntar på svar från Avraz.
+- **Tider, första siffrorna ur Buffer** (27 okt–20 dec, få inlägg): Instagram-videor fick oftast under 200 visningar, men 1 204 sön 15.01, 1 036 fre 20.34 och 894 fre 11.20. TikTok ligger runt 800 oavsett tid.
 - **Materialval** (2026-12-22, `regler.md` §4 *Det bästa som finns*): produktionen bygger med bästa tillgängliga klipp (exakt → samma handling med annan person/plagg → samma känsla) och stannar bara om inget rimligt finns. Ny sökning `tools/materialsok.py` med synonymer och kontaktark. Orsak: i 036 fanns A och B redan i biblioteket men ratades som fel person/plagg.
 - **Röstbanken** (2026-12-22, `regler.md` §6): sex svenska röster (Peter, Magnus, Max, Evelina, Malin, Elin). Manusförfattaren väljer röst per manus och varierar. Robert och Elias borttagna – de uttalade "Reset" fel. Prov i Drive `12 Röster` (`röstprov-<namn>.mp3`).
 - **Daglig uppgift** (schemalagd uppgift `trig_012y5c3xHS4RDFNx3AxmmaNS`, Sonnet 5.6, varje dag kl. 08.00; ändrad 2026-12-22). Modeller (Avraz, 2026-12-22, för kostnaden): `produktion` kör alltid Sonnet 5.6 (står i agentfilen); `manusforfattare` och `creative-director` ärver modellen från den som startar dem. (1) Status från `PUBLICERADE`. (2) `produktion` bygger ett godkänt manus från `Manus/Godkända för produktion`. (3) `manusforfattare` skriver ett nytt Wear-manus. Manus granskas av `creative-director` före leverans – högst två revisionsrundor, sedan till Avraz. Video granskas en gång – vid revision levereras v2 utan ny granskning. (4) Måndagar: CD:s veckogenomgång av resultat, iakttagelser, regler och bank. Slår ihop sin PR; bara CD ändrar `regler.md` och `bank.md`, ingen ändrar `CLAUDE.md`, `.claude/` eller `tools/`.
@@ -18,7 +20,7 @@ Senast uppdaterad 2026-12-22.
 - **Agenten `manusforfattare` testad 2026-12-22** (PR #159). Testmanuset (Wear, "Deo varje morgon") togs bort på Avraz begäran. Nytt Wear-manus: 036 "Varför tvättar jag ens den här?" (godkänt 2026-12-22). Ändrat efter testet: ingen röst före Avraz godkännande och inget materialsök i manussteget (`regler.md` §6, agentfilen, `/manus`, `/bygg`).
 - **stable-ts saknades i miljön** (2026-12-22). Startskriptet installerade torch med CUDA (3–4 GB) och den raden gick inte igenom. Lagat: torch installeras nu som CPU-version från download.pytorch.org (tillåten i miljön), med ett nytt försök och en varning. Testat i en ren venv med tal-till-text på en ElevenLabs-fras. Kontrollera i nästa nya session att `import stable_whisper` fungerar.
 - **033 v4:** visa en riktig gymväska när rösten säger "gymväskan" (Carolina 4–6 s, eller Pexels: duffle bag/sports bag). Gör "Svett" och "Låt torka" tydligare.
-- **034:** saknar en riktig kavaj vid julbordet och en tydlig luktgrimas. OpenArt: "Man i mörk kavaj sitter vid dukat julbord med ljus, luktar på kavajärmen och grimaserar lätt, 9:16, lugn kamera, ingen text." Rösten är inte kontrollerad med tal-till-text.
+- **034:** saknar en riktig kavaj vid julbordet och en tydlig luktgrimas (för en eventuell v2). OpenArt: "Man i mörk kavaj sitter vid dukat julbord med ljus, luktar på kavajärmen och grimaserar lätt, 9:16, lugn kamera, ingen text." Rösten är kontrollerad med tal-till-text 2026-12-22 – orden stämmer.
 - 031: ett riktigt klipp där någon borstar kläder. · 030: AI-bild på loppor.
 - Manus som inte är byggda: "Va? Finns det en spray för luktande skor?" och Trybe V16 "Hemmets lukt". · 023 grundarvideon.
 - Hundmanuset med Jenna ska spelas in igen med Elise (måste läggas till från röstbiblioteket).
@@ -28,8 +30,8 @@ Senast uppdaterad 2026-12-22.
 
 ## 1. Annonsregister
 En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/NNN-…/README.md`.
-**ID:** `001`–`999` = våra egna (i `ads/`) · `T01…` = Trybe-kreatörer · `E01…` = andra annonser i Meta (inte byggda i repot).
-**Status:** manus · väntar på material · utkast · publicerad · pausad. Godkännande sker i Drive (`CLAUDE.md`, *Godkännande och feedback*): manus-PDF i `Godkända för produktion`, video i `PUBLICERADE`. **Distribution:** organisk · betald (Meta-namn inom parentes) · ? = inte känt.
+**ID:** `001`–`999` = våra egna (i `ads/`) · `T01…` = Trybe-kreatörer · `E01…` = andra annonser (inte byggda i repot).
+**Status:** manus · väntar på material · utkast · schemalagd · publicerad · pausad. Godkännande sker i Drive (`CLAUDE.md`, *Godkännande och feedback*): manus-PDF i `Godkända för produktion`, video i `PUBLICERADE`. **Distribution:** organisk · betald (Meta-namn inom parentes) · ? = inte känt.
 
 | ID | Datum | Produkt | Koncept | Hook | Status | Plattform | Distribution |
 |---|---|---|---|---|---|---|---|
@@ -63,10 +65,10 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 028 | 2026-12-16 | Wear | Köpannons: kappan i tio år (Trybe V12/V02) | "Samma kappa. I tio år." | klar (v4) | ? | ? |
 | 029 | 2026-12-19 | Wear | Vinted – second hand-lukten (Trybe V01) | Drömfyndet luktar någon annans garderob | klar (v2) | ? | ? |
 | 030 | 2026-12-19 | Wear | Kunskapshook: loppis kommer från loppor | "Loppis kommer från ordet loppor. Men varför?" | klar (v3) | ? | ? |
-| 031 | 2026-12-20 | Wear | Mormors tre knep | "Mormor tvättade aldrig sin vinterkappa." | utkast (v1) | – | – |
-| 032 | 2026-12-21 | Alla | Supercut av Trybe-kreatörer | "Här kommer ett lifehack…" | klar (v2) | ? | ? |
-| 033 | 2026-12-21 | Move | Tyst montage för löpare | "Lukta aldrig på dina löparskor." | v3, v4 öppen | ? | ? |
-| 034 | 2026-12-21 | Wear | Julbordet i kavajen (daglig) | "Varför luktar kavajen julbord dagen efter?" | utkast (v1) | – | – |
+| 031 | 2026-12-20 | Wear | Mormors tre knep | "Mormor tvättade aldrig sin vinterkappa." | schemalagd 23 dec (v1) | Instagram, TikTok | organisk |
+| 032 | 2026-12-21 | Alla | Supercut av Trybe-kreatörer | v2: "Jag tänkte att jag skulle lura min sambo." | schemalagd 27 dec (v2) | Instagram, TikTok | organisk |
+| 033 | 2026-12-21 | Move | Tyst montage för löpare | "Lukta aldrig på dina löparskor." | schemalagd 26 dec (v3), v4 öppen | Instagram, TikTok | organisk |
+| 034 | 2026-12-21 | Wear | Julbordet i kavajen (daglig) | "Varför luktar kavajen julbord dagen efter?" | schemalagd 25 dec (v1) | Instagram, TikTok | organisk |
 | 035 | 2026-12-22 | Wear | Erkännandet – vi sniffar alla på kläderna (daglig) | "Du sniffar på kläderna innan du tar på dig dem. Vi vet." | utkast (v1) | – | – |
 | 036 | 2026-12-22 | Wear | Varför tvättar jag ens den här? – ulltröjan vid maskinen, tre steg (manusagenten) | "Varför tvättar jag ens den här?" | utkast (v3) | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
@@ -78,6 +80,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | E01 | 2026-11 | Wear | Deodorant för kläderna – en produkt | – | publicerad | Meta | betald (Wear "Deodorant för kläderna") |
 | E02 | 2026-11 | Paket | Samma som E01 men Kit 3-pack | – | publicerad | Meta | betald (Wear Deodorant – Kit 3-pack) |
 | E03 | 2026-11 | Alla | Black week | – | publicerad | Meta | betald (Reset_blackweek) |
+| E04 | 2026-12-20 | Night | Sommarminnen – doft och minne (Drive `RESET-NIGHT-Elin-Sommarminnen-v2.mp4`) | "Vet du varför så många förknippar doften av lavendel med lugn och ro?" | schemalagd 24 dec (v2) | Instagram, TikTok | organisk |
 
 ## 2. Resultat och lärdomar
 
