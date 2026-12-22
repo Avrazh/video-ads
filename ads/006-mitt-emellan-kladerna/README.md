@@ -6,7 +6,7 @@
 | **Produkt** | WEAR |
 | **Målgrupp** | Alla med "stolen" – kläder som är använda en gång, inte smutsiga men inte rena |
 | **Plattform & format** | TikTok/Reels 9:16, 22,6 s |
-| **Material** | Avraz pratar själv vid klädställningen (Drive `video/`, 1RUTTdjs7My9L7NUe6QbbAnSrbczo7e05, 4 min, 8K). Använt: 3:03–3:44 |
+| **Material** | Avraz pratar själv vid klädställningen (1RUTTdjs7My9L7NUe6QbbAnSrbczo7e05, 4 min, 8K). Använt: 3:03–3:44 |
 
 ## Koncept
 Grundaren säger det alla tänker: det finns kläder som behöver tvättas – och kläder som är *mitt emellan*. Använda en gång, luktar lite, men inte smutsiga. Ren igenkänning (stolen alla har), ingen skam. Lösningen: några sprayer Reset Wear.

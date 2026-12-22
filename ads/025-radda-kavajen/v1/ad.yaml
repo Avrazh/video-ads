@@ -1,5 +1,5 @@
 # 025 v1: Rädda kavajen – "Kavajen luktar efter festen… så den åker i tvättmaskinen?" → STOPP → den är inte smutsig, den luktar bara → Reset Wear.
-# Bara text (ingen röst) – trendande ljud läggs på i appen. AI-klipp från Drive "ai videos" + Avraz egna kavajklipp. Text inom säker yta.
+# Bara text (ingen röst) – trendande ljud läggs på i appen. AI-klipp (OpenArt) + Avraz egna kavajklipp. Text inom säker yta.
 # Bygg: python3 tools/build_ad.py ads/025-radda-kavajen/v1/ad.yaml
 output: ads/025-radda-kavajen/v1/reset-025-v1.mp4
 format: "9:16"

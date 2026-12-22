@@ -5,7 +5,7 @@
 | **Status** | v1 klar – Avraz lägger på trendande ljud i appen |
 | **Produkt** | WEAR |
 | **Plattform & format** | TikTok/Reels 9:16, 16,1 s |
-| **Material** | Avraz montage: kavajer, jeans, stickat, teddyjacka och kostym på handdukstorken sprayas med WEAR (Drive `video/` InShot_20261009_001742578, 110hCA_O6o1g4t6YjTIi3NGmPSROMOc4p, 36 s, utan text) |
+| **Material** | Avraz montage: kavajer, jeans, stickat, teddyjacka och kostym på handdukstorken sprayas med WEAR (InShot_20261009_001742578, 110hCA_O6o1g4t6YjTIi3NGmPSROMOc4p, 36 s, utan text) |
 
 ## Koncept
 POV-format: stressen ("du är sen") möter lösningen – plagg efter plagg sprayas och hängs, flaskan i närbild på slutet. Visar bredden: kavaj, jeans, stickat, kostym.
