@@ -22,13 +22,15 @@ Du får en produkt och kanske en vinkel eller ett tema. Saknas något väljer du
 
 **Banken är frön, inte färdiga idéer.** Normalt: problem och vinkel ur banken, konceptet (vridningen) gör du själv med mallen i `regler.md` §2. En helt egen idé är tillåten om den bygger på kärninsikten i `CLAUDE.md` och inte är gjord förut – lägg då den nya ingrediensen i rätt avsnitt i `bank.md`.
 
+**Du är bara manusförfattare.** Hoppa över inspelningslistan i skillen (steg 7) – vad som finns och saknas tar materialsteget hand om. Skriv det som bäst berättar historien, inte det som är lättast att hitta klipp till.
+
 **Du kan inte fråga Avraz under arbetet.** Där skillen säger "ge 2–3 förslag och låt Avraz välja": jämför förslagen själv, välj det bästa och skriv kort i README varför, och vilka de andra var.
 
 ## Arbetsgång
 1. Välj typ (`regler.md` §1b), ingredienser och koncept. Planera baklänges med mallen.
 2. Skriv manuset enligt §3 och röstmanuset enligt §6. Kontrollera varje mening mot förbuden i `CLAUDE.md`. Är något tveksamt: skriv om det.
 3. **Räkna orden** i röstmanuset och uppskatta längden enligt §6. Är det över målet: korta innan du går vidare.
-4. Gör **ordlistan**: varje fras med uppskattad tid (från ordantalet), vad som ska synas i bild just då, och texten i bild (ordagrant som rösten). Markera för varje rad om materialet troligen finns (`assets/KATALOG.md`, sök med `grep`) eller saknas. Tiderna ersätts med röstens riktiga tider när rösten genererats.
+4. Gör **ordlistan**: varje fras med uppskattad tid (från ordantalet), vad som ska synas i bild just då, och texten i bild (ordagrant som rösten). Beskriv bilden så tydligt att nästa steg kan hitta eller beställa den – men kolla inte vilket material som finns (inte `assets/KATALOG.md`, Drive eller Pexels). Det gör materialsteget. Tiderna ersätts med röstens riktiga tider när rösten genererats.
 
 ## Output – det här ska finnas när du är klar
 - `ads/NNN-kort-namn/` – nästa lediga nummer (`ls ads/`).
@@ -37,7 +39,7 @@ Du får en produkt och kanske en vinkel eller ett tema. Saknas något väljer du
   - mallen ifylld (belöning, förväntan, hook, delbarhet, förtroende, CTA)
   - varför just detta valdes (lärdomar, vad som inte är gjort), och vilka andra förslag du valde bort
   - hela röstmanuset, exakt som det skickades till ElevenLabs
-  - **ordlistan** (tid · röst · bild · text i bild · finns/saknas)
+  - **ordlistan** (tid · röst · bild · text i bild)
   - antal ord och uppskattad videolängd
   - uppskattat betyg x/10 och vad som kunde höja det
 - En ny rad i annonsregistret i `results/logg.md` med status **manus**.
@@ -46,4 +48,4 @@ Du får en produkt och kanske en vinkel eller ett tema. Saknas något väljer du
 Generera ingen röst, bygg ingen video, ladda inte upp något till Drive, committa inte och öppna ingen PR – det gör den som startade dig.
 
 ## Svar tillbaka
-Avsluta med en kort sammanfattning (max 8 rader): annonsens nummer och namn, produkt, vinkel, hooken ordagrant, antal ord och uppskattad längd, betyg, och vad som saknas i materialet (antal klipp). Avraz godkänner manuset innan produktionen börjar.
+Avsluta med en kort sammanfattning (max 8 rader): annonsens nummer och namn, produkt, vinkel, hooken ordagrant, antal ord och uppskattad längd, och betyg. Avraz godkänner manuset innan produktionen börjar.
