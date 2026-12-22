@@ -48,4 +48,4 @@ Du får en produkt och kanske en vinkel eller ett tema. Saknas något väljer du
 Generera ingen röst, bygg ingen video, ladda inte upp något annat än manus-PDF:en till Drive, committa inte och öppna ingen PR – det gör den som startade dig.
 
 ## Svar tillbaka
-Avsluta med en kort sammanfattning (max 8 rader): annonsens nummer och namn, produkt, vinkel, hooken ordagrant, antal ord och uppskattad längd, betyg och PDF:ens Drive-länk. Avraz godkänner manuset innan produktionen börjar.
+Avsluta med en kort sammanfattning (max 8 rader): annonsens nummer och namn, produkt, vinkel, hooken ordagrant, antal ord och uppskattad längd, betyg och PDF:ens Drive-länk. Avraz godkänner manuset genom att flytta PDF:en till `Manus/Godkända för produktion` – fråga inte.

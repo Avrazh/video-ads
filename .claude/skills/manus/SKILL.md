@@ -29,5 +29,5 @@ Du skriver bara manuset. Kolla inte vilket material som finns (`assets/KATALOG.m
 5. **Kontrollera förbuden** (`CLAUDE.md`): "Tar bort dålig lukt och fräschar upp" (inte Night), inga hälso- eller bakteriepåståenden, Reset syns inte före sin tur.
 6. **Röstmanus** enligt `regler.md` §6 i ett kodblock + fonetisk reservrad. Räkna orden och uppskatta längden (`regler.md` §6). Rösten genereras först när Avraz godkänt manuset (i `/bygg` eller när han ber om rösten).
 7. **Uppskattat betyg** (belöning, förväntan, hook, delbarhet → viralitetspotential x/10) och vad som kan höja det.
-8. **Vänta på godkännande** innan något redigeras. Erbjud att spara idén i `brand/bank.md` (avsnitt 4).
+8. **Vänta på godkännande** innan något redigeras (Avraz svarar i chatten, eller flyttar PDF:en till `Manus/Godkända för produktion`). Erbjud att spara idén i `brand/bank.md` (avsnitt 4).
 9. **Sparas manuset som annons** (`ads/NNN-…/README.md`): gör manus-PDF:en till Drive `Annonser/Manus` med `python3 tools/manus_pdf.py ads/NNN-… --ladda-upp`.

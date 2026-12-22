@@ -4,7 +4,7 @@ Det gemensamma minnet mellan sessioner. Läs **Pågående** och **Annonsregistre
 Senast uppdaterad 2026-12-22.
 
 ## Pågående och öppna uppgifter
-- **Dagligt Wear-manus** (schemalagd uppgift `trig_012y5c3xHS4RDFNx3AxmmaNS`, Sonnet 5.5, varje dag kl. 08.00; ändrad 2026-12-22 från daglig video). Startar agenten `manusforfattare`: manus i `ads/NNN-…/`, rad med status manus i registret och manus-PDF i Drive `Annonser/Manus`. Ingen röst eller video förrän Avraz godkänt manuset. PR:en slås ihop direkt så att nästa körning ser registret, men ändrar aldrig `CLAUDE.md`, `regler.md`, `.claude/` eller `tools/` – regelförslag hamnar här under Pågående.
+- **Daglig uppgift** (schemalagd uppgift `trig_012y5c3xHS4RDFNx3AxmmaNS`, Sonnet 5.5, varje dag kl. 08.00; ändrad 2026-12-22). (1) Uppdaterar registret från Drive: videor i `PUBLICERADE` → status publicerad. (2) Kör agenten `produktion` på ett godkänt manus i `Manus/Godkända för produktion` som inte är byggt. (3) Kör agenten `manusforfattare` för ett nytt Wear-manus (PDF i `Manus`). Slår ihop sin PR så att nästa körning ser registret, men ändrar aldrig `CLAUDE.md`, `regler.md`, `.claude/` eller `tools/` – regelförslag hamnar här under Pågående. Godkännande sker i Drive, feedback i chatten (`CLAUDE.md`, *Godkännande och feedback*).
 - **Agenten `produktion` skapad 2026-12-22** och testad samma dag på 036 (se nedan): godkänt manus → röst, material (varierat med `tools/materialanvandning.py`), bygge, granskning → videoutkast. Efter testet fick den verktyget WebSearch, så att den kan söka på Pexels (förslaget kom från agenten). Bygget testat på 036 samma dag.
 - **036 utkast (v1) klart** (produktionsagenten 2026-12-22): byggt med Avraz klipp A, B, D, E (C behövdes inte – löst med slutet av A). 30,8 s, betyg 6/10, på Drive `UTKAST – dagliga Wear` (`wear_varfor-tvattar-jag-ens.mp4`, 1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5). Väntar på Avraz godkännande. Förbättringar: hook med ansikte (mannen luktar på kavajen och tittar in i kameran), middag 45–65 med levande ljus i stället för det unga paret, smutsiga kläder i E.
 - **Förslag (produktionsagenten):** (1) Hyperframes höjde ljudet från −16 till −13,3 LUFS i 036 – mät alltid den färdiga filen och normalisera efteråt (`ffmpeg -c:v copy -af loudnorm=I=-15`), eller sänk `loudnorm` i make.py till ca −18. (2) Kolla `md5sum` mot `assets/video/footage/` innan ett klipp från Drive importeras – A till 036 fanns redan under ett annat namn. (3) Agenten `produktion` är nu testad hela vägen (röst → material → bygge → Drive).
@@ -23,7 +23,7 @@ Senast uppdaterad 2026-12-22.
 ## 1. Annonsregister
 En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/NNN-…/README.md`.
 **ID:** `001`–`999` = våra egna (i `ads/`) · `T01…` = Trybe-kreatörer · `E01…` = andra annonser i Meta (inte byggda i repot).
-**Status:** manus · manus (godkänt) · väntar på material · utkast · klar · publicerad · pausad. **Distribution:** organisk · betald (Meta-namn inom parentes) · ? = inte känt.
+**Status:** manus · väntar på material · utkast · publicerad · pausad. Godkännande sker i Drive (`CLAUDE.md`, *Godkännande och feedback*): manus-PDF i `Godkända för produktion`, video i `PUBLICERADE`. **Distribution:** organisk · betald (Meta-namn inom parentes) · ? = inte känt.
 
 | ID | Datum | Produkt | Koncept | Hook | Status | Plattform | Distribution |
 |---|---|---|---|---|---|---|---|

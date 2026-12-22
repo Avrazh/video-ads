@@ -5,7 +5,7 @@
 **Målgrupp:** 45–65, den som tar hand om sina plagg (stickat, ull) och tvättar av ren vana. Meta: 84 % av spend går till 45+.
 **Vinkel:** Inte smutsigt – luktar bara (bank avsnitt 2), med "Deodorant för kläderna" som etikett och tre enkla steg.
 **Typ:** viral
-**Status:** utkast (v1) 2026-12-22 – `v1/reset-036-v1.mp4`, 30,8 s, på Drive `UTKAST – dagliga Wear` som `wear_varfor-tvattar-jag-ens.mp4` (https://drive.google.com/file/d/1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5/view). Manuset godkänt av Avraz 2026-12-22. Avraz godkänner utkastet innan något publiceras.
+**Status:** utkast (v1) 2026-12-22 – `v1/reset-036-v1.mp4`, 30,8 s, på Drive `UTKAST – dagliga Wear` som `wear_varfor-tvattar-jag-ens.mp4` (https://drive.google.com/file/d/1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5/view). Drive-id 1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5. Manuset godkänt av Avraz 2026-12-22. Flyttas videon till `PUBLICERADE` är den godkänd.
 **Källa:** manuset skrevs av manusagenten i repot (PDF `2026-12-22_RESET-WEAR_Varför-tvättar-jag-ens-den-här_v1.pdf` i den här mappen).
 
 ## Koncept
