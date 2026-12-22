@@ -25,5 +25,5 @@ Läs `brand/regler.md` §1–§4 och §7. Förbuden står i `CLAUDE.md`. Svara p
 
 5. **Viralitetspotential: x/10** – helhetsbedömning, inte medelvärde.
 6. **De 3–5 viktigaste förbättringarna**, konkreta och i prioritetsordning.
-7. **Separat:** förtroende och CTA (påverkar försäljning), samt regelbrott mot förbuden i `CLAUDE.md` (t.ex. "neutraliserar", pris, "Just reset", rättigheter till klipp).
+7. **Separat:** förtroende och CTA (påverkar försäljning), samt regelbrott mot förbuden i `CLAUDE.md` (t.ex. hälsopåståenden, fel effektformulering, rättigheter till klipp).
 8. Var ärlig och kort. Erbjud att bygga en förbättrad version (`/bygg`).

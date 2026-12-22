@@ -25,7 +25,7 @@ Skills: `/manus` (steg 2–3), `/bygg` (steg 4–5), `/analysera` (betygsätt en
 
 ## RESET
 - **Företag:** Calm Home AB, Stockholm. Ägare: Avraz Hirori (VD) och hans bror (50/50).
-- **Varumärke:** RESET · resetlabs.se · Made in Sweden by ResetLabs. Engelska taglinen "Don't wash. Just reset." används **inte** i svenska annonser.
+- **Varumärke:** RESET · resetlabs.se · Made in Sweden by ResetLabs.
 - **Positionering:** deodorant för dina kläder. Polyfix™ med COSMOS-certifierad aktiv ingrediens.
 - **Kärninsikt:** folk tvättar kläder som inte är smutsiga – de luktar bara inte fräscht längre. Och mycket vill eller kan man inte tvätta alls: kavajen, ullkappan, skorna, soffan. RESET är för allt som man inte vill eller kan tvätta. Tittarens vana är huvudpersonen, RESET den oväntade lösningen. RESET ersätter inte tvätt: "Tvätta när det är smutsigt – inte när det bara luktar."
 

@@ -35,7 +35,7 @@ En **vinkel** är det övergripande argumentet; en **hook** är öppningen i en 
 | V14 | Kemtvätt | Kavajer och rockar kemtvättas fast de bara luktar | "Sluta kemtvätta dina kavajer." · "Spara kemtvätten till fläckarna." | ✅ Annons 004 |
 | V15 | Mitt emellan-kläderna | Kläder som är använda en gång – inte smutsiga, inte rena (stolen) | "Det finns kläder som behöver tvättas… och kläder som är mitt emellan." | ✅ Annons 006 |
 
-**V13 – formulera konkret:** säg *vad* som sparas (vatten, el, tid, slitage) – aldrig generiska miljöord ("miljövänlig", "bättre för miljön", "hållbar", "klimatsmart", "grön"), se förbuden i `CLAUDE.md`.
+**V13 – formulera konkret:** säg *vad* som sparas (vatten, el, tid, slitage), se miljö under tillåtna fakta i `CLAUDE.md`.
 
 | # | Vinkel | Text i bild | Bild | Status | Resultat (hook rate / CTR) |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@ Idéer som är godkända av Avraz men inte inspelade än. När en idé görs: ma
 **Varför den fungerar:** börjar mitt i resultatet med förvåning (man vill veta *vad* som fungerar) → bevis man kan se → igenkänning från vardagen → produkten avslöjas först i slutet.
 **Vårt problem:** lukt syns inte – beviset blir en **reaktion** (någon luktar och blir förvånad).
 
-**Inspelning (gäller båda):** mobilen i handen, nära och lite skakigt · dölj etiketten med handen tills sista bilden · överdriv förvåningen lite · 15–20 s råmaterial per rad · trendande ljud läggs på i appen, inga ljudeffekter.
+**Inspelning (gäller båda):** mobilen i handen, nära och lite skakigt · dölj etiketten med handen tills sista bilden · överdriv förvåningen lite · 15–20 s råmaterial per rad · trendande ljud läggs på i appen.
 
 #### Idé A – MOVE: "fotbollsfamiljen" · status: gjord som `ads/009-skorna-i-hallen` (v1)
 | Tid | Filma | Text |
@@ -254,7 +254,7 @@ Kan göras som sketch (skådespelare OK om det är tydligt spelat) eller med Avr
 
 ## 3. Beskrivningar för TikTok/Reels
 Allmän beskrivning som funkar för alla RESET-videor. Byt gärna första raden mellan inläggen och lägg till 1–2 hashtags för produkten.
-Följ förbuden i `CLAUDE.md`: effekten är alltid "Tar bort dålig lukt och fräschar upp.", inget pris.
+Följ `CLAUDE.md`: effekten är alltid "Tar bort dålig lukt och fräschar upp."
 
 ### Allmän beskrivning
 ```
