@@ -18,11 +18,11 @@ Alla instruktioner står i fyra filer. Varje regel står bara på ett ställe.
 1. **Vet vad RESET är** – den här filen.
 2. **Välj ingredienser** ur `brand/bank.md`: problem, vinkel, idé eller format.
 3. **Skapa konceptet** med mallen i `brand/regler.md` §2. Hooks och avslut hämtas ur banken som förslag. Kolla annonsregistret i `results/logg.md` så att samma kombination inte redan är gjord.
-4. **Skriv manuset** enligt `brand/regler.md` §3 och §6, kontrollera mot förbuden nedan och generera rösten.
-5. **Bygg** efter manuset och rösten: samla klipp, redigera, granska (`brand/regler.md` §4 och §7).
+4. **Skriv manuset** enligt `brand/regler.md` §3 och §6 och kontrollera mot förbuden nedan. Avraz godkänner manuset.
+5. **Generera rösten** (först efter godkännandet) och **bygg** efter manuset och rösten: samla klipp, redigera, granska (`brand/regler.md` §4 och §7).
 6. **Logga:** en rad i annonsregistret i `results/logg.md`; en idé som blivit annons tas bort ur `bank.md`; nya lärdomar till `regler.md`, nya ingredienser till `bank.md`.
 
-Skills: `/manus` (steg 2–4), `/bygg` (steg 5–6), `/analysera` (betygsätt en video).
+Skills: `/manus` (steg 2–4), `/bygg` (steg 5–6, inklusive rösten), `/analysera` (betygsätt en video).
 
 ## RESET
 - **Företag:** Calm Home AB, Stockholm. Ägare: Avraz Hirori (VD) och hans bror (50/50).
@@ -74,7 +74,8 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 - När något levereras eller testas: uppdatera `results/logg.md` (annonsregistret, resultat).
 
 **Produktionsflöde** (samma för en session, den dagliga uppgiften och framtida agenter – varje steg lämnar sitt resultat i repot så att nästa steg kan ta över):
-1. **Manus och röst** (`/manus`, eller agenten `manusforfattare` i `.claude/agents/` – lämnar status *manus* i registret; Avraz godkänner manuset innan produktionen börjar): ingredienser ur `bank.md` → koncept med mallen → manus enligt `regler.md` → röst via ElevenLabs. Lämnar: manus, ljudfil och ordlista (vilken bild som behövs när).
+1. **Manus** (`/manus`, eller agenten `manusforfattare` i `.claude/agents/` – lämnar status *manus* i registret; Avraz godkänner manuset innan produktionen börjar): ingredienser ur `bank.md` → koncept med mallen → manus enligt `regler.md`. Lämnar: manus och ordlista (vilken bild som behövs när, uppskattade tider). Ingen röst ännu.
+   **Röst** (efter godkännandet, första steget i `/bygg`): ElevenLabs enligt `regler.md` §6; ordlistans tider uppdateras efter rösten.
 2. **Material:** sök först i `assets/KATALOG.md` och Drive, sedan Pexels. Saknas en bild: skriv om manuset hellre än att visa ett nästan-rätt klipp, och lista det som saknas med en OpenArt-prompt till Avraz (9:16, minst 720p, 5–10 s, en händelse per klipp, lugn kamera, flaskan med tydlig RESET-etikett i startbilden, ingen text i bilden, 2–3 varianter per scen).
 3. **Bygg** (`/bygg`): klipp efter röstens fraser, texter ordagrant, slutbild.
 4. **Granska** (`/analysera`, `regler.md` §7): kontaktark, förbuden, ljud. Fel → tillbaka till steg 2 eller 3.

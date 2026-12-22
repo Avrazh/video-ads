@@ -18,6 +18,7 @@ Läs `brand/regler.md` §4, §6 och §7 och `tools/README.md`. Förbuden står i
 - Namn: `avraz-…` (egna), `stock-…` (Pexels), `ai-…` (AI), `ref-…` (andras). Lägg till en rad i `assets/KATALOG.md` (innehåll, tider, källa/Drive-id).
 
 ## 3. Rösten
+- Finns ingen röst i `ads/NNN-…/v1/` och manuset är godkänt: generera den enligt `regler.md` §6 (2 tagningar, kontroll, välj en). Spara som `v1/röst.mp3`, uppdatera ordlistans tider i README och ladda upp rösten till Drive-mappen `12 Röster`.
 - Dela i fraser: `ffmpeg -i röst.mp3 -af silencedetect=n=-35dB:d=0.2 -f null -` + manuset (tal-till-text om det finns).
 - `audio.voiceover_parts`: en del per fras `{file, start, end}` + `{silence: 0.12–0.2}` mellan. Snabba inte upp rösten (tempot sätts med ElevenLabs `speed`, `regler.md` §6) – korta bara pauserna. Längden på varje bild = (end − start) + paus.
 - Texten i bild = rösten **ordagrant**, en textrad per fras.
