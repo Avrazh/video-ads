@@ -109,15 +109,13 @@ Flyttade till `CLAUDE.md` (avsnittet "Förbud och påståenden"), så att de all
   | Röst | voice_id | Typ |
   |---|---|---|
   | Peter | `oJEeOXECH9V31Oci9WHK` | man, medelålder, skånsk, naturlig – den hittills mest använda |
-  | Robert | `Cu8zBLZATMEvxva2xzc3` | man, äldre, skånsk, lugn – 55+ |
   | Magnus | `rnQGZ02KW5bdMteXp4DW` | man, medelålder, lugn och vänlig |
-  | Elias | `Kjeny11gi7eRow36ExYY` | man, medelålder, lugn och djup |
   | Max | `JhAQDwsLijg4qbxGNQGH` | man, ung, Stockholm, varm |
   | Evelina | `kPdGSxhZAqy4bmPAf9iJ` | kvinna, medelålder, Stockholm, lugn och tydlig – 45+ |
   | Malin | `6t6kdi8hAnBYTTvzE62o` | kvinna, ung, reklamröst |
   | Elin | `4Ct5uMEndw4cJ7q0Jx0l` | kvinna, ung, neutral och tydlig |
 
-  Tar Avraz bort eller lägger till en röst: ändra bara tabellen.
+  Tar Avraz bort eller lägger till en röst: ändra bara tabellen. Borttagna (uttalar "Reset" fel): Robert, Elias.
 - **Inställningar (via API):** den valda rösten, modell `eleven_v4` (annars `eleven_v3` – aldrig `eleven_multilingual_v2`, som Avraz tyckte lät sämre), `language_code: sv`, stability 0.4, similarity_boost 0.75, style 0.1, **speed 1.2**. Endpoint `/v1/text-to-speech/<voice>/with-timestamps`, `output_format: mp3_44100_192`. Headern `xi-api-key: dummy` – proxyn byter in nyckeln. Mönster: `ads/033-lukta-inte-pa-skorna/v3/make.py`.
 - **Tempo:** sätts med `speed` – **snabba inte upp i efterhand** (ger sämre ljud). I klippningen kortas bara pauserna mellan fraserna.
 - **När:** rösten genereras först när Avraz godkänt manuset (sparar ElevenLabs-krediter; se `CLAUDE.md`, *Godkännande och feedback*) – i `/bygg`, eller när han ber om rösten.
