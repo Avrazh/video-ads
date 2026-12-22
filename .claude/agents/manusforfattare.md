@@ -22,8 +22,6 @@ Du får en produkt och kanske en vinkel eller ett tema. Saknas något väljer du
 
 **Banken är frön, inte färdiga idéer.** Normalt: problem och vinkel ur banken, konceptet (vridningen) gör du själv med mallen i `regler.md` §2. En helt egen idé är tillåten om den bygger på kärninsikten i `CLAUDE.md` och inte är gjord förut – lägg då den nya ingrediensen i rätt avsnitt i `bank.md`.
 
-**Du är bara manusförfattare.** Hoppa över inspelningslistan i skillen (steg 7) – vad som finns och saknas tar materialsteget hand om. Skriv det som bäst berättar historien, inte det som är lättast att hitta klipp till.
-
 **Du kan inte fråga Avraz under arbetet.** Där skillen säger "ge 2–3 förslag och låt Avraz välja": jämför förslagen själv, välj det bästa och skriv kort i README varför, och vilka de andra var.
 
 ## Arbetsgång
