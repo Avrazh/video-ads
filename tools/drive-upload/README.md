@@ -1,7 +1,7 @@
 # Uppladdning till Google Drive (Apps Script)
 
 Gör att Claude kan lägga färdiga videor direkt i Drive (Annonser → Video) i full kvalitet.
-Skriptet körs i Avraz Google-konto och kan **bara skapa filer i mappar under "Annonser"** – inte läsa, ändra eller ta bort.
+Skriptet körs i Avraz Google-konto och kan **bara skapa filer och byta namn på filer under "Annonser"** – inte läsa innehåll, flytta eller ta bort.
 
 ## Engångsinställning (Avraz, ca 10 min, på datorn)
 1. Gå till **script.google.com** (inloggad med kontot som äger Annonser-mappen) → **Nytt projekt**.
@@ -18,10 +18,21 @@ Skriptet körs i Avraz Google-konto och kan **bara skapa filer i mappar under "A
 
 Länken fungerar som en nyckel – lägg den inte i chatten eller i repot. Claude läser den från dokumentet via Drive-kopplingen.
 
+## Uppdatera till en ny version (t.ex. namnbyte, 2026-12-22)
+1. **script.google.com** → **RESET uppladdning**.
+2. Markera allt i `Code.gs`, ta bort det och klistra in nya [`Code.gs`](Code.gs). Tryck **Spara**.
+3. **Distribuera → Hantera distributioner** → pennan (Redigera) vid den befintliga distributionen → **Version: Ny version** → **Distribuera**.
+   Använd *inte* "Ny distribution" – då blir det en ny länk.
+4. Ber Google om behörighet igen: godkänn som i steg 5 ovan.
+
+Länken är densamma som förut, så inget behöver ändras i miljön.
+
 ## Så använder Claude det
 ```
 python3 tools/drive_upload.py <mapp-id> fil.mp4=nytt-namn.mp4 [fler filer …]
+python3 tools/drive_upload.py --byt-namn <drive-id>=nytt-namn.mp4 [fler …]
 ```
+Namnbyte gäller bara video-, bild- och ljudfiler under Annonser, och filändelsen måste vara densamma.
 Länken läses från `DRIVE_UPLOAD_URL` eller `~/.reset_drive_upload_url` (Claude hämtar den ur dokumentet i början av sessionen).
 Nätverket i miljön behöver `script.google.com`, `script.googleusercontent.com` och `www.googleapis.com`.
 

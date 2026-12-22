@@ -5,7 +5,11 @@
  * ligger under "Annonser" och öppnar en uppladdningssession i Drive. Claude skickar sedan
  * själva filen direkt till Drive (full kvalitet, ingen storleksgräns här).
  *
- * Skriptet kan bara SKAPA filer i mappar under Annonser. Det kan inte läsa, ändra eller ta bort något.
+ * Byta namn: Claude skickar {action: 'rename', id, name}. Skriptet byter BARA namn, och bara på
+ * video-, bild- och ljudfiler under "Annonser". Filändelsen måste vara densamma som förut.
+ *
+ * Skriptet kan bara SKAPA filer och BYTA NAMN på filer under Annonser. Det kan inte läsa innehåll,
+ * flytta eller ta bort något.
  * Stäng av: Distribuera → Hantera distributioner → Arkivera.
  */
 
@@ -17,6 +21,7 @@ var MAX_STORLEK = 500 * 1024 * 1024; // 500 MB
 function doPost(e) {
   try {
     var d = JSON.parse(e.postData.contents);
+    if (d.action === 'rename') return bytNamn(d);
     if (!d.name || !d.folder || !d.mimeType || !d.size) return svar({ok: false, fel: 'name, folder, mimeType och size krävs'});
     if (TILLATNA_TYPER.indexOf(d.mimeType) < 0) return svar({ok: false, fel: 'filtypen är inte tillåten: ' + d.mimeType});
     if (d.size > MAX_STORLEK) return svar({ok: false, fel: 'filen är för stor'});
@@ -42,6 +47,27 @@ function doPost(e) {
   } catch (err) {
     return svar({ok: false, fel: String(err)});
   }
+}
+
+// Byter namn på en fil under Annonser. Inget annat ändras.
+function bytNamn(d) {
+  if (!d.id || !d.name) return svar({ok: false, fel: 'id och name krävs'});
+  var namn = String(d.name).trim();
+  if (!namn || namn.length > 200 || /[\/\\]/.test(namn)) return svar({ok: false, fel: 'ogiltigt namn'});
+  var fil = DriveApp.getFileById(d.id);
+  if (TILLATNA_TYPER.indexOf(fil.getMimeType()) < 0) return svar({ok: false, fel: 'filtypen får inte döpas om: ' + fil.getMimeType()});
+  var gammalt = fil.getName();
+  if (andelse(gammalt) !== andelse(namn)) return svar({ok: false, fel: 'filändelsen måste vara densamma (' + andelse(gammalt) + ')'});
+  var foraldrar = [], p = fil.getParents();
+  while (p.hasNext()) foraldrar.push(p.next().getId());
+  if (!foraldrar.some(underRot)) return svar({ok: false, fel: 'filen ligger inte under Annonser'});
+  fil.setName(namn);
+  return svar({ok: true, id: d.id, gammalt: gammalt, nytt: namn});
+}
+
+function andelse(namn) {
+  var i = namn.lastIndexOf('.');
+  return i < 0 ? '' : namn.slice(i + 1).toLowerCase();
 }
 
 // Enkel kontroll att webbappen lever (öppna länken i webbläsaren).
