@@ -59,7 +59,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 033 | 2026-12-21 | Move | Tyst montage för löpare | "Lukta aldrig på dina löparskor." | v3, v4 öppen | ? | ? |
 | 034 | 2026-12-21 | Wear | Julbordet i kavajen (daglig) | "Varför luktar kavajen julbord dagen efter?" | utkast (v1) | – | – |
 | 035 | 2026-12-22 | Wear | Erkännandet – vi sniffar alla på kläderna (daglig) | "Du sniffar på kläderna innan du tar på dig dem. Vi vet." | utkast (v1) | – | – |
-| 036 | 2026-12-22 | Wear | Varför tvättar jag ens den här? – ulltröjan vid maskinen, tre steg (manusagenten) | "Varför tvättar jag ens den här?" | manus | – | – |
+| 036 | 2026-12-22 | Wear | Varför tvättar jag ens den här? – ulltröjan vid maskinen, tre steg (manusagenten) | "Varför tvättar jag ens den här?" | manus (godkänt 2026-12-22) | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |

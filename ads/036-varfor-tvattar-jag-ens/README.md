@@ -5,7 +5,7 @@
 **Målgrupp:** 45–65, den som tar hand om sina plagg (stickat, ull) och tvättar av ren vana. Meta: 84 % av spend går till 45+.
 **Vinkel:** Inte smutsigt – luktar bara (bank avsnitt 2), med "Deodorant för kläderna" som etikett och tre enkla steg.
 **Typ:** viral
-**Status:** manus – Avraz godkänner innan rösten genereras och produktionen börjar.
+**Status:** manus – godkänt av Avraz 2026-12-22. Produktion pågår.
 
 ## Koncept
 En man runt 55 står vid tvättmaskinen med sin stickade ulltröja på väg in i trumman. Han luktar på den, stannar upp och säger tittarens inre mening högt: "Varför tvättar jag ens den här?" Den har burits i fyra timmar. Den är inte smutsig, den luktar bara inte fräscht längre. I stället för tvätt: tre numrerade steg (häng upp, spraya, låt torka). Efteråt-bilden: samma kväll på middagen lutar sig partnern mot hans axel och ler. Landar ärligt: "Tvätta när det är smutsigt, inte när det bara luktar."
