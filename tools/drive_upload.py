@@ -3,8 +3,10 @@
 
     python3 tools/drive_upload.py <mapp-id> fil.mp4[=nytt-namn.mp4] [fil2 ...]
     python3 tools/drive_upload.py --byt-namn <drive-id>=<nytt-namn.mp4> [...]
+    python3 tools/drive_upload.py --flytta <mapp-id> <drive-id> [...]
 
 --byt-namn byter bara namn på filer under "Annonser" i Drive (samma filändelse som förut).
+--flytta flyttar filer under "Annonser" till en annan mapp under "Annonser".
 
 Webbappens länk läses från miljövariabeln DRIVE_UPLOAD_URL (eller filen ~/.reset_drive_upload_url).
 Webbappen öppnar en uppladdningssession i Drive; filen skickas sedan direkt till Drive i delar
@@ -74,6 +76,23 @@ def byt_namn(url, fil_id, namn):
     return True
 
 
+def flytta(url, fil_id, mapp):
+    r = requests.post(url, data=json.dumps({'action': 'move', 'id': fil_id, 'folder': mapp}),
+                      headers={'Content-Type': 'application/json'}, timeout=120)
+    try:
+        svar = r.json()
+    except ValueError:
+        sys.exit(f'Oväntat svar från webbappen ({r.status_code}): {r.text[:300]}')
+    if not svar.get('ok'):
+        fel = svar.get('fel') or ''
+        if 'name, folder' in fel:
+            fel += ' – webbappen saknar flytt: publicera den nya Code.gs (se tools/drive-upload/README.md)'
+        print(f'✗ {fil_id}: {fel}')
+        return False
+    print(f'✓ {svar["namn"]}  →  {svar["mapp"]}')
+    return True
+
+
 def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
@@ -85,6 +104,13 @@ def main():
             if not namn:
                 sys.exit(f'Saknar nytt namn: {arg} (skriv <drive-id>=<nytt-namn>)')
             ok = byt_namn(url, fil_id, namn) and ok
+        sys.exit(0 if ok else 1)
+    if sys.argv[1] == '--flytta':
+        if len(sys.argv) < 4:
+            sys.exit(__doc__)
+        ok = True
+        for fil_id in sys.argv[3:]:
+            ok = flytta(url, fil_id, sys.argv[2]) and ok
         sys.exit(0 if ok else 1)
     mapp = sys.argv[1]
     for arg in sys.argv[2:]:
