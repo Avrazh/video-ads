@@ -103,6 +103,7 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 | En bild säger emot rösten (grimas på "fräschar upp", ungt par utomhus på "middagen") | 036 | 1 av 3 |
 | Manuset kräver material som inte finns (samma man i flera scener, ålder, plagg) | 036 | 1 av 3 – delvis åtgärdat med *måste/gärna* (§4) |
 | Hooken visar bara händer – inget ansikte eller reaktion de första 3 s, så jag-formen saknar avsändare | 036 | 1 av 3 |
+| Omslag i Buffer: Avraz bytte från hookrutan till människor och resultat (036 middagen 19–20 s, 032 rutnätet med alla 23–28 s), delvis olika på Instagram och TikTok. Ändra inte Avraz val | 032, 036 | 2 av 3 |
 | Slutbildens flaska syns knappt (mörkad bakgrund, etiketten oläslig); garantiraden för liten | 036 | 1 av 3 |
 
 **Nästa test:** ABO, lika budget per annons (~50 kr/dag i 3–4 dagar, ~1 000 exponeringar var): E01, T01, 018, 026, 019, 027. Bredare målgrupp.
