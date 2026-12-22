@@ -106,7 +106,10 @@ Flyttade till `CLAUDE.md` (avsnittet "Förbud och påståenden"), så att de all
 - **Ordval:** svenska ord som ElevenLabs kan läsa fel (t.ex. "snötvätt") skrivs tydligt; ge en reservrad.
 - **Inställningar (via API):** röst Peter (`oJEeOXECH9V31Oci9WHK`), modell `eleven_v4` (annars `eleven_v3` – aldrig `eleven_multilingual_v2`, som Avraz tyckte lät sämre), `language_code: sv`, stability 0.4, similarity_boost 0.75, style 0.1, **speed 1.2**. Endpoint `/v1/text-to-speech/<voice>/with-timestamps`, `output_format: mp3_44100_192`. Headern `xi-api-key: dummy` – proxyn byter in nyckeln. Mönster: `ads/033-lukta-inte-pa-skorna/v3/make.py`.
 - **Tempo:** sätts med `speed` – **snabba inte upp i efterhand** (ger sämre ljud). I klippningen kortas bara pauserna mellan fraserna.
-- **Kontroll:** gör 2 tagningar, kontrollera med tal-till-text (stable-ts) och välj den rena.
+- **När:** rösten genereras först när Avraz godkänt manuset (sparar ElevenLabs-krediter) – i `/bygg`, eller när han ber om rösten.
+- **Längd:** räkna orden innan rösten genereras. Vid speed 1.2 blir det ca 2,4 ord/s rå röst och ca 2,8 ord/s när pauserna kortats (mätt 2026-12-22: 80 ord = 33,6 s rå, ca 28 s färdig). 25 s färdig video ≈ 70 ord, 30 s ≈ 85 ord.
+- **Kontroll:** gör 2 tagningar, kontrollera med tal-till-text (stable-ts) och välj den rena. Går stable-ts inte att köra: använd ElevenLabs teckentider + silencedetect (pauserna ska ligga på meningsgränserna), skriv "⚠️ ej kontrollerad med tal-till-text" i README och be Avraz lyssna på de svåra orden.
+- **Tider:** ElevenLabs teckentider ligger ca 0,3 s efter ljudet. Klipp efter silencedetect-tystnaderna, inte efter teckentiderna.
 
 ## 7. Analysmallen (Avraz)
 Titta igenom hela videon bild för bild (kontaktark + tider) och betygsätt:
