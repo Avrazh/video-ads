@@ -315,7 +315,7 @@ Mappar: 00 Inkorg, 02 Huskurer och myter, 03 Tvätt, 05 Kläder, 06 Träning och
 | `stock-soffa-kuddkrig.mp4` | Kuddkrig i ljus soffa, olika scener | Pexels 8122888 |
 | `stock-soffa-mamma-barn-ligger.mp4` | Mamma och barn ligger i grå soffa (beskuren från liggande) | Pexels 7394103 |
 
-Övriga klipp i 08 Hemmet (inte importerade, Pexels-id i parentes): `stock-soffa-bebis-gra-soffa.mp4` (13431190) och `-2` (13431198), `stock-soffa-par-med-mobiler.mp4` (6336589), `stock-soffa-barn-hoppar-gul-soffa.mp4` (6952660), `stock-soffa-kalas.mp4` (7150167), `stock-soffa-barn-ligger.mp4` (7159506), `stock-soffa-kvinna-ater-nudlar.mp4` (7214645, 720p), `stock-soffa-kvinna-laser-med-hund.mp4` (7280803), `stock-soffa-kanin.mp4` (8434081), `stock-soffa-tva-hundar.mp4` (8498663), `stock-soffa-barn-i-bjorndrakter.mp4` (8500927), `stock-soffa-kvinna-dansar.mp4` (8511008). Djuptvätten heter `ref-soffa-djuptvatt-fabricleanlb.mp4` i Drive. Elin-rösten (1FLtJkIRAWyGLo9YUNf6coUGBm4kYdw1g) har inte bytt namn – den ligger inte under `Annonser`.
+Övriga klipp i 08 Hemmet (inte importerade, Pexels-id i parentes): `stock-soffa-bebis-gra-soffa.mp4` (13431190) och `-2` (13431198), `stock-soffa-par-med-mobiler.mp4` (6336589), `stock-soffa-barn-hoppar-gul-soffa.mp4` (6952660), `stock-soffa-kalas.mp4` (7150167), `stock-soffa-barn-ligger.mp4` (7159506), `stock-soffa-kvinna-ater-nudlar.mp4` (7214645, 720p), `stock-soffa-kvinna-laser-med-hund.mp4` (7280803), `stock-soffa-kanin.mp4` (8434081), `stock-soffa-tva-hundar.mp4` (8498663), `stock-soffa-barn-i-bjorndrakter.mp4` (8500927), `stock-soffa-kvinna-dansar.mp4` (8511008). Djuptvätten heter `ref-soffa-djuptvatt-fabricleanlb.mp4` i Drive.
 
 ### 013 Svett luktar inte (Drive `video/Odor-removal`, 2026-10-27)
 | Fil | Innehåll | Källa |
