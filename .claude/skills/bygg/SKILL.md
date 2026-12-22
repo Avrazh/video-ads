@@ -8,7 +8,7 @@ description: Bygg en RESET-videoannons från Avraz material på Google Drive –
 Läs `brand/regler.md` §4, §6 och §7 och `tools/README.md`. Förbuden står i `CLAUDE.md`. Svara på svenska.
 
 ## 0. Manuset
-- Utgå från ett godkänt manus: `ads/NNN-…/README.md`, eller en manus-PDF i Drive `Annonser/Manus` (1KLsJOrbuFCzF6Mc2t7yniCQjVbkbNSYZ) – även från andra agenter (t.ex. ChatGPT). Saknar PDF:en annonsmapp: skapa `ads/NNN-…/` (nästa lediga nummer), för över manuset till README:n och skriv källan (PDF-namnet). Kontrollera manuset mot förbuden i `CLAUDE.md` innan rösten görs.
+- Utgå från ett godkänt manus (`CLAUDE.md`, *Godkännande och feedback*): en manus-PDF i `Manus/Godkända för produktion` (1HeGBk4xS0y-1Ff05G8QnLzsgEYiCSKNi) – även från andra agenter (t.ex. ChatGPT) – eller ett manus Avraz själv ber dig bygga. Saknar PDF:en annonsmapp: skapa `ads/NNN-…/` (nästa lediga nummer), för över manuset till README:n och skriv källan (PDF-namnet). Kontrollera manuset mot förbuden i `CLAUDE.md` innan rösten görs.
 
 ## 1. Hämta material
 - Variera materialet: `python3 tools/materialanvandning.py <sökord>` – välj hellre klipp som använts sällan och inte i de senaste annonserna.
@@ -45,6 +45,6 @@ Läs `brand/regler.md` §4, §6 och §7 och `tools/README.md`. Förbuden står i
 ## 6. Leverera
 - README i `ads/NNN-…/` (koncept, mallen ifylld, vad varje version ändrar) och en rad i annonsregistret i `results/logg.md`.
 - Git: arbeta på den angivna grenen, `git fetch origin main && git checkout -B <gren> origin/main` före ändringar; commit med attribution-raderna; push; skapa PR och slå ihop (merge) med `expectedHeadSha`; synka grenen mot main igen.
-- Ladda upp den godkända versionen till Drive `Annonser/Video` med `tools/drive_upload.py` (namn `produkt_vinkel.mp4`, se CLAUDE.md).
+- Ladda upp videon en gång till Drive `Video/UTKAST – dagliga Wear` med `tools/drive_upload.py` (namn `produkt_vinkel.mp4`, se CLAUDE.md) och skriv Drive-id:t i README:n. Avraz flyttar den till `PUBLICERADE` om han använder den (`CLAUDE.md`, *Godkännande och feedback*).
 - Skicka videon med `SendUserFile` (komprimera med crf 25 om filen är över ~30 MB).
 - Svara kort: tabell med tid · bild · röst, vad som ändrats, vad som saknas (klipp att filma), och PR-länken.
