@@ -2,6 +2,9 @@
 """Ladda upp filer till Google Drive via RESET:s Apps Script-webbapp (tools/drive-upload/).
 
     python3 tools/drive_upload.py <mapp-id> fil.mp4[=nytt-namn.mp4] [fil2 ...]
+    python3 tools/drive_upload.py --byt-namn <drive-id>=<nytt-namn.mp4> [...]
+
+--byt-namn byter bara namn på filer under "Annonser" i Drive (samma filändelse som förut).
 
 Webbappens länk läses från miljövariabeln DRIVE_UPLOAD_URL (eller filen ~/.reset_drive_upload_url).
 Webbappen öppnar en uppladdningssession i Drive; filen skickas sedan direkt till Drive i delar
@@ -54,10 +57,36 @@ def ladda_upp(url, mapp, sokvag, namn):
     sys.exit(f'{namn}: uppladdningen avslutades inte')
 
 
+def byt_namn(url, fil_id, namn):
+    r = requests.post(url, data=json.dumps({'action': 'rename', 'id': fil_id, 'name': namn}),
+                      headers={'Content-Type': 'application/json'}, timeout=120)
+    try:
+        svar = r.json()
+    except ValueError:
+        sys.exit(f'Oväntat svar från webbappen ({r.status_code}): {r.text[:300]}')
+    if not svar.get('ok'):
+        fel = svar.get('fel') or ''
+        if 'id och name' in fel or 'name, folder' in fel:
+            fel += ' – webbappen saknar namnbyte: publicera den nya Code.gs (se tools/drive-upload/README.md)'
+        print(f'✗ {fil_id}: {fel}')
+        return False
+    print(f'✓ {svar["gammalt"]}  →  {svar["nytt"]}')
+    return True
+
+
 def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
-    url, mapp = webbapp_url(), sys.argv[1]
+    url = webbapp_url()
+    if sys.argv[1] == '--byt-namn':
+        ok = True
+        for arg in sys.argv[2:]:
+            fil_id, _, namn = arg.partition('=')
+            if not namn:
+                sys.exit(f'Saknar nytt namn: {arg} (skriv <drive-id>=<nytt-namn>)')
+            ok = byt_namn(url, fil_id, namn) and ok
+        sys.exit(0 if ok else 1)
+    mapp = sys.argv[1]
     for arg in sys.argv[2:]:
         sokvag, _, namn = arg.partition('=')
         ladda_upp(url, mapp, sokvag, namn or os.path.basename(sokvag))
