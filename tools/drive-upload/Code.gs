@@ -6,10 +6,10 @@
  * själva filen direkt till Drive (full kvalitet, ingen storleksgräns här).
  *
  * Byta namn: Claude skickar {action: 'rename', id, name}. Skriptet byter BARA namn, och bara på
- * video-, bild- och ljudfiler under "Annonser". Filändelsen måste vara densamma som förut.
+ * video-, bild-, ljud- och PDF-filer under "Annonser". Filändelsen måste vara densamma som förut.
  *
- * Flytta: Claude skickar {action: 'move', id, folder}. Skriptet flyttar BARA video-, bild- och
- * ljudfiler som ligger under "Annonser" till en annan mapp under "Annonser".
+ * Flytta: Claude skickar {action: 'move', id, folder}. Skriptet flyttar BARA video-, bild-, ljud- och
+ * PDF-filer som ligger under "Annonser" till en annan mapp under "Annonser".
  *
  * Skriptet kan bara SKAPA, BYTA NAMN på och FLYTTA filer inom Annonser. Det kan inte läsa innehåll
  * eller ta bort något.
@@ -18,7 +18,7 @@
 
 // "Annonser" i Drive – bara den och dess undermappar tillåts.
 var ROT_MAPP = '1xx1STqRtDNsNWIx0NFc8Hm7k_QJdHo0a';
-var TILLATNA_TYPER = ['video/mp4', 'video/quicktime', 'image/jpeg', 'image/png', 'audio/mpeg'];
+var TILLATNA_TYPER = ['video/mp4', 'video/quicktime', 'image/jpeg', 'image/png', 'audio/mpeg', 'application/pdf'];
 var MAX_STORLEK = 500 * 1024 * 1024; // 500 MB
 
 function doPost(e) {

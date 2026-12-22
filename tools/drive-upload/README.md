@@ -18,7 +18,7 @@ Skriptet körs i Avraz Google-konto och kan **bara skapa filer och byta namn på
 
 Länken fungerar som en nyckel – lägg den inte i chatten eller i repot. Claude läser den från dokumentet via Drive-kopplingen.
 
-## Uppdatera till en ny version (t.ex. namnbyte, 2026-12-22)
+## Uppdatera till en ny version (senast 2026-12-22: PDF tillåts för manus)
 1. **script.google.com** → **RESET uppladdning**.
 2. Markera allt i `Code.gs`, ta bort det och klistra in nya [`Code.gs`](Code.gs). Tryck **Spara**.
 3. **Distribuera → Hantera distributioner** → pennan (Redigera) vid den befintliga distributionen → **Version: Ny version** → **Distribuera**.

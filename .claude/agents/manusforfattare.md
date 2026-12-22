@@ -32,7 +32,7 @@ Du får en produkt och kanske en vinkel eller ett tema. Saknas något väljer du
 
 ## Output – det här ska finnas när du är klar
 - `ads/NNN-kort-namn/` – nästa lediga nummer (`ls ads/`).
-- `ads/NNN-kort-namn/README.md` med:
+- `ads/NNN-kort-namn/README.md` – första raden `# NNN – Annonsens namn (PRODUKT, viral|varumärke)`, raden `**Produkt:** Reset Wear · …` – med:
   - **Annonsens namn**, produkt, målgrupp, vinkel, typ (viral eller varumärke)
   - mallen ifylld (belöning, förväntan, hook, delbarhet, förtroende, CTA)
   - varför just detta valdes (lärdomar, vad som inte är gjort), och vilka andra förslag du valde bort
@@ -40,10 +40,12 @@ Du får en produkt och kanske en vinkel eller ett tema. Saknas något väljer du
   - **ordlistan** (tid · röst · bild · text i bild)
   - antal ord och uppskattad videolängd
   - uppskattat betyg x/10 och vad som kunde höja det
+  - inläggstext (beskrivning till Reels/TikTok, se `bank.md`)
+- **Manus-PDF:en** – hela README:n som PDF i Drive `Annonser/Manus`: `python3 tools/manus_pdf.py ads/NNN-kort-namn --ladda-upp`. Det är den produktionen plockar från. Öppna PDF:en (eller en bild av sidorna) och kontrollera att allt kom med. Misslyckas uppladdningen: låt PDF:en ligga i annonsmappen och skriv det i sammanfattningen.
 - En ny rad i annonsregistret i `results/logg.md` med status **manus**.
 - I `brand/bank.md`: nya ingredienser i rätt avsnitt, och annonsens nummer under "Gjort i" för vinkeln/hooken som används.
 
-Generera ingen röst, bygg ingen video, ladda inte upp något till Drive, committa inte och öppna ingen PR – det gör den som startade dig.
+Generera ingen röst, bygg ingen video, ladda inte upp något annat än manus-PDF:en till Drive, committa inte och öppna ingen PR – det gör den som startade dig.
 
 ## Svar tillbaka
-Avsluta med en kort sammanfattning (max 8 rader): annonsens nummer och namn, produkt, vinkel, hooken ordagrant, antal ord och uppskattad längd, och betyg. Avraz godkänner manuset innan produktionen börjar.
+Avsluta med en kort sammanfattning (max 8 rader): annonsens nummer och namn, produkt, vinkel, hooken ordagrant, antal ord och uppskattad längd, betyg och PDF:ens Drive-länk. Avraz godkänner manuset innan produktionen börjar.
