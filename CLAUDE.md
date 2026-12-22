@@ -93,6 +93,7 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 - Ladda ner: `curl -sL -o fil "https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t"` (stora filer: hämta `uuid` ur HTML-svaret och lägg till `&uuid=`).
 - **Ladda upp till Drive:** `python3 tools/drive_upload.py <mapp-id> fil.mp4=produkt_vinkel.mp4` (t.ex. `wear_rädda-kavajen.mp4`). Färdiga videor → `Annonser/Video`. Länken läses från miljövariabeln `DRIVE_UPLOAD_URL` (finns i miljön `video-ads`), annars från `~/.reset_drive_upload_url`, som kan fyllas från Google-dokumentet **"RESET uppladdningslänk"**. Skriv aldrig ut länken i repot eller chatten. Inställning: `tools/drive-upload/README.md`.
 - **Byta namn i Drive:** `python3 tools/drive_upload.py --byt-namn <drive-id>=<nytt-namn.mp4>` – bara video, bild och ljud under `Annonser`, samma filändelse. (Drive-kopplingen kan inte byta namn på Avraz filer.) Klipp med dåliga namn döps om enligt `källa-ämne-vad-som-händer.mp4` när de katalogiseras.
+- **Flytta i Drive:** `python3 tools/drive_upload.py --flytta <mapp-id> <drive-id> [...]` – bara inom `Annonser`. Sortera ut `00 Inkorg` till ämnesmapparna när klippen katalogiseras.
 - Importera bara det som används; 1080×1920 H.264, bilder max 1920 px. Notera allt i `assets/KATALOG.md`.
 
 ## Pexels – sök och ladda ner själv (utan API-nyckel)

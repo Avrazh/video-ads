@@ -8,8 +8,11 @@
  * Byta namn: Claude skickar {action: 'rename', id, name}. Skriptet byter BARA namn, och bara på
  * video-, bild- och ljudfiler under "Annonser". Filändelsen måste vara densamma som förut.
  *
- * Skriptet kan bara SKAPA filer och BYTA NAMN på filer under Annonser. Det kan inte läsa innehåll,
- * flytta eller ta bort något.
+ * Flytta: Claude skickar {action: 'move', id, folder}. Skriptet flyttar BARA video-, bild- och
+ * ljudfiler som ligger under "Annonser" till en annan mapp under "Annonser".
+ *
+ * Skriptet kan bara SKAPA, BYTA NAMN på och FLYTTA filer inom Annonser. Det kan inte läsa innehåll
+ * eller ta bort något.
  * Stäng av: Distribuera → Hantera distributioner → Arkivera.
  */
 
@@ -22,6 +25,7 @@ function doPost(e) {
   try {
     var d = JSON.parse(e.postData.contents);
     if (d.action === 'rename') return bytNamn(d);
+    if (d.action === 'move') return flytta(d);
     if (!d.name || !d.folder || !d.mimeType || !d.size) return svar({ok: false, fel: 'name, folder, mimeType och size krävs'});
     if (TILLATNA_TYPER.indexOf(d.mimeType) < 0) return svar({ok: false, fel: 'filtypen är inte tillåten: ' + d.mimeType});
     if (d.size > MAX_STORLEK) return svar({ok: false, fel: 'filen är för stor'});
@@ -63,6 +67,20 @@ function bytNamn(d) {
   if (!foraldrar.some(underRot)) return svar({ok: false, fel: 'filen ligger inte under Annonser'});
   fil.setName(namn);
   return svar({ok: true, id: d.id, gammalt: gammalt, nytt: namn});
+}
+
+// Flyttar en fil under Annonser till en annan mapp under Annonser. Inget annat ändras.
+function flytta(d) {
+  if (!d.id || !d.folder) return svar({ok: false, fel: 'id och folder krävs'});
+  var fil = DriveApp.getFileById(d.id);
+  if (TILLATNA_TYPER.indexOf(fil.getMimeType()) < 0) return svar({ok: false, fel: 'filtypen får inte flyttas: ' + fil.getMimeType()});
+  var foraldrar = [], p = fil.getParents();
+  while (p.hasNext()) foraldrar.push(p.next().getId());
+  if (!foraldrar.some(underRot)) return svar({ok: false, fel: 'filen ligger inte under Annonser'});
+  if (!underRot(d.folder)) return svar({ok: false, fel: 'målmappen ligger inte under Annonser'});
+  var mapp = DriveApp.getFolderById(d.folder);
+  fil.moveTo(mapp);
+  return svar({ok: true, id: d.id, namn: fil.getName(), mapp: mapp.getName()});
 }
 
 function andelse(namn) {

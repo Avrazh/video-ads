@@ -31,8 +31,9 @@ Länken är densamma som förut, så inget behöver ändras i miljön.
 ```
 python3 tools/drive_upload.py <mapp-id> fil.mp4=nytt-namn.mp4 [fler filer …]
 python3 tools/drive_upload.py --byt-namn <drive-id>=nytt-namn.mp4 [fler …]
+python3 tools/drive_upload.py --flytta <mapp-id> <drive-id> [fler …]
 ```
-Namnbyte gäller bara video-, bild- och ljudfiler under Annonser, och filändelsen måste vara densamma.
+Namnbyte och flytt gäller bara video-, bild- och ljudfiler under Annonser. Vid namnbyte måste filändelsen vara densamma; vid flytt måste målmappen också ligga under Annonser.
 Länken läses från `DRIVE_UPLOAD_URL` eller `~/.reset_drive_upload_url` (Claude hämtar den ur dokumentet i början av sessionen).
 Nätverket i miljön behöver `script.google.com`, `script.googleusercontent.com` och `www.googleapis.com`.
 
