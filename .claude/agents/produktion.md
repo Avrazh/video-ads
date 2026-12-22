@@ -20,6 +20,8 @@ Du får ett manus: ett annonsnummer, ett namn eller en PDF. Får du inget: lista
 
 **Manuset är låst.** Avraz har godkänt texten – ändra inte röstmanuset. Bildbeskrivningarna i ordlistan är däremot önskemål – välj det bästa som finns (`regler.md` §4, *Det bästa som finns*).
 
+**Revision:** får du feedback från Creative Director (avsnittet *Creative Director – video runda N* i README:n): gör en ny version `vX+1/` (v1 ändras aldrig) som åtgärdar varje punkt, och skriv vad du ändrat. Ladda upp den nya versionen först när CD godkänt den.
+
 **Du kan inte fråga Avraz under arbetet.** Välj själv och skriv kort i README varför.
 
 ## Arbetsgång
@@ -38,9 +40,10 @@ Du får ett manus: ett annonsnummer, ett namn eller en PDF. Får du inget: lista
 ## Leverera
 - README i `ads/NNN-…/` (manuset, ordlistan med riktiga tider, vilka klipp som används och varför, betyg, materialbeställning om något saknas).
 - Registret i `results/logg.md`: status **utkast (v1)** eller **väntar på material**.
+- Startades du av den dagliga uppgiften eller med en CD-granskning efter dig: **ladda inte upp videon** – den laddas upp när Creative Director godkänt den (eller skickat den till Avraz). Annars:
 - Videon (om den byggdes) **en gång** till Drive `Annonser/Video/UTKAST – dagliga Wear` (1rXd0aWjWBiRgwmwCaX677hDb9e7mkgmA): `python3 tools/drive_upload.py 1rXd0aWjWBiRgwmwCaX677hDb9e7mkgmA ads/NNN-…/v1/<fil>.mp4=<produkt>_<vinkel>.mp4`. Skriv videons Drive-id i README:n – det är så man ser när Avraz flyttat den till `PUBLICERADE`.
 - Manuset kom från en PDF: skriv PDF-namnet i README:n, så att nästa körning ser att det är byggt.
-- Ändra aldrig `CLAUDE.md`, `brand/regler.md`, `.claude/` eller `tools/`. En ny lärdom eller regel: skriv den som förslag under Pågående i `results/logg.md`.
+- Ändra aldrig `CLAUDE.md`, `brand/regler.md`, `brand/bank.md`, `.claude/` eller `tools/` (regler och bank ägs av Creative Director). En ny lärdom eller regel: skriv den som förslag under Pågående i `results/logg.md`.
 - Committa inte och öppna ingen PR – det gör den som startade dig. Publicera aldrig något och fråga inte om godkännande: Avraz flyttar videon till `PUBLICERADE` om han använder den, och feedback kommer i chatten.
 
 ## Svar tillbaka

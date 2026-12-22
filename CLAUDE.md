@@ -20,7 +20,7 @@ Alla instruktioner står i fyra filer. Varje regel står bara på ett ställe.
 3. **Skapa konceptet** med mallen i `brand/regler.md` §2. Hooks och avslut hämtas ur banken som förslag. Kolla annonsregistret i `results/logg.md` så att samma kombination inte redan är gjord.
 4. **Skriv manuset** enligt `brand/regler.md` §3 och §6 och kontrollera mot förbuden nedan. Avraz godkänner manuset (se *Godkännande och feedback*).
 5. **Generera rösten** (först efter godkännandet) och **bygg** efter manuset och rösten: samla klipp, redigera, granska (`brand/regler.md` §4 och §7).
-6. **Logga:** en rad i annonsregistret i `results/logg.md`; en idé som blivit annons tas bort ur `bank.md`; nya lärdomar till `regler.md`, nya ingredienser till `bank.md`.
+6. **Logga:** en rad i annonsregistret i `results/logg.md`. Ändringar i `regler.md` och `bank.md` gör bara Creative Director (se nedan).
 
 Skills: `/manus` (steg 2–4), `/bygg` (steg 5–6, inklusive rösten), `/analysera` (betygsätt en video).
 
@@ -80,8 +80,10 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
    Steg röst → leverera görs av **`/bygg`** eller agenten **`produktion`** (`.claude/agents/produktion.md`), som tar ett godkänt manus hela vägen till ett videoutkast. Den bygger med det bästa material som finns (`regler.md` §4, *Det bästa som finns*); bara om inget rimligt finns stannar den med status *väntar på material* och en beställning – nästa körning fortsätter där den slutade.
 2. **Material:** sök först i biblioteket (`python3 tools/materialsok.py <ord> --ark ark.jpg` – synonymer och kontaktark) och Drive, sedan Pexels. Välj det bästa som finns enligt `regler.md` §4. Variera: `python3 tools/materialanvandning.py <sökord>` visar hur ofta och hur nyligen varje klipp använts – välj hellre det som använts sällan. Finns inget rimligt: lista det som saknas med en OpenArt-prompt till Avraz (9:16, minst 720p, 5–10 s, en händelse per klipp, lugn kamera, flaskan med tydlig RESET-etikett i startbilden, ingen text i bilden, 2–3 varianter per scen).
 3. **Bygg** (`/bygg`): klipp efter röstens fraser, texter ordagrant, slutbild.
-4. **Granska** (`/analysera`, `regler.md` §7): kontaktark, förbuden, ljud. Fel → tillbaka till steg 2 eller 3.
+4. **Granska** – agenten **`creative-director`** (`.claude/agents/creative-director.md`) granskar varje manus innan det laddas upp till `Manus` och varje video innan Avraz ser den: analysmallen (§7), förbuden, bild mot röst. Beslut: godkänt för Avraz, revision (till manusförfattaren eller produktionen, **max två rundor**) eller till Avraz. Feedbacken står i annonsens README.
 5. **Leverera som utkast:** PR mot main, video till Drive `Video/UTKAST – dagliga Wear`, rad i annonsregistret i `results/logg.md`. Publicera aldrig något själv.
+
+**Creative Director** – i chatten med Avraz arbetar du som Creative Director: granska, ge konkret och motiverad feedback, delegera arbetet till agenterna, och utveckla systemet. CD är den enda som ändrar `brand/regler.md` och `brand/bank.md`, och bara utifrån återkommande lärdomar (minst tre annonser, eller resultat i två perioder) – ett enstaka fall blir en *iakttagelse* i `results/logg.md`. Det Avraz säger om smak och riktning är undantaget: det förs in direkt. CD skriver aldrig om manus och redigerar aldrig video.
 
 **Godkännande och feedback** – Avraz godkänner genom att flytta filer i Drive. Fråga honom aldrig om godkännande.
 - **Manus:** godkänt när manus-PDF:en ligger i `Manus/Godkända för produktion` (1HeGBk4xS0y-1Ff05G8QnLzsgEYiCSKNi). Produktionen bygger de manus i mappen som inte är byggda än (README:n eller registret nämner PDF-namnet). Manus som ligger kvar i `Manus` är inte godkända – bygg dem inte.

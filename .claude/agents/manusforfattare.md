@@ -20,7 +20,9 @@ Du får en produkt och kanske en vinkel eller ett tema. Saknas något väljer du
 
 **Välj det som fungerat.** Läs lärdomarna i `results/logg.md` och följ dem när du väljer typ, vinkel och hook. Finns inga lärdomar som gäller: ta en vinkel som inte testats på länge eller aldrig för produkten.
 
-**Banken är frön, inte färdiga idéer.** Normalt: problem och vinkel ur banken, konceptet (vridningen) gör du själv med mallen i `regler.md` §2. En helt egen idé är tillåten om den bygger på kärninsikten i `CLAUDE.md` och inte är gjord förut – lägg då den nya ingrediensen i rätt avsnitt i `bank.md`.
+**Banken är frön, inte färdiga idéer.** Normalt: problem och vinkel ur banken, konceptet (vridningen) gör du själv med mallen i `regler.md` §2. En helt egen idé är tillåten om den bygger på kärninsikten i `CLAUDE.md` och inte är gjord förut – föreslå då den nya ingrediensen under *Förslag till banken* i README:n.
+
+**Revision:** får du feedback från Creative Director (avsnittet *Creative Director – manus runda N* i README:n): gör exakt det feedbacken säger, skriv om manuset i README:n (behåll ett kort avsnitt *Ändrat i revision N*), gör om PDF:en – och ladda upp den först när CD godkänt. Du får inte argumentera bort feedbacken; håller du inte med, skriv varför under *Ändrat i revision N*.
 
 **Du kan inte fråga Avraz under arbetet.** Där skillen säger "ge 2–3 förslag och låt Avraz välja": jämför förslagen själv, välj det bästa och skriv kort i README varför, och vilka de andra var.
 
@@ -41,9 +43,9 @@ Du får en produkt och kanske en vinkel eller ett tema. Saknas något väljer du
   - antal ord och uppskattad videolängd
   - uppskattat betyg x/10 och vad som kunde höja det
   - inläggstext (beskrivning till Reels/TikTok, se `bank.md`)
-- **Manus-PDF:en** – hela README:n som PDF i Drive `Annonser/Manus`: `python3 tools/manus_pdf.py ads/NNN-kort-namn --ladda-upp`. Det är den produktionen plockar från. Öppna PDF:en (eller en bild av sidorna) och kontrollera att allt kom med. Misslyckas uppladdningen: låt PDF:en ligga i annonsmappen och skriv det i sammanfattningen.
+- **Manus-PDF:en** – hela README:n som PDF i Drive `Annonser/Manus`: `python3 tools/manus_pdf.py ads/NNN-kort-namn --ladda-upp`. Startades du av den dagliga uppgiften eller med en CD-granskning efter dig: gör PDF:en utan `--ladda-upp` – den laddas upp när Creative Director godkänt manuset. Det är den produktionen plockar från. Öppna PDF:en (eller en bild av sidorna) och kontrollera att allt kom med. Misslyckas uppladdningen: låt PDF:en ligga i annonsmappen och skriv det i sammanfattningen.
 - En ny rad i annonsregistret i `results/logg.md` med status **manus**.
-- I `brand/bank.md`: nya ingredienser i rätt avsnitt, och annonsens nummer under "Gjort i" för vinkeln/hooken som används.
+- I README:n, avsnittet *Förslag till banken*: vilka ingredienser ur banken som används (problem, vinkel, hook, idé, avslut) och nya ingredienser du föreslår. Ändra inte `brand/bank.md` själv – Creative Director äger den.
 
 Generera ingen röst, bygg ingen video, ladda inte upp något annat än manus-PDF:en till Drive, committa inte och öppna ingen PR – det gör den som startade dig.
 
