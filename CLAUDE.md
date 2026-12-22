@@ -34,7 +34,7 @@ Skills: `/manus` (steg 2–4), `/bygg` (steg 5–6, inklusive rösten), `/analys
 |---|---|---|---|---|
 | WEAR | 100 ml | Fresh Laundry | Jackor, kavajer, jeans, stickat, ull | 249 kr (säljs bäst ensam) |
 | MOVE | 100 ml | Ginger Sandalwood | Skor, träningskläder, gymväskor, kepsar | i paket |
-| HOME | 200 ml | Fresh Cucumber | Soffor, kuddar, gardiner | 249 kr |
+| HOME | 100 ml | Fresh Cucumber | Soffor, kuddar, gardiner | 249 kr |
 | NIGHT | 100 ml | Lavendel (sedan nov 2026) | Lakan, örngott, linne – **ingen luktborttagning** | i paket |
 
 Paket (oklart vilka priser som gäller – fråga Avraz innan pris används någonstans): 2-pack Move+Wear 299 kr · 3-pack 449/399 kr · 4-pack 599/549 kr. I video: bara "Spara upp till 45 % med paket" – aldrig kronor.
