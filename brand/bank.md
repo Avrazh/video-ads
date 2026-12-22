@@ -21,6 +21,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Söndagen går åt till tvätt, tvättiden styr veckan | Wear | "Jag hinner inte – tvättstugan igen…" | 022 |
 | Från gymmet direkt till jobbet eller mötet | Move/Wear | "Märker de att jag kommer från gymmet?" | |
 | Resa med handbagage – för få plagg, för många dagar | Wear | "Jag har bara två tröjor med mig." | |
+| Fina plagget åker i maskinen av ren vana fast det bara burits några timmar | Wear | "Jag borde tvätta… men den är ju inte smutsig." | 036 |
 | Skorna luktar, man vågar inte ta av dem inför andra | Move | "Luktar jag? Märker de det?" | 003, 017, 024, 033 |
 | Gymväskan från i går | Move | "Jag vill inte öppna den." | 007 |
 | Barnens fotbollsskor och kläder i hallen | Move | "Hela hallen luktar träning." | 009 |
@@ -34,7 +35,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Vinkel | Kärnan | Exempel | Gjort i |
 |---|---|---|---|
 | Deodorant för kläderna | Positioneringen – aha-ögonblicket. **Säljer bäst enligt Meta** (en produkt, konkreta plagg, tre steg) | "Du använder deo. Varför inte på kläderna?" | Wear Deodorant (extern), 028 |
-| Inte smutsigt – luktar bara | Kärnidén: du tvättar i onödan | "Dina jeans är inte smutsiga." | 006, 027 |
+| Inte smutsigt – luktar bara | Kärnidén: du tvättar i onödan | "Dina jeans är inte smutsiga." | 006, 027, 036 |
 | Det man inte kan tvätta | Kavajen, ullen, kappan, soffan – tvätt är inget alternativ | "Här är plaggen nästan ingen tvättar." | 026, 028 |
 | Huskur-myten | Det folk gör i dag fungerar dåligt | Bikarbonat, jeans i frysen, lök, banan | 003, 024 |
 | Pengar | Varje tvätt kostar el, vatten och tvättmedel | "Du tvättar bort pengar." | 001 |
@@ -83,7 +84,7 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 - "När tvättade du din kavaj senast?"
 - "Tvättar du din jacka? Inte jag heller." (`ai-hook-tvattar-du-din-jacka.jpg`)
 - "Tvättar du dina jeans? Men de måste fortfarande kännas fräscha." (`ai-hook-tvattar-du-din-jeans.jpg`)
-- "Varför tvättar jag ens den här?" (favoriten – vid tvättmaskinen, blick in i kameran)
+- "Varför tvättar jag ens den här?" (favoriten – vid tvättmaskinen, blick in i kameran; används i 036)
 - "Gäster om tio minuter?" (`ai-home-gaster-om-5-minuter.jpg`)
 - "Du använder deo. Varför inte på kläderna?"
 - "Har någon hittat ett enklare sätt?" (efter det jobbiga gamla sättet – svaret i slutet)
@@ -141,7 +142,6 @@ Mönster hos andra varumärken: 4 av 6 är en person som pratar i bild med produ
 ### Idéer som inte är gjorda
 | Idé | Produkt | Kärnan | Format / att tänka på |
 |---|---|---|---|
-| **"Varför tvättar jag ens den här?"** (favorit) | Wear | Han luktar på t-shirten vid tvättmaskinen och tvekar. Belöning: aha + tips (spraya och häng). Delning: "Tagga någon som tvättar allt efter en gång." Förtroende: någon annan luktar och blir förvånad. | Person i bild |
 | **"Jag har slutat tvätta de flesta av mina kläder"** | Wear | Grundaren provocerar → debatt. Landa ärligt: Reset ersätter inte tvätt. | Grundaren |
 | **Hoodie-experimentet** | Wear/Move | "Samma hoodie i tre dagar" – dag 1, 2, 3 → blindtest där en vän luktar på två hoodies och väljer. Tre dagar, inte sju. | Person i bild |
 | **Paret som bråkar om hoodien** | Wear | "Den ska tvättas." – "Den är ju helt fin!" → den skeptiska luktar och ger sig. Båda får rätt. | Sketch, samtycke från alla |
@@ -170,7 +170,7 @@ Mönster hos andra varumärken: 4 av 6 är en person som pratar i bild med produ
 - "Tagga din klockan tre-kompis." (019)
 - "Tagga hanen i ditt hem!" (016)
 - "Tagga den som har löparskorna i hallen." (033)
-- "Tagga någon som tvättar allt efter en gång."
+- "Tagga någon som tvättar allt efter en gång." (036)
 - "Skicka till den som aldrig har tvättat sin vinterjacka." (026)
 - "Skicka till någon som har ärvt en kappa." (031)
 - "Skicka till någon som har mormors ulltröja." (018)

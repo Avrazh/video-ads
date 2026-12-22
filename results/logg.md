@@ -5,7 +5,7 @@ Senast uppdaterad 2026-12-22.
 
 ## Pågående och öppna uppgifter
 - **Daglig Wear-video** (schemalagd uppgift `trig_012y5c3xHS4RDFNx3AxmmaNS`, Sonnet 5.5, varje dag kl. 08.00). Utkasten hamnar i Drive `Annonser/Video/UTKAST – dagliga Wear` (1rXd0aWjWBiRgwmwCaX677hDb9e7mkgmA) och får en rad i registret. Granska de första videorna och justera instruktionen efter Avraz feedback.
-- **Agenten `manusforfattare` testad 2026-12-22** (PR #159). Testmanuset (Wear, "Deo varje morgon") togs bort på Avraz begäran. Ett nytt Wear-manus görs senare. Ändrat efter testet: ingen röst före Avraz godkännande och inget materialsök i manussteget (`regler.md` §6, agentfilen, `/manus`, `/bygg`).
+- **Agenten `manusforfattare` testad 2026-12-22** (PR #159). Testmanuset (Wear, "Deo varje morgon") togs bort på Avraz begäran. Nytt Wear-manus: 036 "Varför tvättar jag ens den här?" (status manus, väntar på Avraz godkännande). Ändrat efter testet: ingen röst före Avraz godkännande och inget materialsök i manussteget (`regler.md` §6, agentfilen, `/manus`, `/bygg`).
 - **stable-ts saknades i miljön** (2026-12-22). Startskriptet installerade torch med CUDA (3–4 GB) och den raden gick inte igenom. Lagat: torch installeras nu som CPU-version från download.pytorch.org (tillåten i miljön), med ett nytt försök och en varning. Testat i en ren venv med tal-till-text på en ElevenLabs-fras. Kontrollera i nästa nya session att `import stable_whisper` fungerar.
 - **033 v4:** visa en riktig gymväska när rösten säger "gymväskan" (Carolina 4–6 s, eller Pexels: duffle bag/sports bag). Gör "Svett" och "Låt torka" tydligare.
 - **034:** saknar en riktig kavaj vid julbordet och en tydlig luktgrimas. OpenArt: "Man i mörk kavaj sitter vid dukat julbord med ljus, luktar på kavajärmen och grimaserar lätt, 9:16, lugn kamera, ingen text." Rösten är inte kontrollerad med tal-till-text.
@@ -58,6 +58,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 033 | 2026-12-21 | Move | Tyst montage för löpare | "Lukta aldrig på dina löparskor." | v3, v4 öppen | ? | ? |
 | 034 | 2026-12-21 | Wear | Julbordet i kavajen (daglig) | "Varför luktar kavajen julbord dagen efter?" | utkast (v1) | – | – |
 | 035 | 2026-12-22 | Wear | Erkännandet – vi sniffar alla på kläderna (daglig) | "Du sniffar på kläderna innan du tar på dig dem. Vi vet." | utkast (v1) | – | – |
+| 036 | 2026-12-22 | Wear | Varför tvättar jag ens den här? – ulltröjan vid maskinen, tre steg (manusagenten) | "Varför tvättar jag ens den här?" | manus | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |

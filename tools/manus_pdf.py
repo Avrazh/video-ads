@@ -100,7 +100,7 @@ def main():
     filnamn = f'{arg.datum}_RESET-{produkt}_{filtitel}_{arg.version}.pdf'
     ut = os.path.join(mapp, filnamn)
 
-    kropp = subprocess.run(['pandoc', '-f', 'gfm', '-t', 'html5'], input=text, capture_output=True,
+    kropp = subprocess.run(['pandoc', '-f', 'gfm+hard_line_breaks', '-t', 'html5'], input=text, capture_output=True,
                            text=True, check=True).stdout
     sida = f"""<!doctype html><html lang="sv"><head><meta charset="utf-8"><style>{CSS}</style></head><body>
 <div class="topp"><span class="logga">RESET</span>
