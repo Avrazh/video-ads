@@ -270,4 +270,4 @@ Avraz har lagt nya klipp i `00 Inkorg` som kan passa bättre och vill ha en v3. 
 
 ## Kontroll v3 (förbuden, `CLAUDE.md`)
 - Text ordagrant mot rösten ✔ (jämförd ord för ord med röstmanuset; "Beställ Reset Wear idag." hörs över slutbilden, som i v2) · ingen flaska före "Två" (10,9 s) ✔ · effektmeningen och "doftar som nytvättat" ✔ · inga kronor, inga hälsopåståenden ✔ · säkra ytor ✔ (kontrollerat med röda marginaler)
-- Rättigheter: Pexels 5866485 ✔. `uhd_25fps.mp4` kommer från Avraz inkorg; **Pexels-id är okänt**, så licensen är inte kontrollerad mot källan.
+- Rättigheter: Pexels 5866485 ✔. `uhd_25fps.mp4` kommer från Avraz inkorg; från Pexels enligt Avraz (2026-12-22), id okänt ✔

@@ -253,7 +253,7 @@ Mappar: 02 Huskurer och myter, 03 Tvätt, 05 Kläder, 06 Träning och skor, 07 S
 | `stock-hund-vilar-huvudet-pa-soffan.mp4` | 08 | Pexels 19892886. Shiba vilar huvudet på soffkudde | 1080×1920, 17.7 s | – | 1Y5MYBi6yCyLdoupqrkTblKHs6nUvAFks |
 | `ai-home-kvinna-visar-sprayflaska-i-soffan.mp4` | 08 | AI (OpenArt). Kvinna i soffan visar sprayflaskan i selfie och sprayar. 720p | 720×1280, 7.0 s | – | 1OnfEsXwKZpbqBiL0WiOinXl4vfQUshIl |
 | `stock-middag-vanner-man-stickad-troja-ler.mp4` | 08 | Pexels 5866485. Middag hemma, man i stickad tröja, vänner ler | 1080×1920, 12.1 s | ja | 1xZ7s-stpkT1LHaajr8reLK-q1Kia7ExL |
-| `stock-vanner-60-plus-skrattar-at-mobil.mp4` | 11 | Pexels-id okänt (hette `uhd_25fps.mp4`). Gäng i 60-årsåldern skrattar åt en mobil | 1440×2560, 13.9 s | ja | 1kEMLlzYcy-weAuLopOgQ0utYNh0gjrwG |
+| `stock-vanner-60-plus-skrattar-at-mobil.mp4` | 11 | Pexels (bekräftat av Avraz 2026-12-22), id okänt (hette `uhd_25fps.mp4`). Gäng i 60-årsåldern skrattar åt en mobil | 1440×2560, 13.9 s | ja | 1kEMLlzYcy-weAuLopOgQ0utYNh0gjrwG |
 | `ai-home-hand-sprayar-soffkudde.mp4` | 08 | AI (för annons 005). Hand sprayar beige soffkudde. 720p | 720×1280, 6.0 s | – | 1KF30dRN4pfPSGVTN1JvfruzbKaFm1mm7 |
 | `stock-hund-vit-vilar-i-soffan.mp4` | 08 | Pexels 12024917. Vit hund vilar på grön filt i soffan | 1080×1920, 25.2 s | – | 1uqr91iaw-UtVFTHTWVuoQTJzoeYTd3DD |
 | `stock-kvinna-havsbris-blatt.mp4` | 13 | Pexels 7041996. Kvinna i vit jacka vid havet, håret blåser | 2160×3840, 14.1 s | ja | 1c9-8Se4J6gIMN9DE59dlVlBHL0tnfmo8 |
@@ -552,7 +552,7 @@ Avraz skickade dem till 036 (beställning D och E). 1080×1920, utan ljud.
 | `stock-tvatt-hander-lagger-in-klader-stanger-luckan.mp4` | Närbild på trumman: händer lägger in mörk tvätt (0–2,5), luckan stängs (3–4,5). Beskuren ur liggande 720p, 25 fps, 4,5 s | Pexels 4440711 (Drive 1LuMp0K_XFWUVrLwXf0TrEpJ2Np8SUxLF) |
 | `stock-middag-par-levande-ljus-ler.mp4` | Middag hemma i juletid: man ca 30 i glasögon skrattar mot sin partner (syns inte i beskärningen) över dukat bord med röda levande ljus och karaff. Beskuren ur liggande 4K (vänstra delen), 25 fps, 8 s. Importerad av produktionen till 036 v2 | Pexels 6270174 |
 | `stock-middag-vanner-man-stickad-troja-ler.mp4` | Middag hemma en kväll (ljusslinga, juligt): man ca 30 i stickad mönstrad tröja snett bakifrån till höger, kvinna bredvid ler mot honom (0–1,5 s), kvinna i svart serverar bröd och ler, man i glasögon till vänster. Hela bilden – beskär `720:1280:360:440` för tröjan. 25 fps, utdrag 0–8 s. 036 v3 | Pexels 5866485 (Drive 1xZ7s-stpkT1LHaajr8reLK-q1Kia7ExL) |
-| `stock-vanner-60-plus-skrattar-at-mobil.mp4` | Gäng i 60-årsåldern skrattar åt något på en mobil: kvinna i glasögon håller handen för munnen (0–0,4 s) och skrattar, man i röd tröja, blå mobil till höger (0–3 s); sedan panorering till man i ockrakavaj. 25 fps, utdrag 0–8 s. 036 v3 | Pexels-id okänt, filen hette `uhd_25fps.mp4` (Drive 1kEMLlzYcy-weAuLopOgQ0utYNh0gjrwG) |
+| `stock-vanner-60-plus-skrattar-at-mobil.mp4` | Gäng i 60-årsåldern skrattar åt något på en mobil: kvinna i glasögon håller handen för munnen (0–0,4 s) och skrattar, man i röd tröja, blå mobil till höger (0–3 s); sedan panorering till man i ockrakavaj. 25 fps, utdrag 0–8 s. 036 v3 | Pexels (bekräftat av Avraz 2026-12-22), id okänt, filen hette `uhd_25fps.mp4` (Drive 1kEMLlzYcy-weAuLopOgQ0utYNh0gjrwG) |
 
 ### Pexels – MOVE sport och skor (annons 033, 2026-12-21)
 Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.
