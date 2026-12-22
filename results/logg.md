@@ -6,7 +6,8 @@ Senast uppdaterad 2026-12-22.
 ## Pågående och öppna uppgifter
 - **Materialval** (2026-12-22, `regler.md` §4 *Det bästa som finns*): produktionen bygger med bästa tillgängliga klipp (exakt → samma handling med annan person/plagg → samma känsla) och stannar bara om inget rimligt finns. Ny sökning `tools/materialsok.py` med synonymer och kontaktark. Orsak: i 036 fanns A och B redan i biblioteket men ratades som fel person/plagg.
 - **Röstbanken** (2026-12-22, `regler.md` §6): sex svenska röster (Peter, Magnus, Max, Evelina, Malin, Elin). Manusförfattaren väljer röst per manus och varierar. Robert och Elias borttagna – de uttalade "Reset" fel. Prov i Drive `12 Röster` (`röstprov-<namn>.mp3`).
-- **Daglig uppgift** (schemalagd uppgift `trig_012y5c3xHS4RDFNx3AxmmaNS`, Sonnet 5.5, varje dag kl. 08.00; ändrad 2026-12-22). (1) Uppdaterar registret från Drive: videor i `PUBLICERADE` → status publicerad. (2) Kör agenten `produktion` på ett godkänt manus i `Manus/Godkända för produktion` som inte är byggt. (3) Kör agenten `manusforfattare` för ett nytt Wear-manus (PDF i `Manus`). Slår ihop sin PR så att nästa körning ser registret, men ändrar aldrig `CLAUDE.md`, `regler.md`, `.claude/` eller `tools/` – regelförslag hamnar här under Pågående. Godkännande sker i Drive, feedback i chatten (`CLAUDE.md`, *Godkännande och feedback*).
+- **Daglig uppgift** (schemalagd uppgift `trig_012y5c3xHS4RDFNx3AxmmaNS`, Sonnet 5.5, varje dag kl. 08.00; ändrad 2026-12-22). (1) Status från `PUBLICERADE`. (2) `produktion` bygger ett godkänt manus från `Manus/Godkända för produktion`. (3) `manusforfattare` skriver ett nytt Wear-manus. Både video och manus granskas av `creative-director` före leverans – högst två revisionsrundor, sedan till Avraz. (4) Måndagar: CD:s veckogenomgång av resultat, iakttagelser, regler och bank. Slår ihop sin PR; bara CD ändrar `regler.md` och `bank.md`, ingen ändrar `CLAUDE.md`, `.claude/` eller `tools/`.
+- **Creative Director** (agent `creative-director`, skapad 2026-12-22, inte testad än): granskar, delegerar och utvecklar systemet enligt Avraz arbetsprinciper – max två revisionsrundor, konkret och motiverad feedback, regler bara av återkommande lärdomar (iakttagelser i avsnitt 2).
 - **Agenten `produktion` skapad 2026-12-22** och testad samma dag på 036 (se nedan): godkänt manus → röst, material (varierat med `tools/materialanvandning.py`), bygge, granskning → videoutkast. Efter testet fick den verktyget WebSearch, så att den kan söka på Pexels (förslaget kom från agenten). Bygget testat på 036 samma dag.
 - **036 utkast (v1) klart** (produktionsagenten 2026-12-22): byggt med Avraz klipp A, B, D, E (C behövdes inte – löst med slutet av A). 30,8 s, betyg 6/10, på Drive `UTKAST – dagliga Wear` (`wear_varfor-tvattar-jag-ens.mp4`, 1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5). Väntar på Avraz godkännande. Förbättringar: hook med ansikte (mannen luktar på kavajen och tittar in i kameran), middag 45–65 med levande ljus i stället för det unga paret, smutsiga kläder i E.
 - **Förslag (produktionsagenten):** (1) Hyperframes höjde ljudet från −16 till −13,3 LUFS i 036 – mät alltid den färdiga filen och normalisera efteråt (`ffmpeg -c:v copy -af loudnorm=I=-15`), eller sänk `loudnorm` i make.py till ca −18. (2) Kolla `md5sum` mot `assets/video/footage/` innan ett klipp från Drive importeras – A till 036 fanns redan under ett annat namn. (3) Agenten `produktion` är nu testad hela vägen (röst → material → bygge → Drive).
@@ -86,6 +87,15 @@ Det vi vet nu. Varje punkt säger vilka resultat den bygger på. Lärdomar som g
 - **CPM är mycket hög** (ca 500–780 kr, normalt 60–150) → bredda målgruppen. (båda perioderna)
 - **Kassan blev bättre:** 9 % av kundvagnarna blev köp 13–19 nov, 44 % 16–29 nov.
 - **Ungefär hälften av länkklicken når inte landningssidan** → kolla laddtiden i mobilen. (16–29 nov: 330 klick → 168 visningar)
+
+### Iakttagelser (Creative Director)
+Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre annonser eller i resultat från två perioder (`.claude/agents/creative-director.md`).
+
+| Iakttagelse | Annonser | Status |
+|---|---|---|
+| Personen eller plagget byter mellan scenerna, så "jag"-berättelsen bär inte hela vägen | 036 | 1 av 3 |
+| En bild säger emot rösten (grimas på "fräschar upp", ungt par utomhus på "middagen") | 036 | 1 av 3 |
+| Manuset kräver material som inte finns (samma man i flera scener, ålder, plagg) | 036 | 1 av 3 – delvis åtgärdat med *måste/gärna* (§4) |
 
 **Nästa test:** ABO, lika budget per annons (~50 kr/dag i 3–4 dagar, ~1 000 exponeringar var): E01, T01, 018, 026, 019, 027. Bredare målgrupp.
 
