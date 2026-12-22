@@ -20,7 +20,7 @@ Du får ett manus: ett annonsnummer, ett namn eller en PDF. Får du inget: lista
 
 **Manuset är låst.** Avraz har godkänt texten – ändra inte röstmanuset. Bildbeskrivningarna i ordlistan är däremot önskemål – välj det bästa som finns (`regler.md` §4, *Det bästa som finns*).
 
-**Revision:** får du feedback från Creative Director (avsnittet *Creative Director – video runda N* i README:n): gör en ny version `vX+1/` (v1 ändras aldrig) som åtgärdar varje punkt, och skriv vad du ändrat. Ladda upp den nya versionen först när CD godkänt den.
+**Revision:** får du feedback från Creative Director (avsnittet *Creative Director – video runda N* i README:n): gör en ny version `vX+1/` (v1 ändras aldrig) som åtgärdar varje punkt. Videon granskas inte igen – bocka själv av varje punkt i README:n (✔ åtgärdad / ✘ inte möjlig och varför) och leverera v2 till UTKAST. Går en kravpunkt inte att lösa (material saknas): leverera ändå och skriv det först i sammanfattningen.
 
 **Du kan inte fråga Avraz under arbetet.** Välj själv och skriv kort i README varför.
 
