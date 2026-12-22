@@ -5,6 +5,7 @@ Senast uppdaterad 2026-12-22.
 
 ## Pågående och öppna uppgifter
 - **Dagligt Wear-manus** (schemalagd uppgift `trig_012y5c3xHS4RDFNx3AxmmaNS`, Sonnet 5.5, varje dag kl. 08.00; ändrad 2026-12-22 från daglig video). Startar agenten `manusforfattare`: manus i `ads/NNN-…/`, rad med status manus i registret och manus-PDF i Drive `Annonser/Manus`. Ingen röst eller video förrän Avraz godkänt manuset. PR:en slås ihop direkt så att nästa körning ser registret, men ändrar aldrig `CLAUDE.md`, `regler.md`, `.claude/` eller `tools/` – regelförslag hamnar här under Pågående.
+- **Agenten `produktion` skapad 2026-12-22**, inte testad än: godkänt manus → röst, material (varierat med `tools/materialanvandning.py`), bygge, granskning → videoutkast. Testa på första godkända manuset.
 - **Agenten `manusforfattare` testad 2026-12-22** (PR #159). Testmanuset (Wear, "Deo varje morgon") togs bort på Avraz begäran. Nytt Wear-manus: 036 "Varför tvättar jag ens den här?" (status manus, väntar på Avraz godkännande). Ändrat efter testet: ingen röst före Avraz godkännande och inget materialsök i manussteget (`regler.md` §6, agentfilen, `/manus`, `/bygg`).
 - **stable-ts saknades i miljön** (2026-12-22). Startskriptet installerade torch med CUDA (3–4 GB) och den raden gick inte igenom. Lagat: torch installeras nu som CPU-version från download.pytorch.org (tillåten i miljön), med ett nytt försök och en varning. Testat i en ren venv med tal-till-text på en ElevenLabs-fras. Kontrollera i nästa nya session att `import stable_whisper` fungerar.
 - **033 v4:** visa en riktig gymväska när rösten säger "gymväskan" (Carolina 4–6 s, eller Pexels: duffle bag/sports bag). Gör "Svett" och "Låt torka" tydligare.
@@ -19,7 +20,7 @@ Senast uppdaterad 2026-12-22.
 ## 1. Annonsregister
 En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/NNN-…/README.md`.
 **ID:** `001`–`999` = våra egna (i `ads/`) · `T01…` = Trybe-kreatörer · `E01…` = andra annonser i Meta (inte byggda i repot).
-**Status:** manus · utkast · klar · publicerad · pausad. **Distribution:** organisk · betald (Meta-namn inom parentes) · ? = inte känt.
+**Status:** manus · manus (godkänt) · väntar på material · utkast · klar · publicerad · pausad. **Distribution:** organisk · betald (Meta-namn inom parentes) · ? = inte känt.
 
 | ID | Datum | Produkt | Koncept | Hook | Status | Plattform | Distribution |
 |---|---|---|---|---|---|---|---|
