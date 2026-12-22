@@ -3,10 +3,10 @@
 Banken ger **ingredienser**, inte färdiga videor. Så används den:
 1. **Välj ingredienser här:** ett problem (1), en vinkel (2) och en idé eller ett format (4).
 2. **Skapa konceptet med mallen i `regler.md` §2** (belöning → förväntan → hook → delbarhet → förtroende → CTA). Hämta hooks (3) och avslut (5) härifrån som förslag när mallen kommer till de stegen.
-3. **Kolla annonslistan** i `results/logg.md` så att samma kombination inte redan är gjord.
+3. **Kolla annonsregistret** i `results/logg.md` så att samma kombination inte redan är gjord.
 4. **Skriv manuset** enligt `regler.md` §3 och §6.
 
-Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir annonser tas bort ur avsnitt 4** – de finns sedan i annonslistan. Sök i filen med `grep`, läs inte hela. Trybes vinklar till kreatörer (V01–V16) står separat i `brand/trybe/vinklar.md`.
+Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir annonser tas bort ur avsnitt 4** – de finns sedan i annonsregistret. Sök i filen med `grep`, läs inte hela. Trybes vinklar till kreatörer (V01–V16) står separat i `brand/trybe/vinklar.md`.
 
 ## 1. Problem – situationer kunden känner igen
 | Problem | Produkt | Inre mening (det tittaren tänker) | Gjort i |

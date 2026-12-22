@@ -8,7 +8,7 @@ Här tar vi fram videoannonser för RESET (resetlabs.se) tillsammans med Claude.
 | `CLAUDE.md` | Vad RESET är, alla förbud och påståenden, arbetsflödet, Drive, Pexels och teknik |
 | `brand/regler.md` | Hur man gör en bra video: mallen, manusregler, röstmanus, klippregler, analysmallen |
 | `brand/bank.md` | Idéer, hooks, vinklar och beskrivningstexter |
-| `results/logg.md` | Pågående uppgifter, annonslistan, dagliga Wear-loggen, resultat och lärdomar |
+| `results/logg.md` | Pågående uppgifter, annonsregistret, resultat och lärdomar |
 
 ## Övrigt i repot
 ```

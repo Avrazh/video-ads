@@ -5,7 +5,7 @@ description: Skriv en ny RESET-videoidé och ElevenLabs-manus enligt vår mall (
 
 # /manus – från idé till ElevenLabs-text
 
-Läs `brand/regler.md` (hela). Förbuden står i `CLAUDE.md`. Välj ingredienser i `brand/bank.md` (problem, vinkel, idé eller format; hooks och avslut som förslag) och kolla annonslistan i `results/logg.md` så att kombinationen inte redan är gjord. Svara på svenska, kort.
+Läs `brand/regler.md` (hela). Förbuden står i `CLAUDE.md`. Välj ingredienser i `brand/bank.md` (problem, vinkel, idé eller format; hooks och avslut som förslag) och kolla annonsregistret i `results/logg.md` så att kombinationen inte redan är gjord. Svara på svenska, kort.
 
 ## Steg
 0. **Bestäm typ** (`regler.md` §1b): *viral* (hela mallen) eller *varumärke/flöde* (ren och snygg – hoppa över krav på hook/belöning/delning, men följ förbuden). Fråga Avraz om det är oklart.

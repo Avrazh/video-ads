@@ -10,17 +10,17 @@ Alla instruktioner står i fyra filer. Varje regel står bara på ett ställe.
 | `CLAUDE.md` (den här) | Vad RESET är, alla förbud och påståenden, arbetsflödet, Drive, Pexels och teknik | Alltid – laddas automatiskt |
 | `brand/regler.md` | Hur man gör en bra video: mallen, manusregler, röstmanus, klippregler, analysmallen | När en video ska skrivas, byggas eller analyseras |
 | `brand/bank.md` | Byggklossar: problem, vinklar, fakta, hooks, idéer och format, avslut, beskrivningstexter | Sök i den (`grep`) när du väljer ingredienser |
-| `results/logg.md` | Pågående uppgifter, **annonslistan** (allt som är gjort), dagliga Wear-loggen, Meta-resultat och lärdomar | I början av varje session och när något levereras |
+| `results/logg.md` | Pågående uppgifter, **annonsregistret** (allt som är gjort), resultat och lärdomar | I början av varje session och när något levereras |
 
 Övrigt är inte instruktioner: `brand/trybe/` (brief och vinklar som skickas till kreatörer), `assets/KATALOG.md` (materiallista – sök i den), `ads/NNN-…/README.md` (dokumentation per annons – läs bara den annons du arbetar med), `tools/README.md` (formatet för `ad.yaml`).
 
 ## Flödet
 1. **Vet vad RESET är** – den här filen.
 2. **Välj ingredienser** ur `brand/bank.md`: problem, vinkel, idé eller format.
-3. **Skapa konceptet** med mallen i `brand/regler.md` §2. Hooks och avslut hämtas ur banken som förslag. Kolla annonslistan i `results/logg.md` så att samma kombination inte redan är gjord.
+3. **Skapa konceptet** med mallen i `brand/regler.md` §2. Hooks och avslut hämtas ur banken som förslag. Kolla annonsregistret i `results/logg.md` så att samma kombination inte redan är gjord.
 4. **Skriv manuset** enligt `brand/regler.md` §3 och §6, kontrollera mot förbuden nedan och generera rösten.
 5. **Bygg** efter manuset och rösten: samla klipp, redigera, granska (`brand/regler.md` §4 och §7).
-6. **Logga:** en rad i annonslistan i `results/logg.md`; en idé som blivit annons tas bort ur `bank.md`; nya lärdomar till `regler.md`, nya ingredienser till `bank.md`.
+6. **Logga:** en rad i annonsregistret i `results/logg.md`; en idé som blivit annons tas bort ur `bank.md`; nya lärdomar till `regler.md`, nya ingredienser till `bank.md`.
 
 Skills: `/manus` (steg 2–4), `/bygg` (steg 5–6), `/analysera` (betygsätt en video).
 
@@ -71,16 +71,16 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 - Ny annons: `ads/NNN-kort-namn/` (nästa lediga nummer) med `README.md` (koncept, mallen ifylld) och `v1/`.
 - Bygg: `python3 tools/build_ad.py ads/NNN-.../vX/ad.yaml` (format i `tools/README.md`) eller `make.py` med Hyperframes enligt `ads/033-lukta-inte-pa-skorna/v3/make.py` (`tools/hyperframes/README.md`). Granska med kontaktark innan leverans.
 - Stora filer: max ~50 MB per fil i git.
-- När något levereras eller testas: uppdatera `results/logg.md` (annonslistan, resultat).
+- När något levereras eller testas: uppdatera `results/logg.md` (annonsregistret, resultat).
 
 **Produktionsflöde** (samma för en session, den dagliga uppgiften och framtida agenter – varje steg lämnar sitt resultat i repot så att nästa steg kan ta över):
 1. **Manus och röst** (`/manus`): ingredienser ur `bank.md` → koncept med mallen → manus enligt `regler.md` → röst via ElevenLabs. Lämnar: manus, ljudfil och ordlista (vilken bild som behövs när).
 2. **Material:** sök först i `assets/KATALOG.md` och Drive, sedan Pexels. Saknas en bild: skriv om manuset hellre än att visa ett nästan-rätt klipp, och lista det som saknas med en OpenArt-prompt till Avraz (9:16, minst 720p, 5–10 s, en händelse per klipp, lugn kamera, flaskan med tydlig RESET-etikett i startbilden, ingen text i bilden, 2–3 varianter per scen).
 3. **Bygg** (`/bygg`): klipp efter röstens fraser, texter ordagrant, slutbild.
 4. **Granska** (`/analysera`, `regler.md` §7): kontaktark, förbuden, ljud. Fel → tillbaka till steg 2 eller 3.
-5. **Leverera som utkast:** PR mot main, video till Drive, rad i annonslistan i `results/logg.md`. **Avraz godkänner innan något publiceras.**
+5. **Leverera som utkast:** PR mot main, video till Drive, rad i annonsregistret i `results/logg.md`. **Avraz godkänner innan något publiceras.**
 
-**Trybe:** brief och vinklar till kreatörer står i `brand/trybe/` (ändra aldrig ett vinkel-id, logga ändringar i `results/logg.md` avsnitt 5).
+**Trybe:** brief och vinklar till kreatörer står i `brand/trybe/` (ändra aldrig ett vinkel-id).
 
 ## Google Drive – Avraz material
 - Mapp **branding**: https://drive.google.com/drive/folders/1BRJWZUcjb-Fqc3NvjX2t5-NYPbmcPNBI (delad med länk)
