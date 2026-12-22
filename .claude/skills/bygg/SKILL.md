@@ -38,7 +38,7 @@ Läs `brand/regler.md` §4, §6 och §7 och `tools/README.md`. Förbuden står i
 - Fixa och bygg om tills det stämmer.
 
 ## 6. Leverera
-- README i `ads/NNN-…/` (koncept, mallen ifylld, vad varje version ändrar) och en rad i annonslistan i `results/logg.md`.
+- README i `ads/NNN-…/` (koncept, mallen ifylld, vad varje version ändrar) och en rad i annonsregistret i `results/logg.md`.
 - Git: arbeta på den angivna grenen, `git fetch origin main && git checkout -B <gren> origin/main` före ändringar; commit med attribution-raderna; push; skapa PR och slå ihop (merge) med `expectedHeadSha`; synka grenen mot main igen.
 - Ladda upp den godkända versionen till Drive `Annonser/Video` med `tools/drive_upload.py` (namn `produkt_vinkel.mp4`, se CLAUDE.md).
 - Skicka videon med `SendUserFile` (komprimera med crf 25 om filen är över ~30 MB).
