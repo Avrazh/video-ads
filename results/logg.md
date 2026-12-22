@@ -4,7 +4,7 @@ Det gemensamma minnet mellan sessioner. Läs **Pågående** och **Annonsregistre
 Senast uppdaterad 2026-12-22.
 
 ## Pågående och öppna uppgifter
-- **Schemalagt i Buffer** (2026-12-22, svensk tid, Instagram och TikTok; så görs det: `creative-director.md` §5): 031 ons 23 dec 12.00 · E04 tors 24 dec 21.00 · 034 fre 25 dec 11.00 · 033 v3 lör 26 dec 11.00 · 032 v2 sön 27 dec 15.00. Första gången via Buffer – kontrollera att alla gick ut. **E04** säger "spara nästan 45 %" om 4-packet: stämmer vid 549 kr, inte vid 599 kr – väntar på svar från Avraz.
+- **Schemalagt i Buffer** (2026-12-22, svensk tid, Instagram och TikTok; så görs det: `creative-director.md` §5): 031 ons 23 dec 12.00 · E04 tors 24 dec 21.00 · 034 fre 25 dec 11.00 · 033 v3 lör 26 dec 11.00 · 032 v2 sön 27 dec 15.00. Första gången via Buffer – kontrollera att alla gick ut. **E04** säger "spara nästan 45 %" om 4-packet: stämmer (549 kr, Avraz 2026-12-22).
 - **Tider, första siffrorna ur Buffer** (27 okt–20 dec, få inlägg): Instagram-videor fick oftast under 200 visningar, men 1 204 sön 15.01, 1 036 fre 20.34 och 894 fre 11.20. TikTok ligger runt 800 oavsett tid.
 - **Materialval** (2026-12-22, `regler.md` §4 *Det bästa som finns*): produktionen bygger med bästa tillgängliga klipp (exakt → samma handling med annan person/plagg → samma känsla) och stannar bara om inget rimligt finns. Ny sökning `tools/materialsok.py` med synonymer och kontaktark. Orsak: i 036 fanns A och B redan i biblioteket men ratades som fel person/plagg.
 - **Röstbanken** (2026-12-22, `regler.md` §6): sex svenska röster (Peter, Magnus, Max, Evelina, Malin, Elin). Manusförfattaren väljer röst per manus och varierar. Robert och Elias borttagna – de uttalade "Reset" fel. Prov i Drive `12 Röster` (`röstprov-<namn>.mp3`).
@@ -25,7 +25,7 @@ Senast uppdaterad 2026-12-22.
 - Manus som inte är byggda: "Va? Finns det en spray för luktande skor?" och Trybe V16 "Hemmets lukt". · 023 grundarvideon.
 - Hundmanuset med Jenna ska spelas in igen med Elise (måste läggas till från röstbiblioteket).
 - Fyll i registret: status, plattform och distribution för de annonser där det står "?".
-- Prisfrågan: vilka paketpriser gäller? (se `CLAUDE.md`, RESET) · Spara COSMOS-intyget för Polyfix (Krahn) och Polyfix tekniska datablad.
+- Prisfrågan: vad kostar 3-packet (449 eller 399 kr)? (se `CLAUDE.md`, RESET) · Spara COSMOS-intyget för Polyfix (Krahn) och Polyfix tekniska datablad.
 - Avas mejl från 11 december.
 
 ## 1. Annonsregister
