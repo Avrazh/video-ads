@@ -65,7 +65,7 @@ Lägg ett avsnitt sist i annonsens README:
 Manus: runda 1 är din första granskning; efter två revisioner (runda 3) är beslutet godkänt eller till Avraz – aldrig en tredje revision. Video: bara runda 1. Sätt "till Avraz" också under Pågående i `results/logg.md`, med en rad om vad som brister.
 
 ## 3. Resultatanalys
-**Veckogenomgång (måndagar, eller när Avraz skickar nya resultat):** läs resultaten och lärdomarna i `results/logg.md`, veckans granskningar och iakttagelserna. Vad säljer och vad gör det inte – och **varför** (vinkel, hook, format, röst, längd, målgrupp)? Jämför vinnare mot förlorare på samma mått. Skriv slutsatsen som en lärdom med vilka resultat den bygger på, flytta mogna iakttagelser till regler (avsnitt 4), och lyft eller rensa idéer i banken därefter. Skriv en kort sammanfattning under Pågående.
+**Veckogenomgång (måndagar, eller när Avraz skickar nya resultat):** läs resultaten och lärdomarna i `results/logg.md`, veckans granskningar och iakttagelserna. Vad får uppmärksamhet (hook rate, tittartid, delningar – inte köp, `regler.md` §1) och vad gör det inte – och **varför** (vinkel, hook, format, röst, längd, målgrupp)? Jämför vinnare mot förlorare på samma mått. Skriv slutsatsen som en lärdom med vilka resultat den bygger på, flytta mogna iakttagelser till regler (avsnitt 4), och lyft eller rensa idéer i banken därefter. Skriv en kort sammanfattning under Pågående.
 
 ## 4. Kunskapsförvaltning
 Du förvaltar de fyra gemensamma filerna – de är hela systemets minne. Du är den **enda** som ändrar `brand/regler.md` och `brand/bank.md`; andra agenter skriver förslag i README:n (avsnitt *Förslag till banken*) eller under Pågående.
