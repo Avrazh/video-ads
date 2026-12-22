@@ -17,7 +17,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Kavajen och rocken går till kemtvätten fast de bara luktar | Wear | "Dyrt och krångligt för lite lukt." | 004 |
 | Second hand-fyndet luktar någon annans garderob | Wear | "Jag älskar den… men lukten." | 029, 030 |
 | Plagget luktar inte på morgonen men efter några timmar ("sovande lukt") | Wear | "Den luktade ju inte i morse." | 027 |
-| Jeansen ska inte tvättas så ofta | Wear | "Hur håller jag dem fräscha?" | |
+| Jeansen ska inte tvättas så ofta | Wear | "Hur håller jag dem fräscha?" | 035 |
 | Söndagen går åt till tvätt, tvättiden styr veckan | Wear | "Jag hinner inte – tvättstugan igen…" | 022 |
 | Från gymmet direkt till jobbet eller mötet | Move/Wear | "Märker de att jag kommer från gymmet?" | |
 | Resa med handbagage – för få plagg, för många dagar | Wear | "Jag har bara två tröjor med mig." | |
@@ -43,7 +43,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Miljö – konkret | Varje tvätt du hoppar över sparar vatten, el och tid | "Den bästa tvätten är den du aldrig behöver köra." | |
 | Kemtvätt | Kavajer kemtvättas fast de bara luktar | "Sluta kemtvätta dina kavajer." | 004 |
 | Nostalgi och tradition | Mormor, snötvätt, lavendelpåsar i linneskåpet | "Mormor tvättade aldrig sin vinterkappa." | 018, 031 |
-| Erkännandet | Vi gör alla så här | "Du sniffar dina kläder innan du tar på dig dem. Vi vet." | |
+| Erkännandet | Vi gör alla så här | "Du sniffar dina kläder innan du tar på dig dem. Vi vet." | 035 |
 | Pinsam igenkänning | Alla känner någon som luktar – utan att skapa skam | "Ingen vågar säga det till dig…" | 002 |
 | Identitet – lov att skryta | Den som delar säger något smickrande om sig själv (`regler.md` regel 14) | "Samma kappa. I tio år." | 028 |
 | Humor | Tvättmaskinen på semester, naturdokumentär, paret som bråkar | "Thanks for the break. – The Machine" | 016, 022 |
