@@ -11,6 +11,7 @@ Läs `brand/regler.md` §4, §6 och §7 och `tools/README.md`. Förbuden står i
 - Utgå från ett godkänt manus: `ads/NNN-…/README.md`, eller en manus-PDF i Drive `Annonser/Manus` (1KLsJOrbuFCzF6Mc2t7yniCQjVbkbNSYZ) – även från andra agenter (t.ex. ChatGPT). Saknar PDF:en annonsmapp: skapa `ads/NNN-…/` (nästa lediga nummer), för över manuset till README:n och skriv källan (PDF-namnet). Kontrollera manuset mot förbuden i `CLAUDE.md` innan rösten görs.
 
 ## 1. Hämta material
+- Variera materialet: `python3 tools/materialanvandning.py <sökord>` – välj hellre klipp som använts sällan och inte i de senaste annonserna.
 - Hitta nya filer: Drive `search_files` med `parentId = '<mapp-id>'` eller `modifiedTime > '<tid>'` (mappar i CLAUDE.md).
 - Ladda ner till scratchpad (en ny mapp per hämtning). Stora filer: hämta `uuid` ur HTML-svaret och lägg till `&uuid=`.
 - Titta på allt: kontaktark per klipp (`fps=N/längd,scale,tile=8x1`, `pad` något större än skalan). Notera vad varje klipp visar och vid vilka sekunder.
