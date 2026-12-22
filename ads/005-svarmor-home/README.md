@@ -41,7 +41,7 @@ Prova Reset Home… och om den inte doftar som jag just beskrev, får du pengarn
 ![storyboard](storyboard.jpg)
 
 Rösten (`reset-005-elin-snabbare.mp3`, 51 s) är färdig – bilderna läggs efter den. **Mål: rörliga klipp överallt** (förlagan har inga stillbilder).
-**Döp filerna efter sekvensen** när du laddar upp i Drive `video/`, t.ex. `005-S04.mp4` (fler varianter: `005-S04b.mp4`) – då vet jag var de ska in.
+**Döp filerna efter sekvensen** när du laddar upp i Drive `Annons material/00 Inkorg`, t.ex. `005-S04.mp4` (fler varianter: `005-S04b.mp4`) – då vet jag var de ska in.
 
 | # | Tid (s) | Röst | Bild | Status |
 |---|---|---|---|---|

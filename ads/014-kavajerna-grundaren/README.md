@@ -5,7 +5,7 @@
 | **Status** | v1 klar i två längder – testa båda |
 | **Produkt** | WEAR |
 | **Format** | 9:16 · lång 58,2 s · kort 34,8 s (inkl. 3 s slutbild) |
-| **Material** | Avraz egna talklipp vid klädstället (Drive `video/Husby`, 2026-10-27), egen röst |
+| **Material** | Avraz egna talklipp vid klädstället (2026-10-27), egen röst |
 
 ## Koncept
 Grundaren berättar själv: provokativ hook ("Jag tvättar inte mina kavajer") → problemet alla med kavaj känner igen (de tvättas aldrig, kemtvätt kostar) → kunskap (svett luktar inte – bakteriernas avföring gör det) → Reset Labs + kemister → hur man gör → ärlig avslutning ("ersätter inte tvätten – mellan tvättarna").

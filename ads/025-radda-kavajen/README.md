@@ -1,6 +1,6 @@
 # 025 Rädda kavajen
 
-**Typ:** viral · **Produkt:** WEAR · **Format:** bara text (trendande ljud i appen) · AI-klipp från Drive `ai videos` + Avraz egna kavajklipp
+**Typ:** viral · **Produkt:** WEAR · **Format:** bara text (trendande ljud i appen) · AI-klipp (OpenArt) + Avraz egna kavajklipp
 
 ## Mallen
 | Steg | Innehåll |

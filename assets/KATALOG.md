@@ -119,7 +119,7 @@
 | `assets/video/ads/reset-000-bikarbonat-i-skorna.mp4` | Tidigare annons: bikarbonat i skorna → MOVE-packshot, 13 s |
 | `assets/video/footage/ai-kling-jeans-i-frysen-liggande.mp4` | AI-klipp (Kling) jeans i frysen, 16:9, 5 s |
 
-### AI-klipp från OpenArt (Drive `video/`, 2026-10-06) – `assets/video/footage/`
+### AI-klipp från OpenArt (2026-10-06) – `assets/video/footage/`
 | Fil | Innehåll | Format | Anteckning |
 |---|---|---|---|
 | `ai-kvinna-lagger-jeans-i-frysen.mp4` | Kvinna viker jeans och lägger dem i frysen | 720×1280, 8 s | Hook "jeans i frysen" |
@@ -137,7 +137,7 @@
 | `ai-tshirt-i-akvarium.mp4` | T-shirt svävar i akvarium | 720×1280, 7 s | Koncept? |
 | `ai-tshirt-akvarium-krossas-med-hammare.mp4` | Hammare krossar akvariet, t-shirten faller ut | 720×1280, 10 s | Koncept? |
 
-### Avraz egna mobilklipp (Drive `video/`, filmade 2026-10-06) – `assets/video/footage/`
+### Avraz egna mobilklipp (filmade 2026-10-06) – `assets/video/footage/`
 Utdrag ur originalen (8K, HEVC) nerskalade till 1080×1920, utan ljud. Originalen har inget tal – bara rumsbrus (ca −50 LUFS) där sprayningarna hörs svagt.
 Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6jPJ0v8f1ubgDjQWib2MIYVFTzpxqB), `174642` (16znwPYEAXI_uG-oF0p-MIKnGQ21_h5eq), `174832` (1EqP2ihsX3RX65QRiXuYs3FBElxpReIuF). Oanvända: `173657` (rosa skjorta, 1GxZhgpzJVUxSVVpM8UjHFIloYydlZt0v), `174555` (skor – spara till MOVE, 1UrNoY3-k4k863hGScWVviKmkd3oRrajQ).
 
@@ -155,7 +155,7 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 | `avraz-wear-beige-luktar-och-sprayar.mp4` | Luktar på beige kavaj (fodret syns), sprayar den | 174832 31,0–36,5 | 5,5 s |
 | `avraz-wear-beige-over-axeln-ler.mp4` | Kavajen över axeln, ler mot kameran, går ut ur bild | 174832 45,5–48,5 | 3,0 s |
 
-### AI-klipp för annons 005 (Drive `video/`)
+### AI-klipp för annons 005
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `ai-home-gurka-skars.mp4` | Hand skivar gurka på skärbräda i morgonljus. ⚠️ 3,8–5,0 s: en gurkbit försvinner ur bild – använd inte | 005-S03-S04.mp4 (165CG0pmCwYCgT1bckvLNIfyrEAp5r7RK), 720×1280, 6 s |
@@ -163,29 +163,29 @@ Original på Drive: `174228` (1f6D5pu5rRzu0hy-Y8rJ8ypiq29424ch_), `174429` (1ae6
 | `ai-home-hand-pa-kudde.mp4` | Hand stryker över linnekudde i solljus, lyfts bort (3,0–3,5 s: handen blir konstig – undvik) | 005-S06-S09.mp4 (1P3uIKU3QPsg-E0A6zSKF7-idNW74ztYM), 720×1280, 5 s |
 | `ai-home-dorr-oppnas-in-i-hemmet.mp4` | Dörren öppnas, kameran glider in i ljust vardagsrum, gardin fladdrar i slutet | 005-S01-S02.mp4 (1RvTToSMT81fhDretKAa25c0apvbMG7rK), 720×1280, 6 s |
 
-### Avraz mobilklipp 2026-10-07 (Drive `video/`)
+### Avraz mobilklipp 2026-10-07
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `avraz-home-dorr-paket-pa-golvet.mp4` | Hand öppnar ytterdörren, Reset-paketet ligger på hallgolvet, närbild på kartongen | 20261007_152551 (1ZuuTijTsSDiFgnMytDaDgn7OdCu0QvK6), 9,3 s |
 | `avraz-home-selfie-med-paketet.mp4` | Avraz selfie utomhus med Reset-paketet, ler | 20261007_153231 (17YNVMNoVOPan1L1ulSPTwdXwoAh9a4dG), 3,7 s |
 
-### Avraz pratar vid klädställningen (Drive `video/`, 1RUTTdjs7My9L7NUe6QbbAnSrbczo7e05, 4 min, 8K)
+### Avraz pratar vid klädställningen (1RUTTdjs7My9L7NUe6QbbAnSrbczo7e05, 4 min, 8K)
 | Fil | Innehåll |
 |---|---|
 | `avraz-wear-pratar-om-kladerna.mp4` | Utdrag 3:03–3:44 (utan ljud): Reset Wear, "kläder mitt emellan", "några sprayer". Ljudet: `assets/audio/voiceover/avraz-006-grundaren.mp3` (samma tider) |
 
-### Avraz montage MOVE (Drive `video/`, InShot_20261009_001209932, 151P6G47x-nIZFa5qbjxcZolZUBG8F2Cn)
+### Avraz montage MOVE (InShot_20261009_001209932, 151P6G47x-nIZFa5qbjxcZolZUBG8F2Cn)
 | Fil | Innehåll |
 |---|---|
 | `avraz-move-sprayar-traningsklader.mp4` | Träningskläder på handdukstorken sprayas med MOVE, flaskan i närbild på slutet. 19,5 s, utan text och ljud |
 
-### Avraz sprayar sportskor i hallen (Drive `video/`, 20261009_143712, 1jG_wlq91fEPJffXnOkHju-iPRyblCi6A)
+### Avraz sprayar sportskor i hallen (20261009_143712, 1jG_wlq91fEPJffXnOkHju-iPRyblCi6A)
 | Fil | Innehåll |
 |---|---|
-| `avraz-strumpfot-pa-taget-loafers.mp4` | Strumpfot gungar på tåget, loafers bredvid på golvet (hook "ta av dig skorna"). 1080×1920, 3,8 s | Drive Reset move: InShot_20261105_142310584 (1Jv3iWKTQSqYu4y10BZ1Vn_w64Y-M4WMn) |
+| `avraz-strumpfot-pa-taget-loafers.mp4` | Strumpfot gungar på tåget, loafers bredvid på golvet (hook "ta av dig skorna"). 1080×1920, 3,8 s | InShot_20261105_142310584 (1Jv3iWKTQSqYu4y10BZ1Vn_w64Y-M4WMn) |
 | `avraz-move-sprayar-skor-i-hallen.mp4` | POV: översikt skorna i hallen (0–1,5 s), sprayar i vit sneaker (3–6), röd/svart fotbollssko (8–10,5), gröna skor (12–17), grå (17–21), svart sneaker (21–24,5), MOVE-flaskan med etiketten mot kameran (26–29). Komprimerad från 8K till 1080×1920, 29,4 s, bara rumsljud |
 
-### Avraz montage WEAR (Drive `video/`, InShot_20261009_001742578, 110hCA_O6o1g4t6YjTIi3NGmPSROMOc4p)
+### Avraz montage WEAR (InShot_20261009_001742578, 110hCA_O6o1g4t6YjTIi3NGmPSROMOc4p)
 | Fil | Innehåll |
 |---|---|
 | `avraz-wear-sprayar-plagg-pa-torken.mp4` | Kavajer, skjorta, stickat, jeans, teddyjacka, kostym på handdukstorken sprayas med WEAR, flaskan i närbild 32,6–36 s. Utan text och ljud |
@@ -267,7 +267,7 @@ Mappar: 00 Inkorg, 02 Huskurer och myter, 03 Tvätt, 05 Kläder, 06 Träning och
 | `ai-move-hand-sprayar-sneakers.mp4` | Spray in action | AI. Hand sprayar sneakers på dörrmatta. Liggande, bild bara 0–9 s | 1920×1080, 15.1 s | – | 1M7UUopH2wBekMGHhwBMUfLkZQBIFetlB |
 | `ai-wear-kvinna-sprayar-kappa-gar-ut-kopia.mp4` | Spray in action | Dubblett av nr 34 (samma fil i mappen Spray in action) | 1080×1920, 34.9 s | ja | 1ZX1PspkJsxRwMZ_7633EhjBulWxvMMrQ |
 
-## Drive `Annonser/Inpiration-andra brands` (11-nt1DKO8QjzQh3DBy3BEJWre8_9zlF3) – bara inspiration, klipps aldrig in
+## Drive `Annonser/Inspiration-andra brands` (11-nt1DKO8QjzQh3DBy3BEJWre8_9zlF3) – bara inspiration, klipps aldrig in
 Andra brands och kreatörers TikTok-videor, 576×1024 med TikTok-vattenstämpel. För idéer, format och hooks – inte material.
 
 | Drive-namn | Vad som händer | Drive-id |
@@ -302,20 +302,20 @@ Andra brands och kreatörers TikTok-videor, 576×1024 med TikTok-vattenstämpel.
 - `assets/images/packshots/fraktkartong.png` – fraktkartong
 
 
-### AI: jorden som en fotboll (Drive `video/`, OpenArt 2026-10-11, för 010)
+### AI: jorden som en fotboll (OpenArt 2026-10-11, för 010)
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `ai-fotboll-blir-jorden.mp4` | Fotboll svävar över ljust bord bredvid en sked och förvandlas till jorden (2,0–2,5 s). 4 s | openart-video_1791745128961… (1PhZlDNm-Ub_c0a3jr39YINRTJ3axhcHA), 720×1280 |
 | `ai-jordens-vatten-i-sked.mp4` | Jorden snurrar, haven lyfter i band och rinner ner i skeden, jorden blir torr och brun (5–8 s). 8 s | openart-video_1791744713919… (1Jp-lVZpD0R2goO-yJFqw0XbD6PfVVfDB), 720×1280 |
 | `ai-fotboll-jorden-vatten-sked-hopklippt.mp4` | De två ovan hopklippta med inzoomad övertoning, 1080×1920, 11,5 s, utan ljud | Claude |
 
-### AI: spray → droppe → makro (Drive `video/`, OpenArt + Avraz InShot 2026-10-12, för 011)
+### AI: spray → droppe → makro (OpenArt + Avraz InShot 2026-10-12, för 011)
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `ai-move-spray-droppe-makro.mp4` | Hand sprayar MOVE på svart t-shirt, en droppe följs in i tyget, landar och lukten (grå-grön dimma) löses upp i gnister. 4 s | openart-video_1791817860067… (12F1CKsKG6bvkLGSFXERP4nNPZMYiYz4x), 720×1280 |
 | `ai-move-spray-makro-tshirt-inshot.mp4` | Avraz InShot-redigering: klippet ovan i slow motion + killen tar tröjan från galgen och har den på sig (8–16,7 s, text från 12,5 s). 1080×1920, 16,7 s | InShot_20261012_174600609 (1MRvMqls5tJNwBjK9ExgFZOmZYRtIvx7t) |
 
-### 012 Soffan mellan gångerna (Drive `Annons material/08 Hemmet`, flyttade från `video/Reset Home` 2026-12-22) – alla 1080×1920, utan ljud. Drive-namnen är desamma som filnamnen nedan.
+### 012 Soffan mellan gångerna (Drive `Annons material/08 Hemmet`) – alla 1080×1920, utan ljud. Drive-namnen är desamma som filnamnen nedan.
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `ref-soffa-djuptvatt-fabricleanlb.mp4` | Djuptvätt av grå soffa med skum + textilrengörare, tanken töms (22,6–30 s brunt vatten). Har egen caption "You probably didn't see this coming", "Wait for it…" (11–22 s) och "Read Caption" (25–30 s). 34,8 s | VID_20261023_155709_791 (@fabricleanlb, Avraz har tillstånd) |
@@ -330,14 +330,14 @@ Andra brands och kreatörers TikTok-videor, 576×1024 med TikTok-vattenstämpel.
 
 Övriga klipp i 08 Hemmet (inte importerade, Pexels-id i parentes): `stock-soffa-bebis-gra-soffa.mp4` (13431190) och `-2` (13431198), `stock-soffa-par-med-mobiler.mp4` (6336589), `stock-soffa-barn-hoppar-gul-soffa.mp4` (6952660), `stock-soffa-kalas.mp4` (7150167), `stock-soffa-barn-ligger.mp4` (7159506), `stock-soffa-kvinna-ater-nudlar.mp4` (7214645, 720p), `stock-soffa-kvinna-laser-med-hund.mp4` (7280803), `stock-soffa-kanin.mp4` (8434081), `stock-soffa-tva-hundar.mp4` (8498663), `stock-soffa-barn-i-bjorndrakter.mp4` (8500927), `stock-soffa-kvinna-dansar.mp4` (8511008). Djuptvätten heter `ref-soffa-djuptvatt-fabricleanlb.mp4` i Drive.
 
-### 013 Svett luktar inte (Drive `video/Odor-removal`, 2026-10-27)
+### 013 Svett luktar inte (2026-10-27)
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `ai-anim-bakterie-svett-reset.mp4` | Animation (gullig turkos bakterie på stickat tyg): äter svettdroppe (2–5 s), bajsar, luktmoln (7–12 s), Reset-molekyl städar (12–16 s), glad bakterie (16–20 s). 1280×720 (16:9), 20 s | gemini_generated_video_dac7524e.mp4 (1njIRg3AfgLttzWbERkDzaXr3Be0Ao1dC) |
 | `../../audio/voiceover/reset-013-svett-bakterie-utkast.mp3` | ElevenLabs-röst 20,6 s. ⚠️ Sista raden (12,4–20,2 s) påstår att Reset deaktiverar bakterier – får inte publiceras | ElevenLabs_2026-10-27T14_03_07 (1x5Txypvwea95WijOqm93fzWN2ElT4YNr) |
 | `../../audio/voiceover/reset-013-svett-bakterie-peter.mp3` | ElevenLabs Peter, godkänt manus (svett luktar inte → bakteriebajs → luktbindaren), 20,4 s | ElevenLabs_2026-10-27T15_43_41_Peter (1Q1sdl6DQs5m7frGbnL7zRJh3ekBfQtTd) |
 
-### 014 Kavajerna – grundaren (Drive `video/Husby`, 2026-10-27) – utdrag med ljud, 1080×1920
+### 014 Kavajerna – grundaren (2026-10-27) – utdrag med ljud, 1080×1920
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `avraz-kavaj-hook.mp4` | Avraz lutar sig nära kameran: "Jag tvättar inte mina kavajer. Inte du heller, hur håller vi dem fräscha?" (0–9 s) | 20261027_125942 0–9 s |
@@ -347,7 +347,6 @@ Andra brands och kreatörers TikTok-videor, 576×1024 med TikTok-vattenstämpel.
 | `avraz-kavaj-sprayar.mp4` | Sprayar brun kavaj: "Några sprayer… låter den torka i två minuter" | 130426 96–107 s |
 | `avraz-kavaj-kemtvatt.mp4` | Håller upp brun kostym: "Jag tog den här kostymen till kemtvätten. Det tog tid och det kostade mycket." | 20261027_130743 51–58 s |
 
-Övrigt i Husby-mappen (ej importerat): 121936–123140 = Avraz sprayar och vilar i grå hörnsoffa (HOME-material, 43–64 s vardera), 125942/130426/130743 = hela talklippen (4,5 / 1,8 / 2,6 min), 20261027_121613.jpg.
 
 | `assets/video/footage/fri-kvinna-ulltroja-kappa.mp4` | Kvinna plockar fram vit ullkofta och grå kappa vid soffan, 14,6 s, utan ljud. Fritt att använda (Avraz). Drive 1G1BB3KMzdlvBrZyx7Lm6jEc_4KP8kCJV, nedskalad från 4K |
 
@@ -362,9 +361,9 @@ Andra brands och kreatörers TikTok-videor, 576×1024 med TikTok-vattenstämpel.
 
 Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga och läser, 25 s) – bra till uppföljaren "Honan".
 
-| `assets/audio/voiceover/reset-017-skorna-peter.mp3` | ElevenLabs Peter, "Vågar du ta av dig skorna… inför andra? – 5 tips", 30,9 s | Drive Reset move (152I2eb2N6CIWy-ZQjS-YnhyHZAbefEUL) |
+| `assets/audio/voiceover/reset-017-skorna-peter.mp3` | ElevenLabs Peter, "Vågar du ta av dig skorna… inför andra? – 5 tips", 30,9 s | (152I2eb2N6CIWy-ZQjS-YnhyHZAbefEUL) |
 
-## Annons 017 – nytt material (Drive Reset move, 2026-11-05)
+## Annons 017 – nytt material (2026-11-05)
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `assets/video/footage/stock-sneakers-vadras-i-graset.mp4` | Ett par vita sneakers ligger i höstgräs under himlen ("låt dem vädra ute"). 23 s | Pexels 14737924 |
@@ -375,7 +374,7 @@ Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga oc
 | `assets/video/footage/ai-bikarbonat-halls-i-sko.mp4` | AI (Gemini): bikarbonat hälls ur paket ner i en sko, dammar. Mittbeskuren 9:16 från 1280×720, 10 s | gemini_generated_video_5b8a6592 |
 | `assets/images/lifestyle/ai-move-tidningspapper-i-loparskor.jpg` | AI: hand stoppar tidningspapper i grå löparskor, 1122×1402 | Tidningspapper i löparskor.png |
 | `assets/images/lifestyle/ai-move-sula-lyfts-ur-loparsko.jpg` | AI: iläggssula lyfts ur grå löparsko, 1122×1402 | Avtagbar iläggssula lyfts ur löparskon.png |
-| `assets/audio/voiceover/reset-017-skorna-peter-v2.mp3` | ElevenLabs Peter, 017 v2-manus med bikarbonat, "Känn själv", CTA + garanti, 38,9 s | Drive Reset move (1x4H-n0L52Kp4WyWd0wcf5n8DwPvn4s0W) |
+| `assets/audio/voiceover/reset-017-skorna-peter-v2.mp3` | ElevenLabs Peter, 017 v2-manus med bikarbonat, "Känn själv", CTA + garanti, 38,9 s | (1x4H-n0L52Kp4WyWd0wcf5n8DwPvn4s0W) |
 
 ## Ull / snötvätt (Drive Ull 1OqCkz-C6O0v_jJhcabpDJ6Ssbx6SZ6FS, 2026-11-06)
 | Fil | Innehåll | Källa |
@@ -397,7 +396,7 @@ Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga oc
 | `assets/video/footage/stock-mormor-stickar-med-barnbarn.mp4` | Mormor stickar med barnbarnet i soffan, mamma bredvid (0–6 s bäst). 15 s | Pexels 6531990 (Ull-mappen) |
 | `assets/video/footage/stock-roda-stugor-vinter-frusen-back.mp4` | Röda svenska stugor i snö, frusen bäck och bro (10 s) | Pexels 15268447 (Ull-mappen) |
 
-## Annons 019 – Klockan tre (Drive night-lavendel 1NWJaAtrxN_m2dRAJoRHIgjxAyN3gY9D6, 2026-11-07)
+## Annons 019 – Klockan tre (2026-11-07)
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `assets/audio/voiceover/reset-019-klockan-tre-elin.mp3` | ElevenLabs Elin, "Vaknar du också klockan tre"-manuset, 73 s | 1fNy5UT6wHk2BMkBOpWs_ViDb20NZ1s7G |
@@ -414,7 +413,7 @@ Ej importerat: Pexels 7619424 (kvinna i jeans sitter på golvet i tvättstuga oc
 
 Ej importerat: gemini_generated_video_b98f91c3 (man sover, väckarklocka 03:00, liggande 16:9).
 
-## Annons 020 – Stolen vann (Drive reset-stolen 1vyCr1or5KoO4FtkEhJTlu7co4MhJwPhW)
+## Annons 020 – Stolen vann
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `assets/video/footage/stock-kvinna-begravd-i-kladberg.mp4` | Kvinna begravd i ett klädberg, bara ansiktet syns, stirrar in i kameran (22,7 s) | Pexels 8454418 |
@@ -426,7 +425,7 @@ Ej importerat: gemini_generated_video_b98f91c3 (man sover, väckarklocka 03:00, 
 | `assets/audio/voiceover/reset-020-stolen-elin-v2.mp3` | ElevenLabs Elin, 020 v3-manuset (sprejmeningen omskriven, "doftar som nytvättat"), 29,9 s | 1xZdZI09_t0UlZZcSIZoZ_c9FFX5RF0qp |
 | `assets/video/footage/stock-man-tar-troja-fran-kladstallning.mp4` | Grå studio: blå tröja hänger ensam på vit klädställning (0–4), man kommer in, tar den, håller upp den (4–8), går ut (8–9,5), tom ställning (9,5–10,5). 25 fps | Pexels 9558216 (Drive reset-minimalist) |
 
-## Annons 022 – After work (Drive reset-afterwork 1xp3_u6t5BSNnlQA_ukk_AJL7m1uYWC2L), alla 25 fps
+## Annons 022 – After work, alla 25 fps
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `assets/video/footage/stock-aw-gang-skalar-ol.mp4` | Gäng skålar med öl vid bardisk | Pexels 5847922 |
@@ -446,7 +445,7 @@ Ej importerat: 6531528, 8888536 (gäng i rosa/gult), 7608905 (man i kostym), 708
 | `assets/video/footage/stock-tvattstuga-kvinna-sitter-och-laser.mp4` | Kvinna i jeans sitter på golvet i tvättstuga framför maskinerna och läser, 12 s | Pexels 7619424 |
 | `assets/audio/voiceover/reset-022-afterwork-elin-v2.mp3` | ElevenLabs Elin, kort after work-manus utan namn, 28,8 s | 1SvUjtAWPElOsIi9nHPwbZ7fN5CcjcwjM |
 
-### 022 v7 After work (Drive `video/Reset After Work`, 2026-11-12)
+### 022 v7 After work (2026-11-12)
 | Fil | Innehåll | Källa |
 |---|---|---|
 | `assets/video/footage/stock-kvinna-finger-mot-lappar-hemlighet.mp4` | Kvinna i orange tröja, fingret mot läpparna, ler mot kameran ("hemlighet/knep"), lutar sig fram 4–9 s. 1080×1920, 25 fps, 12 s | Pexels 8627837 (1wA0gGLRVLrQyOewchZu5kMYywbc6zLj6) |
@@ -454,13 +453,12 @@ Ej importerat: 6531528, 8888536 (gäng i rosa/gult), 7608905 (man i kostym), 708
 | `assets/audio/voiceover/reset-022-afterwork-elin-v3.mp3` | Elin, manus med "Det finns ett knep för att boka tvättstugan mer sällan", 34,7 s | ElevenLabs_2026-11-12T00_09_45 (1w-RrCBERK2s9tcC1YjY4xaLoExxoOCcK) |
 Ej importerat: Pexels 8943970 (familj vid fönster viskar), pexels-karola-g-8004807.jpg och pexels-yaroslav-shuraev-5085562.jpg (viskande vänninor).
 
-### 024 Lök i skorna (Drive `video/Reset move`, 2026-11-13)
+### 024 Lök i skorna (2026-11-13)
 | `assets/audio/voiceover/reset-024-lok-i-skorna-elin.mp3` | Elin, "Du googlade luktande skor… Tips ett–sex… Beställ Reset Move idag.", 36,1 s | ElevenLabs_2026-11-13T19_00_41 (1CuZtPNna--_vZh9wNviWiOJ0L88DPj7G) |
 
-### Drive `video/ai videos` (1kZZLUwQNp1dfyf3AFfWGxeWT3sxMbL7y, 2026-11-13)
+### AI-klipp (OpenArt, 2026-11-13)
 | `assets/video/footage/ai-man-kavaj-i-tvattmaskin-tar-ut.mp4` | AI: man stoppar svart kavaj i tvättmaskinen (0–4 s), tar ut och håller upp den (5–7 s). 24 fps, 7 s | openart-video_1791066915428 (1YGr33IlvAvGVpAT6RpO5j6Yalbr7PjA7) |
 | `assets/video/footage/ai-kvinna-hall-sprayar-kavaj.mp4` | AI: kvinna i hallen tar fram mörk kavaj och sprayar den. Uppskalad från 484×846, 5 s | openart-cgt-20260929054317 (1688LkUFat7D8cA_TrgQKWS8oOhLUzpUE) |
-Ej importerat ännu: jeans i frysen (180HysV4…), kvinna sprayar sneakers (1tyFrTI…), UGC-kvinnor som pratar med flaskan (1SPAMUsk…, 1gkDSBHu… – använd inte som kundomdömen), kvinna med kavaj 16:9 (1DWkc0ha…), sedlar i tvättmaskinen (1pWBAk3r…, finns redan som `ai-pengar-snurrar-i-tvattmaskin.mp4`).
 
 ### 026 Plaggen nästan ingen tvättar (Drive `Annons material/12 Röster`, 2026-11-16)
 | `assets/audio/voiceover/reset-026-plaggen-malin.mp3` | ElevenLabs Malin (Professional Commercial), "Här är plaggen nästan ingen tvättar…", 29,2 s | 1pwapv-AA4MJyK86VxzTwqpLZ74CIylkk |

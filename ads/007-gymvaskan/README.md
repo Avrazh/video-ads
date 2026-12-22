@@ -5,7 +5,7 @@
 | **Status** | v1 klar – Avraz lägger på trendande ljud i appen |
 | **Produkt** | MOVE |
 | **Plattform & format** | TikTok/Reels 9:16, 11,7 s |
-| **Material** | Avraz montage: träningskläder på handdukstorken sprayas med MOVE (Drive `video/` InShot_20261009_001209932, 151P6G47x-nIZFa5qbjxcZolZUBG8F2Cn, 19,5 s, utan text) |
+| **Material** | Avraz montage: träningskläder på handdukstorken sprayas med MOVE (InShot_20261009_001209932, 151P6G47x-nIZFa5qbjxcZolZUBG8F2Cn, 19,5 s, utan text) |
 
 ## Koncept
 Igenkänning: alla har öppnat gymväskan dagen efter och ångrat sig. Snabbt montage – plagg efter plagg sprayas – och flaskan i närbild på slutet.
