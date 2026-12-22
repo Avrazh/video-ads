@@ -45,6 +45,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Kemtvätt | Kavajer kemtvättas fast de bara luktar | "Sluta kemtvätta dina kavajer." | 004 |
 | Nostalgi och tradition | Mormor, snötvätt, lavendelpåsar i linneskåpet | "Mormor tvättade aldrig sin vinterkappa." | 018, 031 |
 | Erkännandet | Vi gör alla så här | "Du sniffar dina kläder innan du tar på dig dem. Vi vet." | 035 |
+| Strax före nästa tillfälle | Börja precis innan plagget ska användas igen: garderoben, klockan tickar, för sent att tvätta. Slutet är att gå ut genom dörren i plagget (dejten, intervjun, middagen, bröllopet) | "Du ska gå om tio minuter. Och tröjan luktar." | 008 (nära) |
 | Pinsam igenkänning | Alla känner någon som luktar – utan att skapa skam | "Ingen vågar säga det till dig…" | 002 |
 | Identitet – lov att skryta | Den som delar säger något smickrande om sig själv (`regler.md` regel 14) | "Samma kappa. I tio år." | 028 |
 | Humor | Tvättmaskinen på semester, naturdokumentär, paret som bråkar | "Thanks for the break. – The Machine" | 016, 022 |
