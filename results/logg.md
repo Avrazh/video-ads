@@ -4,7 +4,7 @@ Det gemensamma minnet mellan sessioner. Läs **Pågående** och **Annonsregistre
 Senast uppdaterad 2026-12-22.
 
 ## Pågående och öppna uppgifter
-- **Schemalagt i Buffer** (2026-12-22, svensk tid, Instagram och TikTok; så görs det: `creative-director.md` §5): 031 ons 23 dec 12.00 · E04 tors 24 dec 21.00 · 034 fre 25 dec 11.00 · 033 v3 lör 26 dec 11.00 · 032 v2 sön 27 dec 15.00. Första gången via Buffer – kontrollera att alla gick ut. **E04** säger "spara nästan 45 %" om 4-packet: stämmer (549 kr, Avraz 2026-12-22).
+- **Schemalagt i Buffer** (2026-12-22, svensk tid, Instagram och TikTok; så görs det: `creative-director.md` §5): 031 ons 23 dec 12.00 · E04 tors 24 dec 21.00 · 034 fre 25 dec 11.00 · 033 v3 lör 26 dec 11.00 · 032 v2 sön 27 dec 15.00 · 036 v3 mån 28 dec 20.30 (källan till `stock-vanner-60-plus-skrattar-at-mobil.mp4` är obekräftad – Avraz tillfrågad). Första gången via Buffer – kontrollera att alla gick ut. **E04** säger "spara nästan 45 %" om 4-packet: stämmer (549 kr, Avraz 2026-12-22).
 - **Tider, första siffrorna ur Buffer** (27 okt–20 dec, få inlägg): Instagram-videor fick oftast under 200 visningar, men 1 204 sön 15.01, 1 036 fre 20.34 och 894 fre 11.20. TikTok ligger runt 800 oavsett tid.
 - **Materialval** (2026-12-22, `regler.md` §4 *Det bästa som finns*): produktionen bygger med bästa tillgängliga klipp (exakt → samma handling med annan person/plagg → samma känsla) och stannar bara om inget rimligt finns. Ny sökning `tools/materialsok.py` med synonymer och kontaktark. Orsak: i 036 fanns A och B redan i biblioteket men ratades som fel person/plagg.
 - **Röstbanken** (2026-12-22, `regler.md` §6): sex svenska röster (Peter, Magnus, Max, Evelina, Malin, Elin). Manusförfattaren väljer röst per manus och varierar. Robert och Elias borttagna – de uttalade "Reset" fel. Prov i Drive `12 Röster` (`röstprov-<namn>.mp3`).
@@ -70,7 +70,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 033 | 2026-12-21 | Move | Tyst montage för löpare | "Lukta aldrig på dina löparskor." | schemalagd 26 dec (v3), v4 öppen | Instagram, TikTok | organisk |
 | 034 | 2026-12-21 | Wear | Julbordet i kavajen (daglig) | "Varför luktar kavajen julbord dagen efter?" | schemalagd 25 dec (v1) | Instagram, TikTok | organisk |
 | 035 | 2026-12-22 | Wear | Erkännandet – vi sniffar alla på kläderna (daglig) | "Du sniffar på kläderna innan du tar på dig dem. Vi vet." | utkast (v1) | – | – |
-| 036 | 2026-12-22 | Wear | Varför tvättar jag ens den här? – ulltröjan vid maskinen, tre steg (manusagenten) | "Varför tvättar jag ens den här?" | utkast (v3) | – | – |
+| 036 | 2026-12-22 | Wear | Varför tvättar jag ens den här? – ulltröjan vid maskinen, tre steg (manusagenten) | "Varför tvättar jag ens den här?" | schemalagd 28 dec (v3) | Instagram, TikTok | organisk |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |
