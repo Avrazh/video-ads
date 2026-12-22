@@ -1,7 +1,7 @@
 # 036 – Deo varje morgon (WEAR, viral)
 
 **Annonsens namn:** Deo varje morgon – kavajen har aldrig fått någon
-**Produkt:** Reset Wear · **Typ:** viral (hela mallen) · **Status:** manus – Avraz godkänner innan produktionen börjar
+**Produkt:** Reset Wear · **Typ:** viral (hela mallen) · **Status:** manus – godkänt av Avraz 2026-12-22, redo för material och bygge
 **Målgrupp:** kontorsarbetaren med kavaj och jeans, gärna 45–65 (fina plagg, kappan)
 **Vinkel:** Deodorant för kläderna (bank §2), problemet "kavajen går i tvätten fast den bara luktar" (bank §1)
 **Koncept (vridningen):** Varje morgon får kroppen dusch och deo. Kavajen du tar på dig efteråt får ingenting – och när den luktar åker den i tvätten. Ge den det du ger dig själv: en deodorant för kläderna. Tittarens morgonrutin är huvudpersonen; Reset kommer som den oväntade, självklara lösningen.
