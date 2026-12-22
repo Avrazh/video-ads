@@ -9,19 +9,20 @@ Alla instruktioner står i fyra filer. Varje regel står bara på ett ställe.
 |---|---|---|
 | `CLAUDE.md` (den här) | Vad RESET är, alla förbud och påståenden, arbetsflödet, Drive, Pexels och teknik | Alltid – laddas automatiskt |
 | `brand/regler.md` | Hur man gör en bra video: mallen, manusregler, röstmanus, klippregler, analysmallen | När en video ska skrivas, byggas eller analyseras |
-| `brand/bank.md` | Idéer, hooks, vinklar och beskrivningstexter | Sök i den (`grep`) när du letar idé eller hook |
+| `brand/bank.md` | Byggklossar: problem, vinklar, fakta, hooks, idéer och format, avslut, beskrivningstexter | Sök i den (`grep`) när du väljer ingredienser |
 | `results/logg.md` | Pågående uppgifter, **annonslistan** (allt som är gjort), dagliga Wear-loggen, Meta-resultat och lärdomar | I början av varje session och när något levereras |
 
 Övrigt är inte instruktioner: `brand/trybe/` (brief och vinklar som skickas till kreatörer), `assets/KATALOG.md` (materiallista – sök i den), `ads/NNN-…/README.md` (dokumentation per annons – läs bara den annons du arbetar med), `tools/README.md` (formatet för `ad.yaml`).
 
 ## Flödet
 1. **Vet vad RESET är** – den här filen.
-2. **Välj en idé** ur `brand/bank.md`. Kolla annonslistan i `results/logg.md` så att den inte redan är gjord.
-3. **Skriv manuset** med `brand/regler.md` (mallen, manusreglerna, röstmanus) och kontrollera mot förbuden nedan. Generera rösten.
-4. **Bygg** efter manuset och rösten: samla klipp, redigera, granska (`brand/regler.md` §4 och §7).
-5. **Logga:** en rad i annonslistan i `results/logg.md`; nya lärdomar till `regler.md`, nya idéer till `bank.md`.
+2. **Välj ingredienser** ur `brand/bank.md`: problem, vinkel, idé eller format.
+3. **Skapa konceptet** med mallen i `brand/regler.md` §2. Hooks och avslut hämtas ur banken som förslag. Kolla annonslistan i `results/logg.md` så att samma kombination inte redan är gjord.
+4. **Skriv manuset** enligt `brand/regler.md` §3 och §6, kontrollera mot förbuden nedan och generera rösten.
+5. **Bygg** efter manuset och rösten: samla klipp, redigera, granska (`brand/regler.md` §4 och §7).
+6. **Logga:** en rad i annonslistan i `results/logg.md`; en idé som blivit annons tas bort ur `bank.md`; nya lärdomar till `regler.md`, nya ingredienser till `bank.md`.
 
-Skills: `/manus` (steg 2–3), `/bygg` (steg 4–5), `/analysera` (betygsätt en video).
+Skills: `/manus` (steg 2–4), `/bygg` (steg 5–6), `/analysera` (betygsätt en video).
 
 ## RESET
 - **Företag:** Calm Home AB, Stockholm. Ägare: Avraz Hirori (VD) och hans bror (50/50).
@@ -73,7 +74,7 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 - När något levereras eller testas: uppdatera `results/logg.md` (annonslistan, resultat).
 
 **Produktionsflöde** (samma för en session, den dagliga uppgiften och framtida agenter – varje steg lämnar sitt resultat i repot så att nästa steg kan ta över):
-1. **Manus och röst** (`/manus`): idé ur `bank.md` → manus enligt `regler.md` → röst via ElevenLabs. Lämnar: manus, ljudfil och ordlista (vilken bild som behövs när).
+1. **Manus och röst** (`/manus`): ingredienser ur `bank.md` → koncept med mallen → manus enligt `regler.md` → röst via ElevenLabs. Lämnar: manus, ljudfil och ordlista (vilken bild som behövs när).
 2. **Material:** sök först i `assets/KATALOG.md` och Drive, sedan Pexels. Saknas en bild: skriv om manuset hellre än att visa ett nästan-rätt klipp, och lista det som saknas med en OpenArt-prompt till Avraz (9:16, minst 720p, 5–10 s, en händelse per klipp, lugn kamera, flaskan med tydlig RESET-etikett i startbilden, ingen text i bilden, 2–3 varianter per scen).
 3. **Bygg** (`/bygg`): klipp efter röstens fraser, texter ordagrant, slutbild.
 4. **Granska** (`/analysera`, `regler.md` §7): kontaktark, förbuden, ljud. Fel → tillbaka till steg 2 eller 3.

@@ -5,7 +5,7 @@ description: Skriv en ny RESET-videoidé och ElevenLabs-manus enligt vår mall (
 
 # /manus – från idé till ElevenLabs-text
 
-Läs `brand/regler.md` (hela). Förbuden står i `CLAUDE.md`. Sök idéer och hooks i `brand/bank.md` och kolla annonslistan i `results/logg.md` så att idén inte redan är gjord. Svara på svenska, kort.
+Läs `brand/regler.md` (hela). Förbuden står i `CLAUDE.md`. Välj ingredienser i `brand/bank.md` (problem, vinkel, idé eller format; hooks och avslut som förslag) och kolla annonslistan i `results/logg.md` så att kombinationen inte redan är gjord. Svara på svenska, kort.
 
 ## Steg
 0. **Bestäm typ** (`regler.md` §1b): *viral* (hela mallen) eller *varumärke/flöde* (ren och snygg – hoppa över krav på hook/belöning/delning, men följ förbuden). Fråga Avraz om det är oklart.
@@ -28,4 +28,4 @@ Läs `brand/regler.md` (hela). Förbuden står i `CLAUDE.md`. Sök idéer och ho
 6. **Röstmanus** enligt `regler.md` §6 i ett kodblock + fonetisk reservrad. Generera rösten via API:t (2 tagningar, kontrollera med tal-till-text) när Avraz ber om rösten eller en färdig video.
 7. **Inspelningslista:** vad som redan finns (fil i `assets/` eller Drive) och vad Avraz behöver filma eller hämta (1–3 s per klipp, 9:16, ingen flaska före lösningen, ingen text i bild).
 8. **Uppskattat betyg** (belöning, förväntan, hook, delbarhet → viralitetspotential x/10) och vad som kan höja det.
-9. **Vänta på godkännande** innan något redigeras. Erbjud att spara idén i `brand/bank.md` (avsnitt 2).
+9. **Vänta på godkännande** innan något redigeras. Erbjud att spara idén i `brand/bank.md` (avsnitt 4).
