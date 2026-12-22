@@ -548,6 +548,7 @@ Avraz skickade dem till 036 (beställning D och E). 1080×1920, utan ljud.
 |---|---|---|
 | `stock-par-kvinna-lutar-mot-hans-axel-ler.mp4` | Ungt par utomhus (vår): hon lutar huvudet mot hans axel och ler, han i mössa blundar. Utdrag 0–4 s, 23,976 fps | Pexels 5908392 (Drive 1Sm5SbbqD_57Rd--TyQh3p_fynVOpOc7D) |
 | `stock-tvatt-hander-lagger-in-klader-stanger-luckan.mp4` | Närbild på trumman: händer lägger in mörk tvätt (0–2,5), luckan stängs (3–4,5). Beskuren ur liggande 720p, 25 fps, 4,5 s | Pexels 4440711 (Drive 1LuMp0K_XFWUVrLwXf0TrEpJ2Np8SUxLF) |
+| `stock-middag-par-levande-ljus-ler.mp4` | Middag hemma i juletid: man ca 30 i glasögon skrattar mot sin partner (syns inte i beskärningen) över dukat bord med röda levande ljus och karaff. Beskuren ur liggande 4K (vänstra delen), 25 fps, 8 s. Importerad av produktionen till 036 v2 | Pexels 6270174 |
 
 ### Pexels – MOVE sport och skor (annons 033, 2026-12-21)
 Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.

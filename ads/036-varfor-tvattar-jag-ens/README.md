@@ -6,7 +6,7 @@
 **Vinkel:** Inte smutsigt – luktar bara (bank avsnitt 2), med "Deodorant för kläderna" som etikett och tre enkla steg.
 **Typ:** viral
 **Röst:** Peter (`oJEeOXECH9V31Oci9WHK`) – före röstbanken (2026-12-22).
-**Status:** utkast (v1) 2026-12-22 – `v1/reset-036-v1.mp4`, 30,8 s, på Drive `UTKAST – dagliga Wear` som `wear_varfor-tvattar-jag-ens.mp4` (https://drive.google.com/file/d/1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5/view). Drive-id 1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5. Manuset godkänt av Avraz 2026-12-22. Flyttas videon till `PUBLICERADE` är den godkänd.
+**Status:** utkast (v2) 2026-12-22 – `v2/reset-036-v2.mp4`, 30,8 s, på Drive `UTKAST – dagliga Wear` som `wear_varfor-tvattar-jag-ens_v2.mp4` (https://drive.google.com/file/d/1HaJIAs7z0QNG_zqmsfN5QWEsEDvOatQW/view). **Drive-id v2: 1HaJIAs7z0QNG_zqmsfN5QWEsEDvOatQW.** v1 (`v1/reset-036-v1.mp4`, Drive-id 1QQF6sQeY7ii9orzTwR-Syk9uOQogrhn5) ligger kvar i UTKAST. Manuset godkänt av Avraz 2026-12-22. Flyttas en video till `PUBLICERADE` är den godkänd.
 **Källa:** manuset skrevs av manusagenten i repot (PDF `2026-12-22_RESET-WEAR_Varför-tvättar-jag-ens-den-här_v1.pdf` i den här mappen).
 
 ## Koncept
@@ -197,3 +197,37 @@ Betyget når 6/10, men bild mot röst brister på ett ställe (punkt 1) – det 
 5. *Gärna, inte krav:* **9,3–10,9 och 14,5–16,0 s** – den grå studion med den unge mannen och ställningen bryter mot hemmiljön i resten. Hittar du ett hemmaklipp där en tröja hängs på galge/krok, ta det; annars står de kvar.
 
 **Bättre material vore** (för Avraz, ingen beställning nu): en filmad man ca 55 som säger hooken vid maskinen, och en middag 45–65 med levande ljus (D-prompten).
+
+## v2 – revision efter Creative Director runda 1 (produktionen 2026-12-22)
+`v2/make.py` (kopia av v1 med ändringarna nedan), samma röst (`assets/audio/voiceover/reset-036-v1-peter-v4.mp3`, inte uppladdad igen), samma tider. 1080×1920, 30,8 s, −14,8 LUFS (Hyperframes gav −13,3; normaliserat efteråt med `loudnorm I=-15`, videon kopierad).
+
+**Punkterna:**
+1. ✔ **Middagen (19,3–22,2 s)** – det unga paret utomhus är borta. Nu `stock-middag-par-levande-ljus-ler.mp4` (Pexels 6270174, importerad nu, används första gången) 0,5–3,4 s: middag hemma i juletid, dukat bord med röda levande ljus, en man skrattar mot sin partner. **Nivå (2)** i CD:s ordning: ett par vid middagsbord, men runt 30 och partnern syns inte i 9:16-beskärningen (liggande 4K, de sitter för långt ifrån varandra för att båda ska få plats). Texten flyttad till mitten (ansiktet är överst).
+   Sökt på Pexels (WebSearch): "mature couple dinner candles smiling", "woman leans on husband shoulder dinner table", "older couple dinner at home evening vertical", "senior couple eating dinner together candlelight", "middle aged couple romantic dinner wine toast home", "elderly couple having dinner at home table smiling", "grandparents christmas dinner table candles couple". Granskade med kontaktark: 6270174 (vald), 5961963 (par 60+ vid middagsbord, men utomhus i en sommarträdgård och mannen häller vin – middagen syns, men fel årstid och ingen reaktion), 3198216 (grå mormor i stickad kofta vid julbord, men i 9:16 blir det mormor som kramar barnbarnet – inte "partnern på middagen"), 6185028 (familj med barn), 5107292 (bara glas på restaurang), 5642573 (äldre par håller hand på restaurang, ingen middag), 4038500 (ungt par, mörkt, inget bord). **Bättre material vore** D-prompten ovan (man ca 55 i ulltröja, hustrun lutar sig mot axeln vid levande ljus).
+2. ✔ **Hooken (0–3,7 s)** – A står kvar 0,0–1,8 s ("Varför tvättar jag ens den här?"), sedan `avraz-wear-luktar-pa-brun-rock.mp4` 2,0–3,9 s på "Burit den i fyra timmar": en man med grått hår lyfter kavajen och luktar på kragen, tittar upp. Nu har jag-formen ett ansikte och samma plagg (kavaj) inom 2 s. Texten flyttad till mitten (ansiktet är överst). Klippet har använts 4 gånger (004, 022, 034, 035) – valt ändå, för det är det enda i biblioteket där en **man** luktar på en **kavaj** med ansiktet synligt; Pexels gav bara 6722769 (ung man som kramar och gråter i en tröja – fel känsla).
+3. ✔ **"och fräschar upp" (18,4 s)** – `ai-sov-kvinna-luktar-pa-ermen.mp4` börjar nu på 7,9 s i stället för 7,4 (0,5 s senare än v1, 0,2 s mer än CD:s förslag – leendet kommer först vid 7,9). Kontrollerat ruta för ruta från 18,37 s: första rutan är leendet, ingen rynkad panna.
+4. ✔ **Slutbilden (28,0–30,8 s)** – ny bakgrund `assets/images/lifestyle/ai-wear-flaska-pa-marinbla.jpg` (1080×1920, aldrig använd förut – `ai-wear-flaska-pa-kavaj.jpg` har använts i 15 annonser): WEAR-flaskan ljus och skarp på en marinblå kavaj, etiketten (RESET, WEAR) läses tydligt. Bara ett mörkt band överst (0–40 % av höjden) med logga, "Tar bort dålig lukt och fräschar upp.", "Spara upp till 45 % med paket" och "60 dagars pengarna-tillbaka-garanti" – garantiraden nu **lika stor** som paketraden (38 px fet, var 30 px). Knappen "Beställ på resetlabs.se" under etiketten (y 1280). Rubriken "WEAR" borttagen – den står på etiketten. All text inom 250–1360 px (säker yta).
+5. ✘ *(gärna)* **Ställningen i grå studio (9,3–10,9 och 14,5–16,0 s)** står kvar. Inget hemmaklipp där en tröja hängs på galge/krok utan flaska i bild (flaskan får inte synas före "Två", 10,9 s): biblioteket (`materialsok.py galge krok hänger`) har bara stillbilder eller klipp där någon sprayar, Pexels ("hanging sweater on hanger at home closet vertical") gav inget stående hemmaklipp.
+
+## Ordlista v2 (byggd) – bara ändringarna mot v1
+| Tid (s) | Röst | Bild | Text i bild |
+|---|---|---|---|
+| 0,0–1,8 | Varför tvättar jag ens den här? | A `ai-kavaj-laggs-i-tvattmaskin.mp4` 0–1,8 | överst |
+| 1,8–3,7 | Burit den i fyra timmar. | `avraz-wear-luktar-pa-brun-rock.mp4` 2,0–3,9: man luktar på kavajens krage, tittar upp (nivå 2: man + kavaj, inte vid maskinen) | mitten |
+| 18,4–19,3 | och fräschar upp. | `ai-sov-kvinna-luktar-pa-ermen.mp4` 7,9–8,8: ler från första rutan | mitten |
+| 19,3–22,2 | I kväll på middagen doftar den som nytvättat. | `stock-middag-par-levande-ljus-ler.mp4` 0,5–3,4 (Pexels 6270174): man skrattar vid dukat bord med levande ljus (nivå 2) | mitten |
+| 28,0–30,8 | Beställ Reset Wear idag. | Slutbild över `ai-wear-flaska-pa-marinbla.jpg`: logga, "Tar bort dålig lukt och fräschar upp.", "Spara upp till 45 % med paket", "60 dagars pengarna-tillbaka-garanti", "Beställ på resetlabs.se" | – |
+
+## Betyg v2 (analysmallen, `regler.md` §7, produktionens egen bedömning)
+| Pelare | Betyg | Varför |
+|---|---|---|
+| Belöning | 7/10 | Tre numrerade steg (9,3–16,0 s) med Reset i steg två, och efteråt-bilden levereras nu: en middag med levande ljus och ett skratt (19,3 s). Tröjan syns inte på middagen. |
+| Förväntan | 7/10 | Oförändrat: fråga 0 s → halvsvar 3,7 s → "tre steg" 7,0 s håller till 16 s; efter 19 s ingen ny fråga (manusets val). |
+| Hook | 6/10 | Rörelse och text från första rutan, och ett ansikte som luktar på kavajen från 1,8 s – jag-formen har en avsändare. Ansiktet kommer fortfarande efter första sekunden, och mannen är inte samma som vid maskinen. |
+| Delbarhet | 6/10 | Oförändrat: "Tagga någon som tvättar allt efter en gång" med famnen tvätt, men i en industritvätt. |
+
+**Viralitetspotential: 6/10** (upp från v1:s svagaste punkt, hooken 5 → 6). Kvar: personbytena (man → kvinna → ung man → kvinna → ung man vid middagen) och att middagsparet är runt 30. **Förtroende:** reaktionerna och "Tvätta när det är smutsigt"; slutbilden visar nu flaskan tydligt och garantin lika stort som paketerbjudandet. **CTA:** röst "Beställ Reset Wear idag." över packshoten med knappen "Beställ på resetlabs.se".
+
+## Kontroll v2 (förbuden, `CLAUDE.md`)
+- Texten följer rösten ordagrant ✔ · "Reset Wear tar bort dålig lukt, och fräschar upp." ✔ · "doftar som nytvättat" ✔ · inga hälso-/bakteriepåståenden ✔ · ingen flaska före "Två" (10,9 s) ✔ · inga kronor ✔ · slutbilden: "Spara upp till 45 % med paket", garantin ✔ · säkra ytor ✔
+- Rättigheter: Pexels 6270174 (fri licens), övrigt som v1 ✔
