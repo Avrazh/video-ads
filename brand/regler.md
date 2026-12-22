@@ -101,7 +101,7 @@ Flyttade till `CLAUDE.md` (avsnittet "Förbud och påståenden"), så att de all
 ## 6. Röstmanus (ElevenLabs)
 - **Talspråk:** hela meningar. Pauser görs med kommatecken – **inga "…"** och inga `<break>`-taggar (de ger långa, ojämna pauser).
 - **Produktnamn på engelska och inne i meningen:** "Reset Wear tar bort dålig lukt, och fräschar upp." Skriv aldrig namnen i versaler. Ge alltid en fonetisk reservrad: `Ri-sett Wär …` / `Ri-sett Moov …`.
-- **Utan pris och utan webbadress.** CTA i röst: "Beställ … idag." – resetlabs.se står bara i text.
+- **CTA i röst:** "Beställ … idag."
 - **Siffror alltid med bokstäver** (Avraz, 2026-12-21): "fyrtiofem procent", aldrig "45 %". Om ett tal ändå uttalas konstigt: prova "fyrtio-fem" eller skriv om meningen.
 - **Ordval:** svenska ord som ElevenLabs kan läsa fel (t.ex. "snötvätt") skrivs tydligt; ge en reservrad.
 - **Inställningar (via API):** röst Peter (`oJEeOXECH9V31Oci9WHK`), modell `eleven_v4` (annars `eleven_v3` – aldrig `eleven_multilingual_v2`, som Avraz tyckte lät sämre), `language_code: sv`, stability 0.4, similarity_boost 0.75, style 0.1, **speed 1.2**. Endpoint `/v1/text-to-speech/<voice>/with-timestamps`, `output_format: mp3_44100_192`. Headern `xi-api-key: dummy` – proxyn byter in nyckeln. Mönster: `ads/033-lukta-inte-pa-skorna/v3/make.py`.

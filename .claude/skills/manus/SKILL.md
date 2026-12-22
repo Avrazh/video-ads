@@ -24,7 +24,7 @@ Läs `brand/regler.md` (hela). Förbuden står i `CLAUDE.md`. Sök idéer och ho
 
 3. **Skriv manuset** rad för rad med bild och röst (tabell: tid · bild · röst · text i bild). Sikta på 20–30 s.
 4. **Kontrollera mot manusreglerna** (`regler.md` §3): fråga först, det tittaren försökt, löfte inom 5 s, myt som vänds, konkret tal, numrerade steg, levande verb, "spara/skicka + skäl", ny anledning att stanna var 5–10 s, fråga 2 direkt efter svaret på fråga 1 (regel 12). Vilket "efteråt" säljer videon, och syns det i bild (regel 13)? Vilken inre mening säger hooken, och vem vill tittaren vara? Vad säger det om tittaren att hen delar videon (regel 14)? Säg vilka som används och vilka som saknas.
-5. **Kontrollera förbuden** (`CLAUDE.md`): "Tar bort dålig lukt och fräschar upp", inget pris, ingen webbadress i rösten, ingen "Just reset", inga miljöord, inga hälsopåståenden, Reset syns inte före sin tur.
+5. **Kontrollera förbuden** (`CLAUDE.md`): "Tar bort dålig lukt och fräschar upp" (inte Night), inga hälso- eller bakteriepåståenden, Reset syns inte före sin tur.
 6. **Röstmanus** enligt `regler.md` §6 i ett kodblock + fonetisk reservrad. Generera rösten via API:t (2 tagningar, kontrollera med tal-till-text) när Avraz ber om rösten eller en färdig video.
 7. **Inspelningslista:** vad som redan finns (fil i `assets/` eller Drive) och vad Avraz behöver filma eller hämta (1–3 s per klipp, 9:16, ingen flaska före lösningen, ingen text i bild).
 8. **Uppskattat betyg** (belöning, förväntan, hook, delbarhet → viralitetspotential x/10) och vad som kan höja det.
