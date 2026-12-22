@@ -74,7 +74,7 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 - När något levereras eller testas: uppdatera `results/logg.md` (annonsregistret, resultat).
 
 **Produktionsflöde** (samma för en session, den dagliga uppgiften och framtida agenter – varje steg lämnar sitt resultat i repot så att nästa steg kan ta över):
-1. **Manus och röst** (`/manus`): ingredienser ur `bank.md` → koncept med mallen → manus enligt `regler.md` → röst via ElevenLabs. Lämnar: manus, ljudfil och ordlista (vilken bild som behövs när).
+1. **Manus och röst** (`/manus`, eller agenten `manusforfattare` i `.claude/agents/` – lämnar status *manus* i registret; Avraz godkänner manuset innan produktionen börjar): ingredienser ur `bank.md` → koncept med mallen → manus enligt `regler.md` → röst via ElevenLabs. Lämnar: manus, ljudfil och ordlista (vilken bild som behövs när).
 2. **Material:** sök först i `assets/KATALOG.md` och Drive, sedan Pexels. Saknas en bild: skriv om manuset hellre än att visa ett nästan-rätt klipp, och lista det som saknas med en OpenArt-prompt till Avraz (9:16, minst 720p, 5–10 s, en händelse per klipp, lugn kamera, flaskan med tydlig RESET-etikett i startbilden, ingen text i bilden, 2–3 varianter per scen).
 3. **Bygg** (`/bygg`): klipp efter röstens fraser, texter ordagrant, slutbild.
 4. **Granska** (`/analysera`, `regler.md` §7): kontaktark, förbuden, ljud. Fel → tillbaka till steg 2 eller 3.
