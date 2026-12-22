@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <!-- 036 v2 "Varför tvättar jag ens den här?" (Peter) – genererad av make.py, ändra där. -->
+    <style>
+      :root { --ink:#1c1a18; --cream:#f3ede3; --accent:#ead9b5; --night:#1c1a18; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:var(--night); }
+      #root { position:relative; width:100%; height:100%; overflow:hidden; font-family:Inter, sans-serif; }
+      #base { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; transform-origin:50% 50%; z-index:0; }
+      #veil { position:absolute; inset:0; z-index:40; background:linear-gradient(180deg, rgba(24,21,18,.9) 0%, rgba(24,21,18,.82) 32%, rgba(24,21,18,0) 42%); }
+      /* säker yta: högst 68 % av bredden, lite till vänster, mellan 13 % och 72 % av höjden */
+      .cap { position:absolute; left:130px; width:734px; text-align:center; z-index:60; }
+      .cap.hook { top:290px; }
+      .cap.top { top:270px; }
+      .cap.w { top:1110px; }
+      .pill { display:inline-block; background:var(--cream); color:var(--ink); font-family:'Archivo Black', Inter, sans-serif;
+               font-size:72px; line-height:1.1; padding:22px 30px; border-radius:26px; box-shadow:0 14px 40px rgba(0,0,0,.45); }
+      .sm .pill { font-size:62px; }
+      .hook .pill { font-size:70px; padding:24px 30px; }
+      .num { display:inline-block; background:var(--ink); color:var(--cream); border-radius:50%; width:1.25em; height:1.25em; line-height:1.25em;
+              font-size:.8em; vertical-align:.1em; margin-right:.25em; }
+      .hl { background:linear-gradient(180deg, transparent 58%, #e9c98f 58%); }
+      #end { position:absolute; inset:0; z-index:70; text-align:center; color:var(--cream); }
+      #end-logo { position:absolute; left:367px; top:250px; width:300px; }
+      #end-s { position:absolute; left:130px; width:734px; top:350px; font-family:'Playfair Display', serif; font-style:italic; font-size:54px; line-height:1.15; }
+      #end-rest { position:absolute; left:130px; width:734px; top:500px; }
+      #end-off { font-family:Inter, sans-serif; font-weight:700; font-size:38px; color:var(--accent); }
+      #end-g { font-family:Inter, sans-serif; font-weight:700; font-size:38px; color:var(--cream); margin-top:10px; }
+      #end-cta { position:absolute; left:130px; width:734px; top:1280px; }
+      #end-btn { display:inline-block; padding:18px 48px; border-radius:60px; background:var(--cream); color:var(--night); font-family:Inter, sans-serif; font-weight:700; font-size:40px; box-shadow:0 10px 30px rgba(0,0,0,.4); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="30.7333" data-width="1080" data-height="1920">
+      <video id="base" class="clip" src="assets/base.mp4" muted data-start="0" data-duration="30.7333" data-media-start="0" data-track-index="0"></video>
+      <div id="c0" class="clip cap hook" data-start="0.0" data-duration="1.8333" data-track-index="10"><div class="pill" id="p0">Varför tvättar<br>jag ens <span class="hl">den här?</span></div></div>
+      <div id="c1" class="clip cap w" data-start="1.8333" data-duration="1.9" data-track-index="11"><div class="pill" id="p1">Burit den i<br>fyra timmar.</div></div>
+      <div id="c2" class="clip cap top" data-start="3.7333" data-duration="1.3333" data-track-index="12"><div class="pill" id="p2">Den är inte<br><span class="hl">smutsig,</span></div></div>
+      <div id="c3" class="clip cap top sm" data-start="5.0667" data-duration="1.9" data-track-index="13"><div class="pill" id="p3">den luktar bara<br>inte fräscht längre.</div></div>
+      <div id="c4" class="clip cap top" data-start="6.9667" data-duration="2.3667" data-track-index="14"><div class="pill" id="p4">Det finns ett<br>enklare sätt,<br><span class="hl">tre steg.</span></div></div>
+      <div id="c5" class="clip cap top" data-start="9.3333" data-duration="1.5333" data-track-index="15"><div class="pill" id="p5">Ett, häng upp<br>tröjan.</div></div>
+      <div id="c6" class="clip cap w" data-start="10.8667" data-duration="2.2" data-track-index="16"><div class="pill" id="p6">Två, spraya med<br>Reset Wear,</div></div>
+      <div id="c7" class="clip cap w" data-start="13.0667" data-duration="1.4" data-track-index="17"><div class="pill" id="p7">deodorant för<br>kläderna.</div></div>
+      <div id="c8" class="clip cap top" data-start="14.4667" data-duration="1.5667" data-track-index="18"><div class="pill" id="p8">Tre, låt torka.</div></div>
+      <div id="c9" class="clip cap w" data-start="16.0333" data-duration="2.3333" data-track-index="19"><div class="pill" id="p9">Reset Wear<br>tar bort<br>dålig lukt,</div></div>
+      <div id="c10" class="clip cap w" data-start="18.3667" data-duration="0.9667" data-track-index="20"><div class="pill" id="p10">och<br><span class="hl">fräschar upp.</span></div></div>
+      <div id="c11" class="clip cap w sm" data-start="19.3333" data-duration="2.8333" data-track-index="21"><div class="pill" id="p11">I kväll på middagen<br>doftar den som<br><span class="hl">nytvättat.</span></div></div>
+      <div id="c12" class="clip cap top sm" data-start="22.1667" data-duration="3.1" data-track-index="22"><div class="pill" id="p12">Tvätta när det<br>är smutsigt,<br>inte när det<br>bara luktar.</div></div>
+      <div id="c13" class="clip cap w sm" data-start="25.2667" data-duration="2.7" data-track-index="23"><div class="pill" id="p13">Tagga någon som<br>tvättar allt<br>efter en gång.</div></div>
+      <audio id="vo" class="clip" src="assets/voice.wav" data-start="0" data-duration="30.7333" data-track-index="60"></audio>
+      <div id="veil" class="clip" data-start="27.9667" data-duration="2.7667" data-track-index="49"></div>
+      <div id="end" class="clip" data-start="27.9667" data-duration="2.7667" data-track-index="50">
+        <img id="end-logo" src="assets/reset-logo-vit-fran-v1.png" />
+        <div id="end-s">Tar bort dålig lukt<br>och fräschar upp.</div>
+        <div id="end-rest"><div id="end-off">Spara upp till 45 % med paket</div><div id="end-g">60 dagars pengarna-tillbaka-garanti</div></div>
+        <div id="end-cta"><div id="end-btn">Beställ på resetlabs.se</div></div></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#p0", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 0.01);
+      tl.fromTo("#p1", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 1.8433);
+      tl.fromTo("#p2", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 3.7432999999999996);
+      tl.fromTo("#p3", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 5.0767);
+      tl.fromTo("#p4", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 6.9767);
+      tl.fromTo("#p5", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 9.3433);
+      tl.fromTo("#p6", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 10.8767);
+      tl.fromTo("#p7", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 13.0767);
+      tl.fromTo("#p8", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 14.4767);
+      tl.fromTo("#p9", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 16.043300000000002);
+      tl.fromTo("#p10", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 18.376700000000003);
+      tl.fromTo("#p11", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 19.343300000000003);
+      tl.fromTo("#p12", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 22.1767);
+      tl.fromTo("#p13", {scale:1.35, opacity:0}, {scale:1, opacity:1, duration:0.22, ease:"back.out(2.2)"}, 25.2767);
+      tl.fromTo("#p0", {rotation:-3}, {rotation:0, duration:0.4, ease:"power2.out"}, 0.01);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out"}, 0.0);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 1.8333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 3.7333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 6.9667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 9.3333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 10.8667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 13.0667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 14.4667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 16.0333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 18.3667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 19.3333);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 22.1667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 25.2667);
+      tl.fromTo("#base", {scale:1.07}, {scale:1, duration:3.0, ease:"none", immediateRender:false}, 27.7333);
+      tl.fromTo("#veil", {opacity:0}, {opacity:1, duration:0.5, ease:"power2.out"}, 27.9667);
+      tl.fromTo("#end-logo", {opacity:0, y:-30}, {opacity:1, y:0, duration:0.4, ease:"power2.out"}, 28.0667);
+      tl.fromTo("#end-s", {opacity:0, y:30}, {opacity:1, y:0, duration:0.4, ease:"power3.out"}, 28.2667);
+      tl.fromTo("#end-rest", {opacity:0, y:30}, {opacity:1, y:0, duration:0.4, ease:"power3.out"}, 28.4667);
+      tl.fromTo("#end-cta", {opacity:0, y:40}, {opacity:1, y:0, duration:0.4, ease:"power3.out"}, 28.9667);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
