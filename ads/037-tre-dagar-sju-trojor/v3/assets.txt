@@ -1,0 +1,4 @@
+ads/037-tre-dagar-sju-trojor/v3/build/base.mp4
+ads/037-tre-dagar-sju-trojor/v3/build/voice.wav
+ads/037-tre-dagar-sju-trojor/v3/build/pack.jpg
+assets/brand/logo/reset-logo-vit-fran-v1.png
