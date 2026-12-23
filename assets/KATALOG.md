@@ -581,3 +581,6 @@ Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.
 | `stock-tvatt-hand-lagger-mork-tvatt-i-maskinen.mp4` | Hand lägger mörk tvätt i tvättmaskinen. 3 s. Beskuren ur 720p | Pexels 4440711 (Drive `03 Tvätt`, 1LuMp0K_XFWUVrLwXf0TrEpJ2Np8SUxLF) |
 | `assets/audio/voiceover/reset-037-v1-peter-v4.mp3` | ElevenLabs Peter, eleven_v4, speed 1,2, manuset "Tre dagar. Varför packar vi sju tröjor? …", 27 s rå | Drive 12 Röster (1iPzcxxGS33xtT_isw-DaZ2KN5d_elDuH) |
 - `images/lifestyle/stock-vanner-tre-kvinnor-60-soffa-mobil.jpg` – Pexels-foto 5257313 (liggande 2880×1920), tre kvinnor 60+ i soffa tittar på en mobil och ler. 037 v2 (panorering över de två till vänster).
+- `video/footage/stock-sverige-flaggor-mot-bla-himmel.mp4` – Pexels 32316972 (6–12 s), två svenska flaggor vajar mot mörkblå himmel med moln. 1080×1920, 6 s. 037 v3.
+- `video/footage/stock-resor-tva-resenarer-rullar-resvaskor.mp4` – Pexels 7423657 (8–14 s, beskuren 9:16 ur 4K), två resenärer (röd kjol, röd jacka) rullar var sin grå resväska, närbild på väskorna. 037 v3.
+- `video/footage/stock-klader-lufttorkar-pa-galge-utomhus.mp4` – Pexels 6843843 (3–7,9 s), blågrått linneplagg hängs på trägalge på en bambustång ute i solen (hand i bild 0–0,3 s). 1080×1920, 4,9 s. 037 v3.

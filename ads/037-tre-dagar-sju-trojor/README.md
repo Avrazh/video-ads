@@ -1,7 +1,7 @@
 # 037 – Tre dagar. Sju tröjor. (Wear, viral köpannons, resa med handbagage)
 
 **Källa:** manus-PDF `2026-12-22_RESET-WEAR_Tre-dagar-sju-trojor_v1.pdf` (ChatGPT, Drive `Manus/Godkända för produktion`, 1NmWnuxhMUAkfuJYQV30zf4GqX1hNzWhv). Kopia i mappen.
-**Status:** utkast (v2). Drive `UTKAST – dagliga Wear`: `wear_tre-dagar-sju-trojor.mp4` (1KohirfPyttoOEeZPECaI6nQfJlH87_cE).
+**Status:** utkast (v3). Drive `UTKAST – dagliga Wear`: `wear_tre-dagar-sju-trojor_v3.mp4` (15ZYTsgmf6m72Jieu_z8lmsvSCvsfG15W). v2: 1KohirfPyttoOEeZPECaI6nQfJlH87_cE.
 **Röst:** Peter (`oJEeOXECH9V31Oci9WHK`) – står i manus-PDF:en ("Peter · speed 1,2"). Han användes även i 036; manusets val gäller.
 **Målgrupp:** 45+ / weekendresor. **Längd:** 26,2 s. **Format:** 9:16.
 
@@ -90,3 +90,18 @@ Fil: `v1/reset-037-v1.mp4` (vid leverans: `wear_tre-dagar-sju-trojor.mp4`).
 **Ändrade rader i ordlistan:** 2,3–3,2 `ai-sov-morgon-tar-pa-trojan` (nivå 2) · 8,9–10,8, 10,8–13,0 och 13,0–13,7 `ai-wear-kvinna-luktar-troja-visar-flaskan` (nivå 1) · 19,9–21,4 `stock-vanner-tre-kvinnor-60-soffa-mobil.jpg` (nivå 2). Övriga rader som i v1. `ai-wear-hand-sprayar-kavaj-tshirt` och `stock-wear-vanner-tittar-pa-mobil-och-skrattar` används inte längre.
 
 **Eget betyg v2:** belöning 6 (efteråt-bilden med lätt väska saknas) · förväntan 7 · hook 6 (ansikte vid 2,3 s, men 0–2,3 s är bara händer och väska) · delbarhet 6 (målgruppen stämmer nu, ingen resväska) → 6/10. Bättre material vore en kvinna 50+ som kämpar med dragkedjan på en överfull resväska (hook).
+
+## Avraz feedback (2026-12-23) → v3
+`v3/reset-037-v3.mp4`, Drive-id `15ZYTsgmf6m72Jieu_z8lmsvSCvsfG15W`. 26,2 s, −14,5 LUFS. Röst, manus och texter oförändrade, inga nya genereringar. Bygg: `python3 ads/037-tre-dagar-sju-trojor/v3/make.py && tools/hyperframes/render.sh ads/037-tre-dagar-sju-trojor/v3`. Kontrollerad med kontaktark (4 bilder/s, övergångarna 10–15 bilder/s).
+
+| Feedback | Status | Vad som gjordes (tid i videon) |
+|---|---|---|
+| Kvinnan (ca 9 s) pratar till kameran | ✔ | 8,9–10,8: hela pratsekvensen (AI-klippet från 13,1) borttagen; Avraz håller fram Wear med stängd mun (`avraz-wear-flaska-mot-kameran`, 1,25). 10,8–13,7 kontrollerat: hon sprayar och ler, pratar inte |
+| Sprayscenen i badrummet (ca 16 s) känns billig | ✔ | 13,7–14,6: hand sprayar Wear på kavaj i varmt ljus, tydlig dimma och etikett (`ai-wear-hand-sprayar-kavaj-tshirt`, 1,75). 14,6–15,6: även plagget mot grå vägg utbytt mot ett plagg på trägalge som lufttorkar i solen (`stock-klader-lufttorkar-pa-galge-utomhus`) |
+| Tröjan går på "som magi" (ca 18 s) | ✔ | 17,1–17,8: hon håller tröjan och ler (`ai-sov-morgon-tar-pa-trojan`, 5,0); 17,8–18,7: hon har den redan på sig (samma, 9,05). Själva påtagandet är bortklippt |
+| Damerna (ca 22 s) passar inte vid "Gjord i Sverige" / reskompisen | ✔ | 18,7–19,9: svenska flaggor (`stock-sverige-flaggor-mot-bla-himmel`). 19,9–21,4: damerna borta, två resenärer rullar var sin resväska (`stock-resor-tva-resenarer-rullar-resvaskor`) |
+
+**Ordlistan v3** (ändrade rader, nivå): 8,9–10,8 Avraz med flaskan (1) · 13,7–15,6 spray på kavaj (2), lufttorkning ute (2) · 17,1–18,7 tröjan i händerna, sedan på (1) · 18,7–19,9 flaggor (1) · 19,9–21,4 resväskor (2). Övriga rader som i v2. Stillbilden med damerna, `avraz-wear-sprayar-plagg-pa-torken` och `stock-man-tar-troja-fran-kladstallning` används inte längre.
+
+Bättre material vore: samma kvinna som sprayar den gräddvita tröjan i närbild, och två kompisar 45+ med resväskor (stående).
+
