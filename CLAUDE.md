@@ -87,6 +87,7 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 
 **Godkännande och feedback** – Avraz godkänner genom att flytta filer i Drive. Fråga honom aldrig om godkännande.
 - **Manus:** godkänt när manus-PDF:en ligger i `Manus/Godkända för produktion` (1HeGBk4xS0y-1Ff05G8QnLzsgEYiCSKNi). Produktionen bygger de manus i mappen som inte är byggda än (README:n eller registret nämner PDF-namnet). Manus som ligger kvar i `Manus` är inte godkända – bygg dem inte.
+- **Klippförslag i kommentarer (Avraz, 2026-12-23):** Avraz och en annan AI skriver ibland länkar till klipp per scen som Drive-kommentarer på manus-PDF:en. Den som startar produktionen läser dem (Drive-verktyget `read_file_content` med `includeComments: true` – `curl` och `pdftotext` visar dem inte), för över dem till annonsens README och skickar med dem i uppdraget. De är **förslag**: jämför med annat material och välj det som passar bäst (`brand/regler.md` §4).
 - **Video:** godkänd och använd när den ligger i `Video/PUBLICERADE`. Videon behåller sitt Drive-id när den flyttas, så skriv utkastets Drive-id i README:n; den som ser id:t i `PUBLICERADE` sätter status *publicerad* i registret. Ligger den kvar i UTKAST är inget beslut taget – gör ingenting.
 - **Feedback** ger Avraz i chatten, i vilken session som helst ("036: byt middagsklippet"). Då görs en ny version (`v2/`, v1 ändras aldrig) som levereras till UTKAST på samma sätt.
 
