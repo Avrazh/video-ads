@@ -134,5 +134,6 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 | **Demucs** | Separera röst från musik | `demucs --two-stems=vocals ljud.wav` |
 | **ffmpeg-normalize** | Ljudnivå | `ffmpeg-normalize in.wav -t -15 -o ut.wav` |
 | **ffmpeg vidstab** | Stabilisera skakiga klipp | `vidstabdetect` sedan `vidstabtransform` |
+| **`tools/effekter/`** | Effekter på en filmad person: ord bakom, videor som skrollar framför, videovägg, färgbakgrund, skylt, video i bokstäver | `python3 tools/effekter/effekter.py plan.yaml` (se `tools/effekter/README.md`) |
 
 faster-whisper kan inte hämta modeller (Hugging Face blockeras) – använd stable-ts.

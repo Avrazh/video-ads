@@ -1,0 +1,30 @@
+# Provet 2026-12-23. Klippet: Drive 1OaXp8eTjo7cZJ0FpUWb26oH-Gngmxodt (hämta det som avraz.mp4 bredvid planen).
+# Alla tider är sekunder i originalklippet.
+klipp: avraz.mp4
+ut: prov-effekter.mp4
+start: 1.0
+slut: 12.5
+slowmotion: {fran: 10.95, langd: 2.6}      # resten av klippet sträcks ut till 2,6 s
+ljud: {original: 0.5, svisch: 0.5}          # original: 1 när någon pratar
+effekter:
+  - {typ: ord_bakom, text: "TVÄTTA?", fran: 1.15, till: 3.75}
+  - typ: karusell
+    fran: 3.6
+    till: 7.6
+    klipp: &klipp
+      - avraz-wear-luktar-pa-brun-rock.mp4
+      - ai-kvinna-lagger-jeans-i-frysen.mp4
+      - avraz-kavaj-sprayar.mp4
+      - stock-kvinna-luktar-pa-ulltroja.mp4
+      - ai-kavaj-laggs-i-tvattmaskin.mp4
+      - avraz-wear-flaska-mot-kameran.mp4
+      - stock-kvinna-begravd-i-kladberg.mp4
+      - avraz-wear-sprayar-gra-kavaj.mp4
+      - ai-man-kavaj-i-tvattmaskin-tar-ut.mp4
+      - stock-kappor-pa-tragalgar.mp4
+      - avraz-wear-beige-luktar-och-sprayar.mp4
+      - stock-tvattstuga-kille-stirrar.mp4
+  - {typ: videovagg, fran: 7.15, till: 9.3, klipp: *klipp}       # armen lyfts
+  - {typ: farg, fran: 8.75, centrum: [520, 560]}                 # handen över ansiktet
+  - {typ: skylt, fram: TVÄTTA, bak: SPRAYA, fran: 9.15, vand: 10.12, till: 11.35, x: 490, y: 930}
+  - {typ: bokstaver, rader: [RE, SET], undertext: "Deodorant för dina kläder", fran: 10.95}
