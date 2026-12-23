@@ -5,6 +5,9 @@ Senast uppdaterad 2026-12-22.
 
 ## Pågående och öppna uppgifter
 - **Schemalagt i Buffer** (2026-12-22, svensk tid, Instagram och TikTok; så görs det: `creative-director.md` §5): 031 ons 23 dec 12.00 · E04 tors 24 dec 21.00 · 034 fre 25 dec 11.00 · 033 v3 lör 26 dec 11.00 · 032 v2 sön 27 dec 15.00 · 036 v3 mån 28 dec 20.30. Första gången via Buffer – kontrollera att alla gick ut. **E04** säger "spara nästan 45 %" om 4-packet: stämmer (549 kr, Avraz 2026-12-22).
+- **037 – Creative Director, video runda 1** (2026-12-23): **revision, till produktion** (`v2/`, levereras utan ny granskning). 6/10. Tre krav, alla löses med andra sekunder ur `ai-wear-kvinna-luktar-troja-visar-flaskan` (produktintroduktionen, sprayningen, leendet på "fräschar upp"). Rösten är rätt: stable-ts `small`/`medium` hörde "lufttolka", `turbo` hör "lufttorka" – använd `turbo` när ett ord verkar fel. Detaljer i annonsens README.
+- **037 utkast (v2) klart** (produktionen 2026-12-23, efter CD runda 1): alla tre krav och de tre gärna-punkterna åtgärdade (reskompisarna utan resväska). 26,2 s, −14,5 LUFS, eget betyg 6/10. Drive UTKAST: `wear_tre-dagar-sju-trojor.mp4` (1KohirfPyttoOEeZPECaI6nQfJlH87_cE). Granskas inte igen.
+- **038 manus** (Tvättbråket, Wear): godkänt av Creative Director 2026-12-23, runda 1, 7/10. Väntar på Avraz. Idén "Paret som bråkar om hoodien" är flyttad ur bankens idélista.
 - **Tider, första siffrorna ur Buffer** (27 okt–20 dec, få inlägg): Instagram-videor fick oftast under 200 visningar, men 1 204 sön 15.01, 1 036 fre 20.34 och 894 fre 11.20. TikTok ligger runt 800 oavsett tid.
 - **Materialval** (2026-12-22, `regler.md` §4 *Det bästa som finns*): produktionen bygger med bästa tillgängliga klipp (exakt → samma handling med annan person/plagg → samma känsla) och stannar bara om inget rimligt finns. Ny sökning `tools/materialsok.py` med synonymer och kontaktark. Orsak: i 036 fanns A och B redan i biblioteket men ratades som fel person/plagg.
 - **Röstbanken** (2026-12-22, `regler.md` §6): sex svenska röster (Peter, Magnus, Max, Evelina, Malin, Elin). Manusförfattaren väljer röst per manus och varierar. Robert och Elias borttagna – de uttalade "Reset" fel. Prov i Drive `12 Röster` (`röstprov-<namn>.mp3`).
@@ -71,6 +74,8 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 034 | 2026-12-21 | Wear | Julbordet i kavajen (daglig) | "Varför luktar kavajen julbord dagen efter?" | schemalagd 25 dec (v1) | Instagram, TikTok | organisk |
 | 035 | 2026-12-22 | Wear | Erkännandet – vi sniffar alla på kläderna (daglig) | "Du sniffar på kläderna innan du tar på dig dem. Vi vet." | utkast (v1) | – | – |
 | 036 | 2026-12-22 | Wear | Varför tvättar jag ens den här? – ulltröjan vid maskinen, tre steg (manusagenten) | "Varför tvättar jag ens den här?" | schemalagd 28 dec (v3) | Instagram, TikTok | organisk |
+| 037 | 2026-12-23 | Wear | Tre dagar, sju tröjor – resa med handbagage (manus-PDF, ChatGPT) | "Tre dagar. Varför packar vi sju tröjor?" | utkast (v2) | – | – |
+| 038 | 2026-12-23 | Wear | Tvättbråket – paret drar i samma tröja, båda har rätt (manusagenten) | "Den ska i tvätten! Nej, den är ju helt fin." | manus | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |
@@ -100,11 +105,12 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 | Iakttagelse | Annonser | Status |
 |---|---|---|
 | Personen eller plagget byter mellan scenerna, så "jag"-berättelsen bär inte hela vägen | 036 | 1 av 3 |
-| En bild säger emot rösten (grimas på "fräschar upp", ungt par utomhus på "middagen") | 036 | 1 av 3 |
+| En bild säger emot rösten (grimas på "fräschar upp", ungt par utomhus på "middagen", bekymrad min när produkten presenteras). AI-klipp med talande mun ger lätt grimaser – välj sekunden bild för bild | 036, 037 | 2 av 3 |
 | Manuset kräver material som inte finns (samma man i flera scener, ålder, plagg) | 036 | 1 av 3 – delvis åtgärdat med *måste/gärna* (§4) |
-| Hooken visar bara händer – inget ansikte eller reaktion de första 3 s, så jag-formen saknar avsändare | 036 | 1 av 3 |
+| Hooken visar bara händer – inget ansikte eller reaktion de första 3 s, så berättelsen saknar avsändare | 036, 037 | 2 av 3 |
 | Omslag i Buffer: Avraz valde människor och resultat i stället för hookrutan (036, 032). Ett val, inget bevis och ingen regel (Avraz, 2026-12-22) – vilket omslag som är bäst vet vi inte. Ändra inte omslag Avraz har valt | 032, 036 | blir regel bara om resultat visar det |
-| Slutbildens flaska syns knappt (mörkad bakgrund, etiketten oläslig); garantiraden för liten | 036 | 1 av 3 |
+| Löftet om lösningen kommer först efter 5 s (regel 3), här ca 7 s | 038 | 1 av 3 |
+| Slutbildens flaska syns knappt (mörkad bakgrund, etiketten oläslig); garantiraden för liten | 036, 037 | 2 av 3 |
 
 **Nästa test:** ABO, lika budget per annons (~50 kr/dag i 3–4 dagar, ~1 000 exponeringar var): E01, T01, 018, 026, 019, 027. Bredare målgrupp.
 

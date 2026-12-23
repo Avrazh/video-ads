@@ -570,3 +570,14 @@ Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.
 | `assets/audio/voiceover/reset-033-v2-peter.mp3` | ElevenLabs Peter (oJEeOXECH9V31Oci9WHK), genererad via API: "Lukta aldrig på dina löparskor… Spara upp till fyrtiofem procent med paket.", 23,6 s. Tidsstämplar i `ads/033-lukta-inte-pa-skorna/v2/peter-alignment.json` | API 2026-12-21 |
 | `assets/audio/voiceover/reset-033-v3-peter-v4.mp3` | ElevenLabs Peter, modell eleven_v4, speed 1,2, samma text som v2 men med kommatecken i stället för "…", 22,4 s. Tidsstämplar i `ads/033-lukta-inte-pa-skorna/v3/peter-alignment.json` | API 2026-12-21 |
 | `assets/audio/voiceover/reset-036-v1-peter-v4.mp3` | ElevenLabs Peter, eleven_v4, speed 1,2, 036-manuset "Varför tvättar jag ens den här? … Beställ Reset Wear idag.", 33,8 s rå (ca 29,4 s med kortade pauser). Tagning 2 av 2, kontrollerad med stable-ts. Tidsstämplar i `ads/036-varfor-tvattar-jag-ens/v1/peter-alignment.json` | API 2026-12-22, Drive 12 Röster (1jdzfT3uijlZL63W8nJ4JRVqhe1qigQqw) |
+
+### 037 Tre dagar, sju tröjor (2026-12-23) – Pexels, 1080×1920
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `stock-wear-resvaska-kvinna-packar.mp4` | Kvinna bakifrån trycker ner rullade tröjor i en full resväska på sängen. 3 s. Beskuren ur liggande 720p (lite mjuk) | Pexels 4407731 (1–4 s) |
+| `stock-wear-resvaska-uppifran-rullade-plagg.mp4` | Resväska uppifrån med rader av rullade tröjor, arm sträcker sig in (0–2,5 s, gul ask i bild 0–1 s). 6 s | Pexels 4407726 (0–6 s) |
+| `stock-wear-kvinna-drar-undan-gardiner-morgon.mp4` | Kvinna bakifrån drar undan gardiner, hotellkänsla, morgonljus. 4 s | Pexels 6782213 (1,2–5,2 s) |
+| `stock-wear-vanner-tittar-pa-mobil-och-skrattar.mp4` | Två unga kvinnor tittar på en mobil och skrattar. 4 s | Pexels 13929702 (0–4 s) |
+| `stock-tvatt-hand-lagger-mork-tvatt-i-maskinen.mp4` | Hand lägger mörk tvätt i tvättmaskinen. 3 s. Beskuren ur 720p | Pexels 4440711 (Drive `03 Tvätt`, 1LuMp0K_XFWUVrLwXf0TrEpJ2Np8SUxLF) |
+| `assets/audio/voiceover/reset-037-v1-peter-v4.mp3` | ElevenLabs Peter, eleven_v4, speed 1,2, manuset "Tre dagar. Varför packar vi sju tröjor? …", 27 s rå | Drive 12 Röster (1iPzcxxGS33xtT_isw-DaZ2KN5d_elDuH) |
+- `images/lifestyle/stock-vanner-tre-kvinnor-60-soffa-mobil.jpg` – Pexels-foto 5257313 (liggande 2880×1920), tre kvinnor 60+ i soffa tittar på en mobil och ler. 037 v2 (panorering över de två till vänster).
