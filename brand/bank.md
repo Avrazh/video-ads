@@ -21,7 +21,8 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Söndagen går åt till tvätt, tvättiden styr veckan | Wear | "Jag hinner inte – tvättstugan igen…" | 022 |
 | Från gymmet direkt till jobbet eller mötet | Move/Wear | "Märker de att jag kommer från gymmet?" | |
 | Resa med handbagage – för få plagg, för många dagar | Wear | "Jag har bara två tröjor med mig." | |
-| Fina plagget åker i maskinen av ren vana fast det bara burits några timmar | Wear | "Jag borde tvätta… men den är ju inte smutsig." | 036 |
+| Fina plagget åker i maskinen av ren vana fast det bara burits några timmar | Wear | "Jag borde tvätta… men den är ju inte smutsig." | 036, 038 |
+| Vi är oense om plagget ska tvättas | Wear | "Den är ju helt fin!" | 038 |
 | Skorna luktar, man vågar inte ta av dem inför andra | Move | "Luktar jag? Märker de det?" | 003, 017, 024, 033 |
 | Gymväskan från i går | Move | "Jag vill inte öppna den." | 007 |
 | Barnens fotbollsskor och kläder i hallen | Move | "Hela hallen luktar träning." | 009 |
@@ -34,8 +35,8 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 ## 2. Vinklar – olika sätt att angripa problemet
 | Vinkel | Kärnan | Exempel | Gjort i |
 |---|---|---|---|
-| Deodorant för kläderna | Positioneringen – aha-ögonblicket. **Säljer bäst enligt Meta** (en produkt, konkreta plagg, tre steg) | "Du använder deo. Varför inte på kläderna?" | Wear Deodorant (extern), 028 |
-| Inte smutsigt – luktar bara | Kärnidén: du tvättar i onödan | "Dina jeans är inte smutsiga." | 006, 027, 036 |
+| Deodorant för kläderna | Positioneringen – aha-ögonblicket. **Säljer bäst enligt Meta** (en produkt, konkreta plagg, tre steg) | "Du använder deo. Varför inte på kläderna?" | Wear Deodorant (extern), 028, 038 |
+| Inte smutsigt – luktar bara | Kärnidén: du tvättar i onödan | "Dina jeans är inte smutsiga." | 006, 027, 036, 038 |
 | Det man inte kan tvätta | Kavajen, ullen, kappan, soffan – tvätt är inget alternativ | "Här är plaggen nästan ingen tvättar." | 026, 028 |
 | Huskur-myten | Det folk gör i dag fungerar dåligt | Bikarbonat, jeans i frysen, lök, banan | 003, 024 |
 | Pengar | Varje tvätt kostar el, vatten och tvättmedel | "Du tvättar bort pengar." | 001 |
@@ -48,7 +49,8 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Strax före nästa tillfälle | Börja precis innan plagget ska användas igen: garderoben, klockan tickar, för sent att tvätta. Slutet är att gå ut genom dörren i plagget (dejten, intervjun, middagen, bröllopet) | "Du ska gå om tio minuter. Och tröjan luktar." | 008 (nära) |
 | Pinsam igenkänning | Alla känner någon som luktar – utan att skapa skam | "Ingen vågar säga det till dig…" | 002 |
 | Identitet – lov att skryta | Den som delar säger något smickrande om sig själv (`regler.md` regel 14) | "Samma kappa. I tio år." | 028 |
-| Humor | Tvättmaskinen på semester, naturdokumentär, paret som bråkar | "Thanks for the break. – The Machine" | 016, 022 |
+| Humor | Tvättmaskinen på semester, naturdokumentär, paret som bråkar | "Thanks for the break. – The Machine" | 016, 022, 038 |
+| Tvättbråket | En säger "tvätta", den andra "den är ju fin" – båda har rätt (inte smutsigt, luktar bara) | "Vem har rätt?" | 038 |
 | Nyfikenhet – kunskap | En sann, överraskande fakta som vänds till Reset (se fakta nedan) | "Loppis kommer från ordet loppor." | 010, 013, 030 |
 | Social proof | Många olika människor säger samma sak | "Alla säger samma sak: lifehack." | 032 |
 | Hotellkänsla (Night) | Nybäddat varje kväll | "Hotellakan. Varje kväll." | |
@@ -117,7 +119,7 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 **Humor**
 - "Thanks for the break. – The Machine" · "On vacation thanks to RESET" (`ai-tvattmaskin-tack-for-pausen.jpg`, `ai-tvattmaskin-pa-semester.jpg`)
 - "Sprayar min sambos gymväska så att hen luktar gott på gymmet – prank 💀"
-- "Den här ska tvättas." – "Den är ju HELT fin!" (paret)
+- "Den ska i tvätten!" – "Nej, den är ju helt fin." (paret; används i 038)
 
 **Taglines för text i bild** (finns som AI-bilder på engelska): "Think deodorant for your clothes." · "Not perfume. Performance." · "Refresh more. Wash less." · "Hotel feeling. Your bed." · "Wear more. Wash less."
 
@@ -145,7 +147,6 @@ Mönster hos andra varumärken: 4 av 6 är en person som pratar i bild med produ
 |---|---|---|---|
 | **"Jag har slutat tvätta de flesta av mina kläder"** | Wear | Grundaren provocerar → debatt. Landa ärligt: Reset ersätter inte tvätt. | Grundaren |
 | **Hoodie-experimentet** | Wear/Move | "Samma hoodie i tre dagar" – dag 1, 2, 3 → blindtest där en vän luktar på två hoodies och väljer. Tre dagar, inte sju. | Person i bild |
-| **Paret som bråkar om hoodien** | Wear | "Den ska tvättas." – "Den är ju helt fin!" → den skeptiska luktar och ger sig. Båda får rätt. | Sketch, samtycke från alla |
 | **Hundfamiljen** | Home | Soffan där hunden ligger sprayas → någon luktar på kudden, förvånad: "Soffan luktar inte hund!?" → hunden hoppar upp igen → "Hedersplats i städskåpet". | "ALLTSÅ!?" eller lista med humor |
 | **Loppisfåtöljen** | Home | "Hittade den här på loppis… men den luktade källare." Före/efter-räddning. | Person i bild |
 | **Gymväskan – prank** | Move | "Sprayar min sambos gymväska så att hen luktar gott på gymmet." Kan filmas på två minuter. | Prank |
@@ -179,6 +180,7 @@ Mönster hos andra varumärken: 4 av 6 är en person som pratar i bild med produ
 - "Skicka till den vars skor du känner lukten av härifrån." (017)
 - "Skicka till den som byter tröja varje dag."
 - "Tagga någon vars hem har en egen doft."
+- "Skicka till den du bråkar med." (038)
 
 ## 6. Beskrivningar för TikTok/Reels
 Effekten är alltid "Tar bort dålig lukt och fräschar upp." Byt gärna första raden mellan inläggen och lägg till 1–2 hashtags för produkten.
