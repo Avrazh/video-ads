@@ -1,7 +1,7 @@
 # 037 – Tre dagar. Sju tröjor. (Wear, viral köpannons, resa med handbagage)
 
 **Källa:** manus-PDF `2026-12-22_RESET-WEAR_Tre-dagar-sju-trojor_v1.pdf` (ChatGPT, Drive `Manus/Godkända för produktion`, 1NmWnuxhMUAkfuJYQV30zf4GqX1hNzWhv). Kopia i mappen.
-**Status:** utkast (v3). Drive `UTKAST – dagliga Wear`: `wear_tre-dagar-sju-trojor_v3.mp4` (15ZYTsgmf6m72Jieu_z8lmsvSCvsfG15W). v2: 1KohirfPyttoOEeZPECaI6nQfJlH87_cE.
+**Status:** utkast (v4). Drive `UTKAST – dagliga Wear`: `wear_tre-dagar-sju-trojor_v4.mp4` (1apsZFlVypJGRdVz5wuvjIgX0_ybDCdII). v3: 15ZYTsgmf6m72Jieu_z8lmsvSCvsfG15W. v2: 1KohirfPyttoOEeZPECaI6nQfJlH87_cE.
 **Röst:** Peter (`oJEeOXECH9V31Oci9WHK`) – står i manus-PDF:en ("Peter · speed 1,2"). Han användes även i 036; manusets val gäller.
 **Målgrupp:** 45+ / weekendresor. **Längd:** 26,2 s. **Format:** 9:16.
 
@@ -105,3 +105,18 @@ Fil: `v1/reset-037-v1.mp4` (vid leverans: `wear_tre-dagar-sju-trojor.mp4`).
 
 Bättre material vore: samma kvinna som sprayar den gräddvita tröjan i närbild, och två kompisar 45+ med resväskor (stående).
 
+
+## v4 – skarpare bild (2026-12-24)
+`v4/reset-037-v4.mp4`, Drive-id `1apsZFlVypJGRdVz5wuvjIgX0_ybDCdII`. 26,2 s, −14,4 LUFS. Röst, manus, texter, tider och längd som v3, inga nya genereringar. Bygg: `python3 ads/037-tre-dagar-sju-trojor/v4/make.py && tools/hyperframes/render.sh ads/037-tre-dagar-sju-trojor/v4`. De uppskärpta segmenten ligger i `v4/skarp/` och görs om med `v4/skarp.py`.
+
+**Metod:** varje bildruta ned till 405×720, Real-ESRGAN `realesr-animevideov3` ×2, lanczos till 1080×1920, blandad 50 % med originalet. Ansiktet är helt original (mjuk mask), eftersom modellen ritade eyeliner och slätade ut huden. Den bättre modellen `x4plus` tar ca 7 min per bildruta här och gick inte att använda på video.
+
+| Tid (s) | Scen | Vad som gjordes | Förbättring före/efter |
+|---|---|---|---|
+| 2,3–4,9 | tröjan på galge, luktar | uppskärpt | liten: hår och stickning något tydligare, ansikte oförändrat |
+| 5,9–8,9 | luktar på ärmen | uppskärpt; extra inzoomningen 0,8 borttagen, tagningen går nu obrutet | uppskärpningen liten (stickning). Utan inzoomningen syns den mjuka bilden mindre vid 7–9 s |
+| 10,8–13,7 | flaskan, sprayning, leende | **originalet behållet** | ingen. Real-ESRGAN förvanskade ansiktet (ritade streck) och texten på etiketten ("WEAR" och raderna under) |
+| 15,6–17,1 | tvätt | bytt till `stock-tvatt-kvinna-sorterar-tvatt-i-korg` (Pexels 7267569, stående 4K) | tydlig: skarp bild. Men maskinen syns bara i kanten: hon för en stickad ur korgen mot den (15,6–16,3), sedan sorterar hon |
+| 17,1–18,7 | tröjan i händerna, sedan på | uppskärpt | knappt synlig; händerna oförändrade |
+
+Helhet: det tydliga lyftet är tvättscenen. AI-klippen är bara marginellt skarpare i mobilen; vill man ha mer krävs källklipp i riktig 1080p.
