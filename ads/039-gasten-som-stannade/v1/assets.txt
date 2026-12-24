@@ -1,0 +1,4 @@
+ads/039-gasten-som-stannade/v1/build/base.mp4
+ads/039-gasten-som-stannade/v1/build/voice.wav
+ads/039-gasten-som-stannade/v1/build/packshot.jpg
+assets/brand/logo/reset-logo-vit-fran-v1.png

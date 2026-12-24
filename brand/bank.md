@@ -35,7 +35,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 ## 2. Vinklar – olika sätt att angripa problemet
 | Vinkel | Kärnan | Exempel | Gjort i |
 |---|---|---|---|
-| Deodorant för kläderna | Positioneringen – aha-ögonblicket. **Säljer bäst enligt Meta** (en produkt, konkreta plagg, tre steg) | "Du använder deo. Varför inte på kläderna?" | Wear Deodorant (extern), 028, 038 |
+| Deodorant för kläderna | Positioneringen – aha-ögonblicket. **Säljer bäst enligt Meta** (en produkt, konkreta plagg, tre steg) | "Du använder deo. Varför inte på kläderna?" | Wear Deodorant (extern), 028, 038, 040 |
 | Inte smutsigt – luktar bara | Kärnidén: du tvättar i onödan | "Dina jeans är inte smutsiga." | 006, 027, 036, 038 |
 | Det man inte kan tvätta | Kavajen, ullen, kappan, soffan – tvätt är inget alternativ | "Här är plaggen nästan ingen tvättar." | 026, 028 |
 | Huskur-myten | Det folk gör i dag fungerar dåligt | Bikarbonat, jeans i frysen, lök, banan | 003, 024 |
@@ -51,7 +51,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Identitet – lov att skryta | Den som delar säger något smickrande om sig själv (`regler.md` regel 14) | "Samma kappa. I tio år." | 028 |
 | Humor | Tvättmaskinen på semester, naturdokumentär, paret som bråkar | "Thanks for the break. – The Machine" | 016, 022, 038 |
 | Tvättbråket | En säger "tvätta", den andra "den är ju fin" – båda har rätt (inte smutsigt, luktar bara) | "Vem har rätt?" | 038 |
-| Nyfikenhet – kunskap | En sann, överraskande fakta som vänds till Reset (se fakta nedan) | "Loppis kommer från ordet loppor." | 010, 013, 030 |
+| Nyfikenhet – kunskap | En sann, överraskande fakta som vänds till Reset (se fakta nedan) | "Loppis kommer från ordet loppor." | 010, 013, 030, 040 |
 | Social proof | Många olika människor säger samma sak | "Alla säger samma sak: lifehack." | 032 |
 | Hotellkänsla (Night) | Nybäddat varje kväll | "Hotellakan. Varje kväll." | |
 
@@ -64,7 +64,7 @@ Allt ska vara sant – kontrollera markerade fakta innan de används. Berättels
 | Färsk svett luktar nästan inget – lukten uppstår när hudens bakterier bryter ner den (används i 013) | Move: spraya direkt efter passet | Säg inte att Reset påverkar bakterier |
 | Hjärnan slutar registrera dofter du känner hela tiden – du känner inte ditt hems lukt, gästerna gör det direkt | Home: soffan, mattan · "tagga någon vars hem har en egen doft" | |
 | Levi's vd sa 2014 att hans jeans inte tvättats på ett år | Wear: "men luktar de?" | ⚠️ Källa: Chip Bergh, Fortune 2014 |
-| Rymdstationen har ingen tvättmaskin – kläderna bärs i flera dagar och slängs | Wear/Move: färre tvättar | |
+| Rymdstationen har ingen tvättmaskin – kläderna bärs i flera dagar och slängs; soporna brinner oftast upp i atmosfären (040 använder bara första delen) | Wear/Move: färre tvättar | ⚠️ Hämta källa (NASA) för att de brinner upp |
 | "Dry cleaning" är inte torrt – kläderna badar i flytande lösningsmedel | Wear: oftast luktar kavajen bara | |
 | Många hotellkedjor har en signaturdoft som sprids via ventilationen | Night: hotellkänsla hemma | |
 | Luktsinnet går direkt till hjärnans minnes- och känslocentrum – en doft tar dig 20 år bakåt | Night/Wear: vilken doft ska hemmet minnas? | |
@@ -130,7 +130,7 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 | Format | Recept | Förlaga / gjort i |
 |---|---|---|
 | **"ALLTSÅ!? Det fungerar"** | Börja mitt i resultatet med förvåning → någon luktar och blir förvånad (lukt syns inte, beviset är reaktionen) → vardagen → flaskan först i sista bilden. Mobilen i handen, nära; dölj etiketten med handen; trendande ljud i appen. | @organiseramera · 009 |
-| **Kunskapshook** | 0–2 s konstig bild + "Visste du att…" → två–tre fakta, ny bild var 2–3 s → vändning ("…och därför…") → en mening om Reset. Passar grundaren i bild. | Valbajs-videon · 010, 013, 030 |
+| **Kunskapshook** | 0–2 s konstig bild + "Visste du att…" → två–tre fakta, ny bild var 2–3 s → vändning ("…och därför…") → en mening om Reset. Passar grundaren i bild. | Valbajs-videon · 010, 013, 030, 040 |
 | **POV** | "POV: du …" + en vardagssituation, bara text och trendande ljud. | 007, 008, 024 |
 | **Lista med tips** | "5 tips mot …" – nummer 5 är Reset och tar 5 sekunder. | 017 |
 | **Frågan i kommentarerna** | Visa det jobbiga gamla sättet + "Har någon ett enklare sätt?" – svaret i slutet. | Tvättkapselvideon |
@@ -181,6 +181,7 @@ Mönster hos andra varumärken: 4 av 6 är en person som pratar i bild med produ
 - "Skicka till den som byter tröja varje dag."
 - "Tagga någon vars hem har en egen doft."
 - "Skicka till den du bråkar med." (038)
+- "Skicka till den som hade klarat sig som astronaut, samma tröja hela veckan." (040)
 
 ## 6. Beskrivningar för TikTok/Reels
 Effekten är alltid "Tar bort dålig lukt och fräschar upp." Byt gärna första raden mellan inläggen och lägg till 1–2 hashtags för produkten.

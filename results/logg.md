@@ -1,7 +1,7 @@
 # RESET – logg: annonsregister, resultat och lärdomar
 
 Det gemensamma minnet mellan sessioner. Läs **Pågående** och **Annonsregistret** i början av varje session. Uppdatera när något blir klart, levereras eller testas.
-Senast uppdaterad 2026-12-22.
+Senast uppdaterad 2026-12-24.
 
 ## Pågående och öppna uppgifter
 - **Färdiga videor sparas inte längre i git** (Avraz, 2026-12-24, `CLAUDE.md`, *Arbetsflöde*). Gamla ligger kvar. Inga kopior av gamla videor laddas upp till Drive (Avraz). `render.sh` har låst Hyperframes-version och normaliserar ljudet; 037 v4 provbyggdes om från en ren kopia.
@@ -11,7 +11,11 @@ Senast uppdaterad 2026-12-22.
 - **037 utkast (v3) klart** (2026-12-23, efter Avraz feedback): prat i bild borttaget, ny sprayscen och lufttorkning, AI-påtagandet av tröjan bortklippt, flagga vid "Gjord i Sverige", resväskor i stället för damerna. 26,2 s, −14,5 LUFS. Drive UTKAST: `wear_tre-dagar-sju-trojor_v3.mp4` (15ZYTsgmf6m72Jieu_z8lmsvSCvsfG15W).
 - **037 utkast (v4) klart** (2026-12-24, Avraz ja till förslaget): bara skarpare bild, röst, texter och tider som v3. Tvättscenen bytt till 4K-klipp (tydligt bättre); AI-klippen marginellt skarpare (Real-ESRGAN, ansikten original); flaskscenen 10,8–13,7 oförändrad (modellen förvanskade ansikte och etikett). Drive UTKAST: `wear_tre-dagar-sju-trojor_v4.mp4` (1apsZFlVypJGRdVz5wuvjIgX0_ybDCdII).
 - Förslag (produktion, 037 v4): Real-ESRGAN ger lite på mjuka AI-klipp och förvanskar etiketter och ansikten; be om AI-klipp i riktig 1080p när de genereras i stället för att rädda dem efteråt.
+- Förslag (produktion, 039): HOME-flaskan är 200 ml enligt Avraz produktfoton och etiketten, men produkttabellen i `CLAUDE.md` säger 100 ml – Avraz bör bekräfta. Manus-PDF:en kallar HOME-etiketten "mintgrön", men den är lila. `ai-home-soffa.jpg` har förvanskad etikettext och `ai-home-hand-sprayar-soffkudde.mp4` fel flaska – använd inte som HOME-produktbild.
 - **038 manus** (Tvättbråket, Wear): godkänt av Creative Director 2026-12-23, runda 1, 7/10. Väntar på Avraz. Idén "Paret som bråkar om hoodien" är flyttad ur bankens idélista.
+- **039 – Creative Director, video runda 1** (2026-12-24): **revision, till produktion** (`v2/`, levereras utan ny granskning). 5/10. Tre krav, inget nytt material: samma soffa genom hela videon (4,0–5,7 och 15,8–16,9), sprayklippet i stället för stillbilden 13,4–15,8, och dörren som stängs i hooken. Detaljer i annonsens README.
+- **039 utkast (v2) klart** (2026-12-24): alla tre krav och båda gärna-punkterna åtgärdade, ingen ny granskning. Drive UTKAST: `home_gasten-som-stannade.mp4` (1_ncFOgWGZmw1WyWAxINn10HrufCXU6IY). Vid publicering: inläggstexten med "tagga någon" står i annonsens README.
+- **040 manus** (Ingen tvättmaskin i rymden, Wear): godkänt av Creative Director 2026-12-24, runda 2, 7/10 (runda 1: revision, delningsraden och rymdmaterialet). Väntar på Avraz. Ledet om att soporna brinner upp är struket – källa saknas (manusagenten har ingen WebSearch). Rymdklipp finns inte i biblioteket; prompter och reserv i annonsens README.
 - **Tider, första siffrorna ur Buffer** (27 okt–20 dec, få inlägg): Instagram-videor fick oftast under 200 visningar, men 1 204 sön 15.01, 1 036 fre 20.34 och 894 fre 11.20. TikTok ligger runt 800 oavsett tid.
 - **Materialval** (2026-12-22, `regler.md` §4 *Det bästa som finns*): produktionen bygger med bästa tillgängliga klipp (exakt → samma handling med annan person/plagg → samma känsla) och stannar bara om inget rimligt finns. Ny sökning `tools/materialsok.py` med synonymer och kontaktark. Orsak: i 036 fanns A och B redan i biblioteket men ratades som fel person/plagg.
 - **Röstbanken** (2026-12-22, `regler.md` §6): sex svenska röster (Peter, Magnus, Max, Evelina, Malin, Elin). Manusförfattaren väljer röst per manus och varierar. Robert och Elias borttagna – de uttalade "Reset" fel. Prov i Drive `12 Röster` (`röstprov-<namn>.mp3`).
@@ -72,7 +76,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 028 | 2026-12-16 | Wear | Köpannons: kappan i tio år (Trybe V12/V02) | "Samma kappa. I tio år." | klar (v4) | ? | ? |
 | 029 | 2026-12-19 | Wear | Vinted – second hand-lukten (Trybe V01) | Drömfyndet luktar någon annans garderob | klar (v2) | ? | ? |
 | 030 | 2026-12-19 | Wear | Kunskapshook: loppis kommer från loppor | "Loppis kommer från ordet loppor. Men varför?" | klar (v3) | ? | ? |
-| 031 | 2026-12-20 | Wear | Mormors tre knep | "Mormor tvättade aldrig sin vinterkappa." | schemalagd 23 dec (v1) | Instagram, TikTok | organisk |
+| 031 | 2026-12-20 | Wear | Mormors tre knep | "Mormor tvättade aldrig sin vinterkappa." | publicerad 23 dec (v1) | Instagram, TikTok | organisk |
 | 032 | 2026-12-21 | Alla | Supercut av Trybe-kreatörer | v2: "Jag tänkte att jag skulle lura min sambo." | schemalagd 27 dec (v2) | Instagram, TikTok | organisk |
 | 033 | 2026-12-21 | Move | Tyst montage för löpare | "Lukta aldrig på dina löparskor." | schemalagd 26 dec (v3), v4 öppen | Instagram, TikTok | organisk |
 | 034 | 2026-12-21 | Wear | Julbordet i kavajen (daglig) | "Varför luktar kavajen julbord dagen efter?" | schemalagd 25 dec (v1) | Instagram, TikTok | organisk |
@@ -80,6 +84,8 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 036 | 2026-12-22 | Wear | Varför tvättar jag ens den här? – ulltröjan vid maskinen, tre steg (manusagenten) | "Varför tvättar jag ens den här?" | schemalagd 28 dec (v3) | Instagram, TikTok | organisk |
 | 037 | 2026-12-23 | Wear | Tre dagar, sju tröjor – resa med handbagage (manus-PDF, ChatGPT) | "Tre dagar. Varför packar vi sju tröjor?" | utkast (v4) | – | – |
 | 038 | 2026-12-23 | Wear | Tvättbråket – paret drar i samma tröja, båda har rätt (manusagenten) | "Den ska i tvätten! Nej, den är ju helt fin." | manus | – | – |
+| 039 | 2026-12-24 | Home | Gästen som stannade – gästerna går, matoset blir kvar i soffan (manus-PDF `2026-12-23_RESET-HOME_Gasten-som-stannade_v1.pdf`, ChatGPT) | "Alla gäster gick. En stannade kvar." | utkast (v2) | – | – |
+| 040 | 2026-12-24 | Wear | Ingen tvättmaskin i rymden – kunskapshook, tröjan som slängs i rymden mot tröjan som hängs tillbaka (manusagenten) | "I rymden tvättar ingen sina kläder." | manus | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |
@@ -108,9 +114,10 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 
 | Iakttagelse | Annonser | Status |
 |---|---|---|
-| Personen eller plagget byter mellan scenerna, så "jag"-berättelsen bär inte hela vägen | 036 | 1 av 3 |
+| Personen, plagget eller möbeln byter mellan scenerna, så berättelsen bär inte hela vägen | 036, 039 | 2 av 3 |
 | En bild säger emot rösten (grimas på "fräschar upp", ungt par utomhus på "middagen", bekymrad min när produkten presenteras). AI-klipp med talande mun ger lätt grimaser – välj sekunden bild för bild | 036, 037 | 2 av 3 |
-| Manuset kräver material som inte finns (samma man i flera scener, ålder, plagg) | 036 | 1 av 3 – delvis åtgärdat med *måste/gärna* (§4) |
+| Manuset kräver material som inte finns (samma man i flera scener, ålder, plagg, hela inledningen i rymden, samma soffa i alla scener) | 036, 039, 040 | 3 av 3 – delvis åtgärdat med *måste/gärna* (§4); ta ställning till regel i veckogenomgången |
+| Delningsraden går inte att förstå direkt och pekar inte ut någon att skicka till | 040 | 1 av 3 |
 | Hooken visar bara händer – inget ansikte eller reaktion de första 3 s, så berättelsen saknar avsändare | 036, 037 | 2 av 3 |
 | Omslag i Buffer: Avraz valde människor och resultat i stället för hookrutan (036, 032). Ett val, inget bevis och ingen regel (Avraz, 2026-12-22) – vilket omslag som är bäst vet vi inte. Ändra inte omslag Avraz har valt | 032, 036 | blir regel bara om resultat visar det |
 | Avraz ratar AI-bilder som syns vara AI (person som pratar till kameran utan att höras, plagg som åker på som av sig självt) och scener som ser billiga ut (spray mot plagg i badrum) | 037 | 1 av 3 (Avraz feedback 2026-12-23) |
