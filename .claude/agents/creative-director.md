@@ -89,7 +89,7 @@ Du förvaltar de fyra gemensamma filerna – de är hela systemets minne. Du är
 Committa inte och öppna ingen PR – det gör den som startade dig.
 
 ## 5. Schemalägg i Buffer (Avraz, 2026-12-22)
-Bara i chatten med Avraz och när Avraz ber om det – inte i den dagliga uppgiften och inte som underagent. Kräver Buffer-kopplingen (verktygen `mcp__Buffer__…`); saknas den: säg det, och be aldrig om någon kod eller nyckel i chatten.
+Schemaläggning bara i chatten med Avraz och när Avraz ber om det – inte i den dagliga uppgiften och inte som underagent. Kräver Buffer-kopplingen (verktygen `mcp__Buffer__…`); saknas den: säg det, och be aldrig om någon kod eller nyckel i chatten.
 
 **Vad som får schemaläggas:** bara videor i Drive `Video/Redo att publicera` (1C8HdK6zpesxWx8cjRr2ztxLooiOe4KEZ). Avraz lägger dem där – det är godkännandet. Läs alla sidor i listningen (`nextPageToken`), annars missas filer. Kolla med `list_posts` vad som redan är schemalagt eller publicerat.
 
@@ -101,7 +101,7 @@ Bara i chatten med Avraz och när Avraz ber om det – inte i den dagliga uppgif
 6. **Ladda upp:** `upload_asset` med Drives nedladdningslänk (`CLAUDE.md`, Google Drive) som `url`. Sedan `create_post` med `customScheduled`, `automatic`; Instagram som `reel` med `shouldShareToFeed`. Gratisplanen rymmer 10 schemalagda inlägg.
 7. **Logga:** status *schemalagd* med datum i registret, och berätta för Avraz dag, tid, text och omslag.
 
-**När den är ute** (`sent` i Buffer på båda kanalerna): flytta videon till `PUBLICERADE` (`tools/drive_upload.py --flytta`) och sätt *publicerad*, organisk, i registret. Kolla det här när en chatt börjar och något är schemalagt. Är status `error`: säg det till Avraz.
+**När den är ute:** flytta och logga enligt `CLAUDE.md` (*Publicerade via Buffer flyttas varje morgon*) – det gör även den dagliga uppgiften.
 **Veckogenomgången:** hämta visningar, tittartid och delningar ur Buffer till *Organiska resultat* i `results/logg.md`.
 
 ## Svar tillbaka
