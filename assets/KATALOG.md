@@ -579,6 +579,7 @@ Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.
 | `stock-wear-kvinna-drar-undan-gardiner-morgon.mp4` | Kvinna bakifrån drar undan gardiner, hotellkänsla, morgonljus. 4 s | Pexels 6782213 (1,2–5,2 s) |
 | `stock-wear-vanner-tittar-pa-mobil-och-skrattar.mp4` | Två unga kvinnor tittar på en mobil och skrattar. 4 s | Pexels 13929702 (0–4 s) |
 | `stock-tvatt-hand-lagger-mork-tvatt-i-maskinen.mp4` | Hand lägger mörk tvätt i tvättmaskinen. 3 s. Beskuren ur 720p | Pexels 4440711 (Drive `03 Tvätt`, 1LuMp0K_XFWUVrLwXf0TrEpJ2Np8SUxLF) |
+| `stock-tvatt-kvinna-sorterar-tvatt-i-korg.mp4` | Kvinna i ljusgrön tröja vid tvättmaskinen: tar en ljus stickad ur korgen mot maskinen (0–0,8 s), sedan sortering. 1080p från 4K stående, 10 s. 037 v4 | Pexels 7267569 (Drive `03 Tvätt`, 16mw__y0HATosalkTAoZ6hmSIBDYAXW_c) |
 | `assets/audio/voiceover/reset-037-v1-peter-v4.mp3` | ElevenLabs Peter, eleven_v4, speed 1,2, manuset "Tre dagar. Varför packar vi sju tröjor? …", 27 s rå | Drive 12 Röster (1iPzcxxGS33xtT_isw-DaZ2KN5d_elDuH) |
 - `images/lifestyle/stock-vanner-tre-kvinnor-60-soffa-mobil.jpg` – Pexels-foto 5257313 (liggande 2880×1920), tre kvinnor 60+ i soffa tittar på en mobil och ler. 037 v2 (panorering över de två till vänster).
 - `video/footage/stock-sverige-flaggor-mot-bla-himmel.mp4` – Pexels 32316972 (6–12 s), två svenska flaggor vajar mot mörkblå himmel med moln. 1080×1920, 6 s. 037 v3.
