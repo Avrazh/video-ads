@@ -4,3 +4,5 @@ __pycache__/
 ads/*/v*/build/
 ads/*/v*/.*hf-transaction*/
 ads/*/v*/work-*/
+# Färdiga videor ligger bara i Drive (CLAUDE.md, Arbetsflöde)
+ads/**/reset-*.mp4

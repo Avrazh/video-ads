@@ -70,6 +70,7 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 ## Arbetsflöde
 - Ny annons: `ads/NNN-kort-namn/` (nästa lediga nummer) med `README.md` (koncept, mallen ifylld) och `v1/`.
 - Bygg: `python3 tools/build_ad.py ads/NNN-.../vX/ad.yaml` (format i `tools/README.md`) eller `make.py` med Hyperframes enligt `ads/033-lukta-inte-pa-skorna/v3/make.py` (`tools/hyperframes/README.md`). Granska med kontaktark innan leverans.
+- **Färdiga videor sparas inte i git, bara i Drive (Avraz, gäller från 2026-12-24).** Committa klipp, röster och byggskript (`make.py`/`ad.yaml`, `index.html`, `assets.txt`) så att videon kan byggas om; `ads/**/reset-*.mp4` står i `.gitignore` (lägg aldrig till en med `git add -f`). Videon laddas upp till Drive innan sessionen avslutas, annars försvinner filen, och Drive-id:t skrivs i annonsens README. Behövs en video som inte finns lokalt: hämta den från Drive, eller bygg om den. Gamla videor i git ligger kvar – committa inga ändringar i dem.
 - Stora filer: max ~50 MB per fil i git.
 - När något levereras eller testas: uppdatera `results/logg.md` (annonsregistret, resultat).
 
