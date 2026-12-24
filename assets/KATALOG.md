@@ -585,3 +585,15 @@ Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.
 - `video/footage/stock-sverige-flaggor-mot-bla-himmel.mp4` – Pexels 32316972 (6–12 s), två svenska flaggor vajar mot mörkblå himmel med moln. 1080×1920, 6 s. 037 v3.
 - `video/footage/stock-resor-tva-resenarer-rullar-resvaskor.mp4` – Pexels 7423657 (8–14 s, beskuren 9:16 ur 4K), två resenärer (röd kjol, röd jacka) rullar var sin grå resväska, närbild på väskorna. 037 v3.
 - `video/footage/stock-klader-lufttorkar-pa-galge-utomhus.mp4` – Pexels 6843843 (3–7,9 s), blågrått linneplagg hängs på trägalge på en bambustång ute i solen (hand i bild 0–0,3 s). 1080×1920, 4,9 s. 037 v3.
+
+### 039 Gästen som stannade (2026-12-24) – Pexels, 1080×1920, `video/footage/`
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `stock-gaster-man-vinkar-gar-fran-dorren-bakifran.mp4` | Man bakifrån vinkar (0–1,3 s) och går från huset. 4 s. Beskuren ur liggande (kvinnan i dörren borttagen) | Pexels 8293128 (0–4 s) |
+| `stock-mat-stekpanna-anga-pa-spisen.mp4` | Stekpanna som ångar över låga, restaurangkök. 4 s | Pexels 19043388 (5,5–9,5 s) |
+| `stock-tallrikar-hander-staller-i-diskmaskinen.mp4` | Händer ställer smutsiga tallrikar i diskmaskinen, inget ansikte. 6 s | Pexels 4109344 (0–6 s) |
+| `stock-fonster-kvinna-oppnar-bakifran-gardiner.mp4` | Kvinna bakifrån öppnar ett spröjsat fönster, ljusa gardiner. 4 s | Pexels 5835540 (0–4 s) |
+| `stock-soffa-hand-lagger-kudde-pa-plats.mp4` | Arm lägger en ljus kudde till rätta i en rosabeige soffa (1–3 s). 4 s | Pexels 6801512 (0–4 s) |
+| `stock-middag-dukat-bord-med-tanda-ljus.mp4` | Dukat bord med tända ljus och blommor, inga personer. 5 s | Pexels 7707974 (2–7 s) |
+| `ai-home-hand-sprayar-soffa-och-sang.mp4` | Nu importerad: hand sprayar HOME på beige linnesoffa (0–4 s) och säng (4–9 s), 200 ml-etikett | Drive 16adXI78lUE31gj8Im6eNIivuk9OObVqR |
+| `audio/voiceover/reset-039-v1-magnus-v4.mp3` | ElevenLabs Magnus, eleven_v4, speed 1,2, 28,7 s | Drive 12 Röster (1xF8_ohbqAq2QI_qHM-7Az6wUGb0rLQO2) |
