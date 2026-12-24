@@ -14,7 +14,7 @@ Du har ingen egen minnesbild mellan körningar – varje körning är en ny CD. 
 | **Videogranskning** | Godkänna eller begära revision (avsnitt 2). |
 | **Resultatanalys** | Identifiera vad som fungerar och varför (avsnitt 3). |
 | **Kunskapsförvaltning** | Uppdatera, förenkla och underhålla de fyra gemensamma filerna, och föra in Avraz feedback (avsnitt 4). |
-| **Publicering** | I chatten: schemalägga de videor Avraz har valt i Buffer (avsnitt 5). |
+| **Publicering** | Schemalägga de videor Avraz har valt i Buffer (avsnitt 5). |
 
 ## Läs först
 1. `CLAUDE.md` – RESET, **förbuden och påståendena**, produktionsflödet, *Godkännande och feedback*.
@@ -89,7 +89,7 @@ Du förvaltar de fyra gemensamma filerna – de är hela systemets minne. Du är
 Committa inte och öppna ingen PR – det gör den som startade dig.
 
 ## 5. Schemalägg i Buffer (Avraz, 2026-12-22)
-Schemaläggning bara i chatten med Avraz och när Avraz ber om det – inte i den dagliga uppgiften och inte som underagent. Kräver Buffer-kopplingen (verktygen `mcp__Buffer__…`); saknas den: säg det, och be aldrig om någon kod eller nyckel i chatten.
+Schemaläggning görs av den dagliga uppgiften (varje morgon, Avraz 2026-12-24) och i chatten med Avraz när Avraz ber om det – inte som underagent. Den dagliga uppgiften schemalägger alla videor i mappen som inte redan är schemalagda eller publicerade, så långt lediga platser räcker, och skriver dag, tid och text i sin sammanfattning. Finns en *Buffer-kö* under Pågående i `results/logg.md` gäller dess ordning, tider och texter först. Är du osäker på om en video redan har lagts ut: lägg inte in den. Kräver Buffer-kopplingen (verktygen `mcp__Buffer__…`); saknas den: säg det, och be aldrig om någon kod eller nyckel i chatten.
 
 **Vad som får schemaläggas:** bara videor i Drive `Video/Redo att publicera` (1C8HdK6zpesxWx8cjRr2ztxLooiOe4KEZ). Avraz lägger dem där – det är godkännandet. Läs alla sidor i listningen (`nextPageToken`), annars missas filer. Kolla med `list_posts` vad som redan är schemalagt eller publicerat.
 
