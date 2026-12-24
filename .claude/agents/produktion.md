@@ -45,7 +45,7 @@ Du får ett manus: ett annonsnummer, ett namn eller en PDF. Får du inget: lista
 - Videon (om den byggdes) **en gång** till Drive `Annonser/Video/UTKAST – dagliga Wear` (1rXd0aWjWBiRgwmwCaX677hDb9e7mkgmA): `python3 tools/drive_upload.py 1rXd0aWjWBiRgwmwCaX677hDb9e7mkgmA ads/NNN-…/v1/<fil>.mp4=<produkt>_<vinkel>.mp4`. Skriv videons Drive-id i README:n – det är så man ser när Avraz flyttat den till `PUBLICERADE`.
 - Manuset kom från en PDF: skriv PDF-namnet i README:n, så att nästa körning ser att det är byggt.
 - Ändra aldrig `CLAUDE.md`, `brand/regler.md`, `brand/bank.md`, `.claude/` eller `tools/` (regler och bank ägs av Creative Director). En ny lärdom eller regel: skriv den som förslag under Pågående i `results/logg.md`.
-- Committa inte och öppna ingen PR – det gör den som startade dig. Publicera aldrig något och fråga inte om godkännande: Avraz flyttar videon till `PUBLICERADE` om han använder den, och feedback kommer i chatten.
+- Den färdiga videon sparas aldrig i git (`CLAUDE.md`, *Arbetsflöde*). Committa inte och öppna ingen PR – det gör den som startade dig. Publicera aldrig något och fråga inte om godkännande: Avraz flyttar videon till `PUBLICERADE` om han använder den, och feedback kommer i chatten.
 
 ## Svar tillbaka
 Avsluta med en kort sammanfattning (max 10 rader): annonsens nummer och namn, status (utkast eller väntar på material), längd, betyg, Drive-länken till videon, vilka klipp som återanvänts ofta, och vad som saknas med OpenArt-prompterna.

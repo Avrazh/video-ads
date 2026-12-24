@@ -1,6 +1,6 @@
 ---
 name: bygg
-description: Bygg en RESET-videoannons från Avraz material på Google Drive – hämta klipp och ElevenLabs-röst, importera till assets, skriv ad.yaml, klipp med tools/build_ad.py, granska kontaktark och ljud, committa, slå ihop PR och skicka videon. Använd när Avraz ber om en video, en ny version eller en ändring i en annons.
+description: Bygg en RESET-videoannons från Avraz material på Google Drive – hämta klipp och ElevenLabs-röst, importera till assets, skriv ad.yaml, klipp med tools/build_ad.py, granska kontaktark och ljud, ladda upp videon till Drive, committa byggfilerna och slå ihop PR. Använd när Avraz ber om en video, en ny version eller en ändring i en annons.
 ---
 
 # /bygg – från Drive till färdig video
@@ -45,7 +45,7 @@ Läs `brand/regler.md` §4, §6 och §7 och `tools/README.md`. Förbuden står i
 
 ## 6. Leverera
 - README i `ads/NNN-…/` (koncept, mallen ifylld, vad varje version ändrar) och en rad i annonsregistret i `results/logg.md`.
-- Git: arbeta på den angivna grenen, `git fetch origin main && git checkout -B <gren> origin/main` före ändringar; commit med attribution-raderna; push; skapa PR och slå ihop (merge) med `expectedHeadSha`; synka grenen mot main igen.
 - Ladda upp videon en gång till Drive `Video/UTKAST – dagliga Wear` med `tools/drive_upload.py` (namn `produkt_vinkel.mp4`, se CLAUDE.md) och skriv Drive-id:t i README:n. Avraz flyttar den till `PUBLICERADE` om han använder den (`CLAUDE.md`, *Godkännande och feedback*).
+- Git: arbeta på den angivna grenen, `git fetch origin main && git checkout -B <gren> origin/main` före ändringar; commit med attribution-raderna (aldrig den färdiga videon, `CLAUDE.md`, *Arbetsflöde* – bara klipp, röst och byggfiler); push; skapa PR och slå ihop (merge) med `expectedHeadSha`; synka grenen mot main igen.
 - Skicka videon med `SendUserFile` (komprimera med crf 25 om filen är över ~30 MB).
 - Svara kort: tabell med tid · bild · röst, vad som ändrats, vad som saknas (klipp att filma), och PR-länken.

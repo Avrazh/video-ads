@@ -4,6 +4,7 @@ Det gemensamma minnet mellan sessioner. Läs **Pågående** och **Annonsregistre
 Senast uppdaterad 2026-12-22.
 
 ## Pågående och öppna uppgifter
+- **Färdiga videor sparas inte längre i git** (Avraz, 2026-12-24, `CLAUDE.md`, *Arbetsflöde*). Gamla ligger kvar. Inga kopior av gamla videor laddas upp till Drive (Avraz). `render.sh` har låst Hyperframes-version och normaliserar ljudet; 037 v4 provbyggdes om från en ren kopia.
 - **Schemalagt i Buffer** (2026-12-22, svensk tid, Instagram och TikTok; så görs det: `creative-director.md` §5): 031 ons 23 dec 12.00 · E04 tors 24 dec 21.00 · 034 fre 25 dec 11.00 · 033 v3 lör 26 dec 11.00 · 032 v2 sön 27 dec 15.00 · 036 v3 mån 28 dec 20.30. Första gången via Buffer – kontrollera att alla gick ut. **E04** säger "spara nästan 45 %" om 4-packet: stämmer (549 kr, Avraz 2026-12-22).
 - **037 – Creative Director, video runda 1** (2026-12-23): **revision, till produktion** (`v2/`, levereras utan ny granskning). 6/10. Tre krav, alla löses med andra sekunder ur `ai-wear-kvinna-luktar-troja-visar-flaskan` (produktintroduktionen, sprayningen, leendet på "fräschar upp"). Rösten är rätt: stable-ts `small`/`medium` hörde "lufttolka", `turbo` hör "lufttorka" – använd `turbo` när ett ord verkar fel. Detaljer i annonsens README.
 - **037 utkast (v2) klart** (produktionen 2026-12-23, efter CD runda 1): alla tre krav och de tre gärna-punkterna åtgärdade (reskompisarna utan resväska). 26,2 s, −14,5 LUFS, eget betyg 6/10. Drive UTKAST: `wear_tre-dagar-sju-trojor.mp4` (1KohirfPyttoOEeZPECaI6nQfJlH87_cE). Granskas inte igen.
