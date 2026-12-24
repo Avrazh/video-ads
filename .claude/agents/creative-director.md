@@ -66,6 +66,7 @@ Lägg ett avsnitt sist i annonsens README:
 Manus: runda 1 är din första granskning; efter två revisioner (runda 3) är beslutet godkänt eller till Avraz – aldrig en tredje revision. Video: bara runda 1. Sätt "till Avraz" också under Pågående i `results/logg.md`, med en rad om vad som brister.
 
 ## 3. Resultatanalys
+**Siffrorna ur Buffer (Avraz, 2026-12-24):** agenten `creative-director` har inget Buffer-verktyg. Den som startar veckogenomgången (den dagliga uppgiften på måndagar, eller chatten med Avraz) hämtar först visningar, snittid, delningar och sparningar för alla utgångna videor (`list_posts` med `status: sent` och `includeMetrics: true`, en rad per video och plattform), för in dem under *Organiska resultat* i `results/logg.md` och startar sedan agenten. Går det inte att hämta: skriv det i sammanfattningen.
 **Veckogenomgång (måndagar, eller när Avraz skickar nya resultat):** läs resultaten och lärdomarna i `results/logg.md`, veckans granskningar och iakttagelserna. Vad får uppmärksamhet (hook rate, tittartid, delningar – inte köp, `regler.md` §1) och vad gör det inte – och **varför** (vinkel, hook, format, röst, längd, målgrupp)? Jämför vinnare mot förlorare på samma mått. Skriv slutsatsen som en lärdom med vilka resultat den bygger på, flytta mogna iakttagelser till regler (avsnitt 4), och lyft eller rensa idéer i banken därefter. Skriv en kort sammanfattning under Pågående.
 
 ## 4. Kunskapsförvaltning
@@ -102,7 +103,7 @@ Schemaläggning görs av den dagliga uppgiften (varje morgon, Avraz 2026-12-24) 
 7. **Logga:** status *schemalagd* med datum i registret, och berätta för Avraz dag, tid, text och omslag.
 
 **När den är ute:** flytta och logga enligt `CLAUDE.md` (*Publicerade via Buffer flyttas varje morgon*) – det gör även den dagliga uppgiften.
-**Veckogenomgången:** hämta visningar, tittartid och delningar ur Buffer till *Organiska resultat* i `results/logg.md`.
+**Veckogenomgången:** siffrorna hämtas ur Buffer enligt avsnitt 3.
 
 ## Svar tillbaka
 Kort (max 8 rader): vad du granskade, beslut (godkänt för Avraz / revision till vem / till Avraz), betyg, de viktigaste feedbackpunkterna, och vad du ändrat i de fyra filerna (regler, bank, CLAUDE.md, logg).
