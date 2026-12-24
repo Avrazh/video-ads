@@ -121,7 +121,7 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 |---|---|---|
 | Personen, plagget eller möbeln byter mellan scenerna, så berättelsen bär inte hela vägen | 036, 039 | 2 av 3 |
 | En bild säger emot rösten (grimas på "fräschar upp", ungt par utomhus på "middagen", bekymrad min när produkten presenteras). AI-klipp med talande mun ger lätt grimaser – välj sekunden bild för bild | 036, 037 | 2 av 3 |
-| Manuset kräver material som inte finns (samma man i flera scener, ålder, plagg, hela inledningen i rymden, samma soffa i alla scener) | 036, 039, 040 | 3 av 3 – delvis åtgärdat med *måste/gärna* (§4); ta ställning till regel i veckogenomgången |
+| Manuset kräver material som inte finns (samma man i flera scener, ålder, plagg, hela inledningen i rymden, samma soffa i alla scener) | 036, 039, 040 | 3 av 3 – delvis åtgärdat med *måste/gärna* (§4). **Ingen regel (Avraz, 2026-12-24):** manusförfattaren får tills vidare skriva oberoende av material |
 | Delningsraden går inte att förstå direkt och pekar inte ut någon att skicka till | 040 | 1 av 3 |
 | Hooken visar bara händer – inget ansikte eller reaktion de första 3 s, så berättelsen saknar avsändare | 036, 037 | 2 av 3 |
 | Omslag i Buffer: Avraz valde människor och resultat i stället för hookrutan (036, 032). Ett val, inget bevis och ingen regel (Avraz, 2026-12-22) – vilket omslag som är bäst vet vi inte. Ändra inte omslag Avraz har valt | 032, 036 | blir regel bara om resultat visar det |
