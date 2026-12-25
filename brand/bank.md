@@ -144,6 +144,18 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 
 Mönster hos andra varumärken: 4 av 6 är en person som pratar i bild med produkten i handen, en lista med användningsområden och humor, 20–30 s. Lukt syns inte – därför bär rösten eller personen videon.
 
+### Kända tävlingar och rekord (Avraz, 2026-12-25) – kunskapshook eller Då och nu
+Bilder från evenemangen är andras – använd dem bara med rätt till dem; annars egna, Pexels eller en tydlig illustration. Siffror kontrolleras igen innan de sägs.
+
+| Tävling | Produkt | Fakta (webbsökt 2026-12-25) | Att tänka på |
+|---|---|---|---|
+| **Rotten Sneaker Contest** (Vermont, USA) – de mest illaluktande skorna | Move | Årlig sedan 1975 | Sponsrad av Odor-Eaters (konkurrent): nämn inte sponsorn, och kontrollera namnet och om den fortfarande hålls |
+| **Lazy Olympics** (Brezna, Montenegro) – ligga ner längst | Night | Årlig; deltagarna äter och använder mobilen liggande | Bara doft och säng, ingen luktborttagning, inget om sömn |
+| **Extreme Ironing** (Storbritannien) – stryka på absurda platser | Wear | Tillskrivs Phil Shaw, Leicester 1997 | Humor om klädvård; säg "sägs ha börjat" (det finns en rivaliserande version) |
+| **Flest T-shirtar på en gång** | Wear | 260, Ted Hastings (Kanada), Guinness 2019 | "260 tröjor. Ska alla tvättas?" |
+| **Halvmaraton i många T-shirtar** | Wear/Move | **137 inte bekräftat** – sökningen gav 127 (Dan Harvey, 2023) | Kontrollera på guinnessworldrecords.com före bruk |
+| **All-Japan Pillow Fighting** (Ito, Japan) – kuddkrig i lag | Home | Årlig nationell turnering; träffa motståndarnas kapten | Kuddar och sängkläder hemma |
+
 ### Idéer som inte är gjorda
 | Idé | Produkt | Kärnan | Format / att tänka på |
 |---|---|---|---|
