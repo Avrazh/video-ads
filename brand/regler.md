@@ -91,6 +91,8 @@ Förbuden i `CLAUDE.md` gäller alltid, oavsett typ.
 - **Lösningen syns inte före sin tur:** ingen flaska i bild under tipsen/problemet – Reset kommer när rösten säger det.
 - **Reset ska leverera belöningen** – inte något annat i bild (lärdom 012: smutsigt vatten visade *smuts*, men HOME tar bort *lukt*).
 - **Början ger sammanhang** för den som inte känner till grejen – utan att tappa tempo.
+- **Ansikte eller reaktion inom 3 s** när det finns material – bara händer och plagg ger berättelsen ingen avsändare (036, 037, 038; 2026-12-25). Avraz klippförslag går före.
+- **Slutbilden läses i mobilen:** tydlig flaska med läsbar etikett mot en bakgrund den syns mot, och alla rader (även garanti och paket) minst 40 px på 1080 bredd (036, 037, 038; 2026-12-25).
 - **Fungerar utan ljud** (text) men bättre med ljud. Texten i bild följer rösten **ordagrant**.
 - **Text får inte täcka ansikten eller produkten.** Läsbar mot ljus bakgrund (använd textruta).
 - **Säker yta för Reels/TikTok:** text högst ~68 % av bredden, lite till vänster (knapparna sitter till höger), mellan ~13 % och ~72 % av höjden (beskrivningen täcker botten). Bryt raderna för hand – korta, jämna rader, inga ensamma ord. Slutbildens text och knapp ovanför ~75 % (`packshot_size`, `text_width` på slutbilden).
