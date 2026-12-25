@@ -23,7 +23,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Resa med handbagage – för få plagg, för många dagar | Wear | "Jag har bara två tröjor med mig." | |
 | Fina plagget åker i maskinen av ren vana fast det bara burits några timmar | Wear | "Jag borde tvätta… men den är ju inte smutsig." | 036, 038 |
 | Vi är oense om plagget ska tvättas | Wear | "Den är ju helt fin!" | 038 |
-| Skorna luktar, man vågar inte ta av dem inför andra | Move | "Luktar jag? Märker de det?" | 003, 017, 024, 033 |
+| Skorna luktar, man vågar inte ta av dem inför andra | Move | "Luktar jag? Märker de det?" | 003, 017, 024, 033, 043 |
 | Gymväskan från i går | Move | "Jag vill inte öppna den." | 007 |
 | Barnens fotbollsskor och kläder i hallen | Move | "Hela hallen luktar träning." | 009 |
 | Soffan där hunden ligger | Home | "Känner gästerna hundlukten?" | |
@@ -51,7 +51,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Identitet – lov att skryta | Den som delar säger något smickrande om sig själv (`regler.md` regel 14) | "Samma kappa. I tio år." | 028 |
 | Humor | Tvättmaskinen på semester, naturdokumentär, paret som bråkar | "Thanks for the break. – The Machine" | 016, 022, 038 |
 | Tvättbråket | En säger "tvätta", den andra "den är ju fin" – båda har rätt (inte smutsigt, luktar bara) | "Vem har rätt?" | 038 |
-| Nyfikenhet – kunskap | En sann, överraskande fakta som vänds till Reset (se fakta nedan) | "Loppis kommer från ordet loppor." | 010, 013, 030, 040, 042 |
+| Nyfikenhet – kunskap | En sann, överraskande fakta som vänds till Reset (se fakta nedan) | "Loppis kommer från ordet loppor." | 010, 013, 030, 040, 042, 043 |
 | Social proof | Många olika människor säger samma sak | "Alla säger samma sak: lifehack." | 032 |
 | Hotellkänsla (Night) | Nybäddat varje kväll | "Hotellakan. Varje kväll." | |
 
@@ -117,6 +117,9 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 - "Folk vars gymskor luktar har i alla fall varit på gymmet."
 - "Det finns två sorters människor på söndagar: de som tvättar och de som lever."
 
+**Kunskap**
+- "I USA har stinkande skor vunnit pris." (043)
+
 **Humor**
 - "Thanks for the break. – The Machine" · "On vacation thanks to RESET" (`ai-tvattmaskin-tack-for-pausen.jpg`, `ai-tvattmaskin-pa-semester.jpg`)
 - "Sprayar min sambos gymväska så att hen luktar gott på gymmet – prank 💀"
@@ -131,7 +134,7 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 | Format | Recept | Förlaga / gjort i |
 |---|---|---|
 | **"ALLTSÅ!? Det fungerar"** | Börja mitt i resultatet med förvåning → någon luktar och blir förvånad (lukt syns inte, beviset är reaktionen) → vardagen → flaskan först i sista bilden. Mobilen i handen, nära; dölj etiketten med handen; trendande ljud i appen. | @organiseramera · 009 |
-| **Kunskapshook** | 0–2 s konstig bild + "Visste du att…" → två–tre fakta, ny bild var 2–3 s → vändning ("…och därför…") → en mening om Reset. Passar grundaren i bild. | Valbajs-videon · 010, 013, 030, 040, 042 |
+| **Kunskapshook** | 0–2 s konstig bild + "Visste du att…" → två–tre fakta, ny bild var 2–3 s → vändning ("…och därför…") → en mening om Reset. Passar grundaren i bild. | Valbajs-videon · 010, 013, 030, 040, 042, 043 |
 | **Då och nu** | Dokumentär ton om ett historiskt föremål → hårt klipp till en vardagsmotsvarighet → förklaringen torrt → vanan och Reset. | 042 |
 | **POV** | "POV: du …" + en vardagssituation, bara text och trendande ljud. | 007, 008, 024 |
 | **Lista med tips** | "5 tips mot …" – nummer 5 är Reset och tar 5 sekunder. | 017 |
@@ -149,7 +152,7 @@ Bilder från evenemangen är andras – använd dem bara med rätt till dem; ann
 
 | Tävling | Produkt | Fakta (webbsökt 2026-12-25) | Att tänka på |
 |---|---|---|---|
-| **Rotten Sneaker Contest** (Vermont, USA) – de mest illaluktande skorna | Move | Årlig sedan 1975 | Sponsrad av Odor-Eaters (konkurrent): nämn inte sponsorn, och kontrollera namnet och om den fortfarande hålls |
+| **Rotten Sneaker Contest** (Vermont, USA) – de mest illaluktande skorna | Move | Sedan 1975; vinnarskorna ställdes ut i "Hall of Fumes"; senast belagda omgången 2018. Gjort i 043 | Sponsrad av Odor-Eaters (konkurrent): nämn inte sponsorn. Säg i förfluten tid – inte att den hålls i dag |
 | **Lazy Olympics** (Brezna, Montenegro) – ligga ner längst | Night | Årlig; deltagarna äter och använder mobilen liggande | Bara doft och säng, ingen luktborttagning, inget om sömn |
 | **Extreme Ironing** (Storbritannien) – stryka på absurda platser | Wear | Tillskrivs Phil Shaw, Leicester 1997 | Humor om klädvård; säg "sägs ha börjat" (det finns en rivaliserande version) |
 | **Flest T-shirtar på en gång** | Wear | 260, Ted Hastings (Kanada), Guinness 2019 | "260 tröjor. Ska alla tvättas?" |
@@ -196,6 +199,7 @@ Bilder från evenemangen är andras – använd dem bara med rätt till dem; ann
 - "Tagga någon vars hem har en egen doft."
 - "Skicka till den du bråkar med." (038)
 - "Skicka till den som hade klarat sig som astronaut, samma tröja hela veckan." (040)
+- "Tagga den som hade hamnat i Hall of Fumes." (043)
 
 ## 6. Beskrivningar för TikTok/Reels
 Effekten är alltid "Tar bort dålig lukt och fräschar upp." Byt gärna första raden mellan inläggen och lägg till 1–2 hashtags för produkten.
