@@ -10,6 +10,7 @@ Senast uppdaterad 2026-12-25.
   - **035** ons 30 dec 20.30 · asset `6b2d0acd2549fc126c0d885e` · omslag 1000 ms · inte AI · text: "Du sniffar på kläderna innan du tar på dig dem. Vi vet 😅⏎Reset Wear tar bort dålig lukt och fräschar upp. Spraya, låt torka, klart.⏎⏎Tagga den som sniffar först 👇⏎Länk i bion 👆⏎⏎#resetlabs #tvättamindre #jeans #klädvård" + TikTok `#svensktiktok`, Instagram `#mode`
   - **037** tors 31 dec 11.00 · asset `6b2d0acfa8521f015f9b55d4` · omslag 2400 ms · AI-märkt · text: "Tre dagar. Varför packar vi sju tröjor? 🧳⏎Reset Wear tar bort dålig lukt och fräschar upp. Spraya, låt lufttorka, och tvätta det som är smutsigt.⏎⏎Skicka till din reskompis som alltid packar för mycket 👇⏎Länk i bion 👆⏎⏎#resetlabs #packning #resa #tvättamindre" + TikTok `#svensktiktok`, Instagram `#klädvård`
 - **Manus från Avraz** (sett 25 dec): `2026-12-24_RESET-NIGHT_Hotell-i-kvall_v2.pdf` ligger i `Manus`, inte godkänt. `2026-12-24_RESET-WEAR_Den-ska-i-tvätten_v2.pdf` (038 V2) är godkänt och byggt, se nedan.
+- **043 manus** (Hall of Fumes, Move, Avraz idé): godkänt av Creative Director 2026-12-25, runda 2, 7/10 på gränsen (runda 1: revision, tempus och "Dina skor tävlar"). Väntar på Avraz (PDF:en byggs om och läggs i `Manus`). Pris och sko till hooken saknas som material. Före publicering: högst fem hashtags.
 - **042 manus** (Kläder som överlevde civilisationer, Wear, Avraz idé): godkänt av Creative Director 2026-12-25, runda 1, 7/10 på gränsen. Väntar på Avraz (PDF till `Manus`). Gärna-förslag i README:n, bland annat en tydligare rad om vanan.
 - **Färdiga videor sparas inte längre i git** (Avraz, 2026-12-24, `CLAUDE.md`, *Arbetsflöde*). Gamla ligger kvar. Inga kopior av gamla videor laddas upp till Drive (Avraz). `render.sh` har låst Hyperframes-version och normaliserar ljudet; 037 v4 provbyggdes om från en ren kopia.
 - **Schemalagt i Buffer** (2026-12-22, svensk tid, Instagram och TikTok; så görs det: `creative-director.md` §5): 031 ons 23 dec 12.00 · E04 tors 24 dec 21.00 · 034 fre 25 dec 11.00 · 033 v3 lör 26 dec 11.00 · 032 v2 sön 27 dec 15.00 · 036 v3 mån 28 dec 20.30. Första gången via Buffer – 031 och E04 har gått ut (kontrollerat 25 dec). 039 inlagd 25 dec: tis 29 dec 12.00; Buffer är då full (10/10), två platser blir lediga när 034 gått ut 25 dec 11.00 → 035 läggs in vid nästa körning. **E04** säger "spara nästan 45 %" om 4-packet: stämmer (549 kr, Avraz 2026-12-22). 034 gick ut 25 dec och är flyttad till `PUBLICERADE`. 038 v3 ligger i `Redo att publicera` (sett 25 dec kväll), inte schemalagd än.
@@ -96,6 +97,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 040 | 2026-12-24 | Wear | Ingen tvättmaskin i rymden – kunskapshook, tröjan som slängs i rymden mot tröjan som hängs tillbaka (manusagenten) | "I rymden tvättar ingen sina kläder." | manus | – | – |
 | 041 | 2026-12-25 | Wear | Kära mormor – brev till en levande mormor som sydde i knappen, varumärkesfilm (Avraz manus V3, PDF `2026-12-25_RESET-WEAR_Kara-mormor_v3.pdf`); inget material för scenen finns än | "Kära mormor, du märkte den före mig." | manus | – | – |
 | 042 | 2026-12-25 | Wear | Kläder som överlevde civilisationer – Ötzis rock (5 300 år) mot favorittröjan som tappade formen (Avraz idé) | "Den här rocken är 5 300 år gammal." | manus | – | – |
+| 043 | 2026-12-25 | Move | Hall of Fumes – tävlingen om de mest illaluktande sneakersen sedan 1975, sedan "den svåraste tävlingen är i hallen hos någon annan" (Avraz idé) | "I USA har stinkande skor vunnit pris." | manus | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |
@@ -132,6 +134,8 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 | Avraz ratar AI-bilder som syns vara AI (person som pratar till kameran utan att höras, plagg som åker på som av sig självt) och scener som ser billiga ut (spray mot plagg i badrum) | 037 | 1 av 3 (Avraz feedback 2026-12-23) |
 | Löftet om lösningen kommer först efter 5 s (regel 3), här ca 7 s | 038 | 1 av 3 |
 | Produkt, delningsrad och slutbild tar ungefär halva videon, utan ny anledning att stanna efter vändningen (regel 11) | 042 | 1 av 3 |
+| Manuset säger mer än källan stödjer (soporna som brinner upp utan källa; presens om en tävling senast belagd 2018) | 040, 043 | 2 av 3 |
+| Inläggstexten har fler än fem hashtags | 043 | 1 av 3 |
 
 **Nästa test:** ABO, lika budget per annons (~50 kr/dag i 3–4 dagar, ~1 000 exponeringar var): E01, T01, 018, 026, 019, 027. Bredare målgrupp.
 
