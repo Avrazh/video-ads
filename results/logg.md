@@ -93,6 +93,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 038 | 2026-12-25 | Wear | Tvättbråket – dragkamp om byxorna, "är det smutsigt? tvätta" – annars jeansexemplet med Wear (Avraz manus V2, PDF `2026-12-24_RESET-WEAR_Den-ska-i-tvätten_v2.pdf`) | "Den ska i tvätten! Nej, den är ju helt fin." | utkast (v3) | – | – |
 | 039 | 2026-12-24 | Home | Gästen som stannade – gästerna går, matoset blir kvar i soffan (manus-PDF `2026-12-23_RESET-HOME_Gasten-som-stannade_v1.pdf`, ChatGPT) | "Alla gäster gick. En stannade kvar." | schemalagd 29 dec (v2) | Instagram, TikTok | organisk |
 | 040 | 2026-12-24 | Wear | Ingen tvättmaskin i rymden – kunskapshook, tröjan som slängs i rymden mot tröjan som hängs tillbaka (manusagenten) | "I rymden tvättar ingen sina kläder." | manus | – | – |
+| 041 | 2026-12-25 | Wear | Kära mormor – brev till en levande mormor som sydde i knappen, varumärkesfilm (Avraz manus V3, PDF `2026-12-25_RESET-WEAR_Kara-mormor_v3.pdf`); inget material för scenen finns än | "Kära mormor, du märkte den före mig." | manus | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |
