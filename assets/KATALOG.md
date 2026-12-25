@@ -275,11 +275,11 @@ Mappar: 02 Huskurer och myter, 03 Tvätt, 05 Kläder, 06 Träning och skor, 07 S
 
 | Fil | Innehåll |
 |---|---|
-| `avraz-wear-jeans-framifran-spray-20261225-004.mp4` | WEAR: Jeans framifrån, spray på klädställning, 4.4 s (Drive 1At5dsxbskTpa7diWrsOOK7IJ3BOowQm5) |
-| `avraz-wear-hanging-jeans-pa-stallning-20261225-005.mp4` | WEAR: Hänger jeans på ställningen, 4.6 s (Drive 13LNCwa29swQS-4ZQv9II5D4tu3G4dyMj) |
+| `avraz-wear-jeans-framifran-spray-20261225-004.mp4` | WEAR: Jeans framifrån, spray på klädställning, 4.4 s (Drive 1At5dsxbskTpa7diWrsOOK7IJ3BOowQm5); importerad, 038 v3 |
+| `avraz-wear-hanging-jeans-pa-stallning-20261225-005.mp4` | WEAR: Hänger jeans på ställningen, 4.6 s (Drive 13LNCwa29swQS-4ZQv9II5D4tu3G4dyMj); importerad, 038 v3 |
 | `avraz-wear-valjer-beige-kavaj-bland-plagg-20261225-006.mp4` | WEAR: Väljer beige kavaj bland plagg, 4.1 s (Drive 1h3mgK8lcduBqEv5YSakmmLEo8uScz58u) |
-| `avraz-wear-flaska-i-hand-garderob-20261225-007.mp4` | WEAR: Wear-flaska i hand, garderob, 3.0 s (Drive 1huCu4-dLQMsO4n8L0w6zjBQ7HcYzZhpS) |
-| `avraz-wear-grundaren-sprayar-jeans-20261225-008.mp4` | WEAR: Grundaren sprayar jeans, 3.9 s (Drive 11VgQbodeFDi4Od8IqkHchHRnHtEIn3jh) |
+| `avraz-wear-flaska-i-hand-garderob-20261225-007.mp4` | WEAR: Wear-flaska i hand, garderob, 3.0 s (Drive 1huCu4-dLQMsO4n8L0w6zjBQ7HcYzZhpS); importerad, 038 v3 |
+| `avraz-wear-grundaren-sprayar-jeans-20261225-008.mp4` | WEAR: Grundaren sprayar jeans, 3.9 s (Drive 11VgQbodeFDi4Od8IqkHchHRnHtEIn3jh); importerad, 038 v3 |
 | `avraz-wear-grundaren-sprayar-vit-skjorta-20261225-009.mp4` | WEAR: Grundaren sprayar vit skjorta, 3.8 s (Drive 18IFhQ7rKoynQR6ONvVlGafSJDimJxX89) |
 | `avraz-wear-vit-skjorta-spray-narbild-20261225-012.mp4` | WEAR: Vit skjorta, spray närbild, 3.0 s (Drive 1rHWAwlTnUCts-LXQ0No5QSzmPUswQ3yZ) |
 | `avraz-wear-svart-kavaj-spray-synlig-dimma-20261225-013.mp4` | WEAR: Svart kavaj, spray med synlig dimma, 3.8 s (Drive 155TLVsKZoiYmXaDwQpJsMNFjDRIjYsXF) |
