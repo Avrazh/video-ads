@@ -46,6 +46,7 @@
 | `ai-night-nattduksbord-0300.jpg` | 1198×1313 (stående) |
 | `ai-night-nattduksbord.jpg` | 1024×1536 (stående) |
 | `ai-night-sang-natt-0300.jpg` | 1080×1920 (9:16) |
+| `ai-wear-flaska-ljus-bakgrund.png` | 1254×1254: aktuell WEAR-flaska (ljusblå etikett) mot ljus bakgrund, för slutbilder. Drive branding `generated` (1_BfjH3DP2TcEki3jLo1cFcS6r9yZ9-CI) |
 | `ai-wear-flaska-pa-kavaj.jpg` | 1122×1402 (stående) |
 | `ai-wear-flaska-pa-marinbla.jpg` | 1080×1920 (9:16) |
 | `ai-wear-garderob-burit-3-ganger.jpg` | 1122×1402 (stående) |
@@ -597,3 +598,5 @@ Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.
 | `stock-middag-dukat-bord-med-tanda-ljus.mp4` | Dukat bord med tända ljus och blommor, inga personer. 5 s | Pexels 7707974 (2–7 s) |
 | `ai-home-hand-sprayar-soffa-och-sang.mp4` | Nu importerad: hand sprayar HOME på beige linnesoffa (0–4 s) och säng (4–9 s), 200 ml-etikett | Drive 16adXI78lUE31gj8Im6eNIivuk9OObVqR |
 | `audio/voiceover/reset-039-v1-magnus-v4.mp3` | ElevenLabs Magnus, eleven_v4, speed 1,2, 28,7 s | Drive 12 Röster (1xF8_ohbqAq2QI_qHM-7Az6wUGb0rLQO2) |
+| `stock-tvatt-hander-drar-i-bruna-manchesterbyxor.mp4` | Händer från två håll drar i bruna manchesterbyxor mot grön bakgrund (dragkamp 3–17 s; stilla i händer 0–2 och 19–21 s). 21 s, 25 fps | Pexels 7717008 (0–21 s) |
+| `audio/voiceover/reset-038-v2-evelina-v4.mp3` | ElevenLabs Evelina, eleven_v4, speed 1,2, 23,6 s | Drive 12 Röster (1mYvoPSYmI1uI2FeQR0DVfVH2mFNQXo-I) |

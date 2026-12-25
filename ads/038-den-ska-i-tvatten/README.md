@@ -1,5 +1,75 @@
 # 038 – Den ska i tvätten (WEAR, viral)
 
+**Status:** utkast (v2), 2026-12-25. Godkänd av Creative Director (6/10); Drive UTKAST: `wear_den-ska-i-tvatten.mp4` (10UF9z73Y7rTEmqwy0IC5rbjA6USCXiXf). Avsnittet *V1* längre ned är det gamla manuset och byggs inte.
+
+# V2 (gäller)
+
+**Källa:** Avraz manus `2026-12-24_RESET-WEAR_Den-ska-i-tvätten_v2.pdf` (Drive 15PpLAypnxq293jE0OqK06b2c_1cp_7MJ, kopia i mappen).
+**Röst:** Evelina (`kPdGSxhZAqy4bmPAf9iJ`) – enligt manuset. `eleven_v4`, speed 1,2, 2 tagningar, tagning 1 vald (utrop i hooken; tagning 2 hördes som en fråga). Kontrollerad med stable-ts (`turbo` rätt; `small` hörde "luckta"/"spräja"). `v2/röst.mp3`, Drive `12 Röster` 1mYvoPSYmI1uI2FeQR0DVfVH2mFNQXo-I.
+**Video:** `v2/reset-038-v2.mp4` (inte i git), 1080×1920, 21,7 s, −14,7 LUFS. Bygg om: `python3 ads/038-den-ska-i-tvatten/v2/make.py && tools/hyperframes/render.sh ads/038-den-ska-i-tvatten/v2`.
+
+## Koncept och mallen (ur manuset)
+Dragkampen illustrerar tvättbråket. Först: smutsigt tvättas. Sedan tydligt nytt exempel ("Ta jeans till exempel.") med egna jeans och Reset Wear. Dragkampen kommer tillbaka vid delningsuppmaningen.
+
+| Steg | Innehåll |
+|---|---|
+| Belöning | Igenkänning, humor och nytta: lukt och smuts hanteras olika |
+| Förväntan | "Vem har rätt?" (3,9 s) – "Är det smutsigt?" – "Men luktar det bara?" (6,7 s) |
+| Hook | Dragkampen från första bildrutan, "Den ska i tvätten!" |
+| Delbarhet | "Skicka till den du bråkar med." |
+| Förtroende | Riktig demo på egna jeans och garanti, ingen spelad reaktion |
+| CTA | "Beställ Reset Wear idag.", resetlabs.se |
+
+## Röstmanus
+```
+Den ska i tvätten! Nej, den är ju helt fin. Vem har rätt? Är det smutsigt? Tvätta. Men luktar det bara? Ta jeans till exempel. Spraya med Reset Wear, deodorant för kläderna. Låt lufttorka. Reset Wear tar bort dålig lukt och fräschar upp. Skicka till den du bråkar med. Beställ Reset Wear idag.
+```
+
+## Ordlista (riktiga tider) och klipp
+A = `stock-tvatt-hander-drar-i-bruna-manchesterbyxor.mp4` (Pexels 7717008) · B = `stock-tvatt-hander-lagger-in-klader-stanger-luckan.mp4` (Pexels 4440711) · C = `avraz-wear-sprayar-jeans-motljus.mp4` (20261105_132230) · D = `ai-wear-flaska-ljus-bakgrund.png` (branding). Nivå 1 = som manuset beskriver.
+
+| Tid (s) | Röst = text i bild | Klipp (sekund i källan) | Nivå |
+|---|---|---|---|
+| 0,0–1,6 | Den ska i tvätten! | A 3,2: hela dragkampen, båda sidor | 1 |
+| 1,6–3,9 | Nej, den är ju helt fin. | A 15,3 tätt på händerna till vänster, vid "helt" (2,9) A 15,9 till höger | 1 |
+| 3,9–4,9 | Vem har rätt? | A 9,0: helbild | 1 |
+| 4,9–5,9 | Är det smutsigt? | B 0,45: händer lägger in tvätt | 1 |
+| 5,9–6,7 | Tvätta. | B 2,85: luckan stängs | 1 |
+| 6,7–8,3 | Men luktar det bara? | A 19,3: tätt på samma byxor | 1 |
+| 8,3–9,7 | Ta jeans till exempel. | C 0,0: jeansen på ställningen före sprayen | 1 |
+| 9,7–11,4 | Spraya med Reset Wear, | C 14,15: spray, etiketten mot bild | 1 |
+| 11,4–12,8 | deodorant för kläderna. | C 5,0: tätt på flaska och dimma | 1 |
+| 12,8–13,9 | Låt lufttorka. | C 8,3: ingen hand | 1 |
+| 13,9–15,8 | Reset Wear tar bort dålig lukt | C 11,05: textilen nära, ingen hand | 1 |
+| 15,8–16,9 | och fräschar upp. | C 9,3: annat utsnitt, ingen hand | 1 |
+| 16,9–18,4 | Skicka till den du bråkar med. | A 12,9 och 13,75 | 1 |
+| 18,4–21,7 | Beställ Reset Wear idag. | Slutbild: D, logga, "Tar bort dålig lukt och fräschar upp.", resetlabs.se, "Spara upp till 45 % med paket", 60 dagars garanti | 1 |
+
+## Val i bygget
+- Klippförslagen i manuset används rakt av (Avraz: för kontinuiteten). Inga nya personer, plagg eller miljöer; variationen är olika sekunder och utsnitt. Inga AI-klipp.
+- B: manuset nämner den 3 s långa filen men anger 4,5 s. Den 4,5 s långa versionen av samma Pexels-tagning används, så att "Tvätta." får luckan som stängs.
+- Återanvändning: C har använts i tre annonser förut (016, 032, 035), B i en (036).
+- Jeansdemons texter ligger på väggen högst upp, annars täcker de flaskan.
+- Slutbilden har även paketraden (standardslutbilden i `/bygg`), som manuset inte nämner.
+- Etiketten i demon är kontrollerad: det är Wear-flaskan (ljus etikett, RESET-logga och rund stämpel, samma som i `avraz-wear-flaska-mot-kameran.mp4` och produktbilden). Ordet WEAR döljs av handen i demon och syns först på slutbilden.
+
+## Betyg (regler.md §7)
+- **Belöning 6/10:** tydlig nytta (tvätta det smutsiga, spraya det som luktar, 4,9–15,8 s), men ingen reaktion eller "efteråt" med en person.
+- **Förväntan 7/10:** "Vem har rätt?" (3,9 s) och "Men luktar det bara?" (6,7 s) följer tätt. Svaret på vem som har rätt sägs aldrig rakt ut.
+- **Hook 7/10:** rörelse och konflikt från första bildrutan. Inga ansikten, och mörka byxor mot grön fond känns som stockbild.
+- **Delbarhet 6/10:** tydlig uppmaning (16,9 s), men dragkampen utan ansikten ger mindre "det är vi".
+- **Viralitetspotential: 6/10.**
+- Förtroende: riktig demo och garanti. CTA: tydlig.
+
+Förbättringar: (1) ansikten eller ett riktigt par i dragkampen, (2) två röster för replikerna (en röst läser båda nu), (3) en demo där ordet WEAR syns på flaskan.
+
+## Inläggstext (ur manuset)
+"Den ska i tvätten!" "Nej, den är ju helt fin!" Vem är du hemma hos er? Reset Wear tar bort dålig lukt och fräschar upp. Tvätta när det är smutsigt, inte när det bara luktar. Länk i bion. #resetlabs #tvätt #parliv
+
+---
+
+# V1 (ersatt, byggs inte)
+
 **Produkt:** Reset Wear · 100 ml · Fresh Laundry
 **Annonsens namn:** Den ska i tvätten
 **Målgrupp:** 45–65, par och sambor som är oense om när något ska tvättas.
@@ -114,3 +184,21 @@ Inga brott mot förbuden. Effektmeningen är ordagrann, flaskan kommer först vi
 2. 0–3 s – dragkampen står som "gärna" men bär hooken. Prioritera den, helst med ansikte; minst ska någon hålla emot i bild före 3 s (regel 13).
 3. 7,1 s – löftet "Så här slutar bråket" kommer efter 5 s (regel 3). Godtas, frågan ställs redan vid 3,6 s. Korta pauserna före det.
 4. 16,4–18,2 s – tröjan ska vara samma eller lika som den som hängdes upp, och minen positiv utan grimas först.
+
+## Creative Director – video runda 1 (2026-12-25)
+**Beslut:** godkänt för Avraz (v2, `v2/reset-038-v2.mp4`). Ingen revision, ingen ny version.
+**Betyg:** belöning 6 · förväntan 7 · hook 6 · delbarhet 5 → **6/10**
+
+Kontrollerat: inga brott mot förbuden, texten följer rösten ordagrant (stable-ts `turbo`), ingen flaska före "Spraya", text inom säkra ytor, −14,7 LUFS. Bilden visar det rösten säger. Klippförslagen i manuset är följda; återanvändningen inom videon är avsiktlig (Avraz).
+
+- **Belöning 6:** tydlig nytta (smutsigt tvättas, 4,9–6,7 s; spray och lufttorka, 9,7–13,9 s), men inget "efteråt" med en människa.
+- **Förväntan 7:** "Vem har rätt?" (3,9 s) och "Men luktar det bara?" (6,7 s) följer tätt. Vem som hade rätt sägs aldrig.
+- **Hook 6:** dragkamp och konflikt från första bildrutan, men bara händer och byxor. Ser ut som stockfilm.
+- **Delbarhet 5:** "Skicka till den du bråkar med" (16,9 s) är tydlig, men utan ansikten är det svårare att se sig själv i bråket.
+- Förtroende: egen demo och garanti. CTA: tydlig, men de små raderna på slutbilden går knappt att läsa i mobilen.
+
+**Om det blir en v3 (gärna, inga krav):**
+1. 12,8–13,9 s: dimman sprutar fortfarande in från höger under "Låt lufttorka". Ta C från ca 19,1 s (ingen hand, ingen dimma).
+2. 18,4–21,7 s: garanti- och paketraden minst 40 px (nu 30 px).
+3. 8,3–16,9 s: jeansdemon är videons längsta stillastående del (8,6 s, samma vinkel). Tydligare skillnad mellan utsnitten.
+4. Bättre material för en senare video: två ansikten i bråket, två röster för replikerna och en demo där ordet WEAR syns.
