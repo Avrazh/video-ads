@@ -1,0 +1,4 @@
+ads/038-den-ska-i-tvatten/v3/build/base.mp4
+ads/038-den-ska-i-tvatten/v3/build/voice.wav
+ads/038-den-ska-i-tvatten/v3/build/pack.jpg
+assets/brand/logo/reset-logo-vit-fran-v1.png

@@ -1,8 +1,35 @@
 # 038 – Den ska i tvätten (WEAR, viral)
 
-**Status:** utkast (v2), 2026-12-25. Godkänd av Creative Director (6/10); Drive UTKAST: `wear_den-ska-i-tvatten.mp4` (10UF9z73Y7rTEmqwy0IC5rbjA6USCXiXf). Avsnittet *V1* längre ned är det gamla manuset och byggs inte.
+**Status:** utkast (v3), 2026-12-25; se *V3* nedan. Drive UTKAST: `wear_den-ska-i-tvatten_v3.mp4` (19Q0PRulglUiE6eUzsXHfdShMplmPrnr8). V2 (godkänd av Creative Director, 6/10): `wear_den-ska-i-tvatten.mp4` (10UF9z73Y7rTEmqwy0IC5rbjA6USCXiXf). Avsnittet *V1* längre ned är det gamla manuset och byggs inte.
 
-# V2 (gäller)
+# V3 (gäller) – ny jeansdemo (Avraz, 2026-12-25)
+
+**Video:** `v3/reset-038-v3.mp4` (inte i git), 1080×1920, 21,7 s, −14,7 LUFS. Drive UTKAST: `wear_den-ska-i-tvatten_v3.mp4` (19Q0PRulglUiE6eUzsXHfdShMplmPrnr8). Ingen ny CD-granskning (Avraz bad om v3 i chatten). Bygg om: `python3 ads/038-den-ska-i-tvatten/v3/make.py && tools/hyperframes/render.sh ads/038-den-ska-i-tvatten/v3`.
+
+Manus, röst (v2:s inspelning), tider, dragkampen (A) och tvätten (B) är oförändrade. Jeansdemon (8,3–16,9 s) är ny ur klippbanken 2026-12-25: samma jeans, samma person, samma rum. Visuellt index: Drive 1PLDVJhNVNAaz16KPJGLQCMmIdVX3fC7N. Den gamla demon (`avraz-wear-sprayar-jeans-motljus.mp4`) används inte.
+
+| Tid (s) | Röst = text i bild | Klipp (sekund i källan) | Nivå |
+|---|---|---|---|
+| 8,3–9,7 | Ta jeans till exempel. | 005 0,0: grundaren hänger upp jeansen, flaskan syns inte (klippet något utdraget) | 1 |
+| 9,7–11,4 | Spraya med Reset Wear, | 008 0,0: ansikte, flaskan i handen mot jeansen | 1 |
+| 11,4–12,8 | deodorant för kläderna. | 007 1,5: flaskan med WEAR läsbart, jeansen bakom | 1 |
+| 12,8–13,9 | Låt lufttorka. | 005 3,0 beskuret: bara jeansen, ingen hand eller dimma | 1 |
+| 13,9–15,8 | Reset Wear tar bort dålig lukt | 008 1,8: lyfter benet och sprayar, ansikte | 1 |
+| 15,8–16,9 | och fräschar upp. | 004 1,6 beskuret: tätt på jeanstyget, ingen hand | 1 |
+
+Filer: `assets/video/footage/avraz-wear-…-20261225-{004,005,007,008}.mp4`. Alla fyra används för första gången. Kvar från tidigare: B (även i 036). A bara i 038.
+
+**CD:s gärna-punkter (video runda 1):**
+1. ✔ Ingen dimma eller hand under "Låt lufttorka".
+2. ✔ Slutbilden: paket- och garantiraden 40 px (var 30), resetlabs.se 44 px.
+3. ✔ Tydligare skillnad mellan utsnitten (helbild, ansikte, flasknärbild, tygnärbild).
+4. Delvis: ansikte i demon och WEAR läsbart. ✘ Två ansikten i bråket och två röster (material saknas respektive rösten behålls).
+
+**Betyg (eget, regler.md §7):** belöning 7 (egen demo med person och produkt, 8,3–16,9 s) · förväntan 7 (oförändrad) · hook 6 (oförändrad, bara händer och byxor) · delbarhet 5 (oförändrad) → **viralitetspotential 6/10**. Förtroendet är starkare än i v2 (grundaren i bild, WEAR på etiketten).
+
+Bättre material vore: ett par med ansikten i dragkampen, och en sprayning på jeans med 20–30 cm avstånd (i 008 hålls flaskan närmare tyget).
+
+# V2 (ersatt av v3; manus, mall och röst gäller fortfarande)
 
 **Källa:** Avraz manus `2026-12-24_RESET-WEAR_Den-ska-i-tvätten_v2.pdf` (Drive 15PpLAypnxq293jE0OqK06b2c_1cp_7MJ, kopia i mappen).
 **Röst:** Evelina (`kPdGSxhZAqy4bmPAf9iJ`) – enligt manuset. `eleven_v4`, speed 1,2, 2 tagningar, tagning 1 vald (utrop i hooken; tagning 2 hördes som en fråga). Kontrollerad med stable-ts (`turbo` rätt; `small` hörde "luckta"/"spräja"). `v2/röst.mp3`, Drive `12 Röster` 1mYvoPSYmI1uI2FeQR0DVfVH2mFNQXo-I.
