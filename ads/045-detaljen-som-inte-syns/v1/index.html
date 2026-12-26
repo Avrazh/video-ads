@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <!-- 045 v1 "Detaljen som inte syns" (Magnus) – genererad av make.py, ändra där. -->
+    <style>
+      :root { --ink:#1c1a18; --cream:#f3ede3; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:var(--ink); }
+      #root { position:relative; width:100%; height:100%; overflow:hidden; font-family:Inter, sans-serif; }
+      #base { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; transform-origin:50% 40%; z-index:0; }
+      /* säker yta: högst 68 % av bredden, lite till vänster, mellan 13 % och 72 % av höjden */
+      .cap { position:absolute; left:130px; width:734px; text-align:center; z-index:60; }
+      .top { top:256px; }
+      .mid { top:962px; }
+      .low { top:1180px; }
+      .y64 { top:1228px; }
+      .y66 { top:1262px; }
+      .pill { display:inline-block; background:var(--cream); color:var(--ink); font-family:'Archivo Black', Inter, sans-serif;
+               font-size:58px; line-height:1.12; padding:20px 28px; border-radius:24px; white-space:nowrap; box-shadow:0 14px 40px rgba(0,0,0,.4); }
+      .top .pill { font-size:52px; padding:16px 26px; }
+      .hook .pill { font-size:66px; }
+      .big .pill { font-size:96px; }
+      .hl { background:linear-gradient(180deg, transparent 58%, #e9c98f 58%); }
+      #end { position:absolute; inset:0; z-index:70; text-align:center; color:var(--ink); }
+      #end-top { position:absolute; left:130px; width:734px; top:258px; }
+      #end-name { display:inline-flex; align-items:center; gap:18px; padding:14px 30px; border-radius:24px; background:var(--cream); box-shadow:0 14px 40px rgba(0,0,0,.4);
+                   font-family:'Archivo Black', Inter, sans-serif; font-size:44px; white-space:nowrap; }
+      #end-name img { width:190px; filter:brightness(0); }
+      #end-cta { position:absolute; left:130px; width:734px; top:1270px; }
+      #end-box { display:inline-block; padding:18px 24px; border-radius:30px; background:rgba(28,26,24,.94); color:var(--cream); box-shadow:0 14px 40px rgba(0,0,0,.4); }
+      #end-btn { font-family:'Archivo Black', Inter, sans-serif; font-size:44px; line-height:1.2; white-space:nowrap; }
+      #end-g { font-family:Inter, sans-serif; font-weight:600; font-size:40px; white-space:nowrap; margin-top:6px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="26.3" data-width="1080" data-height="1920">
+      <video id="base" class="clip" src="assets/base.mp4" muted data-start="0" data-duration="26.3" data-media-start="0" data-track-index="0"></video>
+      <div id="c0" class="clip cap low hook" data-start="0.0" data-duration="2.65" data-track-index="10"><div class="pill" id="p0">Vad syns aldrig<br>i en <span class="hl">outfitvideo?</span></div></div>
+      <div id="c1" class="clip cap low big" data-start="2.65" data-duration="0.8666" data-track-index="11"><div class="pill" id="p1"><span class="hl">Lukten.</span></div></div>
+      <div id="c2" class="clip cap y66" data-start="3.5166" data-duration="1.0334" data-track-index="12"><div class="pill" id="p2">Så fräschar du upp</div></div>
+      <div id="c3" class="clip cap low" data-start="4.55" data-duration="1.6" data-track-index="13"><div class="pill" id="p3">det som redan<br>är <span class="hl">rent.</span></div></div>
+      <div id="c4" class="clip cap y64" data-start="6.15" data-duration="1.0666" data-track-index="14"><div class="pill" id="p4">Reset Wear för</div></div>
+      <div id="c5" class="clip cap low" data-start="7.2166" data-duration="0.7667" data-track-index="15"><div class="pill" id="p5">kavajen.</div></div>
+      <div id="c6" class="clip cap top" data-start="7.9833" data-duration="1.0333" data-track-index="16"><div class="pill" id="p6">Reset Move för</div></div>
+      <div id="c7" class="clip cap mid" data-start="9.0166" data-duration="0.6334" data-track-index="17"><div class="pill" id="p7">skorna.</div></div>
+      <div id="c8" class="clip cap low" data-start="9.65" data-duration="0.9333" data-track-index="18"><div class="pill" id="p8">Spraya lätt,</div></div>
+      <div id="c9" class="clip cap top" data-start="10.5833" data-duration="0.9333" data-track-index="19"><div class="pill" id="p9">Spraya lätt,</div></div>
+      <div id="c10" class="clip cap low" data-start="11.5166" data-duration="1.1667" data-track-index="20"><div class="pill" id="p10">låt lufttorka.</div></div>
+      <div id="c11" class="clip cap low" data-start="12.6833" data-duration="1.6" data-track-index="21"><div class="pill" id="p11">Båda tar bort<br>dålig lukt</div></div>
+      <div id="c12" class="clip cap top" data-start="14.2833" data-duration="1.0333" data-track-index="22"><div class="pill" id="p12">och <span class="hl">fräschar upp.</span></div></div>
+      <div id="c13" class="clip cap top" data-start="15.3166" data-duration="1.6" data-track-index="23"><div class="pill" id="p13">Du som vårdar<br>dina favoriter</div></div>
+      <div id="c14" class="clip cap low" data-start="16.9166" data-duration="1.2334" data-track-index="24"><div class="pill" id="p14">vet att stil handlar</div></div>
+      <div id="c15" class="clip cap low" data-start="18.15" data-duration="1.7666" data-track-index="25"><div class="pill" id="p15">om mer än<br>nya kläder.</div></div>
+      <div id="c16" class="clip cap low" data-start="19.9166" data-duration="1.8334" data-track-index="26"><div class="pill" id="p16">Skicka till någon<br>med <span class="hl">bra stil.</span></div></div>
+      <div id="c17" class="clip cap top" data-start="21.75" data-duration="2.4333" data-track-index="27"><div class="pill" id="p17">Beställ Reset Wear<br>och Move idag.</div></div>
+      <audio id="vo" class="clip" src="assets/voice.wav" data-start="0" data-duration="26.3" data-track-index="60"></audio>
+      <div id="end" class="clip" data-start="24.1833" data-duration="2.1167" data-track-index="50">
+        <div id="end-top"><div id="end-name"><img src="assets/reset-logo-vit-fran-v1.png" />WEAR + MOVE</div></div>
+        <div id="end-cta"><div id="end-box"><div id="end-btn">Beställ på resetlabs.se</div><div id="end-g">60 dagars pengarna-tillbaka-garanti</div></div></div></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#p1", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 2.6);
+      tl.fromTo("#p2", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 3.4666);
+      tl.fromTo("#p3", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 4.5);
+      tl.fromTo("#p4", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 6.1);
+      tl.fromTo("#p5", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 7.1666);
+      tl.fromTo("#p6", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 7.9333);
+      tl.fromTo("#p7", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 8.9666);
+      tl.fromTo("#p8", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 9.6);
+      tl.fromTo("#p10", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 11.4666);
+      tl.fromTo("#p11", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 12.6333);
+      tl.fromTo("#p12", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 14.2333);
+      tl.fromTo("#p13", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 15.2666);
+      tl.fromTo("#p14", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 16.8666);
+      tl.fromTo("#p15", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 18.1);
+      tl.fromTo("#p16", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 19.8666);
+      tl.fromTo("#p17", {scale:1.18, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"back.out(1.8)"}, 21.7);
+      tl.fromTo("#p0", {scale:1.08, opacity:1}, {scale:1, opacity:1, duration:0.35, ease:"power2.out"}, 0);
+      tl.fromTo("#base", {scale:1.0}, {scale:1.05, duration:2.6267, ease:"none", immediateRender:false}, 0.0);
+      tl.set("#base", {scale:1}, 2.65);
+      tl.set("#base", {scale:1}, 3.5166);
+      tl.set("#base", {scale:1}, 4.55);
+      tl.set("#base", {scale:1}, 6.15);
+      tl.set("#base", {scale:1}, 7.2166);
+      tl.set("#base", {scale:1}, 7.9833);
+      tl.set("#base", {scale:1}, 9.0166);
+      tl.set("#base", {scale:1}, 9.65);
+      tl.set("#base", {scale:1}, 10.5833);
+      tl.set("#base", {scale:1}, 11.5166);
+      tl.set("#base", {scale:1}, 12.6833);
+      tl.set("#base", {scale:1}, 14.2833);
+      tl.set("#base", {scale:1}, 15.3166);
+      tl.set("#base", {scale:1}, 16.9166);
+      tl.set("#base", {scale:1}, 18.15);
+      tl.fromTo("#base", {scale:1.0}, {scale:1.05, duration:1.7934, ease:"none", immediateRender:false}, 19.9166);
+      tl.set("#base", {scale:1}, 21.75);
+      tl.set("#base", {scale:1}, 24.1833);
+      tl.fromTo("#end-top", {opacity:0, y:-20}, {opacity:1, y:0, duration:0.3, ease:"power2.out"}, 24.2);
+      tl.fromTo("#end-cta", {opacity:0, y:30}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 24.3);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

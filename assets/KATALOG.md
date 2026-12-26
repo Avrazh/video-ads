@@ -277,7 +277,7 @@ Mappar: 02 Huskurer och myter, 03 Tvätt, 05 Kläder, 06 Träning och skor, 07 S
 |---|---|
 | `avraz-wear-jeans-framifran-spray-20261225-004.mp4` | WEAR: Jeans framifrån, spray på klädställning, 4.4 s (Drive 1At5dsxbskTpa7diWrsOOK7IJ3BOowQm5); importerad, 038 v3 |
 | `avraz-wear-hanging-jeans-pa-stallning-20261225-005.mp4` | WEAR: Hänger jeans på ställningen, 4.6 s (Drive 13LNCwa29swQS-4ZQv9II5D4tu3G4dyMj); importerad, 038 v3 |
-| `avraz-wear-valjer-beige-kavaj-bland-plagg-20261225-006.mp4` | WEAR: Väljer beige kavaj bland plagg, 4.1 s (Drive 1h3mgK8lcduBqEv5YSakmmLEo8uScz58u) |
+| `avraz-wear-valjer-beige-kavaj-bland-plagg-20261225-006.mp4` | WEAR: Väljer beige kavaj bland plagg, 4.1 s (Drive 1h3mgK8lcduBqEv5YSakmmLEo8uScz58u); importerad, 045 v2 |
 | `avraz-wear-flaska-i-hand-garderob-20261225-007.mp4` | WEAR: Wear-flaska i hand, garderob, 3.0 s (Drive 1huCu4-dLQMsO4n8L0w6zjBQ7HcYzZhpS); importerad, 038 v3 |
 | `avraz-wear-grundaren-sprayar-jeans-20261225-008.mp4` | WEAR: Grundaren sprayar jeans, 3.9 s (Drive 11VgQbodeFDi4Od8IqkHchHRnHtEIn3jh); importerad, 038 v3 |
 | `avraz-wear-grundaren-sprayar-vit-skjorta-20261225-009.mp4` | WEAR: Grundaren sprayar vit skjorta, 3.8 s (Drive 18IFhQ7rKoynQR6ONvVlGafSJDimJxX89) |
@@ -292,35 +292,35 @@ Mappar: 02 Huskurer och myter, 03 Tvätt, 05 Kläder, 06 Träning och skor, 07 S
 | `avraz-wear-beige-dubbelknappt-kavaj-spray-20261225-021.mp4` | WEAR: Beige dubbelknäppt kavaj, spray, 4.9 s (Drive 1RU6Wsb_osc89r8E3MefWg5g4B_Ecdy7a) |
 | `avraz-wear-produkt-extrem-narbild-kavaj-20261225-023.mp4` | WEAR: Wear-flaska extrem närbild, kavaj, 2.8 s (Drive 15HsWvUwV1EbarOaHwtSGv2l-uZdX4Pop) |
 | `avraz-wear-spray-over-galgar-ovanifran-20261225-024.mp4` | WEAR: Spray över galgar ovanifrån, 3.8 s (Drive 19R0849U5IvPqeefPjjg6L4hipOYfiCUa) |
-| `avraz-wear-produkt-8k-narbild-20261225-025.mp4` | WEAR: Wear-flaska närbild, 3.8 s (Drive 1ieR76HNG3pRC_Eg9v9I9uo6h7PnjTxvw) |
+| `avraz-wear-produkt-8k-narbild-20261225-025.mp4` | WEAR: Wear-flaska närbild, 3.8 s (Drive 1ieR76HNG3pRC_Eg9v9I9uo6h7PnjTxvw); importerad, 045 v1 |
 | `avraz-wear-kavajer-spray-snett-ovanifran-20261225-026.mp4` | WEAR: Kavajer, spray snett ovanifrån, 4.0 s (Drive 1mRALbFocedX1p5IEGNiuyGr_ZhdD_4lW) |
 | `avraz-wear-grundaren-visar-wear-kavaj-20261225-038.mp4` | WEAR: Grundaren i kavaj visar Wear-flaskan, 3.5 s (Drive 1RcY4KLmz3TJqNNdKcGmsZo0B_w5zHBMv) |
-| `avraz-wear-grundaren-tar-av-kavajen-20261225-039.mp4` | WEAR: Grundaren tar av kavajen, 4.5 s (Drive 17IfZsc8V4s6zbtAPi6FcTFXF6UdtFh_W) |
+| `avraz-wear-grundaren-tar-av-kavajen-20261225-039.mp4` | WEAR: Grundaren tar av kavajen, 4.5 s (Drive 17IfZsc8V4s6zbtAPi6FcTFXF6UdtFh_W); importerad, 045 v2 |
 | `avraz-wear-kavajens-foder-visas-20261225-041.mp4` | WEAR: Grundaren visar kavajens foder, 4.1 s (Drive 1mzexYeDXIk1lEPe8ABUjI1fh3xGlBCAG) |
 | `avraz-wear-grundaren-luktar-pa-kavaj-20261225-042.mp4` | WEAR: Grundaren luktar på kavaj, 4.1 s (Drive 1OnQmP8jzYmevzWRQJcZguwvE0mLp0Ay1) |
 | `avraz-wear-kavaj-over-axeln-20261225-043.mp4` | WEAR: Grundaren med kavajen över axeln, 4.9 s (Drive 1vvCxq7OfH9w1PzyVLgDwIzZPaC1bivLK) |
-| `avraz-wear-grundaren-knapper-kavajen-ler-20261225-044.mp4` | WEAR: Grundaren knäpper kavajen och ler, 3.37 s (Drive 1_N-a5wTFm5v79EOc1IRNNWe9D2Z6v_lM) |
-| `avraz-wear-grundaren-gar-mot-kamera-kavaj-20261225-045.mp4` | WEAR: Grundaren går mot kameran i kavaj, 4.07 s (Drive 1kvtMvYtNuLRn9_MCIRQA1xm3jDbwYaPn) |
+| `avraz-wear-grundaren-knapper-kavajen-ler-20261225-044.mp4` | WEAR: Grundaren knäpper kavajen och ler, 3.37 s (Drive 1_N-a5wTFm5v79EOc1IRNNWe9D2Z6v_lM); importerad, 045 v1 |
+| `avraz-wear-grundaren-gar-mot-kamera-kavaj-20261225-045.mp4` | WEAR: Grundaren går mot kameran i kavaj, 4.07 s (Drive 1kvtMvYtNuLRn9_MCIRQA1xm3jDbwYaPn); importerad, 045 v1 |
 | `avraz-wear-grundaren-leker-med-flaska-20261225-046.mp4` | WEAR: Grundaren leker med flaskan, 5.5 s (Drive 1FPAu1yMx0nUY07HBXmWILE7qzaKSNvda) |
 | `avraz-wear-grundaren-luktar-pa-kavajfoder-20261225-048.mp4` | WEAR: Grundaren luktar på kavajfodret, 3.8 s (Drive 1sYoavc3FNYeBwsLvaL_yjTujk8d3dKN_) |
 | `avraz-wear-grundaren-sprayar-kavajfoder-8k-20261225-051.mp4` | WEAR: Grundaren sprayar kavajfodret, 3.9 s (Drive 1bWfqSxr7eBY44X8414Jxzr-6uTmQsQfW) |
-| `avraz-wear-grundaren-sprayar-kavaj-8k-20261225-052.mp4` | WEAR: Grundaren sprayar kavaj, 5.4 s (Drive 1sqRX9gvkFfNvbyeb1m2ZftpK2DGOmO6U) |
+| `avraz-wear-grundaren-sprayar-kavaj-8k-20261225-052.mp4` | WEAR: Grundaren sprayar kavaj, 5.4 s (Drive 1sqRX9gvkFfNvbyeb1m2ZftpK2DGOmO6U); importerad, 045 v1 |
 | `avraz-wear-grundaren-luktar-pa-kavaj-8k-20261225-055.mp4` | WEAR: Grundaren luktar på kavaj, 3.8 s (Drive 1-auFNa0Ok3JpLyxJsiBC-jjnpm6G9WnT) |
 | `avraz-wear-kavajer-oversikt-utan-produkt-8k-20261225-058.mp4` | WEAR: Kavajer på ställning utan produkt, 2.4 s (Drive 1zx3I5ecdv5jSOWRZ3H7YzCucmNxfrr7-) |
 | `avraz-move-produkt-och-svarta-skor-detail-20261225-027.mp4` | MOVE: Move-flaska och svarta skor, detalj, 5.4 s (Drive 1FUV7WqupzGgVXMdLFilk97xHDNhAhILm) |
-| `avraz-move-spray-svarta-skor-narbild-20261225-028.mp4` | MOVE: Spray på svarta skor, närbild, 5.8 s (Drive 1GV1oIroi7-RiwwnO8atmE7wVbP8OtZlq) |
-| `avraz-move-flaska-och-skor-nara-kamera-20261225-029.mp4` | MOVE: Move-flaska och skor nära kameran, 3.7 s (Drive 1mflS7d6H2dWl_clioyP9ho8VTUM5o28m) |
+| `avraz-move-spray-svarta-skor-narbild-20261225-028.mp4` | MOVE: Spray på svarta skor, närbild, 5.8 s (Drive 1GV1oIroi7-RiwwnO8atmE7wVbP8OtZlq); importerad, 045 v1 |
+| `avraz-move-flaska-och-skor-nara-kamera-20261225-029.mp4` | MOVE: Move-flaska och skor nära kameran, 3.7 s (Drive 1mflS7d6H2dWl_clioyP9ho8VTUM5o28m); importerad, 045 v1 |
 | `avraz-move-grundaren-sprayar-beige-sneakers-20261225-030.mp4` | MOVE: Grundaren sprayar beige sneakers, 4.5 s (Drive 1TDmRAxtdfvUTXTUu0MZ6E6I_RPdZzMow) |
 | `avraz-move-spray-i-beige-sneakers-20261225-031.mp4` | MOVE: Spray i beige sneakers, 4.1 s (Drive 1dcagBKJ5RlElxIP0rS5fkcXPq4-0xXp7) |
 | `avraz-move-grundaren-luktar-pa-skor-20261225-032.mp4` | MOVE: Grundaren luktar på skor, 3.2 s (Drive 14_2GCgC3yiKuZd-EbsPe_NtujLEnwVf_) |
 | `avraz-move-kavaj-grundaren-sprayar-svarta-skor-20261225-033.mp4` | MOVE: Grundaren i kavaj sprayar svarta skor, 5.3 s (Drive 1bVvvPTCUIisaiiROYgT93wM75GJHh6lD) |
 | `avraz-move-grundaren-visar-flaska-och-skor-20261225-034.mp4` | MOVE: Grundaren visar flaska och skor, 2.8 s (Drive 1wdB20B2eiwr3i9L7BR06ECZ9lzVMGhit) |
-| `avraz-move-grundaren-bar-skor-fram-20261225-035.mp4` | MOVE: Grundaren bär fram skor, 4.4 s (Drive 1pZuKRY9iXsvMZvzNSqt1KqThGPlaiUeS) |
+| `avraz-move-grundaren-bar-skor-fram-20261225-035.mp4` | MOVE: Grundaren bär fram skor, 4.4 s (Drive 1pZuKRY9iXsvMZvzNSqt1KqThGPlaiUeS); importerad, 045 v1 |
 | `avraz-move-grundaren-visar-move-mot-kamera-20261225-037.mp4` | MOVE: Grundaren visar Move mot kameran, 3.9 s (Drive 1K8_ZYW1seK_mmpb8A5UP-nTHD1SkcAGg) |
 | `avraz-move-grundaren-sprayar-skor-8k-20261225-053.mp4` | MOVE: Grundaren sprayar skor, 4.0 s (Drive 1E1YhCa5gVEM_Z9GSPjY0-y-4MTwxD2Gj) |
 | `avraz-move-grundaren-luktar-pa-skor-8k-20261225-054.mp4` | MOVE: Grundaren luktar på skor, 3.4 s (Drive 16zmf7HT66s2SDTs5G57Wjy2vl24JksFK) |
-| `avraz-kit-wear-move-tva-flaskor-helbild-8k-20261225-056.mp4` | KIT: Wear och Move, två flaskor, helbild, 4.0 s (Drive 1TVFc0qshMXgbbs8PBQU8LyuZgO9hwlVN) |
-| `avraz-kit-wear-move-tva-flaskor-narbild-8k-20261225-057.mp4` | KIT: Wear och Move, två flaskor, närbild, 6.8 s (Drive 1cDO1wl4Njuj5NXa8J_Tv9ESj2hTo9zls) |
+| `avraz-kit-wear-move-tva-flaskor-helbild-8k-20261225-056.mp4` | KIT: Wear och Move, två flaskor, helbild, 4.0 s (Drive 1TVFc0qshMXgbbs8PBQU8LyuZgO9hwlVN); importerad, 045 v1 |
+| `avraz-kit-wear-move-tva-flaskor-narbild-8k-20261225-057.mp4` | KIT: Wear och Move, två flaskor, närbild, 6.8 s (Drive 1cDO1wl4Njuj5NXa8J_Tv9ESj2hTo9zls); importerad, 045 v1 |
 
 ## Drive `Annonser/Inspiration-andra brands` (11-nt1DKO8QjzQh3DBy3BEJWre8_9zlF3) – bara inspiration, klipps aldrig in
 Andra brands och kreatörers TikTok-videor, 576×1024 med TikTok-vattenstämpel. För idéer, format och hooks – inte material.
