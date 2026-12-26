@@ -5,7 +5,7 @@
 **Målgrupp:** 45–65, nyfikna som gillar "visste du det här?" och har stickat, skjortor och jeans som bara burits en stund.
 **Vinkel:** Kunskapshook. På rymdstationen kan ingen tvätta, så kläderna används länge och slängs. Din tröja kan få ett bättre öde.
 **Typ:** viral
-**Status:** utkast (v2), byggt 2026-12-26 efter Creative Directors videorunda 1 (avsnittet *Produktion v2* sist). Manus godkänt (PDF `2026-12-24_RESET-WEAR_Ingen-tvättmaskin-i-rymden_v1.pdf`, Drive 1n8uh1KeR7tztj38Yg5s_KpMWJ3K0Gs7J). Uppladdad till `UTKAST – dagliga Wear` som `wear_tvattmaskin-i-rymden.mp4` (Drive 1IslWYPAQTNZpi8cDPTtrCCxPy75QsvkP). **Märks som AI-innehåll vid publicering.**
+**Status:** utkast (v3), byggt 2026-12-26 efter Creative Directors videorunda 1 (avsnittet *Produktion v2* sist). Manus godkänt (PDF `2026-12-24_RESET-WEAR_Ingen-tvättmaskin-i-rymden_v1.pdf`, Drive 1n8uh1KeR7tztj38Yg5s_KpMWJ3K0Gs7J). Uppladdad till `UTKAST – dagliga Wear` som `wear_tvattmaskin-i-rymden.mp4` (Drive 1IslWYPAQTNZpi8cDPTtrCCxPy75QsvkP). **Märks som AI-innehåll vid publicering.**
 
 ## Koncept
 En stickad tröja svävar viktlöst framför ett fönster mot jorden. "I rymden tvättar ingen sina kläder." Vad händer då när tröjan börjar lukta? Svaret är oväntat: den används ändå, länge, och sedan slängs den. Tillbaka på jorden får samma tröja tre enkla steg med Reset Wear och hängs tillbaka.
@@ -237,3 +237,6 @@ Röst, texter och tider är samma som i v1. Ingen ny granskning.
 | Delbarhet | 6/10 | Raden är tydlig men lång (22,4–26,9 s). |
 
 **Viralitetspotential: 7/10.** Förbättringar: (1) filmat eller AI-genererat klipp där astronauten stoppar tröjan i en säck (prompt 3 ovan), kastet är en ihopsatt effekt där mest armen syns, (2) samma man som sprayar sin flätstickade tröja, (3) mannen som luktar och ler vid "nytvättat". Förtroende: riktig flaska och garanti. CTA: tydlig slutbild.
+
+## v3 (Avraz, 2026-12-26)
+Kastet vid "sen slängs den" såg konstigt ut och är borttaget: astronauten med tröjan i närmare utsnitt, rösten oförändrad. Inget annat ändrat. 29,8 s, −14,9 LUFS. Drive UTKAST: `wear_tvattmaskin-i-rymden_v3.mp4` (1dAExlL2YUdbCS1X2vQsdaYZAKn225Dkw).
