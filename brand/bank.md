@@ -24,6 +24,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Fina plagget åker i maskinen av ren vana fast det bara burits några timmar | Wear | "Jag borde tvätta… men den är ju inte smutsig." | 036, 038 |
 | Vi är oense om plagget ska tvättas | Wear | "Den är ju helt fin!" | 038 |
 | Skorna luktar, man vågar inte ta av dem inför andra | Move | "Luktar jag? Märker de det?" | 003, 017, 024, 033, 043 |
+| Partnerns skor luktar i hela hallen | Move | "Jag står inte ut med hans skor längre." | 044 |
 | Gymväskan från i går | Move | "Jag vill inte öppna den." | 007 |
 | Barnens fotbollsskor och kläder i hallen | Move | "Hela hallen luktar träning." | 009 |
 | Soffan där hunden ligger | Home | "Känner gästerna hundlukten?" | |
@@ -49,7 +50,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Strax före nästa tillfälle | Börja precis innan plagget ska användas igen: garderoben, klockan tickar, för sent att tvätta. Slutet är att gå ut genom dörren i plagget (dejten, intervjun, middagen, bröllopet) | "Du ska gå om tio minuter. Och tröjan luktar." | 008 (nära) |
 | Pinsam igenkänning | Alla känner någon som luktar – utan att skapa skam | "Ingen vågar säga det till dig…" | 002 |
 | Identitet – lov att skryta | Den som delar säger något smickrande om sig själv (`regler.md` regel 14) | "Samma kappa. I tio år." | 028 |
-| Humor | Tvättmaskinen på semester, naturdokumentär, paret som bråkar | "Thanks for the break. – The Machine" | 016, 022, 038 |
+| Humor | Tvättmaskinen på semester, naturdokumentär, paret som bråkar | "Thanks for the break. – The Machine" | 016, 022, 038, 044 |
 | Tvättbråket | En säger "tvätta", den andra "den är ju fin" – båda har rätt (inte smutsigt, luktar bara) | "Vem har rätt?" | 038 |
 | Nyfikenhet – kunskap | En sann, överraskande fakta som vänds till Reset (se fakta nedan) | "Loppis kommer från ordet loppor." | 010, 013, 030, 040, 042, 043 |
 | Social proof | Många olika människor säger samma sak | "Alla säger samma sak: lifehack." | 032 |
@@ -117,6 +118,9 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 - "Folk vars gymskor luktar har i alla fall varit på gymmet."
 - "Det finns två sorters människor på söndagar: de som tvättar och de som lever."
 
+**Samtal**
+- "Jag tror jag måste lämna Johan." (det låter som ett uppbrott, det är skorna; 044)
+
 **Kunskap**
 - "I USA har stinkande skor vunnit pris." (043)
 
@@ -141,6 +145,7 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 | **Frågan i kommentarerna** | Visa det jobbiga gamla sättet + "Har någon ett enklare sätt?" – svaret i slutet. | Tvättkapselvideon |
 | **Lista med humor** | "Saker jag lärt mig som hundägare: soffan är inte bara för att sitta…" | Febreze Pet |
 | **Naturdokumentär** | Berättarröst beskriver vardagen som ett djurprogram. | 016 |
+| **Samtalet** | Bara en samtalsskärm med två bilder: ett vardagssamtal där problemet låter större än det är och produkten kommer i förbifarten. Bakgrundsljud i stället för musik. | 044 |
 | **Supercut** | Många kreatörer säger samma sak, rutnätet växer. | 032 |
 | **Grundaren rakt in i kameran** | Avraz pratar, inklippta bilder på det han säger. | 014, 023 |
 | **Prank** | 5 s, bara text, ingen röst. | "Sprayar min brors tvätt" |
@@ -200,6 +205,7 @@ Bilder från evenemangen är andras – använd dem bara med rätt till dem; ann
 - "Skicka till den du bråkar med." (038)
 - "Skicka till den som hade klarat sig som astronaut, samma tröja hela veckan." (040)
 - "Tagga den som hade hamnat i Hall of Fumes." (043)
+- "Skicka till den vars skor hade hamnat på balkongen." (044)
 
 ## 6. Beskrivningar för TikTok/Reels
 Effekten är alltid "Tar bort dålig lukt och fräschar upp." Byt gärna första raden mellan inläggen och lägg till 1–2 hashtags för produkten.
