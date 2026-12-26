@@ -37,7 +37,7 @@ Skills: `/manus` (steg 2–4), `/bygg` (steg 5–6, inklusive rösten), `/analys
 | HOME | 100 ml | Fresh Cucumber | Soffor, kuddar, gardiner | 249 kr |
 | NIGHT | 100 ml | Lavendel (sedan nov 2026) | Lakan, örngott, linne – **ingen luktborttagning** | i paket |
 
-Paket (Avraz ändrar priserna då och då – fråga innan pris används någonstans): 2-pack Move+Wear 299 kr · 3-pack 449/399 kr (oklart vilket) · 4-pack 549 kr (Avraz, 2026-12-22 = 45 % rabatt mot 4 × 249 kr). I video: bara "Spara upp till 45 % med paket" – aldrig kronor.
+Paket (Avraz ändrar priserna då och då – fråga innan pris används någonstans): styckpris 249 kr · Wear & Move 399 kr · Home & Night 399 kr · 3-kit 499 kr · 4-set 549 kr (= 45 % rabatt mot 4 × 249 kr) · XL 4-pack (4 × 200 ml) 999 kr (bekräftat av Avraz 2026-12-26). I video: bara "Spara upp till 45 % med paket" – aldrig kronor.
 
 **Målgrupper:** gymmaren (Move), kontorsarbetaren med kavaj och jeans (Wear), den som ofta har gäster (Home), den som vill ha hotellkänsla (Night). Meta-data: 84 % av spend gick till 45+ – videor för 45–65 (tradition, fina plagg, hemmet) är värda att testa.
 **Mål (Avraz, 2026-12-22):** skapa så många bra annonser som möjligt som kan sänka vår CAC (kostnad per ny kund). Den enskilda videon mäts på uppmärksamhet, inte köp (`brand/regler.md` §1).
