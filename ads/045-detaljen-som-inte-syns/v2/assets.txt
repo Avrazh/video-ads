@@ -1,0 +1,3 @@
+ads/045-detaljen-som-inte-syns/v2/build/base.mp4
+ads/045-detaljen-som-inte-syns/v2/build/voice.wav
+assets/brand/logo/reset-logo-vit-fran-v1.png
