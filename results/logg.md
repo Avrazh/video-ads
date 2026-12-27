@@ -10,7 +10,7 @@ Senast uppdaterad 2026-12-27.
 - **Buffer** (godkänd ordning av Avraz 2026-12-24: en om dagen, lägg in så fort en plats blir ledig; 10 platser, var video tar två). Instagram `6b2ae71901be4a856cb995b6` (reel, `shouldShareToFeed`), TikTok `6b2ae76c01be4a856cb9a0e9` (`isBrandOrganic`); `customScheduled`, `automatic`. Kolla `list_posts` först så inget läggs dubbelt.
   - Schemalagt: 032 sön 27 dec 15.00 · 036 mån 28 dec 20.30 · 039 tis 29 dec 12.00 · 035 ons 30 dec 20.30 · 037 tors 31 dec 11.00.
   - Näst på tur när platser blir lediga: 038 v3 och 040 v3 (AI-märks), båda i `Redo att publicera`.
-- **Utkast i UTKAST som väntar på Avraz:** 042 v2 (1Lp8CQ16KkACpV_0CH0W9f1aF4JGY9226; källan till Ötzi-bilderna okänd, de kan kräva licens), 045 v2.
+- **Utkast i UTKAST som väntar på Avraz:** 042 v2 (1Lp8CQ16KkACpV_0CH0W9f1aF4JGY9226), 045 v2.
 - **Manus som väntar på Avraz:** 041, 043, 044 (godkända av CD där det står i README:n; 043 behöver pris och sko till hooken, högst fem hashtags; 044 spelar Avraz in replikerna till). I `Manus` låg 26 dec åtta obyggda, inget godkänt, bl.a. `2026-12-24_RESET-NIGHT_Hotell-i-kvall_v2.pdf`.
 - **Daglig uppgift** `trig_012y5c3xHS4RDFNx3AxmmaNS` (varje dag kl. 08.00; söndagar även CD:s veckogenomgång och städning). `produktion` kör alltid Sonnet 5.6; `manusforfattare` och `creative-director` ärver modellen (Avraz, 2026-12-22). Den dagliga uppgiften slår ihop sin PR; bara CD ändrar `regler.md` och `bank.md`, ingen ändrar `CLAUDE.md`, `.claude/` eller `tools/`.
 - **Klippbanken** (Avraz, 2026-12-25): 46 klipp WEAR och MOVE i Drive `Spray in action/2026-12-25 – …`, `grep 20261225 assets/KATALOG.md`. Prioritera dem. `tools/materialsok.py` ser dem först när de importerats.

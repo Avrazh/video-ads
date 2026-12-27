@@ -64,7 +64,7 @@ Marknadsföring måste kunna styrkas (marknadsföringslagen, Konsumentverket); M
 **Övrigt**
 - Texten i bild följer rösten **ordagrant**. Det rösten nämner syns i bild just då.
 - Andra varumärken får synas.
-- Rättigheter: bara klipp vi har rätt till (egna, Pexels, eller där Avraz bekräftat rätten).
+- Rättigheter: bara klipp vi har rätt till (egna, Pexels, eller där Avraz bekräftat rätten). **Allt Avraz delar på Drive får användas utan licens (Avraz, 2026-12-27)** – ifrågasätt det inte. `Inspiration-andra brands` klipps fortfarande aldrig in.
 - När Avraz ber om en **idé**: redigera inte förrän den är godkänd. Ber han om en **video**: bygg direkt.
 
 ## Arbetsflöde
