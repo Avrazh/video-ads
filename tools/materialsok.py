@@ -181,6 +181,8 @@ def main():
     texter = versionstexter()
     traffar = []
     for r in katalograder():
+        if r['namn'].startswith('ref-'):      # andra varumärkens videor: bara inspiration, klipps aldrig in
+            continue
         ord_i_text = set(re.findall(r'\w+', norm(r['sokord'].replace('-', ' '))))
         tackta = sum(1 for g in grupper if any(w.startswith(s) for s in g for w in ord_i_text))
         # ett ord som står ordagrant väger tyngre än en synonym
