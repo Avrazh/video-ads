@@ -197,7 +197,7 @@ OK: inga brott mot förbuden, texten följer rösten ordagrant, ingen flaska fö
 7. **gärna** – 21,4–22,5: en lös arm sprayar från höger medan en annan hand drar i jeansen, svårt att läsa. Beskär bort armen eller välj en senare sekund.
 8. **gärna** – slutbilden: 3,5 s stillastående. Korta till ca 2,5 s och gör flaskbilden större, så blir hela videon närmare 29 s (`regler.md` §3 regel 11).
 
-**Att veta före publicering:** källan till Ötzi-bilderna är okänd och de kan kräva licens. Avraz har valt att använda dem (2026-12-26).
+**Ötzi-bilderna:** får användas, ingen licens behövs (Avraz, 2026-12-27).
 
 ## v2 – byggd 2026-12-27
 `v2/reset-042-v2.mp4` (29,6 s, −14,5 LUFS, inte i git). Bygg om: `python3 ads/042-rocken-ur-isen/v2/make.py && tools/hyperframes/render.sh ads/042-rocken-ur-isen/v2`. Samma röst och manus som v1. Inget nytt material. Kontaktarket granskat. **Drive-id:** 1Lp8CQ16KkACpV_0CH0W9f1aF4JGY9226 (UTKAST, `wear_klader-som-overlevde-civilisationer.mp4`).
