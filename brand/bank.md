@@ -179,6 +179,18 @@ Bilder från evenemangen är andras – använd dem bara med rätt till dem; ann
 | **Sportfamiljen med förälder i bild** | Move | Nästa version av 009 – en förälder pratar: uniformer, ryggsäck, soffa. | Person i bild |
 | **Grundarens historia** | Wear | "Jag byggde ett företag på något alla gör" / "Det här började med en kavaj jag inte ville tvätta." | Grundaren |
 | **Huskur-karusell** | Alla | Bildkarusell med huskurer (jeans i frysen, banan, lök) → Reset. | Bilder |
+| **Gatuintervju: "Hur ofta tvättar du jeansen?"** | Wear | Äkta svar som spretar → debatt i kommentarerna → Reset. Upplägg nedan. Ur research om WashWise (27 dec): deras starkaste Reel i urvalet | Riktiga människor |
+| **Grundaren demonstrerar för en främling** | Wear/Move | Avraz visar Reset för någon i en riktig miljö (servering, butik, gym), den äkta reaktionen är beviset. Behåll rösterna och miljöljudet. Ur research om WashWise | Grundaren |
+| **En situation, 7–12 s** | Wear | Ett plagg och ett läge per film (kavajen, garderoben, hotellrummet), samma produktlöfte, bara hooken varieras. Test: våra längre videor har hittills hållit kvar bäst | Kort |
+
+**Upplägg för gatuintervjun** (2026-12-27):
+1. "Hur ofta tvättar du dina jeans?" (öppningen, samma fråga till alla)
+2. "Varför just så ofta?"
+3. "Vad gör du med ett plagg som luktar men inte är smutsigt?"
+4. "Vilket plagg har du aldrig tvättat?"
+5. "Har du hört talas om deodorant för kläder?" – först här tas flaskan fram, och de får testa.
+
+Filma stående på 3–5 ställen med olika åldrar (gärna 45+), mikrofon nära. Varje fråga kan bli en egen kort video; klipp de mest olika svaren efter varandra.
 
 **⏸ Parkerad (Avraz, 2026-11-07): "Så gör du Reset hemma" – radikal transparens.** Intervju där Avraz ärligt visar hur man gör Reset hemma (Polyfix i 25 kg-säckar, PEG-40, textilparfym) med ungefärliga råvarukostnader – det går, men blir dyrare och tar tid ("det tog oss ett år med kemister"). Pizza-jämförelsen. Slut med omvänd psykologi: "Köp inte av mig om du vill göra den hemma. Det går 😉". Svaret på "varför avslöjar du din hemlighet?": "Allt vi köper borde vi köpa för att det är dyrare eller tar längre tid att göra själv. Om det vore billigare och enklare att göra själv och jag inte sa det – då skulle jag lura dig." Kvar: råvarukostnader, filma intervju, råvaror och process. Uppskattad viralitet 8/10.
 
