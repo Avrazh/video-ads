@@ -4,7 +4,7 @@ Det gemensamma minnet mellan sessioner. Läs **Pågående** och **Annonsregistre
 Senast uppdaterad 2026-12-27.
 
 ## Pågående och öppna uppgifter
-- **Klippregister (Avraz, 2026-12-27):** fasta fält i `assets/KATALOG.md`, sökbart med `tools/materialsok.py`. Gjort: 05 Kläder (64 rader, 37 filer). Kvar: övriga mappar, och ett steg i den dagliga uppgiften som skriver rader för nytt material (rutinens instruktion kan bara Avraz ändra).
+- **Klippregister (Avraz, 2026-12-27):** fasta fält i `assets/KATALOG.md`, sökbart med `tools/materialsok.py`. Gjort: 05 Kläder (64 rader, 37 filer) och Spray in action (53 filer). Kvar: övriga mappar, och ett steg i den dagliga uppgiften som skriver rader för nytt material (rutinens instruktion kan bara Avraz ändra).
 - **Veckogenomgång 2026-12-27 (Creative Director):** resultatanalysen står under *Lärdomar, organiskt* (§2). Kort: av videorna med annons-id har de två mormor/tradition-videorna (031, 018) längst tittartid; TikTok-visningarna är ungefär lika för allt, så jämför tittartid; inga delningar sedan 21 dec. Nästa genomgång: 032 och 035–039 har då gått ut, och 033 har en veckas siffror.
   - Nya regler i `regler.md`: ingen bild mot rösten, ny bild ska vara ny (§4), produktdelen kräver också en ny anledning att stanna (regel 11), `turbo` vid tveksamt ord (§6). Banken: 041 och 045 förda in, ny hook och nytt format.
   - Städat: klara punkter om 036–040, 042, 045 och agenternas tillblivelse är borttagna ur Pågående (registret och annonsernas README har dem).
