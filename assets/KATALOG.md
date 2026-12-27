@@ -654,3 +654,18 @@ Beskurna till 9:16 1080×1920, 30 fps, utan ljud. Bara utdragen som används.
 | `audio/voiceover/reset-038-v2-evelina-v4.mp3` | ElevenLabs Evelina, eleven_v4, speed 1,2, 23,6 s | Drive 12 Röster (1mYvoPSYmI1uI2FeQR0DVfVH2mFNQXo-I) |
 | `ai-wear-astronaut-troja-rymden.mp4` | AI (Gemini, Avraz): beige flätstickad tröja svävar i rymdstation mot jorden (0–4), astronaut fångar (4–8), håller och bär (8–22), luktar och gör en min (22–28), ser ut (28–31); man 50+ hemma håller upp (31–33,5) och hänger tröjan (33,5–35,5). 720p uppskalad, 24 fps, 35,5 s (resten med fel flaska bortklippt). AI-märks vid publicering | Drive `05 Kläder` (1UeiNKFF_a1SL5TWxZ1WuypXvsC1kYqWd, förut i 00 Inkorg som gemini_generated_video_fb0b9e73.mp4); importerad, 040 v1 |
 | `audio/voiceover/reset-040-v1-magnus-v4.mp3` | ElevenLabs Magnus, eleven_v4, speed 1,2, 31,8 s | Drive 12 Röster (1Ef6ByJeC6CjHrcCmWygEZ_K8h6CGQ-mD) |
+
+## 042 – Ötzis rock (2026-12-27)
+| Fil | Innehåll | Källa |
+|---|---|---|
+| `assets/images/lifestyle/avraz-otzi-rekonstruktion-man-med-rock.jpg` | Ötzi, rekonstruktion: man i gräskappa och pälsrock (märks "Rekonstruktion") | Avraz (1JgrVJ49n2IAgSERtmgHeL07hh0D-uL6a), ursprung okänt – museibild, licens kan krävas; Avraz har valt att använda den |
+| `assets/images/lifestyle/avraz-otzi-rocken-pa-museibord.jpg` | Den bevarade rocken (randig päls) på ett bord | Avraz (1QOhuBZOo9n9korBwctc4LaMygrNxojdP), samma förbehåll |
+| `assets/images/lifestyle/avraz-otzi-rocken-randig-fragment.jpg` | Rockens randiga fragment på vit botten (utsnitt) | Avraz (12gbvWocLo33A9547wWIlbSkkoq28eo-W), samma förbehåll |
+| `stock-resor-pyramider-giza-med-kameler.mp4` | Pyramiderna i Giza, kameler, blå himmel, 8,7 s | Pexels 14799858 (Avraz, 1UJOjEh6x9VTNgh7Eko-XAvPhNKm9kiwh) |
+| `stock-natur-glaciar-pa-berg.mp4` | Glaciär nedför mörkt berg, moln, 6 s | Pexels 13171168 |
+| `stock-tvatt-vita-plagg-snurrar-i-maskinen.mp4` | Vita plagg snurrar bakom runt glas (stor maskin), 6 s | Pexels 8756639 |
+| `avraz-wear-grundaren-sprayar-vit-skjorta-20261225-009.mp4` | Grundaren sprayar vit skjorta på ställning, 3,8 s | Drive 18IFhQ7rKoynQR6ONvVlGafSJDimJxX89 |
+| `avraz-wear-svart-kavaj-spray-synlig-dimma-20261225-013.mp4` | Svart kavaj, spray med synlig dimma, 3,8 s | Drive 155TLVsKZoiYmXaDwQpJsMNFjDRIjYsXF |
+| `avraz-wear-grundaren-visar-wear-kavaj-20261225-038.mp4` | Grundaren i kavaj visar Wear-flaskan, 3,5 s | Drive 1RcY4KLmz3TJqNNdKcGmsZo0B_w5zHBMv |
+| `avraz-wear-grundaren-luktar-pa-kavaj-8k-20261225-055.mp4` | Grundaren luktar på kavaj, 3,8 s | Drive 1-auFNa0Ok3JpLyxJsiBC-jjnpm6G9WnT |
+| `audio/voiceover/reset-042-v1-peter-v4.mp3` | ElevenLabs Peter, eleven_v4, speed 1,2, 30,9 s | Drive 12 Röster (1gcfE-HzUoga5yZfvYNn5EPvqh1S5b30p) |

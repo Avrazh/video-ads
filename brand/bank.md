@@ -36,7 +36,7 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 ## 2. Vinklar – olika sätt att angripa problemet
 | Vinkel | Kärnan | Exempel | Gjort i |
 |---|---|---|---|
-| Deodorant för kläderna | Positioneringen – aha-ögonblicket. **Säljer bäst enligt Meta** (en produkt, konkreta plagg, tre steg) | "Du använder deo. Varför inte på kläderna?" | Wear Deodorant (extern), 028, 038, 040, 042 |
+| Deodorant för kläderna | Positioneringen – aha-ögonblicket. **Säljer bäst enligt Meta** (en produkt, konkreta plagg, tre steg) | "Du använder deo. Varför inte på kläderna?" | Wear Deodorant (extern), 028, 038, 040, 042, 045 |
 | Inte smutsigt – luktar bara | Kärnidén: du tvättar i onödan | "Dina jeans är inte smutsiga." | 006, 027, 036, 038 |
 | Det man inte kan tvätta | Kavajen, ullen, kappan, soffan – tvätt är inget alternativ | "Här är plaggen nästan ingen tvättar." | 026, 028 |
 | Huskur-myten | Det folk gör i dag fungerar dåligt | Bikarbonat, jeans i frysen, lök, banan | 003, 024 |
@@ -45,11 +45,11 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Kläderna håller längre | Tvätt sliter på favoritplaggen | "Din favorittröja dör i tvättmaskinen." | 001, 042 |
 | Miljö – konkret | Varje tvätt du hoppar över sparar vatten, el och tid | "Den bästa tvätten är den du aldrig behöver köra." | |
 | Kemtvätt | Kavajer kemtvättas fast de bara luktar | "Sluta kemtvätta dina kavajer." | 004 |
-| Nostalgi och tradition | Mormor, snötvätt, lavendelpåsar i linneskåpet | "Mormor tvättade aldrig sin vinterkappa." | 018, 031 |
+| Nostalgi och tradition | Mormor, snötvätt, lavendelpåsar i linneskåpet | "Mormor tvättade aldrig sin vinterkappa." **Längst tittartid organiskt bland våra videor (018, 031)** | 018, 031, 041 |
 | Erkännandet | Vi gör alla så här | "Du sniffar dina kläder innan du tar på dig dem. Vi vet." | 035 |
 | Strax före nästa tillfälle | Börja precis innan plagget ska användas igen: garderoben, klockan tickar, för sent att tvätta. Slutet är att gå ut genom dörren i plagget (dejten, intervjun, middagen, bröllopet) | "Du ska gå om tio minuter. Och tröjan luktar." | 008 (nära) |
 | Pinsam igenkänning | Alla känner någon som luktar – utan att skapa skam | "Ingen vågar säga det till dig…" | 002 |
-| Identitet – lov att skryta | Den som delar säger något smickrande om sig själv (`regler.md` regel 14) | "Samma kappa. I tio år." | 028 |
+| Identitet – lov att skryta | Den som delar säger något smickrande om sig själv (`regler.md` regel 14) | "Samma kappa. I tio år." | 028, 041 |
 | Humor | Tvättmaskinen på semester, naturdokumentär, paret som bråkar | "Thanks for the break. – The Machine" | 016, 022, 038, 044 |
 | Tvättbråket | En säger "tvätta", den andra "den är ju fin" – båda har rätt (inte smutsigt, luktar bara) | "Vem har rätt?" | 038 |
 | Nyfikenhet – kunskap | En sann, överraskande fakta som vänds till Reset (se fakta nedan) | "Loppis kommer från ordet loppor." | 010, 013, 030, 040, 042, 043 |
@@ -66,7 +66,7 @@ Allt ska vara sant – kontrollera markerade fakta innan de används. Berättels
 | Hjärnan slutar registrera dofter du känner hela tiden – du känner inte ditt hems lukt, gästerna gör det direkt | Home: soffan, mattan · "tagga någon vars hem har en egen doft" | |
 | Levi's vd sa 2014 att hans jeans inte tvättats på ett år | Wear: "men luktar de?" | ⚠️ Källa: Chip Bergh, Fortune 2014 |
 | Rymdstationen har ingen tvättmaskin – kläderna bärs i flera dagar och slängs; soporna brinner oftast upp i atmosfären (040 använder bara första delen) | Wear/Move: färre tvättar | ⚠️ Hämta källa (NASA) för att de brinner upp |
-| Ötzis rock av får- och getskinn är ca 5 300 år gammal, äldre än pyramiderna (042) | Wear: det vi tar hand om håller | Källa: O'Sullivan m.fl., Scientific Reports 2016. Bevarad av isen – säg aldrig att det var skötseln. Inga museifoton (licens) |
+| Ötzis rock av får- och getskinn är ca 5 300 år gammal, äldre än pyramiderna (042) | Wear: det vi tar hand om håller | Källa: O'Sullivan m.fl., Scientific Reports 2016. Bevarad av isen – säg aldrig att det var skötseln. Museifoton kan kräva licens; Avraz valde att använda sina Ötzi-bilder i 042 (2026-12-26), rekonstruktion märks "Rekonstruktion" |
 | "Dry cleaning" är inte torrt – kläderna badar i flytande lösningsmedel | Wear: oftast luktar kavajen bara | |
 | Många hotellkedjor har en signaturdoft som sprids via ventilationen | Night: hotellkänsla hemma | |
 | Luktsinnet går direkt till hjärnans minnes- och känslocentrum – en doft tar dig 20 år bakåt | Night/Wear: vilken doft ska hemmet minnas? | |
@@ -123,6 +123,8 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 
 **Kunskap**
 - "I USA har stinkande skor vunnit pris." (043)
+- "Den här rocken är 5 300 år gammal." (042)
+- "Mormor tvättade aldrig sin vinterkappa." (031, längst tittartid hittills)
 
 **Humor**
 - "Thanks for the break. – The Machine" · "On vacation thanks to RESET" (`ai-tvattmaskin-tack-for-pausen.jpg`, `ai-tvattmaskin-pa-semester.jpg`)
@@ -140,6 +142,7 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 | **"ALLTSÅ!? Det fungerar"** | Börja mitt i resultatet med förvåning → någon luktar och blir förvånad (lukt syns inte, beviset är reaktionen) → vardagen → flaskan först i sista bilden. Mobilen i handen, nära; dölj etiketten med handen; trendande ljud i appen. | @organiseramera · 009 |
 | **Kunskapshook** | 0–2 s konstig bild + "Visste du att…" → två–tre fakta, ny bild var 2–3 s → vändning ("…och därför…") → en mening om Reset. Passar grundaren i bild. | Valbajs-videon · 010, 013, 030, 040, 042, 043 |
 | **Då och nu** | Dokumentär ton om ett historiskt föremål → hårt klipp till en vardagsmotsvarighet → förklaringen torrt → vanan och Reset. | 042 |
+| **Brev** | Ett tack till en levande person för en liten omtanke, produkten först efter brevet. Varumärkesfilm. | 041 |
 | **POV** | "POV: du …" + en vardagssituation, bara text och trendande ljud. | 007, 008, 024 |
 | **Lista med tips** | "5 tips mot …" – nummer 5 är Reset och tar 5 sekunder. | 017 |
 | **Frågan i kommentarerna** | Visa det jobbiga gamla sättet + "Har någon ett enklare sätt?" – svaret i slutet. | Tvättkapselvideon |
@@ -172,7 +175,7 @@ Bilder från evenemangen är andras – använd dem bara med rätt till dem; ann
 | **Hundfamiljen** | Home | Soffan där hunden ligger sprayas → någon luktar på kudden, förvånad: "Soffan luktar inte hund!?" → hunden hoppar upp igen → "Hedersplats i städskåpet". | "ALLTSÅ!?" eller lista med humor |
 | **Loppisfåtöljen** | Home | "Hittade den här på loppis… men den luktade källare." Före/efter-räddning. | Person i bild |
 | **Gymväskan – prank** | Move | "Sprayar min sambos gymväska så att hen luktar gott på gymmet." Kan filmas på två minuter. | Prank |
-| **Mormors knep mot lukt** | Alla | Vodka, bikarbonat, frysen – vi testade → Reset sist. Säg inte att huskurerna inte fungerar. | Serie |
+| **Mormors knep mot lukt** | Alla | Vodka, bikarbonat, frysen – vi testade → Reset sist. Säg inte att huskurerna inte fungerar. Prioritera: mormorvinkeln håller kvar längst (`results/logg.md`, *Lärdomar*). | Serie |
 | **Sportfamiljen med förälder i bild** | Move | Nästa version av 009 – en förälder pratar: uniformer, ryggsäck, soffa. | Person i bild |
 | **Grundarens historia** | Wear | "Jag byggde ett företag på något alla gör" / "Det här började med en kavaj jag inte ville tvätta." | Grundaren |
 | **Huskur-karusell** | Alla | Bildkarusell med huskurer (jeans i frysen, banan, lök) → Reset. | Bilder |

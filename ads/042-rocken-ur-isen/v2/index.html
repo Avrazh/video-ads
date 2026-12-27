@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <!-- 042 v1 – genererad av make.py, ändra där. -->
+    <style>
+      :root { --ink:#1c1a18; --cream:#f3ede3; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:var(--ink); }
+      #root { position:relative; width:100%; height:100%; overflow:hidden; font-family:Inter, sans-serif; }
+      #base { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; z-index:0; }
+      .cap { position:absolute; left:110px; width:774px; text-align:center; z-index:60; }
+      .pill { display:inline-block; background:var(--cream); color:var(--ink); font-family:'Archivo Black', Inter, sans-serif;
+               font-size:56px; line-height:1.14; padding:20px 28px; border-radius:22px; box-shadow:0 12px 36px rgba(0,0,0,.4); }
+      .hl { background:linear-gradient(180deg, transparent 58%, #e9c98f 58%); }
+      #lab { position:absolute; left:80px; top:270px; z-index:61; }
+      #lab span { display:inline-block; padding:8px 18px; border-radius:30px; background:rgba(28,26,24,.72); color:#fff; font-weight:600; font-size:32px; }
+      #cardwrap { position:absolute; left:139px; top:600px; width:716px; z-index:55; }
+      #cardwrap0 { position:absolute; left:215px; top:735px; width:600px; z-index:55; }
+      #card0 { width:600px; box-shadow:0 20px 50px rgba(0,0,0,.45); }
+      #card { width:716px; box-shadow:0 20px 50px rgba(0,0,0,.45); }
+      #veil { position:absolute; inset:0; z-index:65; background:var(--cream); }
+      #end { position:absolute; inset:0; z-index:70; color:var(--ink); }
+      .row { position:absolute; left:110px; width:774px; text-align:center; }
+      #end-logo { position:absolute; left:357px; top:170px; width:250px; left:372px; filter:brightness(0); }
+      #end-h { top:262px; font-family:'Playfair Display', serif; font-style:italic; font-size:52px; line-height:1.15; }
+      #bottle { position:absolute; left:227px; top:400px; width:540px; height:700px; border-radius:30px; object-fit:cover; z-index:71; }
+      #end-say { top:1116px; }
+      #end-say span { font-family:'Archivo Black', Inter, sans-serif; font-size:46px; }
+      #end-off { top:1186px; font-weight:700; font-size:42px; }
+      #end-btn { top:1250px; }
+      #end-btn span { display:inline-block; padding:14px 44px; border-radius:60px; background:var(--ink); color:var(--cream); font-weight:700; font-size:42px; }
+      #end-g { top:1340px; font-size:40px; line-height:1.15; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="29.5333" data-width="1080" data-height="1920">
+      <video id="base" class="clip" src="assets/base.mp4" muted data-start="0" data-duration="29.5333" data-media-start="0" data-track-index="0"></video>
+      <div id="lab" class="clip" data-start="0" data-duration="1.7333" data-track-index="40"><span>Rekonstruktion</span></div>
+      <div id="cardwrap0" class="clip" data-start="0.6" data-duration="1.1333" data-track-index="42"><img id="card0" src="assets/card.png" /></div>
+      <div id="cardwrap" class="clip" data-start="8.8667" data-duration="1.6667" data-track-index="41"><img id="card" src="assets/card.png" /></div>
+      <div id="c0" class="clip cap" style="top:1210px" data-start="0.0" data-duration="3.8333" data-track-index="10"><div class="pill" id="p0">Den här rocken är<br><span class="hl">5 300 år</span> gammal.</div></div>
+      <div id="c1" class="clip cap" style="top:1150px" data-start="3.8333" data-duration="1.8667" data-track-index="12"><div class="pill" id="p1">Den är äldre än<br><span class="hl">pyramiderna.</span></div></div>
+      <div id="c2" class="clip cap" style="top:1130px;left:60px;width:600px" data-start="5.7" data-duration="3.1667" data-track-index="14"><div class="pill" id="p2">Min favorittröja<br>tappade formen<br>efter ett halvår.</div></div>
+      <div id="c3" class="clip cap" style="top:1180px" data-start="8.8667" data-duration="1.6667" data-track-index="16"><div class="pill" id="p3">Rocken har<br>legat <span class="hl">i is.</span></div></div>
+      <div id="c4" class="clip cap" style="top:735px" data-start="10.5333" data-duration="0.9" data-track-index="18"><div class="pill" id="p4">Tröjan har åkt i<br>tvättmaskinen<br>om och om igen.</div></div>
+      <div id="c4b" class="clip cap" style="top:1140px" data-start="11.4333" data-duration="2.3333" data-track-index="19"><div class="pill" id="p4b">Tröjan har åkt i<br>tvättmaskinen<br>om och om igen.</div></div>
+      <div id="c5" class="clip cap" style="top:1200px" data-start="13.7667" data-duration="2.6" data-track-index="20"><div class="pill" id="p5">Allt som är använt<br>behöver inte tvättas.</div></div>
+      <div id="c6" class="clip cap" style="top:525px" data-start="16.3667" data-duration="1.4667" data-track-index="22"><div class="pill" id="p6"><span style="font-size:48px">Reset Wear, deodorant<br>för dina kläder,</span></div></div>
+      <div id="c6b" class="clip cap" style="top:1180px" data-start="17.8333" data-duration="1.2" data-track-index="23"><div class="pill" id="p6b">Reset Wear,<br>deodorant för<br>dina kläder,</div></div>
+      <div id="c7" class="clip cap" style="top:1200px" data-start="19.0333" data-duration="2.3667" data-track-index="24"><div class="pill" id="p7">tar bort dålig lukt,<br>och <span class="hl">fräschar upp.</span></div></div>
+      <div id="c8" class="clip cap" style="top:1140px" data-start="21.4" data-duration="2.8333" data-track-index="26"><div class="pill" id="p8">Tvätta mer sällan,<br>så håller kläderna<br>längre.</div></div>
+      <div id="c9" class="clip cap" style="top:1140px" data-start="24.2333" data-duration="2.8" data-track-index="28"><div class="pill" id="p9">Skicka till den vars<br>favorittröja också<br>har gett upp.</div></div>
+      <audio id="vo" class="clip" src="assets/voice.wav" data-start="0" data-duration="29.5333" data-track-index="60"></audio>
+      <div id="veil" class="clip" data-start="27.0333" data-duration="2.5" data-track-index="49"></div>
+      <video id="bottle" class="clip" src="assets/bottle.mp4" muted data-start="27.0333" data-duration="2.5" data-media-start="0" data-track-index="51"></video>
+      <div id="end" class="clip" data-start="27.0333" data-duration="2.5" data-track-index="50">
+        <img id="end-logo" src="assets/reset-logo-vit-fran-v1.png" />
+        <div id="end-h" class="row">Tar bort dålig lukt<br>och fräschar upp.</div>
+        <div id="end-say" class="row"><span>Beställ Reset Wear idag.</span></div>
+        <div id="end-off" class="row">Spara upp till 45 % med paket</div>
+        <div id="end-btn" class="row"><span>Beställ på resetlabs.se</span></div>
+        <div id="end-g" class="row">60 dagars pengarna-<br>tillbaka-garanti</div></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#p1", {scale:1.12, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"power2.out"}, 3.8333);
+      tl.fromTo("#p2", {scale:1.12, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"power2.out"}, 5.7);
+      tl.fromTo("#p3", {scale:1.12, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"power2.out"}, 8.8667);
+      tl.fromTo("#p4", {scale:1.12, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"power2.out"}, 10.5333);
+      tl.fromTo("#p5", {scale:1.12, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"power2.out"}, 13.7667);
+      tl.fromTo("#p6", {scale:1.12, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"power2.out"}, 16.3667);
+      tl.fromTo("#p7", {scale:1.12, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"power2.out"}, 19.0333);
+      tl.fromTo("#p8", {scale:1.12, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"power2.out"}, 21.4);
+      tl.fromTo("#p9", {scale:1.12, opacity:0}, {scale:1, opacity:1, duration:0.18, ease:"power2.out"}, 24.2333);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 3.8333);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 5.7);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 8.8667);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 10.5333);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 11.4333);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 12.1333);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 12.9667);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 13.7667);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 15.1333);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 16.3667);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 17.8333);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 19.0333);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 20.0667);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 21.4);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 22.5333);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 24.2333);
+      tl.fromTo("#base", {scale:1.06}, {scale:1, duration:0.35, ease:"power2.out", immediateRender:false}, 25.6333);
+      tl.fromTo("#card", {opacity:0, y:60, rotation:-6, scale:0.85}, {opacity:1, y:0, rotation:-3, scale:1, duration:0.4, ease:"power2.out"}, 9.0667);
+      tl.fromTo("#card0", {opacity:0, scale:0.85, rotation:-6}, {opacity:1, scale:1, rotation:-3, duration:0.35, ease:"power2.out"}, 0.6);
+      tl.fromTo("#veil", {opacity:0}, {opacity:1, duration:0.2}, 27.0333);
+      tl.fromTo("#end-off", {opacity:0, y:20}, {opacity:1, y:0, duration:0.3}, 27.3333);
+      tl.fromTo("#end-btn", {opacity:0, y:20}, {opacity:1, y:0, duration:0.3}, 27.3333);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
