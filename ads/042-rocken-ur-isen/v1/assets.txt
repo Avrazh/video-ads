@@ -1,0 +1,5 @@
+ads/042-rocken-ur-isen/v1/build/base.mp4
+ads/042-rocken-ur-isen/v1/build/voice.wav
+ads/042-rocken-ur-isen/v1/build/card.png
+ads/042-rocken-ur-isen/v1/build/bottle.mp4
+assets/brand/logo/reset-logo-vit-fran-v1.png

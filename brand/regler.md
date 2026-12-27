@@ -52,7 +52,7 @@ Förbuden i `CLAUDE.md` gäller alltid, oavsett typ.
 8. **Svara på tittarens nästa tanke** med en liten överraskning mitt i: "Och ja, det gäller även …"
 9. **Levande verb och bilder** ("äter upp", "sitter kvar i tyget") i stället för abstrakta ord.
 10. **Avsluta med "spara/skicka" + ett skäl:** "Spara den här till nästa gång skorna luktar."
-11. **En ny anledning att stanna var 5–10 s:** fråga, löfte, fakta, tal, nästa steg. Kolla manuset rad för rad.
+11. **En ny anledning att stanna var 5–10 s:** fråga, löfte, fakta, tal, nästa steg. Kolla manuset rad för rad. Det gäller även efter vändningen: produkt, delningsrad och slutbild får inte fylla halva videon utan ny fråga eller nytt löfte (042, 044, 045; 2026-12-27).
 12. **Fråga 2 direkt efter svaret på fråga 1:** när första frågan besvaras (avslöjandet) ska nästa öppna fråga eller löfte komma i samma andetag – högst ca 1 s senare, helst nästa mening. Annars finns inget kvar att vänta på och folk scrollar vidare. Exempel (022): "Tvättiden." → direkt "Det finns ett knep för att boka tvättstugan mer sällan." Svaret på fråga 2 kommer först några sekunder senare (Reset).
 13. **Sälj efteråt, inte sprayen.** Beskriv inte vad Reset *är* – visa vad det *gör med dig*: hur livet känns efteråt. Måla upp bilden och låt tittaren leva i den några sekunder. **Känslan öppnar plånboken, logiken skriver kvittot:** känsla först, fakta (COSMOS, garanti, vattenhalt) efteråt som bekräftelse. Fråga för varje manus: *Vilket "efteråt" säljer den här videon?* Efteråt-bilden får aldrig bli ett hälsopåstående (Night: "nybäddad säng" – inte "du sover bättre").
 
@@ -85,8 +85,8 @@ Förbuden i `CLAUDE.md` gäller alltid, oavsett typ.
    | Jag har koll på söndagen | "Det finns två sorters människor på söndagar: de som tvättar och de som lever." |
 
 ## 4. Klipp- och bildregler
-- **Kort och snabbt:** 7–30 s, ny bild var 1–2 s, inga döda sekunder. Slutet får gärna loopa mot början.
-- **Bilden matchar ordet:** det som sägs syns samtidigt (t.ex. fem fingrar exakt på "fem tips", bikarbonat på "häll i bikarbonat"). Gör en ordlista: varje sak rösten nämner ska synas i bild just då.
+- **Kort och snabbt:** 7–30 s, ny bild var 1–2 s, inga döda sekunder. Ny bild ska vara ny: samma tagning, vinkel eller stillbild genom flera fraser läses som en och samma bild (038, 039, 045; 2026-12-27). Slutet får gärna loopa mot början.
+- **Bilden matchar ordet:** det som sägs syns samtidigt (t.ex. fem fingrar exakt på "fem tips", bikarbonat på "häll i bikarbonat"). Gör en ordlista: varje sak rösten nämner ska synas i bild just då. Ingen bild säger emot rösten: miner, miljö och handling stämmer med orden, och ett plagg som ska ha ett problem får inte se nytt och omtyckt ut. Välj sekunden bild för bild, AI-klipp med talande mun ger lätt grimaser (036, 037, 042; 2026-12-27).
 - **Det bästa som finns** (Avraz, 2026-12-22): ordlistans bildbeskrivning är ett önskemål, inte ett krav. Kravet är bara att det **rösten säger** syns – säger rösten "ulltröjan" ska det vara en tröja, säger den "den här" räcker ett annat plagg. Välj i den här ordningen: (1) exakt som beskrivet, (2) samma handling med annan person, annat plagg eller annan miljö, (3) samma känsla eller situation. Byte av person mellan scener är OK om inte berättelsen hänger på att det är samma person. Bygg med det bästa som finns och skriv "bättre material vore …" i README:n. **Stanna och beställ bara** om inget når nivå (3) eller om bilden skulle säga emot rösten. Sök med `python3 tools/materialsok.py <ord> --ark ark.jpg` (synonymer, utan å/ä/ö-problem) och **titta på kontaktarket** – katalogtexten är kort.
 - **Saken berättelsen följer är densamma** ("din tröja", soffan): samma färg och typ i problemet, demon och efteråt. Byte av person går bra, byte av sak gör det inte (036, 039, 040; 2026-12-26).
 - **Lösningen syns inte före sin tur:** ingen flaska i bild under tipsen/problemet – Reset kommer när rösten säger det.
@@ -94,7 +94,7 @@ Förbuden i `CLAUDE.md` gäller alltid, oavsett typ.
 - **Början ger sammanhang** för den som inte känner till grejen – utan att tappa tempo.
 - **Ansikte eller reaktion inom 3 s** när det finns material – bara händer och plagg ger berättelsen ingen avsändare (036, 037, 038; 2026-12-25). Avraz klippförslag går före.
 - **Slutbilden läses i mobilen:** tydlig flaska med läsbar etikett mot en bakgrund den syns mot, och alla rader (även garanti och paket) minst 40 px på 1080 bredd (036, 037, 038; 2026-12-25).
-- **Fungerar utan ljud** (text) men bättre med ljud. Texten i bild följer rösten **ordagrant**.
+- **Fungerar utan ljud** (text) men bättre med ljud (textens ordalydelse: `CLAUDE.md`).
 - **Text får inte täcka ansikten eller produkten.** Läsbar mot ljus bakgrund (använd textruta).
 - **Säker yta för Reels/TikTok:** text högst ~68 % av bredden, lite till vänster (knapparna sitter till höger), mellan ~13 % och ~72 % av höjden (beskrivningen täcker botten). Bryt raderna för hand – korta, jämna rader, inga ensamma ord. Slutbildens text och knapp ovanför ~75 % (`packshot_size`, `text_width` på slutbilden).
 - **Igenkänning, humor eller överraskning före produktinfo.** Produkten är lösningen, inte huvudpersonen.
@@ -126,7 +126,7 @@ Flyttade till `CLAUDE.md` (avsnittet "Förbud och påståenden"), så att de all
 - **Tempo:** sätts med `speed` – **snabba inte upp i efterhand** (ger sämre ljud). I klippningen kortas bara pauserna mellan fraserna.
 - **När:** rösten genereras först när Avraz godkänt manuset (sparar ElevenLabs-krediter; se `CLAUDE.md`, *Godkännande och feedback*) – i `/bygg`, eller när han ber om rösten.
 - **Längd:** räkna orden innan rösten genereras. Vid speed 1.2 blir det ca 2,4 ord/s rå röst och ca 2,8 ord/s när pauserna kortats (mätt 2026-12-22: 80 ord = 33,6 s rå, ca 28 s färdig). 25 s färdig video ≈ 70 ord, 30 s ≈ 85 ord.
-- **Kontroll:** gör 2 tagningar, kontrollera med tal-till-text (stable-ts) och välj den rena. Går stable-ts inte att köra: använd ElevenLabs teckentider + silencedetect (pauserna ska ligga på meningsgränserna), skriv "⚠️ ej kontrollerad med tal-till-text" i README och be Avraz lyssna på de svåra orden.
+- **Kontroll:** gör 2 tagningar, kontrollera med tal-till-text (stable-ts) och välj den rena. Verkar ett ord fel med `small` eller `medium`, kontrollera med `turbo` innan något ändras (037, 039, 040). Går stable-ts inte att köra: använd ElevenLabs teckentider + silencedetect (pauserna ska ligga på meningsgränserna), skriv "⚠️ ej kontrollerad med tal-till-text" i README och be Avraz lyssna på de svåra orden.
 - **Tider:** ElevenLabs teckentider ligger ca 0,3 s efter ljudet. Klipp efter silencedetect-tystnaderna, inte efter teckentiderna.
 
 ## 7. Analysmallen (Avraz)

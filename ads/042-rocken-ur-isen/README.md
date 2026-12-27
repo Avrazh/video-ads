@@ -5,7 +5,7 @@
 **Målgrupp:** 45–65, historieintresserade och de som vill ta hand om sina plagg.
 **Vinkel:** Kläderna håller längre, berättad som en historisk dokumentär: en 5 300 år gammal rock mot en tröja som tappade formen efter ett halvår.
 **Typ:** viral
-**Status:** manus – godkänt för Avraz av Creative Director (runda 1, 7/10). Ingen röst genererad.
+**Status:** utkast (v2) – revision efter Creative Directors videogranskning, byggd 2026-12-27 (se *v2* längst ned). Manus godkänt av Avraz (PDF `2026-12-25_RESET-WEAR_Kläder-som-överlevde-civilisationer_v1.pdf`, Drive 1H2HUI-FTC9uj8Js6iUaf8noee3bzQoU9). v2 laddas upp till Drive av den som startade produktionen; v1 laddas inte upp.
 
 ## Koncept
 Videon börjar lugnt och sakligt, som en dokumentär: en rock som är 5 300 år gammal, äldre än pyramiderna. Sedan bryts tonen av en vardaglig bild: min favorittröja, utsträckt efter ett halvår. Förklaringen är torr: rocken har legat i is, tröjan har åkt i tvättmaskinen om och om igen. Därifrån till vanan (allt som är använt behöver inte tvättas) och till Reset Wear.
@@ -131,6 +131,44 @@ Källa: O'Sullivan m.fl., Scientific Reports 2016
 - Format: "Då och nu" – dokumentär ton om ett historiskt föremål, hårt klipp till en vardagsmotsvarighet.
 - Hook: "Den här rocken är 5 300 år gammal."
 
+## v1 – byggd 2026-12-27
+`v1/reset-042-v1.mp4` (30,5 s, −14,5 LUFS, inte i git). Bygg om: `python3 ads/042-rocken-ur-isen/v1/make.py && tools/hyperframes/render.sh ads/042-rocken-ur-isen/v1`. Kontaktark och säkra ytor granskade. Röstmanuset är oförändrat. Inga kommentarer med klippförslag skickades med uppdraget.
+
+**Avraz besked 2026-12-26 ersätter bildregeln ovan om enbart tecknad rock:** hans Ötzi-bilder används (efter att ha fått veta att museibilder kan kräva licens). Rekonstruktionen är märkt "Rekonstruktion" så länge den syns. Källan till de tre bilderna är inte känd.
+
+**Röst:** Peter, `eleven_v4`, speed 1,2, 2 tagningar, tagning 1 vald (tagning 2 slutade "Beställ reset." i stable-ts). `turbo` hörde hela manuset rätt. `v1/röst.mp3` = `assets/audio/voiceover/reset-042-v1-peter-v4.mp3`, Drive `12 Röster` 1gcfE-HzUoga5yZfvYNn5EPvqh1S5b30p. Pauserna kortade, ingen uppsnabbning.
+
+### Ordlista med riktiga tider och klipp
+Nivå enligt `regler.md` §4 (1 exakt, 2 samma handling, 3 samma känsla).
+
+| Tid (s) | Röst | Klipp | Nivå / kommentar |
+|---|---|---|---|
+| 0,0–3,8 | Den här rocken är … gammal. | 0–1,7 `avraz-otzi-rekonstruktion-man-med-rock` (inzoomning, ansikte i första bildrutan) → `avraz-otzi-rocken-pa-museibord` (den bevarade rocken) | 1 |
+| 3,8–5,7 | Den är äldre än pyramiderna. | `stock-resor-pyramider-giza-med-kameler` (Pexels 14799858, Avraz förstahandsval) | 1 |
+| 5,7–8,9 | Min favorittröja tappade formen … | `stock-tjock-vit-stickad-troja-narbild` (vida, hängande ärmar, hon tittar på dem) | 2 – bättre vore en tydligt uttänjd tröja |
+| 8,9–10,5 | Rocken har legat i is. | `stock-natur-glaciar-pa-berg` (Pexels 13171168) med `avraz-otzi-rocken-randig-fragment` som kort | 1 |
+| 10,5–13,8 | Tröjan har åkt i tvättmaskinen … | `stock-tvatt-hander-lagger-in-klader-stanger-luckan` → `stock-tvatt-vita-plagg-snurrar-i-maskinen` (Pexels 8756639), två beskärningar | 2 – vita plagg, ingen tröja syns, trumman ser industriell ut. Bättre vore tröjan själv i maskinen |
+| 13,8–16,4 | Allt som är använt … | `…valjer-beige-kavaj-bland-plagg-006`, två beskärningar (sprayflaskan i originalet bortbeskuren) | 2 |
+| 16,4–19,0 | Reset Wear, deodorant för dina kläder, | `…grundaren-visar-wear-kavaj-038` → `…grundaren-sprayar-vit-skjorta-009` | 1 |
+| 19,0–21,4 | tar bort dålig lukt, och fräschar upp. | `…svart-kavaj-spray-synlig-dimma-013` → `…grundaren-luktar-pa-kavaj-8k-055` | 1 |
+| 21,4–24,2 | Tvätta mer sällan … | `…hanging-jeans-pa-stallning-005` → `…grundaren-knapper-kavajen-ler-044` | 1 |
+| 24,2–27,0 | Skicka till den vars … | `stock-vanner-60-plus-skrattar-at-mobil` → `stock-kvinna-nasan-i-vit-trojan` (samma tröja som vid 5,7) | 2 |
+| 27,0–30,5 | Beställ Reset Wear idag. | Slutbild: `…produkt-8k-narbild-025` i ram, logga, effektraden, paket, resetlabs.se, garanti | 1 |
+
+**Val:** Tröjan är inte sprayad och ser inte lagad ut någonstans. Ingen flaska syns före "Reset Wear". Pexels och biblioteket genomsöktes för en uttänjd tröja utan exakt träff. Inget klipp har använts fler än en gång tidigare (utom vännerna vid mobilen, två gånger: 036 och 040).
+
+**Bättre material vore** (OpenArt-prompt 2 och 3 ovan): den uttänjda tröjan och tröjan i tvättmaskinen.
+
+### Betyg (analysmallen)
+| Pelare | Betyg | Varför |
+|---|---|---|
+| Belöning | 7/10 | Talet och pyramiderna (0–5,7) ger kunskap, tröjan och maskinen (5,7–13,8) igenkänning. |
+| Förväntan | 6/10 | Hoppet till tröjan (5,7) håller, men efter förklaringen (13,8) finns ingen ny öppen fråga. |
+| Hook | 7/10 | Ansikte, text och rörelse från första bildrutan. Museifotot 1,7–3,8 är grått och stillsamt. |
+| Delbarhet | 6/10 | Tydlig uppmaning (24,2), men tröjan ser mer överstor än förstörd ut. |
+
+**Viralitetspotential: 6,5/10.** Förtroende: grundaren med flaskan och 60 dagars garanti. CTA: tydlig. Viktigast att förbättra: (1) en riktigt uttänjd tröja, (2) tröjan i maskinen, (3) kortare produktdel.
+
 ## Creative Director – manus runda 1 (2026-12-25)
 **Beslut:** godkänt för Avraz
 **Betyg:** belöning 7 · förväntan 6 · hook 7 · delbarhet 7 → **7/10** (på gränsen; hänger på att första bilden och tröjan blir bra)
@@ -142,3 +180,54 @@ Inga brott mot förbuden. Inte gjort förut. 74 ord ryms inom 30 s. Rösten (Pet
 2. 15–29 s – nästan halva videon är produkt, delningsrad och slutbild utan ny öppen fråga (regel 11). I klippningen: korta pauserna, byt bild var 1–2 s och låt slutbilden bli kort. Vill Avraz korta manuset är "Tvätta mer sällan, så håller kläderna längre" den rad som bär kopplingen och ska stå kvar.
 3. 0–3,2 s – teckningen är videons svagaste punkt. Gör inzoomningen tydlig från första bildrutan och låt rocken fylla bilden, med texten på plats direkt. Ordet "Illustration" ska vara läsbart men litet.
 4. 5,0–7,5 s – vändningen bär videon: tröjan ska se uppenbart utsträckt ut på en sekund, helst uppehållen av någon med ansiktet synligt (`regler.md` §4). Ett riktigt plagg filmat av Avraz eller teamet är bättre än AI.
+
+## Creative Director – video runda 1 (2026-12-27)
+**Beslut:** revision, till: produktion (`v2/`, levereras utan ny granskning; v1 laddas inte upp).
+**Betyg:** belöning 6 · förväntan 6 · hook 6 · delbarhet 4 → **5/10**
+
+OK: inga brott mot förbuden, texten följer rösten ordagrant, ingen flaska före "Reset Wear", −14,5 LUFS, 30,5 s, rekonstruktionen märkt "Rekonstruktion". Talet, pyramiderna och isen fungerar. Kärnproblemet är att problemet aldrig syns: tröjan ser ny och omtyckt ut, och "rocken" ser ut som tre olika saker. Inget nytt material behövs från Avraz.
+
+**Feedback:**
+1. **krav** – 5,7–8,9 s: kvinnan poserar och pillar med ringen i en snygg, vid tröja. Bilden säger inte "tappade formen" (`regler.md` §4, bild mot röst). Byt till `fri-kvinna-ulltroja-kappa.mp4` från ca 2,0 s: hon håller upp en vit stickad tröja på raka armar och granskar den, ansiktet syns, ärmen hänger. Beskär så att hela tröjan och ansiktet är med.
+2. **krav** – 25,4–27,0 s: samma tröja kommer tillbaka och hon gosar nöjt med näsan i den. Det säger emot "har gett upp", och efter demon ser det ut som att Reset räddat tröjan (den här README:ns bildregel och `regler.md` §4). Stryk `stock-kvinna-nasan-i-vit-trojan`. Låt vännerna vid mobilen gå hela frasen (24,2–27,0, från 0,2 s), gärna med en närmare beskärning från ca 25,6.
+3. **krav** – 10,5–13,8 s: ingen tröja syns när rösten säger "Tröjan har åkt i tvättmaskinen" (bild mot röst). Börja med `stock-tvatt-kvinna-sorterar-tvatt-i-korg` 0–0,8 s (ljus stickad tröja ur korgen mot maskinen, speed ca 0,8), därefter händerna kort och sedan trumman. Beskär så att tröjan syns.
+4. **krav** – 0–3,8 och 8,9–10,5 s: i första bilden är det gräskappan som syns som "rocken", sedan grå skinnbitar långt bort, och den randiga rocken kommer först vid 8,9 s (`regler.md` §4, *Saken berättelsen följer är densamma*). Gör så här: (a) behåll rekonstruktionen med ansiktet 0–1,75, men tona in det randiga kortet (samma som vid 8,9) över gräskappan från ca 0,6 s, under ansiktet och utan att täcka texten eller märkningen; (b) 1,75–3,8: beskär museibilden mycket närmare, så att rocken fyller bredden och minst halva höjden, med tydlig inzoomning. Nu är två tredjedelar grå yta i 2 s mitt i hooken.
+5. **gärna** – 16,4–17,9: textrutan går upp på hakan (§4, text får inte täcka ansikten). Flytta ned den till ca 510 px.
+6. **gärna** – 17,9–19,0: grundarens ansikte är halverat i vänsterkanten. Flytta beskärningen så att hela ansiktet syns, eller inget av det.
+7. **gärna** – 21,4–22,5: en lös arm sprayar från höger medan en annan hand drar i jeansen, svårt att läsa. Beskär bort armen eller välj en senare sekund.
+8. **gärna** – slutbilden: 3,5 s stillastående. Korta till ca 2,5 s och gör flaskbilden större, så blir hela videon närmare 29 s (`regler.md` §3 regel 11).
+
+**Att veta före publicering:** källan till Ötzi-bilderna är okänd och de kan kräva licens. Avraz har valt att använda dem (2026-12-26).
+
+## v2 – byggd 2026-12-27
+`v2/reset-042-v2.mp4` (29,6 s, −14,5 LUFS, inte i git). Bygg om: `python3 ads/042-rocken-ur-isen/v2/make.py && tools/hyperframes/render.sh ads/042-rocken-ur-isen/v2`. Samma röst och manus som v1. Inget nytt material. Kontaktarket granskat. **Drive-id:** 1Lp8CQ16KkACpV_0CH0W9f1aF4JGY9226 (UTKAST, `wear_klader-som-overlevde-civilisationer.mp4`).
+
+### Creative Directors punkter
+1. ✔ **krav** – 5,7–8,9: `fri-kvinna-ulltroja-kappa` från 2,0 s (slowmotion 0,56, så att hon inte hinner vända bort sig): hon håller upp en vit stickad tröja på raka armar och granskar den, ansiktet syns, ärmen hänger. Tröjans ytterkant ligger utanför bild redan i originalet. Texten är flyttad åt vänster så att tröjan syns.
+2. ✔ **krav** – näsan-i-tröjan är struken. Vännerna vid mobilen går hela 24,2–27,0, närmare beskärning från 25,6.
+3. ✔ **krav** – 10,5–11,4: den ljusa stickade lyfts ur korgen framför maskinen, sedan händerna (11,4–12,1) och trumman (12,1–13,8). Bara de första 0,16 s av klippet används (slowmotion), för därefter syns fransar och plagget ser ut som en filt. Det är en stickning snarare än en tydlig tröja.
+4. ✔ **krav** – (a) det randiga kortet tonar in över gräskappan 0,6–1,7, under ansiktet; (b) museibilden är beskuren till närbild (uppskalad med Real-ESRGAN), rocken fyller bredden och ca 60 % av höjden, tydlig inzoomning.
+5. ✔ gärna – 16,4–17,8: textrutan på två rader vid 525 px, under hakan och ovanför flaskan.
+6. ✔ gärna – 17,8–19,0: beskuren så att ansiktet inte syns alls.
+7. ✔ gärna – 21,4–22,5: senare sekund och beskuren, den sprayande armen är borta.
+8. ✔ gärna – slutbilden 2,5 s, flaskbilden större (540×700, närmare beskärning).
+
+### Ordlista v2 (det som ändrats mot v1)
+| Tid (s) | Röst | Klipp | Nivå |
+|---|---|---|---|
+| 0,0–3,8 | Den här rocken … | rekonstruktionen med randigt kort → museibilden i närbild | 1 |
+| 5,7–8,9 | Min favorittröja … | `fri-kvinna-ulltroja-kappa` | 2 – bättre vore en tydligt uttänjd tröja |
+| 10,5–13,8 | Tröjan har åkt … | `stock-tvatt-kvinna-sorterar-tvatt-i-korg` → `stock-tvatt-hander-lagger-in-klader-stanger-luckan` → `stock-tvatt-vita-plagg-snurrar-i-maskinen` | 2 – bättre vore tröjan själv i maskinen |
+| 24,2–27,0 | Skicka till … | `stock-vanner-60-plus-skrattar-at-mobil`, två beskärningar | 3 |
+
+Återanvänt: `fri-kvinna-ulltroja-kappa` (även 015, 026, 028 – CD:s val), vännerna vid mobilen (036, 040), händerna vid trumman (036, 038).
+
+### Betyg v2 (egen bedömning, ingen ny granskning)
+| Pelare | Betyg | Varför |
+|---|---|---|
+| Belöning | 7/10 | Talet, pyramiderna och en tröja som faktiskt granskas (0–8,9). |
+| Förväntan | 6/10 | Efter förklaringen (13,8) finns ingen ny öppen fråga. |
+| Hook | 7/10 | Ansikte, randig rock och text inom 1 s, därefter närbild (1,7–3,8). |
+| Delbarhet | 5/10 | Uppmaningen är tydlig (24,2), men tröjan ser inte förstörd ut. |
+
+**Viralitetspotential: 6/10.** Viktigast att förbättra: en riktigt uttänjd tröja (även i maskinen) och kortare produktdel. Källan till Ötzi-bilderna är fortfarande okänd (se CD:s not).
