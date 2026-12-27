@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sök material i assets/KATALOG.md med synonymer och utan å/ä/ö-problem, och gör kontaktark av träffarna.
+"""Sök material i assets/KATALOG.md (hela klippregistret, även klipp som bara finns i Drive) och gör kontaktark.
 
     python3 tools/materialsok.py tröja tvättmaskin          # träffar som nämner något av orden
     python3 tools/materialsok.py --alla man luktar tröja     # träffar som nämner alla begrepp
@@ -7,7 +7,7 @@
 
 Varje sökord vidgas med synonymer (SYNONYMER nedan) och jämförs utan å/ä/ö och utan
 böjning (ord som börjar likadant räknas). Träffarna sorteras efter hur många begrepp de
-täcker, sedan efter hur sällan de använts (tools/materialanvandning.py). Titta alltid på
+täcker, sedan efter hur sällan de använts i publicerade annonser (tools/materialanvandning.py). Titta alltid på
 kontaktarket – katalogtexten är kort, och klippet kan passa bättre än texten säger.
 """
 import argparse
@@ -19,11 +19,12 @@ import tempfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, 'tools'))
-from materialanvandning import byggtexter  # noqa: E402
+from materialanvandning import anvandning, versionstexter  # noqa: E402
 
 SYNONYMER = [
     ['tröja', 'tröjan', 'stickat', 'stickad', 'ull', 'ulltröja', 'kofta', 'sweater', 'plagg', 'kläder'],
     ['kavaj', 'blazer', 'kostym', 'jacka', 'rock', 'kappa', 'ytterplagg'],
+    ['grundaren', 'avraz', 'egen'],
     ['jeans', 'byxor'],
     ['tvättmaskin', 'maskin', 'trumma', 'tvätt', 'tvättar', 'tvättstuga', 'lucka'],
     ['luktar', 'lukt', 'sniffar', 'doftar', 'näsa', 'nosar'],
@@ -66,12 +67,30 @@ def begrepp(ord_):
 
 
 def katalograder():
-    """(fil, beskrivning) ur alla tabellrader i KATALOG.md."""
-    ut = []
-    for rad in open(os.path.join(REPO, 'assets/KATALOG.md'), encoding='utf-8'):
+    """Klippregistrets rader först; övriga tabellrader för det som inte är i registret än."""
+    rader = open(os.path.join(REPO, 'assets/KATALOG.md'), encoding='utf-8').read().split('\n')
+    start = next((i for i, r in enumerate(rader) if r.startswith('## Klippregister')), len(rader))
+    ut, tagna = [], set()
+    for rad in rader[start:]:
+        c = [x.strip() for x in rad.strip().strip('|').split('|')]
+        if len(c) != 11 or c[0] in ('Drive-fil',) or set(c[0]) <= {'-'}:
+            continue
+        namn, sek, vem, sak, hand, prod, fmt, src, besk, did, lok = c
+        lokala = [] if lok == '–' else lok.split()
+        tagna.update([namn, did], lokala)
+        ut.append(dict(namn=namn, sek=sek, did=did, lokala=lokala,
+                       sokord=' '.join([vem, sak, hand, prod, fmt, src, besk, lok]),   # inte Drive-namnet: det kan vara fel
+                       text=f'{vem} · {sak} · {hand} · {prod} · {fmt} · {src} – {besk}'))
+    for rad in rader[:start]:
         m = re.match(r'\|\s*`([^`]+\.(?:mp4|mov|jpg|jpeg|png|webp))`\s*\|(.*)', rad)
-        if m:
-            ut.append((m.group(1), m.group(2)))
+        if not m:
+            continue
+        namn = os.path.basename(m.group(1))
+        if namn in tagna or any(t and t in rad for t in tagna if len(t) > 20):
+            continue
+        d = re.search(r'\b1[A-Za-z0-9_-]{27,}', m.group(2))    # Drive-id i raden: sökbar även utan lokal fil
+        ut.append(dict(namn=namn, sek='', did=d.group(0) if d else '', lokala=[namn],
+                       sokord=namn.replace('-', ' ') + ' ' + m.group(2), text=m.group(2).strip(' |')))
     return ut
 
 
@@ -91,6 +110,19 @@ def langd(fil):
         return 0.0
 
 
+def hamta(t):
+    """Laddar ner ett Drive-klipp till en cache i temp-mappen, så att det kan granskas."""
+    if not t['did']:
+        return None
+    mapp = os.path.join(tempfile.gettempdir(), 'reset-material')
+    os.makedirs(mapp, exist_ok=True)
+    fil = os.path.join(mapp, t['did'] + os.path.splitext(t['namn'])[1].lower())
+    if not os.path.exists(fil) or os.path.getsize(fil) < 10000:
+        url = f'https://drive.usercontent.google.com/download?id={t["did"]}&export=download&confirm=t'
+        subprocess.run(['curl', '-sL', '-o', fil, url], check=False)
+    return fil if os.path.exists(fil) and os.path.getsize(fil) >= 10000 else None
+
+
 def kontaktark(traffar, ut):
     from PIL import Image, ImageDraw, ImageFont
     B, H = 160, 284
@@ -100,13 +132,21 @@ def kontaktark(traffar, ut):
         font = ImageFont.load_default()
     rader = []
     with tempfile.TemporaryDirectory() as tmp:
-        for i, (namn, fil) in enumerate(traffar):
+        for i, t in enumerate(traffar):
+            namn = t['namn'] + (f' ({t["sek"]} s)' if t['sek'] not in ('', 'stillbild') else '')
+            fil = t['fil'] or hamta(t)
+            if not fil:
+                continue
             bilder = []
             if fil.lower().endswith(('.mp4', '.mov')):
                 d = langd(fil) or 4
+                fran = 0.0
+                m = re.match(r'(\d+)–(\d+)', t['sek'])
+                if m and fil.endswith(t['namn']) or (m and not t['fil']):
+                    fran, d = float(m.group(1)), max(1.0, float(m.group(2)) - float(m.group(1)))
                 for k in range(4):
                     p = os.path.join(tmp, f'{i}_{k}.jpg')
-                    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-ss', f'{d * (k + 0.5) / 4:.2f}', '-i', fil,
+                    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-ss', f'{fran + d * (k + 0.5) / 4:.2f}', '-i', fil,
                                     '-frames:v', '1', '-vf', f'scale={B}:{H}:force_original_aspect_ratio=decrease,pad={B}:{H}:(ow-iw)/2:(oh-ih)/2', p])
                     if os.path.exists(p):
                         bilder.append(Image.open(p).convert('RGB'))
@@ -138,26 +178,38 @@ def main():
     arg = a.parse_args()
 
     grupper = [begrepp(o) for o in arg.ord]
-    anv = byggtexter()
+    texter = versionstexter()
     traffar = []
-    for namn, text in katalograder():
-        ord_i_text = set(re.findall(r'\w+', norm(namn.replace('-', ' ') + ' ' + text)))
+    for r in katalograder():
+        ord_i_text = set(re.findall(r'\w+', norm(r['sokord'].replace('-', ' '))))
         tackta = sum(1 for g in grupper if any(w.startswith(s) for s in g for w in ord_i_text))
+        # ett ord som står ordagrant väger tyngre än en synonym
+        exakta = sum(1 for o in arg.ord if any(w.startswith(stam(o)) for w in ord_i_text))
         if tackta == 0 or (arg.alla and tackta < len(grupper)):
             continue
-        fil = hitta_fil(namn)
-        if not fil:
+        fil = next((f for f in (hitta_fil(n) for n in r['lokala']) if f), None)
+        if not fil and not r['did']:
             continue
-        stam_ = os.path.splitext(namn)[0]
-        anvand = sorted(nr for nr, t in anv.items() if namn in t or re.search(r'\b' + re.escape(stam_) + r'\b', t))
-        traffar.append((-tackta, len(anvand), namn, fil, anvand, text.strip(' |')[:110]))
-    traffar.sort()
+        a_ = anvandning(r['lokala'] + [r['namn']], texter)
+        traffar.append(dict(r, fil=fil, anv=a_, rang=(-tackta, -exakta, len(a_['publicerad']), len(a_['schemalagd']),
+                                                       len(a_['okänd']), r['namn'], r['sek'])))
+    traffar.sort(key=lambda t: t['rang'])
+    print(f'{len(traffar)} träffar, visar {min(len(traffar), arg.max)}. Publicerat räknas; schemalagt och okänt visas för sig.')
     traffar = traffar[:arg.max]
-    print(f'{"begr":>4} {"ggr":>3}  fil – beskrivning')
-    for neg, n, namn, fil, anvand, text in traffar:
-        print(f'{-neg:>4} {n:>3}  {os.path.relpath(fil, REPO)} – {text}' + (f'  [senast {anvand[-1]}]' if anvand else ''))
+    for i, t in enumerate(traffar, 1):
+        a_ = t['anv']
+        bruk = f'publicerad {len(a_["publicerad"])}' + (f' ({" ".join(a_["publicerad"])})' if a_['publicerad'] else '')
+        for l in ('schemalagd', 'okänd'):
+            if a_[l]:
+                bruk += f' · {l} {len(a_[l])} ({" ".join(a_[l])})'
+        plats = os.path.relpath(t['fil'], REPO) if t['fil'] else f'Drive {t["did"]}'
+        if t['fil'] and os.path.basename(t['fil']) != t['namn'] and t['sek']:
+            plats = f'redan utklippt i repot: {plats}; originalet (sekunderna ovan) är'
+        print(f'{i}. {t["namn"]}' + (f'  [{t["sek"]} s]' if t['sek'] not in ('', 'stillbild') else '') + f'  — {bruk}')
+        print(f'   {t["text"][:170]}')
+        print(f'   {plats}' + (f'  (Drive {t["did"]})' if t['fil'] and t['did'] else ''))
     if arg.ark and traffar:
-        kontaktark([(t[2], t[3]) for t in traffar], arg.ark)
+        kontaktark(traffar, arg.ark)
         print(f'\nKontaktark: {arg.ark} – titta på det innan du väljer.')
 
 
