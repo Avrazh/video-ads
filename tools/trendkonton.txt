@@ -1,0 +1,25 @@
+# Konton som tools/trendspaning.py läser på TikTok. En rad per konto: kategori kontonamn
+# Lägg till eller ta bort fritt. Kontrollerade 2026-12-28 (rätt konto, publicerar fortfarande).
+tvätt thelaundress
+tvätt downy
+tvätt jeeves_ny
+tvätt melissadilkespateras
+tvätt laundrysauce
+tvätt dropps
+hem febreze
+hem scrubdaddy
+hem cleanthatup
+hem vanesamaro91
+hem branchbasics
+hem pourri
+hem ikea.sverige
+hem aurikatariina
+doft lumedeodorant
+doft native
+doft dove
+träning jason.markk
+träning gymshark
+träning lululemon
+mode levis
+mode arket
+mode vinted
