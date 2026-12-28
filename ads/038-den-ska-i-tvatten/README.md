@@ -2,7 +2,12 @@
 
 **Status:** utkast (v3), 2026-12-25; se *V3* nedan. Drive UTKAST: `wear_den-ska-i-tvatten_v3.mp4` (19Q0PRulglUiE6eUzsXHfdShMplmPrnr8). V2 (godkänd av Creative Director, 6/10): `wear_den-ska-i-tvatten.mp4` (10UF9z73Y7rTEmqwy0IC5rbjA6USCXiXf). Avsnittet *V1* längre ned är det gamla manuset och byggs inte.
 
-# V4 – Instagram-test med rabattkod (Avraz, 2026-12-28)
+# V5 (gäller för Instagram) – rätt uttal av "Reset" på slutet (Avraz, 2026-12-28)
+
+**Video:** `v5/reset-038-v5.mp4` (inte i git), 22,1 s, −15 LUFS. Drive UTKAST: `wear_den-ska-i-tvatten_v5-INSTAGRAM-rabattkod.mp4` (1IuhAbqd87mQ08lInB_0KMnwf35E-UVfD). Bygg om: `python3 ads/038-den-ska-i-tvatten/v5/make.py && tools/hyperframes/render.sh ads/038-den-ska-i-tvatten/v5`.
+Avraz hörde att "Reset" uttalades fel i slutet av v4 (ungefär "Räsett"). Slutet är inspelat igen med `Kommentera Ree-set, så får du tio procent rabatt.` Vokalen är mätt med Praat (formanter) mot de tre "Reset Wear" i v2:s inspelning: v4 F1/F2 ca 780/1950, v5 ca 370/2200, referensen ca 450/2200. Tal-till-text skilde inte på rätt och fel uttal. Allt annat som i v4 nedan.
+
+# V4 (ersatt av v5) – Instagram-test med rabattkod (Avraz, 2026-12-28)
 
 **Video:** `v4/reset-038-v4.mp4` (inte i git), 1080×1920, 22,2 s, −15 LUFS. Drive UTKAST: `wear_den-ska-i-tvatten_v4-INSTAGRAM-rabattkod.mp4` (1GHlbKbPRbW2sffGz1K7WXcysuqz-AsJK). Bygg om: `python3 ads/038-den-ska-i-tvatten/v4/make.py && tools/hyperframes/render.sh ads/038-den-ska-i-tvatten/v4`.
 
