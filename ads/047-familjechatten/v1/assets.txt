@@ -1,0 +1,2 @@
+ads/047-familjechatten/v1/build/sfx.wav
+ads/047-familjechatten/v1/build/pack.jpg
