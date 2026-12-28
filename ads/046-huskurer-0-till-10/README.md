@@ -71,7 +71,18 @@ Tiderna är uppskattade från ordantalet och ersätts med röstens riktiga. Text
 | 31,7–33,2 | Beställ Reset Move idag. | Slutbild med Move-flaskan, läsbar etikett | – | Beställ Reset Move idag. + logga, "Tar bort dålig lukt och fräschar upp.", "Spara upp till 45 % med paket", "Beställ på resetlabs.se", "60 dagars pengarna-tillbaka-garanti" |
 
 ## Material som behövs
-Skorna i frysen (hooken) finns inte i biblioteket enligt Creative Directors sökning. **Enklast:** Avraz filmar 10 sekunder hemma, stående: frysen öppnas, sneakers ligger där, ett ansikte reagerar. En tagning till med köttbullar bredvid. Annars OpenArt:
+**Levererat av Avraz 2026-12-28** (granskat, importerat, i Drive `02 Huskurer och myter`):
+
+| Scen | Klipp | Anteckning |
+|---|---|---|
+| Hook 0–2,9 s | `ai-huskur-kvinna-hittar-sneakers-i-frysen.mp4`, sekund ca 1,7–4,6 | Hon lutar sig fram och höjer ögonbrynen vid ca 3,5 s. Börja inte på 0 s, de första 1,5 sekunderna är nästan stilla |
+| Frysen + "2 av 10" | `ai-huskur-sneakers-bredvid-kottbullar.jpg` | Samma skor och tröja som i hooken. Lätt inzoomning |
+| Reserv | `ai-huskur-sneakers-bredvid-kottbullar-2.jpg` | Köttbullarna syns bäst, men skorna är smutsigare |
+| "Skicka till…" | samma video, sekund ca 6–9 | Annat ögonblick än i hooken |
+
+Text får inte täcka ansiktet (ca 20–45 % av höjden) eller skorna (ca 60–85 %).
+
+**Ursprunglig beställning:** Skorna i frysen (hooken) finns inte i biblioteket enligt Creative Directors sökning. **Enklast:** Avraz filmar 10 sekunder hemma, stående: frysen öppnas, sneakers ligger där, ett ansikte reagerar. En tagning till med köttbullar bredvid. Annars OpenArt:
 ```
 Vertical 9:16 photorealistic video. View from inside a home freezer as a person opens the door and discovers a pair of worn white sneakers lying between frosty bags of green peas. The person stops and stares, puzzled, face clearly visible. One continuous action, cold light, calm camera, no readable text, no logos.
 ```
