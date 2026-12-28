@@ -15,3 +15,5 @@ Mormor tvättade aldrig sin vinterkappa. / På trettio år. / Ändå luktade den
 
 ## Versioner
 - **v1** – 38,1 s, −15,0 LUFS. Pexels-klipp (Avraz länkar, nedladdade direkt via pexels.com/download/video/<id>/), snötvätt-klippet från 018 för knep 3, kamelkappan (029) för Reset-delen.
+
+- **v2** (2026-12-28, hooktest B mot v1) – 41,3 s, −15,1 LUFS. Enda ändringen (`regler.md` §4, *Testa en sak i taget*): en ny första fras, ”Vad visste mormor om kläder som vi har glömt?” (Avraz öppning; Elin, `assets/audio/voiceover/reset-031-v2-fraga-elin.mp3`), över `stock-aldre-och-ung-kvinna-ansikte.mp4`. Därefter är allt som i v1. Bygg om: `python3 ads/031-mormors-kappa/v2/make.py && tools/hyperframes/render.sh ads/031-mormors-kappa/v2`. **Drive-id:** 1idToPZ7xtA0t8qF4rChRFP3tm2MDvXt4 (UTKAST, `wear_mormors-kappa_v2-fraga.mp4`). Eget kontaktark granskat, ingen separat CD-granskning.
