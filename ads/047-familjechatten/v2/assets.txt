@@ -1,0 +1,3 @@
+ads/047-familjechatten/v2/build/sfx.wav
+ads/047-familjechatten/v2/build/pack.jpg
+ads/047-familjechatten/v2/build/frys.jpg
