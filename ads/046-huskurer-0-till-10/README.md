@@ -1,0 +1,135 @@
+# 046 – Huskurer från 0 till 10 (MOVE, viral)
+
+**Produkt:** Reset Move · 100 ml · Ginger Sandalwood
+**Annonsens namn:** Huskurer från 0 till 10
+**Målgrupp:** alla med skor som luktar i hallen, och de som har fått ett välmenande husmorstips. Humorn ska fungera även för 45+.
+**Vinkel:** Huskur-myten, som en rangordning. Betyget gäller hur **smidiga** huskurerna är, aldrig om de fungerar.
+**Typ:** viral
+**Status:** manus – godkänt av Creative Director (runda 2, 2026-12-28), väntar på Avraz. Ingen röst genererad.
+
+## Koncept
+Fyra kända huskurer får betyg i stigande ordning, med ett torrt skämt var: frysen, tidningspapper, bikarbonat och solen. Den femte, Reset Move, får inget betyg av oss: den sätter tittaren. Det är mer trovärdigt än att ge sig själv en tia, och ger folk något att skriva i kommentarerna.
+
+**Efteråt som säljer:** att ta av sig skorna hos svärmor utan en tanke.
+**Inre mening:** "Jag har ju faktiskt provat det där."
+
+## Mallen
+| Steg | Innehåll |
+|---|---|
+| 1. Belöning | **Underhållning** (skämten och betygen) och **igenkänning** (tipsen alla har hört). Nytta: ett smidigare sätt. |
+| 2. Förväntan | Fråga 1: vilken får högst betyg? Fråga 2, redan i andra meningen: vad är den sista, och varför ska jag betygsätta den? Svaret kommer vid ca 20,7 s. |
+| 3. Hook (0–3 s) | Frysen öppnas och där ligger ett par sneakers. "Huskurer mot luktande skor, från 0 till 10." |
+| 4. Delbarhet | "Skicka till den som alltid har ett husmorstips." Alla har en sådan släkting eller kollega. Dessutom en fråga att svara på: "Vad ger du den?" |
+| 5. Förtroende | Vi betygsätter inte oss själva. Demon i bild, 60 dagars garanti på slutbilden. |
+| 6. CTA | Röst: "Beställ Reset Move idag." Text: resetlabs.se |
+
+**Manusreglerna:** 2 (det man redan provat), 3 (löfte inom ca 6 s), 5 (betygen), 7 (en lista, Reset sist), 8 (skämten svarar på tanken "men…"), 9 (köttbullarna, få ut pulvret), 10 (skicka + skäl), 11 (nytt betyg ungefär var 4:e sekund), 12 ("Nu är det din tur" direkt efter sista betyget), 13 (hos svärmor). Saknas: 1 (börjar med ett löfte i stället för en fråga), 4 (ingen myt vänds, vi får inte påstå att huskurerna inte fungerar), 6 (ingen presentation av oss). 14 delvis: den som delar retar en kompis snällt.
+
+## Varför just detta
+- **Avraz beställning** 2026-12-28, efter idé nr 2 i `results/trender/2026-12-28.md`. Förlagan, en kemtvättares rangordning av tvättprodukter, sparades av 5,3 % av tittarna. Bara formatet lånas, inga klipp eller formuleringar.
+- **Skiljer sig från det gjorda:** ingen tidigare annons ger betyg, och skorna i frysen är en ny hook. Men tidningspapper och bikarbonat finns redan i både 017 och 024 (bikarbonat även i 003), så de två behöver **nya bilder**: pulvret som skakas ur skon och den tomma tidningskorgen, inte samma klipp igen.
+- **Lök är bortvald**, den bar hela 024.
+
+**Bortvalda hooks:**
+- "Skorna i frysen, bredvid köttbullarna. Två av tio." Roligare, men den som inte känner till huskuren förstår inte vad betyget gäller. Bra variant B i ett hooktest.
+- "Vilken huskur mot luktande skor är bäst?" "Bäst" låter som ett test av effekten, och det har vi inte gjort.
+
+## Röstmanus (ElevenLabs)
+**Röst:** Evelina (`kPdGSxhZAqy4bmPAf9iJ`) – kvinna, medelålder, lugn och tydlig, passar 45+. Skämten blir roligare när de läses helt sakligt, som en konsumenttestare. Inte använd i de två senaste annonserna (044, 045).
+
+`eleven_v4` (annars `eleven_v3`), `language_code: sv`, stability 0.4, similarity_boost 0.75, style 0.1, speed 1.2. Genereras först när Avraz godkänt manuset.
+
+```
+Huskurer mot luktande skor, från noll till tio. Betyget gäller hur smidiga de är, och den sista betygsätter du. Frysen, bredvid köttbullarna. Två av tio. Tidningspapper, om du hittar en tidning. Fyra. Bikarbonat, men du ska få ut det också. Fem. Solen är gratis, men vi bor i Sverige. Sju. Nu är det din tur. Reset Move tar bort dålig lukt, och fräschar upp. Spraya, låt torka, och ta av dig skorna hos svärmor. Vad ger du den? Skicka till den som alltid har ett husmorstips. Beställ Reset Move idag.
+```
+
+Fonetisk reservrad: `Ri-sett Moov tar bort dålig lukt, och fräschar upp.` · `Beställ Ri-sett Moov idag.`
+
+**Antal ord:** 90. Ca **33 s** tal med kortade pauser, med slutbild ca **35 s**. Ska den kortas: stryk tidningspapperet (ca 3 s).
+
+## Ordlista
+Tiderna är uppskattade från ordantalet och ersätts med röstens riktiga. Texten är ordagrant som rösten, betygen skrivs med siffror och får "av 10" i bild även när rösten bara säger talet. Betyget ligger kvar in i nästa bild, det är för kort att läsa på 0,7 s. Rubriken "Huskurer mot luktande skor" får ligga kvar överst genom listan. **Ingen Move-flaska i bild före 20,7 s.** Skorna ska vara samma i demon och hos svärmor, gärna även i huskurerna.
+
+| Tid (s) | Röst | Bild: måste | Bild: gärna | Text i bild |
+|---|---|---|---|---|
+| 0,0–2,9 | Huskurer mot luktande skor, från noll till tio. | En frysdörr eller fryslåda öppnas och ett par sneakers ligger där inne, rörelse från första rutan | Ett ansikte som hittar dem och stannar upp, inom 3 s. Inga köttbullar i bild än, de är skämtet vid Frysen | Huskurer mot luktande skor, från 0 till 10. |
+| 2,9–5,0 | Betyget gäller hur smidiga de är, | Några av huskurerna, t.ex. tidning och bikarbonat | Alla fyra runt samma par skor, uppifrån, en hand ställer fram dem en efter en | Betyget gäller hur smidiga de är, |
+| 5,0–6,8 | och den sista betygsätter du. | En tom plats i raden, eller ett finger som pekar mot kameran. Ingen flaska | Handen lägger ett tomt betygskort på den tomma platsen | och den sista betygsätter du. |
+| 6,8–7,9 | Frysen, bredvid köttbullarna. | Skorna i frysen, köttbullarna syns | En annan vinkel än i hooken: handen trycker in skorna och lådan går knappt igen | Frysen, bredvid köttbullarna. |
+| 7,9–8,9 | Två av tio. | Betyget slås in stort över samma scen | Någon tar en påse köttbullar, tvekar och lägger tillbaka den | 2 av 10. |
+| 8,9–11,1 | Tidningspapper, om du hittar en tidning. | Tidningspapper knölas ihop och trycks ner i en sko | Först någon som letar i en tom tidningskorg, eller håller upp mobilen | Tidningspapper, om du hittar en tidning. |
+| 11,1–11,8 | Fyra. | Betyget slås in, skon full med papper | – | 4 av 10. |
+| 11,8–14,6 | Bikarbonat, men du ska få ut det också. | Vitt pulver hälls i en sko, sedan skakas eller bankas skon ur | Pulver på mörka byxor eller hallgolvet, en trött min | Bikarbonat, men du ska få ut det också. |
+| 14,6–15,3 | Fem. | Betyget slås in, pulver överallt | – | 5 av 10. |
+| 15,3–18,2 | Solen är gratis, men vi bor i Sverige. | Skor ute, sedan regn, slask eller grå himmel | Skorna på balkongen, någon tittar ut genom ett regnigt fönster | Solen är gratis, men vi bor i Sverige. |
+| 18,2–18,9 | Sju. | Betyget slås in, blöta skor | – | 7 av 10. |
+| 18,9–20,7 | Nu är det din tur. | Ett tomt betyg: "_ av 10" som ritad ruta, samma plats som de andra betygen | Samma tomma kort som i början | Nu är det din tur. |
+| 20,7–23,9 | Reset Move tar bort dålig lukt, och fräschar upp. | Move-flaskan med tydlig etikett, spray i skon. **Första gången flaskan syns** | Samma skor som i huskurerna | Reset Move tar bort dålig lukt, och fräschar upp. |
+| 23,9–27,5 | Spraya, låt torka, och ta av dig skorna hos svärmor. | Tre bilder: spray på sko · skorna står och torkar · någon tar av sig skorna i en hall | En äldre kvinna hälsar välkommen, båda ler | Spraya, låt torka, och ta av dig skorna hos svärmor. |
+| 27,5–28,9 | Vad ger du den? | Det tomma betyget "_ av 10" stort i bild, samma ruta som de andra betygen | Personen från svärmors hall ser in i kameran, eller en penna som väntar på att skriva siffran | Vad ger du den? |
+| 28,9–31,7 | Skicka till den som alltid har ett husmorstips. | Skorna i frysen igen (knyter ihop med hooken), eller någon som skickar från mobilen | En äldre släkting som ivrigt förklarar ett knep | Skicka till den som alltid har ett husmorstips. |
+| 31,7–33,2 | Beställ Reset Move idag. | Slutbild med Move-flaskan, läsbar etikett | – | Beställ Reset Move idag. + logga, "Tar bort dålig lukt och fräschar upp.", "Spara upp till 45 % med paket", "Beställ på resetlabs.se", "60 dagars pengarna-tillbaka-garanti" |
+
+## Material som behövs
+Skorna i frysen (hooken) finns inte i biblioteket enligt Creative Directors sökning. **Enklast:** Avraz filmar 10 sekunder hemma, stående: frysen öppnas, sneakers ligger där, ett ansikte reagerar. En tagning till med köttbullar bredvid. Annars OpenArt:
+```
+Vertical 9:16 photorealistic video. View from inside a home freezer as a person opens the door and discovers a pair of worn white sneakers lying between frosty bags of green peas. The person stops and stares, puzzled, face clearly visible. One continuous action, cold light, calm camera, no readable text, no logos.
+```
+Variant för "bredvid köttbullarna": byt ut ärtorna mot `a clear bag of frozen meatballs`. AI-klipp märks vid publicering. Hooken får inte byggas med jeans i frysen.
+
+## Kontroll mot förbuden
+- Inget påstående om att huskurerna inte fungerar. Betyget gäller smidighet och det sägs i andra meningen.
+- Reset Move: bara "tar bort dålig lukt, och fräschar upp". Inget om bakterier eller hälsa.
+- Ingen tittare pekas ut som den som luktar.
+- Vi sätter inget betyg på oss själva. Visa inte "10 av 10" vid Move, varken i bild eller i inläggstexten.
+
+**Röstval:** högsta huskurbetyget är sju, inte sex, eftersom "Sex." ensamt missförstås i både röst och automatisk textning.
+
+## Uppskattat betyg
+Creative Director gav version 1 **6/10** (belöning 7 · förväntan 6 · hook 7 · delbarhet 6). Efter revisionen **7/10** (7 · 7 · 7 · 7).
+
+Kan höja: en riktig, rolig bild av skorna i frysen och ett ansikte som reagerar. Kan sänka: om huskurerna bara blir händer och skor utan en person, eller om betygen inte syns tydligt.
+
+## Inläggstext
+```
+Skor i frysen. Ja, folk gör det 🧊👟
+Vilket betyg får din bästa huskur? Och vad ger du den sista?
+Reset Move tar bort dålig lukt och fräschar upp. Länk i bion 👆
+
+#luktandeskor #huskurer #resetlabs #lifehack #svensktiktok
+```
+
+## Förslag till banken
+- **Används:** problemet "Skorna luktar, man vågar inte ta av dem inför andra", vinkeln Huskur-myten, efteråt-bilden för Move (`regler.md` §3 regel 13).
+- **Nytt format:** *Rangordning 0–10*: kända lösningar får betyg efter en ärlig måttstock (smidighet, inte effekt), Reset sist och utan betyg, tittaren sätter det.
+- **Ny delningsrad:** "Skicka till den som alltid har ett husmorstips."
+
+## Ändrat i revision 1
+1. Rösten frågar nu efter betyget: "Vad ger du den?" (skalan syns i bild, kortare än CD:s förslag för att hålla ca 90 ord).
+2. Ny delningsrad: "Skicka till den som alltid har ett husmorstips."
+3. Lättare bildkrav i ordlistan.
+4. *Varför just detta* rättat, nya bilder begärs för tidningspapper och bikarbonat.
+5. Köttbullarna sparas till sin rad, ansikte i hooken, OpenArt-prompt tillagd.
+
+## Creative Director – manus runda 1 (2026-12-28)
+**Beslut:** revision, till: manusforfattare
+**Betyg:** belöning 7 · förväntan 6 · hook 7 · delbarhet 6 → **6/10**
+
+**Håller, ändra inte:** formatet, måttstocken "hur smidiga de är" i andra meningen (den håller oss inom förbuden), att vi inte betygsätter oss själva, den stigande ordningen, Evelina. Inga brott mot förbuden. 86 ord är rätt längd.
+
+**Feedback:**
+1. **Krav.** 18,9–31,7 s, "Nu är det din tur" till slutet – tittaren lovas två gånger att få sätta betyget, men rösten frågar aldrig efter det. Demon går rakt över i svärmor, skicka och beställ, så fråga 2 får inget avslut och kommentarsmotorn, idéns största styrka, finns bara i inläggstexten (regel 11 och 12, mallen steg 2 och 4). Låt rösten be om siffran efter svärmor-raden, med det tomma betyget "_ av 10" i bild. Riktning: "Vad ger du, noll till tio?"
+2. **Krav.** 27,5–30,3 s, "Skicka till den som har skor i frysen" – de flesta känner ingen sådan, och raden saknar skäl (regel 10; samma svaghet i 040 och 045). Peka ut någon alla känner: den som alltid har ett husmorstips. Riktning: "Skicka till den som alltid har ett husmorstips." Frysen kan ligga kvar i bilden så att slutet ändå knyter ihop med hooken. Uppdatera även mallen steg 4 och delningsraden i *Förslag till banken*. Håll hela manuset på högst ca 90 ord efter punkt 1 och 2.
+3. **Krav.** Ordlistan, "Skorna ska vara samma typ och färg i huskurerna, demon och i hallen" – för hårt. Vi har bikarbonat- och tidningspapperbilder i biblioteket med olika skor, och listan handlar om huskurerna, inte om ett visst par (§4, *Det bästa som finns*). Gör det till måste bara mellan demon och svärmor-scenen, och till gärna i huskurerna. Flytta också "alla fyra huskurerna runt ett par skor" (2,9–5,0 s) till gärna; måste räcker med några av dem i snabba klipp.
+4. **Krav.** *Varför just detta* – "017 är fem tips och 024 är lök med text" stämmer inte helt. 017 har tidningspapper och bikarbonat, och 024 har lök, bikarbonat och tidningspapper och finns med röst (Elin). Två av fyra huskurer är alltså redan visade. Det är OK, eftersom betygen, frysen och solen är nya, men skriv det rätt och be om andra bilder än de gamla för de två, till exempel att skaka ur pulvret och den tomma tidningskorgen.
+5. **Gärna.** 0–2,9 s mot 6,8–7,9 s – köttbullarna är listans bästa skämt, men syns de redan i hooken är det förbrukat när rösten säger det. Visa bara skorna i frysen i hooken och spara köttbullarna till 6,8 s. Ta samtidigt in ansiktet som hittar skorna inom 3 s (§4). Ändra då även raden *Enklast för hooken*.
+
+**Material:** jag hittade inget klipp med skor i frysen i biblioteket (bara jeans i frysen). Hela hooken hänger på det, så Avraz behöver filma det eller göra det i OpenArt. Lägg en färdig OpenArt-prompt bredvid filmförslaget (gärna).
+
+## Creative Director – manus runda 2 (2026-12-28)
+**Beslut:** godkänt för Avraz
+**Betyg:** belöning 7 · förväntan 7 · hook 7 · delbarhet 7 → **7/10**
+
+Alla fyra kraven och gärna-punkten är införda, och inga brott mot förbuden. "Vad ger du den?" är bra: kortare än mitt förslag och skalan syns i bild. Rutan "_ av 10" måste därför ligga i bild under hela frågan.
+
+**Till produktionen:** betyget förutsätter en riktig bild av skor i frysen. Bygg inte hooken med jeans i frysen, det säger emot rösten.

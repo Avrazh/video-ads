@@ -12,7 +12,7 @@ Senast uppdaterad 2026-12-28.
   - Schemalagt: 031 v2 mån 28 dec 12.00 (hooktest, Avraz 2026-12-28) · 036 mån 28 dec 20.30 · 039 tis 29 dec 12.00 · 035 ons 30 dec 20.30 · 037 tors 31 dec 11.00.
   - Näst på tur när platser blir lediga: 038 v3, 040 v3 (AI-märks) och 042 v2, alla i `Redo att publicera`. 28 dec var alla 10 platser fulla.
 - **Utkast i UTKAST som väntar på Avraz:** 041 v2 (1k21Thql500QwNtYI1ndolOdWXI9gN-rq), 045 v2.
-- **Manus som väntar på Avraz:** 043, 044 (godkända av CD där det står i README:n; 043 behöver pris och sko till hooken, högst fem hashtags; 044 spelar Avraz in replikerna till). I `Manus` låg 26 dec åtta obyggda, inget godkänt, bl.a. `2026-12-24_RESET-NIGHT_Hotell-i-kvall_v2.pdf`.
+- **Manus som väntar på Avraz:** 046 (godkänt av CD; behöver en bild av skor i frysen till hooken) · 043, 044 (godkända av CD där det står i README:n; 043 behöver pris och sko till hooken, högst fem hashtags; 044 spelar Avraz in replikerna till). I `Manus` låg 26 dec åtta obyggda, inget godkänt, bl.a. `2026-12-24_RESET-NIGHT_Hotell-i-kvall_v2.pdf`.
 - **Daglig uppgift** `trig_012y5c3xHS4RDFNx3AxmmaNS` (varje dag kl. 08.00; söndagar även CD:s veckogenomgång och städning). `produktion` kör alltid Sonnet 5.6; `manusforfattare` och `creative-director` ärver modellen (Avraz, 2026-12-22). Den dagliga uppgiften slår ihop sin PR; bara CD ändrar `regler.md` och `bank.md`, ingen ändrar `CLAUDE.md`, `.claude/` eller `tools/`.
 - **Klippbanken** (Avraz, 2026-12-25): 46 klipp WEAR och MOVE i Drive `Spray in action/2026-12-25 – …`, `grep 20261225 assets/KATALOG.md`. Prioritera dem. `tools/materialsok.py` ser dem först när de importerats.
 - **Förslag från produktionen:** (1) be om AI-klipp i riktig 1080p, Real-ESRGAN förvanskar etiketter och ansikten; (2) kör `md5sum` mot `assets/video/footage/` före import från Drive; (3) låt texterna i `make.py` starta en halv bildruta tidigare (`half()` i 036 v3).
@@ -76,6 +76,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 043 | 2026-12-25 | Move | Hall of Fumes – tävlingen om de mest illaluktande sneakersen sedan 1975, sedan "den svåraste tävlingen är i hallen hos någon annan" (Avraz idé) | "I USA har stinkande skor vunnit pris." | manus | – | – |
 | 044 | 2026-12-26 | Move | Hans skor – dottern ringer pappa i gråt, hon tror hon måste lämna Johan, det är hans skor; bara en samtalsskärm (Avraz idé och dialog) | "Pappa…" / "Jag tror jag måste lämna Johan." | manus | – | – |
 | 045 | 2026-12-26 | Wear + Move | Detaljen som inte syns – outfitens osynliga detalj, produktduo med grundaren (Avraz manus V1, PDF `2026-12-25_RESET-WEAR-MOVE_Detaljen-som-inte-syns_v1.pdf`); CD video runda 1: revision till produktion (5/10); v2 byggd efter revisionen, i UTKAST `wear-move_detaljen-som-inte-syns.mp4` | "Vad syns aldrig i en outfitvideo?" | utkast (v2) | – | – |
+| 046 | 2026-12-28 | Move | Huskurer från 0 till 10 – frysen, tidningspapper, bikarbonat och solen får betyg för hur smidiga de är, tittaren betygsätter Move (idé ur `results/trender/2026-12-28.md`) | "Huskurer mot luktande skor, från noll till tio." | manus | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |
@@ -116,7 +117,7 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 |---|---|---|
 | Manuset kräver material som inte finns (samma man i flera scener, ålder, plagg, hela inledningen i rymden, samma soffa i alla scener) | 036, 039, 040, 041, 042 | delvis åtgärdat med *måste/gärna* (§4). **Ingen regel (Avraz, 2026-12-24):** manusförfattaren får tills vidare skriva oberoende av material |
 | Röstens första ljud klipps bort när första röstbiten börjar för sent; syns bara med tal-till-text på den färdiga videon | 041 | 1 av 3 |
-| Delningsraden ger lite skäl att skicka (går inte att förstå direkt, eller pekar inte ut någon) | 040, 045 | 2 av 3 |
+| Delningsraden ger lite skäl att skicka (går inte att förstå direkt, eller pekar inte ut någon) | 040, 045, 046 (rättad i manuset) | 3 av 3 |
 | Omslag i Buffer: Avraz valde människor och resultat i stället för hookrutan (036, 032). Ett val, inget bevis och ingen regel (Avraz, 2026-12-22) – vilket omslag som är bäst vet vi inte. Ändra inte omslag Avraz har valt | 032, 036 | blir regel bara om resultat visar det |
 | Avraz ratar AI-bilder som syns vara AI (person som pratar till kameran utan att höras, plagg som åker på som av sig självt) och scener som ser billiga ut (spray mot plagg i badrum) | 037 | 1 av 3 (Avraz feedback 2026-12-23) |
 | Löftet om lösningen kommer först efter 5 s (regel 3), här ca 7 s | 038 | 1 av 3 |
