@@ -38,6 +38,8 @@ Förbuden i `CLAUDE.md` gäller alltid, oavsett typ.
 - **Belöning – aha-ögonblick som får dem att tänka om kring tvätt:** överraskning ("Vänta, tvättar jag kläder i onödan?") · upptäckt ("Jag visste inte att en sådan produkt fanns") · lättnad ("Äntligen en lösning för kläder som inte är smutsiga men inte doftar fräscht") · tillfredsställelse (vardagsproblem löst på sekunder) · bekräftelse ("Jag är inte ensam om att använda kläder mer än en gång!").
 - **Förväntan – en motsägelse, ett problem eller en obesvarad fråga:** motsägelsen ("Jag har slutat tvätta de flesta av mina kläder." → *Äckligt. Varför?*) · experimentet ("Jag hade samma hoodie i 3 dagar utan att tvätta den." → *Den kan inte lukta gott.*) · den oväntade lösningen ("En sak jag önskar att jag upptäckt innan 30." → *Vad?*) · det igenkännbara problemet ("Du vet stolen i sovrummet där kläderna hamnar som inte är rena men inte smutsiga?").
 - **Hook – visuellt överraskande eller provocerande:** favoriten är någon vid tvättmaskinen med en t-shirt som luktar, tittar in i kameran: **"Varför tvättar jag ens den här?"**
+- **Hooken har tre delar – planera var för sig:** *bild* (vad som händer), *röst* (första meningen) och *text* (rösten ordagrant, `CLAUDE.md`). Bilden ska tillföra något som rösten inte säger, inte bara illustrera orden.
+- **Ny hook, ny övergång:** testas en ny hook ska meningarna direkt efter (ca 3–15 s) bygga vidare på just den. Passar de inte skrivs de om och räknas då som en del av hooken i testet (§4, *Testa en sak i taget*).
 - **Delbarhet – folk delar det som knyter an till relationer och identitet, inte det som är informativt:** igenkänning ("Det där är ju du!" → skickas till sambon) · kontrovers ("Att tvätta kläderna efter en användning är löjligt." → delas för att debattera) · upptäckt ("Du behöver den här!" → till den som tränar, reser eller hatar tvätt) · humor ("Det här är så vi!" – paret som bråkar om hoodien).
 - **Förtroende och CTA:** lukt syns inte – beviset är en reaktion, ett blindtest, grundaren i bild eller garantin. Slutbild med resetlabs.se, "Länk i bion 👆", kod/knapp i annonser.
 
@@ -140,3 +142,12 @@ Titta igenom hela videon bild för bild (kontaktark + tider) och betygsätt:
 | **Delbarhet** | Vad får dem att skicka den vidare – finns en utlösare? | x/10 |
 
 Varje betyg med ett konkret **varför** (tider i sekunder). Avsluta med **Viralitetspotential: x/10** (helhetsbedömning, inte medelvärde) och de 3–5 viktigaste förbättringarna. Notera separat förtroende och CTA. Hitta kärnproblemet först. Var ärlig.
+
+**Felsökning när resultatet är svagt** – hitta delen som brister och ändra bara den (§4, *Testa en sak i taget*). Saknas siffran: gissa inte.
+
+| Var tappar vi folk? | Siffra | Trolig orsak | Gör så här |
+|---|---|---|---|
+| De stannar inte | Hook rate (3 s) | Öppningsbilden | Byt första bilden, behåll resten |
+| De stannar men lämnar snart | Tittartid | Sekund 3–15, inte hooken | Skriv om övergången efter hooken |
+| De tittar men klickar inte | CTR | Oklart löfte eller erbjudande | Gör löftet, beviset eller CTA tydligare |
+| De klickar men köper inte | Köp per klick | Sidan fortsätter inte det videon lovade | Se över landningssidan – döm inte ut videon (§1) |
