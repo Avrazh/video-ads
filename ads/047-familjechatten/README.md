@@ -1,6 +1,6 @@
 # 047 – Familjechatten (MOVE, viral)
 
-**Status:** utkast (v2), väntar på Avraz.
+**Status:** v2 schemalagd tis 5 jan 2027 20.30, Instagram (Buffer 6b32ca0a308dc3a0c6453e82) och TikTok (6b32ca0cbea3262700042ad2), AI-märkt.
 **Koncept:** påhittad familjechatt. Barnet hittar sina skor i frysen, pappa har "sett ett tips på nätet", mamma tipsar om Reset Move och pappa oroar sig mest för köttbullarna.
 **Källa:** ChatGPT:s video `move_familjechatten_v1.mp4` (Drive 138Icj6E5SMWrHdC9BsPBMfeU3ouKb7ix, 34 s, UTKAST). Avraz bad om en ombyggd version 2026-12-28. Replikerna är ordagrant desamma.
 
