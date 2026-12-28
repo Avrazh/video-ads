@@ -2,7 +2,21 @@
 
 **Status:** utkast (v3), 2026-12-25; se *V3* nedan. Drive UTKAST: `wear_den-ska-i-tvatten_v3.mp4` (19Q0PRulglUiE6eUzsXHfdShMplmPrnr8). V2 (godkänd av Creative Director, 6/10): `wear_den-ska-i-tvatten.mp4` (10UF9z73Y7rTEmqwy0IC5rbjA6USCXiXf). Avsnittet *V1* längre ned är det gamla manuset och byggs inte.
 
-# V3 (gäller) – ny jeansdemo (Avraz, 2026-12-25)
+# V4 – Instagram-test med rabattkod (Avraz, 2026-12-28)
+
+**Video:** `v4/reset-038-v4.mp4` (inte i git), 1080×1920, 22,2 s, −15 LUFS. Drive UTKAST: `wear_den-ska-i-tvatten_v4-INSTAGRAM-rabattkod.mp4` (1GHlbKbPRbW2sffGz1K7WXcysuqz-AsJK). Bygg om: `python3 ads/038-den-ska-i-tvatten/v4/make.py && tools/hyperframes/render.sh ads/038-den-ska-i-tvatten/v4`.
+
+**Bara Instagram. TikTok använder v3.** Test: ger "Kommentera RESET, få 10 % rabatt" fler kommentarer och mätbara köp?
+- **Skylt genom hela videon** (Avraz: tydlig och stor, hela tiden, eftersom många hoppar av tidigt): "Kommentera RESET / få 10 % rabatt". Pulserar när rösten säger det. Skylten är ett medvetet undantag från "texten följer rösten".
+- **Nytt slut i rösten:** "Kommentera Reset, så får du tio procent rabatt." i stället för "Skicka till den du bråkar med. Beställ Reset Wear idag." Evelina, `eleven_v4`, speed 1,2, tagning 1 av 2; `turbo` hör hela videon rätt. Resten är v2:s inspelning.
+- **Slutbild:** erbjudandet, "på valfri produkt · resetlabs.se" och garantin. Paketraden är borttagen, så att det bara finns ett erbjudande.
+- Texterna i jeansdemon ligger under skylten, "deodorant för kläderna." under flaskan. Bilderna är som i v3.
+- Ingen CD-granskning (Avraz bad om versionen i chatten).
+
+**Innan den läggs ut:** koden ska finnas i butiken (förslag `RESET10`, 10 % på allt, bara för den här videon) och ha ett slutdatum som står i inläggstexten.
+**Mät efter en vecka:** kommentarer, skickade koder, köp med koden, tittartid mot v3 på TikTok och andra Wear-videor på Instagram.
+
+# V3 (gäller för TikTok) – ny jeansdemo (Avraz, 2026-12-25)
 
 **Video:** `v3/reset-038-v3.mp4` (inte i git), 1080×1920, 21,7 s, −14,7 LUFS. Drive UTKAST: `wear_den-ska-i-tvatten_v3.mp4` (19Q0PRulglUiE6eUzsXHfdShMplmPrnr8). Ingen ny CD-granskning (Avraz bad om v3 i chatten). Bygg om: `python3 ads/038-den-ska-i-tvatten/v3/make.py && tools/hyperframes/render.sh ads/038-den-ska-i-tvatten/v3`.
 
