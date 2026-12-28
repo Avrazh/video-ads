@@ -5,7 +5,7 @@
 **Målgrupp:** alla med skor som luktar i hallen, och de som har fått ett välmenande husmorstips. Humorn ska fungera även för 45+.
 **Vinkel:** Huskur-myten, som en rangordning. Betyget gäller hur **smidiga** huskurerna är, aldrig om de fungerar.
 **Typ:** viral
-**Status:** manus – godkänt av Creative Director (runda 2, 2026-12-28), väntar på Avraz. Ingen röst genererad.
+**Status:** utkast (v2), 2026-12-28, efter Creative Directors video runda 1 (7/10). I `UTKAST – dagliga Wear` som `move_huskurer-fran-0-till-10.mp4` (Drive 1DS4eQ6ZdpMXIdgowFtB0YJvDzKJ35bph). Manus-PDF: `2026-12-28_RESET-MOVE_Huskurer-från-0-till-10_v1.pdf` (Drive 1-tOAWx5VnLHFfkpJtSYqwGmUTWiW0Hcy), godkänt av Avraz 2026-12-28.
 
 ## Koncept
 Fyra kända huskurer får betyg i stigande ordning, med ett torrt skämt var: frysen, tidningspapper, bikarbonat och solen. Den femte, Reset Move, får inget betyg av oss: den sätter tittaren. Det är mer trovärdigt än att ge sig själv en tia, och ger folk något att skriva i kommentarerna.
@@ -71,11 +71,51 @@ Tiderna är uppskattade från ordantalet och ersätts med röstens riktiga. Text
 | 31,7–33,2 | Beställ Reset Move idag. | Slutbild med Move-flaskan, läsbar etikett | – | Beställ Reset Move idag. + logga, "Tar bort dålig lukt och fräschar upp.", "Spara upp till 45 % med paket", "Beställ på resetlabs.se", "60 dagars pengarna-tillbaka-garanti" |
 
 ## Material som behövs
-Skorna i frysen (hooken) finns inte i biblioteket enligt Creative Directors sökning. **Enklast:** Avraz filmar 10 sekunder hemma, stående: frysen öppnas, sneakers ligger där, ett ansikte reagerar. En tagning till med köttbullar bredvid. Annars OpenArt:
+**Levererat av Avraz 2026-12-28** (granskat, importerat, i Drive `02 Huskurer och myter`):
+
+| Scen | Klipp | Anteckning |
+|---|---|---|
+| Hook 0–2,9 s | `ai-huskur-kvinna-hittar-sneakers-i-frysen.mp4`, sekund ca 1,7–4,6 | Hon lutar sig fram och höjer ögonbrynen vid ca 3,5 s. Börja inte på 0 s, de första 1,5 sekunderna är nästan stilla |
+| Frysen + "2 av 10" | `ai-huskur-sneakers-bredvid-kottbullar.jpg` | Samma skor och tröja som i hooken. Lätt inzoomning |
+| Reserv | `ai-huskur-sneakers-bredvid-kottbullar-2.jpg` | Köttbullarna syns bäst, men skorna är smutsigare |
+| "Skicka till…" | samma video, sekund ca 6–9 | Annat ögonblick än i hooken |
+
+Text får inte täcka ansiktet (ca 20–45 % av höjden) eller skorna (ca 60–85 %).
+
+**Ursprunglig beställning:** Skorna i frysen (hooken) finns inte i biblioteket enligt Creative Directors sökning. **Enklast:** Avraz filmar 10 sekunder hemma, stående: frysen öppnas, sneakers ligger där, ett ansikte reagerar. En tagning till med köttbullar bredvid. Annars OpenArt:
 ```
 Vertical 9:16 photorealistic video. View from inside a home freezer as a person opens the door and discovers a pair of worn white sneakers lying between frosty bags of green peas. The person stops and stares, puzzled, face clearly visible. One continuous action, cold light, calm camera, no readable text, no logos.
 ```
 Variant för "bredvid köttbullarna": byt ut ärtorna mot `a clear bag of frozen meatballs`. AI-klipp märks vid publicering. Hooken får inte byggas med jeans i frysen.
+
+## Video v1
+**Fil:** `v1/reset-046-v1.mp4` (inte i git), 1080×1920, 30 fps, 37,5 s, −15 LUFS. Bygg om: `python3 ads/046-huskurer-0-till-10/v1/make.py && tools/hyperframes/render.sh ads/046-huskurer-0-till-10/v1`.
+**Rösten:** Evelina, `eleven_v4`, speed 1,2, 2 tagningar, tagning 1 vald (tagning 2 hördes som "hos värmor"). `turbo` hör hela manuset, men skriver "Huskuror" för "Huskurer". Pauserna kortade, ingen uppsnabbning. 37,5 s i stället för beräknade 35 s: betygen behöver luft för att hinna läsas.
+
+| Tid (s) | Röst = text i bild | Klipp (sekund i källan) | Nivå |
+|---|---|---|---|
+| 0,0–3,5 | Huskurer mot luktande skor, från 0 till 10. | `ai-huskur-kvinna-hittar-sneakers-i-frysen` 1,7 | 1 |
+| 3,5–4,5 | Betyget gäller | `stock-sneakers-vadras-i-graset` 5,0 | 1 |
+| 4,5–5,6 | hur smidiga de är, | `ai-bikarbonat-halls-i-sko` 0,9 | 1 |
+| 5,6–7,5 | och den sista betygsätter du. | `stock-mormor-glasogon-tittar-ner`: domaren. Poängraden med fem tomma rutor kommer in, den sista är markerad | 2 |
+| 7,5–8,3 | Frysen, | `ai-huskur-sneakers-bredvid-kottbullar.jpg` | 1 |
+| 8,3–10,7 | bredvid köttbullarna. 2 av 10. | `ai-huskur-sneakers-bredvid-kottbullar-2.jpg`, sedan närmare | 1 |
+| 10,7–14,0 | Tidningspapper, om du hittar en tidning. 4 av 10. | `ai-move-tidningspapper-i-loparskor.jpg` · `stock-tidning-bladdras-upp` 1,3 · samma stillbild närmare | 1 |
+| 14,0–17,8 | Bikarbonat, men du ska få ut det också. 5 av 10. | `ai-bikarbonat-halls-i-sko` 3,0 · 5,1 · 8,7 (högen) | 2 |
+| 17,8–19,3 | Solen är gratis, | `stock-sneakers-vadras-i-graset` 12,0, närmare | 1 |
+| 19,3–21,7 | men vi bor i Sverige. 7 av 10. | `stock-hand-glider-ner-regnig-ruta` 2,6 | 2 |
+| 21,7–23,0 | Nu är det din tur. | `stock-kvinna-tanker-rosa-bakgrund` 0,6 + "_ av 10" | 2 |
+| 23,0–25,3 | Reset Move tar bort dålig lukt, | `avraz-move-sprayar-skor-i-hallen` 26,7 (etiketten) | 1 |
+| 25,3–27,2 | och fräschar upp. Spraya, | `avraz-move-grundaren-sprayar-vit-sneaker` 7,2 · 1,6 | 1 |
+| 27,2–27,8 | låt torka, | `avraz-move-sprayar-skor-i-hallen` 0,3 (samma vita skor) | 1 |
+| 27,8–29,0 | och ta av dig skorna | `stock-tar-av-vita-sneakers` 0,6 (Pexels baklänges, annat par vita skor) | 2 |
+| 29,0–31,0 | hos svärmor. Vad ger du den? | `stock-mormor-ler-mot-kameran` + "_ av 10" | 1 |
+| 31,0–33,9 | Skicka till den som alltid har ett husmorstips. | hookklippet 6,2, närmare | 1 |
+| 33,9–37,5 | Beställ Reset Move idag. | `ai-move-rosa-staende.jpg`, slutbild | 1 |
+
+**Tillägg mot manuset:** poängraden (2 · 4 · 5 · 7 · ?) överst genom listan, i stället för en fast rubrik. Den visar att den sista platsen är tom.
+**Bättre material vore:** pulver som skakas ur en sko, en tom tidningskorg och samma vita skor hos svärmor. Tidningspapper och bikarbonat är samma källor som i 017/024.
+**AI-märks vid publicering** (frysen, tidningspapper, bikarbonat, slutbilden).
 
 ## Kontroll mot förbuden
 - Inget påstående om att huskurerna inte fungerar. Betyget gäller smidighet och det sägs i andra meningen.
@@ -133,3 +173,33 @@ Reset Move tar bort dålig lukt och fräschar upp. Länk i bion 👆
 Alla fyra kraven och gärna-punkten är införda, och inga brott mot förbuden. "Vad ger du den?" är bra: kortare än mitt förslag och skalan syns i bild. Rutan "_ av 10" måste därför ligga i bild under hela frågan.
 
 **Till produktionen:** betyget förutsätter en riktig bild av skor i frysen. Bygg inte hooken med jeans i frysen, det säger emot rösten.
+
+## Creative Director – video runda 1 (2026-12-28)
+**Beslut:** revision, till: produktion (`v2/`, levereras utan ny granskning)
+**Betyg:** belöning 7 · förväntan 7 · hook 7 · delbarhet 7 → **7/10**
+
+**Varför:**
+- **Belöning 7:** betygen slås in tydligt och poängraden gör listan lätt att följa. Bikarbonatskämtet (ca 15–17 s) faller, bilden visar motsatsen till orden.
+- **Förväntan 7:** den tomma sista rutan syns från 5,6 s och håller frågan öppen till 29–31 s, där "Vad ger du den?" får sitt tomma betyg.
+- **Hook 7:** skor i frysen och ett ansikte från första rutan, men samma tagning i 3,5 s och minen kommer sent.
+- **Delbarhet 7:** domaren med glasögonen och "husmorstips" pekar ut någon alla känner.
+- **Förtroende och CTA:** äkta demo med grundaren, etiketten läsbar 23,0–25,3 s. Slutbilden behöver rättas.
+
+**Håller, ändra inte:** röst och tempo, poängraden, svärmor som domare i början och slutet, regnrutan på "Sverige", demon. Inga brott mot förbuden, ingen flaska före 23,0 s, texten är ordagrann, tal-till-text hör hela manuset, −15,0 LUFS. Alla 22 synliga klippövergångar är kontrollerade: inga svarta rutor eller kvarglömda texter.
+
+**Feedback:**
+1. **Krav.** Ca 15,0–17,0 s, "men du ska få ut det också." – bilden visar pulver som hälls **i** skon, alltså motsatsen till det rösten säger (§4, ingen bild säger emot rösten). Biblioteket har inget klipp där skon töms. Gör så här: spela samma avsnitt **baklänges** (`ai-bikarbonat-halls-i-sko.mp4`, sekund ca 5,1–7,1, ffmpeg `reverse`), så att pulvret far upp ur skon och tillbaka i paketet. Det visar "få ut" och är roligt. Behåll framlänges på "Bikarbonat," och högen på "5 av 10.". Kontrollera i kontaktark att riktningen syns.
+2. **Krav.** 33,9–37,5 s, slutbilden – "Beställ Reset Move idag." ligger över flaskans topp, och den mörka rutan täcker flaskans nederdel (§4, text får inte täcka produkten; flaskan såg beskuren ut även i 039 och 040). Hela flaskan ska synas mellan texterna. Riktning: packshot ca 480 px bred i stället för 600, så att korken börjar vid y ca 360 och botten slutar vid ca 1055, och den mörka rutan från y ca 1070 (slutar då vid ca 75 %). Behåll textstorlekarna.
+3. **Gärna.** 31,0–33,9 s, "Skicka till den…" – textrutan ligger över hennes hår och når pannkanten när bilden zoomar in. Lägg texten på tröjan, mellan hakan och skorna (y ca 1010–1230), eller använd hela bilden utan beskärning.
+4. **Gärna.** 0,0–3,5 s, hooken – hon tittar ner nästan stilla den första sekunden och höjer ögonbrynen först vid ca 1,8 s. Börja ca 0,6 s senare i källan (2,3 s) så att minen kommer tidigare, om klippet räcker utan att krocka med slutets avsnitt (6,2 s).
+5. **Gärna.** Ca 11,7–13,2 s, "om du hittar en tidning." – klippet är mest rörelseoskärpa och beskuret så hårt att man knappt ser att det är en tidning. Använd en vidare beskärning och den skarpaste sekunden.
+
+**Nytt material:** krävs inte. Bäst vore ett eget klipp där en sko bankas ur så att pulvret dammar.
+
+## Video v2 – avbockning av video runda 1
+Bygg om: `python3 ads/046-huskurer-0-till-10/v2/make.py && tools/hyperframes/render.sh ads/046-huskurer-0-till-10/v2`. Rösten är samma som i v1. 37,5 s, −15 LUFS.
+1. ✔ (krav) "men du ska få ut det också": samma avsnitt baklänges, pulvret far upp ur skon.
+2. ✔ (krav) Slutbilden: hela flaskan syns mellan texterna.
+3. ✔ (gärna) "Skicka till…" ligger på tröjan i stället för håret.
+4. ✔ (gärna) Hooken börjar 0,6 s senare i källan (2,3), minen kommer tidigare.
+5. ✔ (gärna) Tidningen: skarpare sekund (2,5) och tätare beskärning.
