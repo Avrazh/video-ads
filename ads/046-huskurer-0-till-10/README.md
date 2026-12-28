@@ -5,7 +5,7 @@
 **Målgrupp:** alla med skor som luktar i hallen, och de som har fått ett välmenande husmorstips. Humorn ska fungera även för 45+.
 **Vinkel:** Huskur-myten, som en rangordning. Betyget gäller hur **smidiga** huskurerna är, aldrig om de fungerar.
 **Typ:** viral
-**Status:** v1 byggd 2026-12-28, granskas. Manus-PDF: `2026-12-28_RESET-MOVE_Huskurer-från-0-till-10_v1.pdf` (Drive 1-tOAWx5VnLHFfkpJtSYqwGmUTWiW0Hcy), godkänt av Avraz 2026-12-28.
+**Status:** utkast (v2), 2026-12-28, efter Creative Directors video runda 1 (7/10). I `UTKAST – dagliga Wear` som `move_huskurer-fran-0-till-10.mp4` (Drive 1DS4eQ6ZdpMXIdgowFtB0YJvDzKJ35bph). Manus-PDF: `2026-12-28_RESET-MOVE_Huskurer-från-0-till-10_v1.pdf` (Drive 1-tOAWx5VnLHFfkpJtSYqwGmUTWiW0Hcy), godkänt av Avraz 2026-12-28.
 
 ## Koncept
 Fyra kända huskurer får betyg i stigande ordning, med ett torrt skämt var: frysen, tidningspapper, bikarbonat och solen. Den femte, Reset Move, får inget betyg av oss: den sätter tittaren. Det är mer trovärdigt än att ge sig själv en tia, och ger folk något att skriva i kommentarerna.
@@ -195,3 +195,11 @@ Alla fyra kraven och gärna-punkten är införda, och inga brott mot förbuden. 
 5. **Gärna.** Ca 11,7–13,2 s, "om du hittar en tidning." – klippet är mest rörelseoskärpa och beskuret så hårt att man knappt ser att det är en tidning. Använd en vidare beskärning och den skarpaste sekunden.
 
 **Nytt material:** krävs inte. Bäst vore ett eget klipp där en sko bankas ur så att pulvret dammar.
+
+## Video v2 – avbockning av video runda 1
+Bygg om: `python3 ads/046-huskurer-0-till-10/v2/make.py && tools/hyperframes/render.sh ads/046-huskurer-0-till-10/v2`. Rösten är samma som i v1. 37,5 s, −15 LUFS.
+1. ✔ (krav) "men du ska få ut det också": samma avsnitt baklänges, pulvret far upp ur skon.
+2. ✔ (krav) Slutbilden: hela flaskan syns mellan texterna.
+3. ✔ (gärna) "Skicka till…" ligger på tröjan i stället för håret.
+4. ✔ (gärna) Hooken börjar 0,6 s senare i källan (2,3), minen kommer tidigare.
+5. ✔ (gärna) Tidningen: skarpare sekund (2,5) och tätare beskärning.
