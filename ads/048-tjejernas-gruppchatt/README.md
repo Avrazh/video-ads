@@ -1,6 +1,6 @@
 # 048 – Tjejernas gruppchatt (HOME, viral)
 
-**Status:** utkast (v1), väntar på Avraz.
+**Status:** v1 schemalagd tis 12 jan 2027 20.30, Instagram (Buffer 6b32cc2b26472f34b8834e92) och TikTok (6b32cc2e26472f34b8834ea6), AI-märkt.
 **Koncept:** påhittad gruppchatt. Dejten kommer om 20 minuter och soffan luktar hund. Väninnorna skämtar, och Lina lånar ut sin flaska Reset Home.
 **Källa:** ChatGPT:s video `home_tjejernas-gruppchatt_v1.mp4` (Drive 17yyBrM2dcXB942_ESmXM0y85WF64qbNJ, 34,5 s, UTKAST). Avraz bad 2026-12-28 om WhatsApp-utseende, samma konversation och att felet rättas: hon ska kunna hämta flaskan, en beställning hinner inte fram på 20 minuter.
 
