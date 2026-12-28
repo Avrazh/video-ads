@@ -1,7 +1,7 @@
 # RESET – logg: annonsregister, resultat och lärdomar
 
 Det gemensamma minnet mellan sessioner. Läs **Pågående** och **Annonsregistret** i början av varje session. Uppdatera när något blir klart, levereras eller testas.
-Senast uppdaterad 2026-12-27.
+Senast uppdaterad 2026-12-28.
 
 ## Pågående och öppna uppgifter
 - **Klippregister (Avraz, 2026-12-27):** fasta fält i `assets/KATALOG.md`, sökbart med `tools/materialsok.py`. Alla mappar under `Annons material` utom Röster är inlagda. Kvar: ett steg i den dagliga uppgiften som skriver rader för nytt material (rutinens instruktion kan bara Avraz ändra).
@@ -9,10 +9,10 @@ Senast uppdaterad 2026-12-27.
   - Nya regler i `regler.md`: ingen bild mot rösten, ny bild ska vara ny (§4), produktdelen kräver också en ny anledning att stanna (regel 11), `turbo` vid tveksamt ord (§6). Banken: 041 och 045 förda in, ny hook och nytt format.
   - Städat: klara punkter om 036–040, 042, 045 och agenternas tillblivelse är borttagna ur Pågående (registret och annonsernas README har dem).
 - **Buffer** (godkänd ordning av Avraz 2026-12-24: en om dagen, lägg in så fort en plats blir ledig; 10 platser, var video tar två). Instagram `6b2ae71901be4a856cb995b6` (reel, `shouldShareToFeed`), TikTok `6b2ae76c01be4a856cb9a0e9` (`isBrandOrganic`); `customScheduled`, `automatic`. Kolla `list_posts` först så inget läggs dubbelt.
-  - Schemalagt: 032 sön 27 dec 15.00 · 031 v2 mån 28 dec 12.00 (hooktest, Avraz 2026-12-28) · 036 mån 28 dec 20.30 · 039 tis 29 dec 12.00 · 035 ons 30 dec 20.30 · 037 tors 31 dec 11.00.
-  - Näst på tur när platser blir lediga: 038 v3 och 040 v3 (AI-märks), båda i `Redo att publicera`.
-- **Utkast i UTKAST som väntar på Avraz:** 042 v2 (1Lp8CQ16KkACpV_0CH0W9f1aF4JGY9226), 045 v2.
-- **Manus som väntar på Avraz:** 041, 043, 044 (godkända av CD där det står i README:n; 043 behöver pris och sko till hooken, högst fem hashtags; 044 spelar Avraz in replikerna till). I `Manus` låg 26 dec åtta obyggda, inget godkänt, bl.a. `2026-12-24_RESET-NIGHT_Hotell-i-kvall_v2.pdf`.
+  - Schemalagt: 031 v2 mån 28 dec 12.00 (hooktest, Avraz 2026-12-28) · 036 mån 28 dec 20.30 · 039 tis 29 dec 12.00 · 035 ons 30 dec 20.30 · 037 tors 31 dec 11.00.
+  - Näst på tur när platser blir lediga: 038 v3, 040 v3 (AI-märks) och 042 v2, alla i `Redo att publicera`. 28 dec var alla 10 platser fulla.
+- **Utkast i UTKAST som väntar på Avraz:** 041 v2 (1k21Thql500QwNtYI1ndolOdWXI9gN-rq), 045 v2.
+- **Manus som väntar på Avraz:** 043, 044 (godkända av CD där det står i README:n; 043 behöver pris och sko till hooken, högst fem hashtags; 044 spelar Avraz in replikerna till). I `Manus` låg 26 dec åtta obyggda, inget godkänt, bl.a. `2026-12-24_RESET-NIGHT_Hotell-i-kvall_v2.pdf`.
 - **Daglig uppgift** `trig_012y5c3xHS4RDFNx3AxmmaNS` (varje dag kl. 08.00; söndagar även CD:s veckogenomgång och städning). `produktion` kör alltid Sonnet 5.6; `manusforfattare` och `creative-director` ärver modellen (Avraz, 2026-12-22). Den dagliga uppgiften slår ihop sin PR; bara CD ändrar `regler.md` och `bank.md`, ingen ändrar `CLAUDE.md`, `.claude/` eller `tools/`.
 - **Klippbanken** (Avraz, 2026-12-25): 46 klipp WEAR och MOVE i Drive `Spray in action/2026-12-25 – …`, `grep 20261225 assets/KATALOG.md`. Prioritera dem. `tools/materialsok.py` ser dem först när de importerats.
 - **Förslag från produktionen:** (1) be om AI-klipp i riktig 1080p, Real-ESRGAN förvanskar etiketter och ansikten; (2) kör `md5sum` mot `assets/video/footage/` före import från Drive; (3) låt texterna i `make.py` starta en halv bildruta tidigare (`half()` i 036 v3).
@@ -62,7 +62,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 029 | 2026-12-19 | Wear | Vinted – second hand-lukten (Trybe V01) | Drömfyndet luktar någon annans garderob | klar (v2) | ? | ? |
 | 030 | 2026-12-19 | Wear | Kunskapshook: loppis kommer från loppor | "Loppis kommer från ordet loppor. Men varför?" | klar (v3) | ? | ? |
 | 031 | 2026-12-20 | Wear | Mormors tre knep | "Mormor tvättade aldrig sin vinterkappa." | publicerad 23 dec (v1); v2 schemalagd 28 dec 12.00 (hooktest B, AI-märkt: ”Vad visste mormor om kläder som vi har glömt?”; jämför snittid med v1, ledtråd och inte bevis – v1 gick ut 23 dec) | Instagram, TikTok | organisk |
-| 032 | 2026-12-21 | Alla | Supercut av Trybe-kreatörer | v2: "Jag tänkte att jag skulle lura min sambo." | schemalagd 27 dec (v2) | Instagram, TikTok | organisk |
+| 032 | 2026-12-21 | Alla | Supercut av Trybe-kreatörer | v2: "Jag tänkte att jag skulle lura min sambo." | publicerad 27 dec (v2) | Instagram, TikTok | organisk |
 | 033 | 2026-12-21 | Move | Tyst montage för löpare | "Lukta aldrig på dina löparskor." | publicerad 26 dec (v3), v4 öppen | Instagram, TikTok | organisk |
 | 034 | 2026-12-21 | Wear | Julbordet i kavajen (daglig) | "Varför luktar kavajen julbord dagen efter?" | publicerad 25 dec (v1) | Instagram, TikTok | organisk |
 | 035 | 2026-12-22 | Wear | Erkännandet – vi sniffar alla på kläderna (daglig) | "Du sniffar på kläderna innan du tar på dig dem. Vi vet." | schemalagd 30 dec (v1) | Instagram, TikTok | organisk |
@@ -71,7 +71,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 038 | 2026-12-25 | Wear | Tvättbråket – dragkamp om byxorna, "är det smutsigt? tvätta" – annars jeansexemplet med Wear (Avraz manus V2, PDF `2026-12-24_RESET-WEAR_Den-ska-i-tvätten_v2.pdf`) | "Den ska i tvätten! Nej, den är ju helt fin." | utkast (v3) | – | – |
 | 039 | 2026-12-24 | Home | Gästen som stannade – gästerna går, matoset blir kvar i soffan (manus-PDF `2026-12-23_RESET-HOME_Gasten-som-stannade_v1.pdf`, ChatGPT) | "Alla gäster gick. En stannade kvar." | schemalagd 29 dec (v2) | Instagram, TikTok | organisk |
 | 040 | 2026-12-24 | Wear | Ingen tvättmaskin i rymden – kunskapshook, tröjan som slängs i rymden mot tröjan som hängs tillbaka (manusagenten; v1 byggd 2026-12-26 med Avraz AI-klipp; CD video runda 1: revision till produktion (6/10), v2 byggd 2026-12-26; AI-märks vid publicering) | "I rymden tvättar ingen sina kläder." | utkast (v3) | – | – |
-| 041 | 2026-12-25 | Wear | Kära mormor – brev till en levande mormor som sydde i knappen, varumärkesfilm (Avraz manus V3, PDF `2026-12-25_RESET-WEAR_Kara-mormor_v3.pdf`); inget material för scenen finns än | "Kära mormor, du märkte den före mig." | manus | – | – |
+| 041 | 2026-12-25 | Wear | Kära mormor – brev till en levande mormor som sydde i knappen, varumärkesfilm (Avraz manus V3, PDF `2026-12-25_RESET-WEAR_Kara-mormor_v3.pdf`); v1 byggd 2026-12-28 med Avraz klippförslag (Pexels), lös knapp som effekt, 42 s; CD video runda 1: revision till produktion (5/10) – bl.a. ”Kära” klippt till ”Ära”, text över mun, tre olika kappor; v2 byggd 2026-12-28 med alla punkter åtgärdade (42,7 s, levereras utan ny granskning), i UTKAST `wear_kara-mormor.mp4` (1k21Thql500QwNtYI1ndolOdWXI9gN-rq) | "Kära mormor, du märkte den före mig." | utkast (v2) | – | – |
 | 042 | 2026-12-25 | Wear | Kläder som överlevde civilisationer – Ötzis rock (5 300 år) mot favorittröjan som tappade formen (Avraz idé; v1 byggd 2026-12-27 med Avraz Ötzi-bilder; CD video runda 1: revision till produktion (5/10); v2 byggd 2026-12-27, alla punkter åtgärdade) | "Den här rocken är 5 300 år gammal." | utkast (v2) | – | – |
 | 043 | 2026-12-25 | Move | Hall of Fumes – tävlingen om de mest illaluktande sneakersen sedan 1975, sedan "den svåraste tävlingen är i hallen hos någon annan" (Avraz idé) | "I USA har stinkande skor vunnit pris." | manus | – | – |
 | 044 | 2026-12-26 | Move | Hans skor – dottern ringer pappa i gråt, hon tror hon måste lämna Johan, det är hans skor; bara en samtalsskärm (Avraz idé och dialog) | "Pappa…" / "Jag tror jag måste lämna Johan." | manus | – | – |
@@ -114,7 +114,8 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 
 | Iakttagelse | Annonser | Status |
 |---|---|---|
-| Manuset kräver material som inte finns (samma man i flera scener, ålder, plagg, hela inledningen i rymden, samma soffa i alla scener) | 036, 039, 040, 042 | delvis åtgärdat med *måste/gärna* (§4). **Ingen regel (Avraz, 2026-12-24):** manusförfattaren får tills vidare skriva oberoende av material |
+| Manuset kräver material som inte finns (samma man i flera scener, ålder, plagg, hela inledningen i rymden, samma soffa i alla scener) | 036, 039, 040, 041, 042 | delvis åtgärdat med *måste/gärna* (§4). **Ingen regel (Avraz, 2026-12-24):** manusförfattaren får tills vidare skriva oberoende av material |
+| Röstens första ljud klipps bort när första röstbiten börjar för sent; syns bara med tal-till-text på den färdiga videon | 041 | 1 av 3 |
 | Delningsraden ger lite skäl att skicka (går inte att förstå direkt, eller pekar inte ut någon) | 040, 045 | 2 av 3 |
 | Omslag i Buffer: Avraz valde människor och resultat i stället för hookrutan (036, 032). Ett val, inget bevis och ingen regel (Avraz, 2026-12-22) – vilket omslag som är bäst vet vi inte. Ändra inte omslag Avraz har valt | 032, 036 | blir regel bara om resultat visar det |
 | Avraz ratar AI-bilder som syns vara AI (person som pratar till kameran utan att höras, plagg som åker på som av sig självt) och scener som ser billiga ut (spray mot plagg i badrum) | 037 | 1 av 3 (Avraz feedback 2026-12-23) |
