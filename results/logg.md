@@ -90,6 +90,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | E03 | 2026-11 | Alla | Black week | – | publicerad | Meta | betald (Reset_blackweek) |
 | E04 | 2026-12-20 | Night | Sommarminnen – doft och minne (Drive `RESET-NIGHT-Elin-Sommarminnen-v2.mp4`) | "Vet du varför så många förknippar doften av lavendel med lugn och ro?" | publicerad 24 dec (v2) | Instagram, TikTok | organisk |
 | E05 | 2026-12-27 | Wear | Fräscha upp – flatlay: plagg för plagg (kavaj, skjorta, halsduk, hoodie, mössa, stickat, jacka, jeans) ”…? Fräscha upp ✓”, ljudet lagt på i plattformarna, filen saknar ljudspår (Avraz egen redigering, manus-PDF `2026-12-26_RESET-WEAR-MOVE-HOME_Frascha-upp-flatlay_v1.pdf`, byggs inte igen; Drive `wear_frascha-upp-flatlay_v3.mp4`, 1JCDi5Lo6rMm99xmL_y1brcyYdAz3fnH4) | "Kavajer?" (inlägg: "Hur fräschar du upp plagg som är svåra att tvätta?") | publicerad 27 dec (v3) | Instagram, TikTok | organisk |
+| E06 | 2026-12-26 | Move | Hej mamma – påhittad chatt i WhatsApp-stil: dottern vill lämna Johan, det är hans träningsskor (samma skämt som 044, med mamma och text i stället för pappa och röst). Inte byggd i repot; Drive `RESET_MOVE_Elin-WhatsApp_v5.mp4` (1IC46STGRkxXTLtpAN8aZ-WCVQv1-qBQd, `00 Inkorg`) är 37,8 s, den utlagda 33,0 s, alltså troligen en annan version | "Hej mamma, jag har ett problem…" | publicerad 26 dec | Instagram, TikTok | organisk |
 
 ## 2. Resultat och lärdomar
 
@@ -110,7 +111,7 @@ Det vi vet nu. Varje punkt säger vilka resultat den bygger på. Lärdomar som g
 - **Längden var inte hindret:** 031 är 38 s och 018 30 s, och andel sedd på Instagram var ca 38 % mot 22 % för 034 (26 s) och 28 % för 033 (23 s).
 - **Inga delningar** på någon video sedan 21 dec (5 videor, 2 plattformar). För få visningar för att döma delningsraderna.
 - **Tidpunkten förklarar inte skillnaderna** så här långt: TikTok är jämn, och Instagrams bästa gick ut kl. 12.00 en onsdag, 20.34 en fredag och 11.20 en fredag.
-- **Ännu för tidigt:** 033 (tyst montage) var ett dygn gammal. "Hej mamma … Johan" (26 dec) lades ut utanför vårt schema; vilken video det är har vi inte belagt.
+- **Ännu för tidigt:** 033 (tyst montage) var ett dygn gammal. E06 (chatten "Hej mamma", 26 dec) håller 3,9 s på TikTok och 8,8 s på Instagram efter två dygn, 7 gillningar på TikTok mot 0–2 för de andra i veckan: lovande för skämtet i 044, men små tal.
 
 ### Iakttagelser (Creative Director)
 Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre annonser eller i resultat från två perioder (`.claude/agents/creative-director.md`).
@@ -181,7 +182,7 @@ Perioderna överlappar (16–19 nov finns i båda). Övriga annonser (bilder, li
 | 018 | Instagram | 6 nov | 894 | 11,7 s | 1 | 3 | |
 | 018 | TikTok | 6 nov | 837 | 8,6 s | 0 | – | |
 | E05 | Instagram | 27 dec | 122 | 2,6 s | 0 | 0 | bara ett par timmar gammal vid hämtningen |
-| ? (”Hej mamma… Johan”) | TikTok | 26 dec | 804 | 3,8 s | 0 | – | utanför vårt schema, okänt vilken video |
-| ? (”Hej Mamma”) | Instagram | 26 dec | 151 | 9,0 s | 0 | 0 | utanför vårt schema, okänt vilken video |
+| E06 | TikTok | 26 dec | 806 | 3,9 s | 0 | – | hämtat 28 dec, 7 gillningar |
+| E06 | Instagram | 26 dec | 158 | 8,8 s | 0 | 0 | hämtat 28 dec |
 
 Hämtat ur Buffer 27 dec. Äldre inlägg (före 21 dec, utan annons-id): Instagram 41 st, median 59 visningar (högst 1 038); TikTok 35 st, median 790 (högst 891).
