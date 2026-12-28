@@ -5,7 +5,7 @@
 **Målgrupp:** alla med skor som luktar i hallen, och de som har fått ett välmenande husmorstips. Humorn ska fungera även för 45+.
 **Vinkel:** Huskur-myten, som en rangordning. Betyget gäller hur **smidiga** huskurerna är, aldrig om de fungerar.
 **Typ:** viral
-**Status:** utkast (v2), 2026-12-28, efter Creative Directors video runda 1 (7/10). I `UTKAST – dagliga Wear` som `move_huskurer-fran-0-till-10.mp4` (Drive 1DS4eQ6ZdpMXIdgowFtB0YJvDzKJ35bph). Manus-PDF: `2026-12-28_RESET-MOVE_Huskurer-från-0-till-10_v1.pdf` (Drive 1-tOAWx5VnLHFfkpJtSYqwGmUTWiW0Hcy), godkänt av Avraz 2026-12-28.
+**Status:** utkast (v3), 2026-12-28, efter Avraz feedback. I `UTKAST – dagliga Wear` som `move_huskurer-fran-0-till-10_v3.mp4` (Drive 1BOIhrgNfp-gPCHq9pW71tKdrG3i_rv99). Ersätter v2 (`move_huskurer-fran-0-till-10.mp4`, Drive 1DS4eQ6ZdpMXIdgowFtB0YJvDzKJ35bph). Manus-PDF: `2026-12-28_RESET-MOVE_Huskurer-från-0-till-10_v1.pdf` (Drive 1-tOAWx5VnLHFfkpJtSYqwGmUTWiW0Hcy), godkänt av Avraz 2026-12-28.
 
 ## Koncept
 Fyra kända huskurer får betyg i stigande ordning, med ett torrt skämt var: frysen, tidningspapper, bikarbonat och solen. Den femte, Reset Move, får inget betyg av oss: den sätter tittaren. Det är mer trovärdigt än att ge sig själv en tia, och ger folk något att skriva i kommentarerna.
@@ -203,3 +203,7 @@ Bygg om: `python3 ads/046-huskurer-0-till-10/v2/make.py && tools/hyperframes/ren
 3. ✔ (gärna) "Skicka till…" ligger på tröjan i stället för håret.
 4. ✔ (gärna) Hooken börjar 0,6 s senare i källan (2,3), minen kommer tidigare.
 5. ✔ (gärna) Tidningen: skarpare sekund (2,5) och tätare beskärning.
+
+## Video v3 – Avraz feedback 2026-12-28
+Avraz: kvinnan vid "Nu är det din tur" har traditionella kläder och passar inte, byt klipp. Nu `stock-kvinna-orange-troja-funderar` (Pexels 8627754, 0,2–1,5 s): vardagskläder, handen mot hakan, skeptisk blick in i kameran. Allt annat är som i v2.
+Bygg om: `python3 ads/046-huskurer-0-till-10/v3/make.py && tools/hyperframes/render.sh ads/046-huskurer-0-till-10/v3`.
