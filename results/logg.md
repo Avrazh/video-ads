@@ -9,7 +9,7 @@ Senast uppdaterad 2026-12-27.
   - Nya regler i `regler.md`: ingen bild mot rösten, ny bild ska vara ny (§4), produktdelen kräver också en ny anledning att stanna (regel 11), `turbo` vid tveksamt ord (§6). Banken: 041 och 045 förda in, ny hook och nytt format.
   - Städat: klara punkter om 036–040, 042, 045 och agenternas tillblivelse är borttagna ur Pågående (registret och annonsernas README har dem).
 - **Buffer** (godkänd ordning av Avraz 2026-12-24: en om dagen, lägg in så fort en plats blir ledig; 10 platser, var video tar två). Instagram `6b2ae71901be4a856cb995b6` (reel, `shouldShareToFeed`), TikTok `6b2ae76c01be4a856cb9a0e9` (`isBrandOrganic`); `customScheduled`, `automatic`. Kolla `list_posts` först så inget läggs dubbelt.
-  - Schemalagt: 032 sön 27 dec 15.00 · 036 mån 28 dec 20.30 · 039 tis 29 dec 12.00 · 035 ons 30 dec 20.30 · 037 tors 31 dec 11.00.
+  - Schemalagt: 032 sön 27 dec 15.00 · 031 v2 mån 28 dec 12.00 (hooktest, Avraz 2026-12-28) · 036 mån 28 dec 20.30 · 039 tis 29 dec 12.00 · 035 ons 30 dec 20.30 · 037 tors 31 dec 11.00.
   - Näst på tur när platser blir lediga: 038 v3 och 040 v3 (AI-märks), båda i `Redo att publicera`.
 - **Utkast i UTKAST som väntar på Avraz:** 042 v2 (1Lp8CQ16KkACpV_0CH0W9f1aF4JGY9226), 045 v2.
 - **Manus som väntar på Avraz:** 041, 043, 044 (godkända av CD där det står i README:n; 043 behöver pris och sko till hooken, högst fem hashtags; 044 spelar Avraz in replikerna till). I `Manus` låg 26 dec åtta obyggda, inget godkänt, bl.a. `2026-12-24_RESET-NIGHT_Hotell-i-kvall_v2.pdf`.
@@ -61,7 +61,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 028 | 2026-12-16 | Wear | Köpannons: kappan i tio år (Trybe V12/V02) | "Samma kappa. I tio år." | klar (v4) | ? | ? |
 | 029 | 2026-12-19 | Wear | Vinted – second hand-lukten (Trybe V01) | Drömfyndet luktar någon annans garderob | klar (v2) | ? | ? |
 | 030 | 2026-12-19 | Wear | Kunskapshook: loppis kommer från loppor | "Loppis kommer från ordet loppor. Men varför?" | klar (v3) | ? | ? |
-| 031 | 2026-12-20 | Wear | Mormors tre knep | "Mormor tvättade aldrig sin vinterkappa." | publicerad 23 dec (v1); v2 utkast (hooktest: ”Vad visste mormor om kläder som vi har glömt?”) | Instagram, TikTok | organisk |
+| 031 | 2026-12-20 | Wear | Mormors tre knep | "Mormor tvättade aldrig sin vinterkappa." | publicerad 23 dec (v1); v2 schemalagd 28 dec 12.00 (hooktest B, AI-märkt: ”Vad visste mormor om kläder som vi har glömt?”; jämför snittid med v1, ledtråd och inte bevis – v1 gick ut 23 dec) | Instagram, TikTok | organisk |
 | 032 | 2026-12-21 | Alla | Supercut av Trybe-kreatörer | v2: "Jag tänkte att jag skulle lura min sambo." | schemalagd 27 dec (v2) | Instagram, TikTok | organisk |
 | 033 | 2026-12-21 | Move | Tyst montage för löpare | "Lukta aldrig på dina löparskor." | publicerad 26 dec (v3), v4 öppen | Instagram, TikTok | organisk |
 | 034 | 2026-12-21 | Wear | Julbordet i kavajen (daglig) | "Varför luktar kavajen julbord dagen efter?" | publicerad 25 dec (v1) | Instagram, TikTok | organisk |
