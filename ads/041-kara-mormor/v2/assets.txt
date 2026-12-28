@@ -1,0 +1,2 @@
+ads/041-kara-mormor/v2/build/base.mp4
+ads/041-kara-mormor/v2/build/voice.wav
