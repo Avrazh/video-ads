@@ -43,6 +43,7 @@ Du får ett manus: ett annonsnummer, ett namn eller en PDF. Får du inget: lista
 - Registret i `results/logg.md`: status **utkast (v1)** eller **väntar på material**.
 - Startades du av den dagliga uppgiften eller med en CD-granskning efter dig: **ladda inte upp videon** – den laddas upp när Creative Director godkänt den (eller skickat den till Avraz). Annars:
 - Videon (om den byggdes) **en gång** till Drive `Annonser/Video/UTKAST – dagliga Wear` (1rXd0aWjWBiRgwmwCaX677hDb9e7mkgmA): `python3 tools/drive_upload.py 1rXd0aWjWBiRgwmwCaX677hDb9e7mkgmA ads/NNN-…/v1/<fil>.mp4=<produkt>_<vinkel>.mp4`. Skriv videons Drive-id i README:n – det är så man ser när Avraz flyttat den till `PUBLICERADE`.
+- Flytta sedan manus-PDF:en till `Redan producerade` (`CLAUDE.md`, *Godkännande och feedback*, Manus).
 - Manuset kom från en PDF: skriv PDF-namnet i README:n, så att nästa körning ser att det är byggt.
 - Ändra aldrig `CLAUDE.md`, `brand/regler.md`, `brand/bank.md`, `.claude/` eller `tools/` (regler och bank ägs av Creative Director). En ny lärdom eller regel: skriv den som förslag under Pågående i `results/logg.md`.
 - Den färdiga videon sparas aldrig i git (`CLAUDE.md`, *Arbetsflöde*). Committa inte och öppna ingen PR – det gör den som startade dig. Publicera aldrig något och fråga inte om godkännande: Avraz flyttar videon till `PUBLICERADE` om han använder den, och feedback kommer i chatten.

@@ -1,7 +1,7 @@
 # Uppladdning till Google Drive (Apps Script)
 
 Gör att Claude kan lägga färdiga videor direkt i Drive (Annonser → Video) i full kvalitet.
-Skriptet körs i Avraz Google-konto och kan **bara skapa filer och byta namn på filer under "Annonser"** – inte läsa innehåll, flytta eller ta bort.
+Skriptet körs i Avraz Google-konto och kan **bara skapa filer, byta namn på och flytta filer under "Annonser"** – inte läsa innehåll eller ta bort.
 
 ## Engångsinställning (Avraz, ca 10 min, på datorn)
 1. Gå till **script.google.com** (inloggad med kontot som äger Annonser-mappen) → **Nytt projekt**.
