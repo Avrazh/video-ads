@@ -86,7 +86,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | E02 | 2026-11 | Paket | Samma som E01 men Kit 3-pack | – | publicerad | Meta | betald (Wear Deodorant – Kit 3-pack) |
 | E03 | 2026-11 | Alla | Black week | – | publicerad | Meta | betald (Reset_blackweek) |
 | E04 | 2026-12-20 | Night | Sommarminnen – doft och minne (Drive `RESET-NIGHT-Elin-Sommarminnen-v2.mp4`) | "Vet du varför så många förknippar doften av lavendel med lugn och ro?" | publicerad 24 dec (v2) | Instagram, TikTok | organisk |
-| E05 | 2026-12-27 | Wear | Fräscha upp – flatlay: plagg för plagg (kavaj, skjorta, halsduk, hoodie, mössa, stickat, jacka, jeans) ”…? Fräscha upp ✓”, utan ljudspår (Avraz egen redigering, manus-PDF `2026-12-26_RESET-WEAR-MOVE-HOME_Frascha-upp-flatlay_v1.pdf`, byggs inte igen; Drive `wear_frascha-upp-flatlay_v3.mp4`, 1JCDi5Lo6rMm99xmL_y1brcyYdAz3fnH4) | "Kavajer?" (inlägg: "Hur fräschar du upp plagg som är svåra att tvätta?") | publicerad 27 dec (v3) | Instagram | organisk |
+| E05 | 2026-12-27 | Wear | Fräscha upp – flatlay: plagg för plagg (kavaj, skjorta, halsduk, hoodie, mössa, stickat, jacka, jeans) ”…? Fräscha upp ✓”, ljudet lagt på i plattformarna, filen saknar ljudspår (Avraz egen redigering, manus-PDF `2026-12-26_RESET-WEAR-MOVE-HOME_Frascha-upp-flatlay_v1.pdf`, byggs inte igen; Drive `wear_frascha-upp-flatlay_v3.mp4`, 1JCDi5Lo6rMm99xmL_y1brcyYdAz3fnH4) | "Kavajer?" (inlägg: "Hur fräschar du upp plagg som är svåra att tvätta?") | publicerad 27 dec (v3) | Instagram, TikTok | organisk |
 
 ## 2. Resultat och lärdomar
 
