@@ -574,6 +574,7 @@ Ej importerat: tvättlina (640×360), gardin, tvättkorg, kvinnor med anteckning
 - `video/footage/stock-mormor-stickar-med-barnbarn.mp4` – Pexels 5691197, mormor stickar med barnbarn i soffan (beskuren).
 - `video/footage/stock-kvinna-haller-kappa-spegel.mp4` – Pexels 6342210, ung kvinna håller upp kappa framför spegel.
 - `audio/voiceover/reset-031-mormor-elin.mp3` – ElevenLabs Elin, mormor-manuset, 47,5 s (Drive Inkorg/mormor 1kLwjcmuBw0Qkv7Uf8MkVEiGSwqxqaX5l).
+- `audio/voiceover/reset-031-v2-fraga-elin.mp3` – ElevenLabs Elin, ”Vad visste mormor om kläder som vi har glömt?” (031 v2, hooktest).
 
 ### Trybe Videos (Drive `Annons material/Trybe Videos` 1hYs9IYckoEF-gQd4r6rpoNM8CWeyiTwF, 2026-12-21) – med ljud, 1080×1920
 | Fil | Innehåll | Källa |

@@ -61,7 +61,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 028 | 2026-12-16 | Wear | Köpannons: kappan i tio år (Trybe V12/V02) | "Samma kappa. I tio år." | klar (v4) | ? | ? |
 | 029 | 2026-12-19 | Wear | Vinted – second hand-lukten (Trybe V01) | Drömfyndet luktar någon annans garderob | klar (v2) | ? | ? |
 | 030 | 2026-12-19 | Wear | Kunskapshook: loppis kommer från loppor | "Loppis kommer från ordet loppor. Men varför?" | klar (v3) | ? | ? |
-| 031 | 2026-12-20 | Wear | Mormors tre knep | "Mormor tvättade aldrig sin vinterkappa." | publicerad 23 dec (v1) | Instagram, TikTok | organisk |
+| 031 | 2026-12-20 | Wear | Mormors tre knep | "Mormor tvättade aldrig sin vinterkappa." | publicerad 23 dec (v1); v2 utkast (hooktest: ”Vad visste mormor om kläder som vi har glömt?”) | Instagram, TikTok | organisk |
 | 032 | 2026-12-21 | Alla | Supercut av Trybe-kreatörer | v2: "Jag tänkte att jag skulle lura min sambo." | schemalagd 27 dec (v2) | Instagram, TikTok | organisk |
 | 033 | 2026-12-21 | Move | Tyst montage för löpare | "Lukta aldrig på dina löparskor." | publicerad 26 dec (v3), v4 öppen | Instagram, TikTok | organisk |
 | 034 | 2026-12-21 | Wear | Julbordet i kavajen (daglig) | "Varför luktar kavajen julbord dagen efter?" | publicerad 25 dec (v1) | Instagram, TikTok | organisk |
