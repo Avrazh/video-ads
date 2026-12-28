@@ -5,7 +5,6 @@ Senast uppdaterad 2026-12-27.
 
 ## Pågående och öppna uppgifter
 - **Klippregister (Avraz, 2026-12-27):** fasta fält i `assets/KATALOG.md`, sökbart med `tools/materialsok.py`. Alla mappar under `Annons material` utom Röster är inlagda. Kvar: ett steg i den dagliga uppgiften som skriver rader för nytt material (rutinens instruktion kan bara Avraz ändra).
-- **Flatlay inspelad (Avraz, 2026-12-27):** sex filmer i `00 Inkorg` (`20261227_18….mp4`) till manuset `2026-12-26_…_Frascha-upp-flatlay_v1.pdf`, som ligger i `Manus` och inte är godkänt. WEAR-flaskan syns läsbart; saknas jämfört med briefen: soffkudden (HOME), träningströjan säkert urskiljbar och slutbilden med tre flaskor. Manuset anger MOVE för skor, keps och väskor – kontrollera vilken flaska som användes.
 - **Veckogenomgång 2026-12-27 (Creative Director):** resultatanalysen står under *Lärdomar, organiskt* (§2). Kort: av videorna med annons-id har de två mormor/tradition-videorna (031, 018) längst tittartid; TikTok-visningarna är ungefär lika för allt, så jämför tittartid; inga delningar sedan 21 dec. Nästa genomgång: 032 och 035–039 har då gått ut, och 033 har en veckas siffror.
   - Nya regler i `regler.md`: ingen bild mot rösten, ny bild ska vara ny (§4), produktdelen kräver också en ny anledning att stanna (regel 11), `turbo` vid tveksamt ord (§6). Banken: 041 och 045 förda in, ny hook och nytt format.
   - Städat: klara punkter om 036–040, 042, 045 och agenternas tillblivelse är borttagna ur Pågående (registret och annonsernas README har dem).
@@ -87,6 +86,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | E02 | 2026-11 | Paket | Samma som E01 men Kit 3-pack | – | publicerad | Meta | betald (Wear Deodorant – Kit 3-pack) |
 | E03 | 2026-11 | Alla | Black week | – | publicerad | Meta | betald (Reset_blackweek) |
 | E04 | 2026-12-20 | Night | Sommarminnen – doft och minne (Drive `RESET-NIGHT-Elin-Sommarminnen-v2.mp4`) | "Vet du varför så många förknippar doften av lavendel med lugn och ro?" | publicerad 24 dec (v2) | Instagram, TikTok | organisk |
+| E05 | 2026-12-27 | Wear | Fräscha upp – flatlay: plagg för plagg (kavaj, skjorta, halsduk, hoodie, mössa, stickat, jacka, jeans) ”…? Fräscha upp ✓”, utan ljudspår (Avraz egen redigering, manus-PDF `2026-12-26_RESET-WEAR-MOVE-HOME_Frascha-upp-flatlay_v1.pdf`, byggs inte igen; Drive `wear_frascha-upp-flatlay_v3.mp4`, 1JCDi5Lo6rMm99xmL_y1brcyYdAz3fnH4) | "Kavajer?" (inlägg: "Hur fräschar du upp plagg som är svåra att tvätta?") | publicerad 27 dec (v3) | Instagram | organisk |
 
 ## 2. Resultat och lärdomar
 
@@ -174,6 +174,7 @@ Perioderna överlappar (16–19 nov finns i båda). Övriga annonser (bilder, li
 | 033 v3 | TikTok | 26 dec | 784 | 1,9 s | 0 | – | ca ett dygn gammal |
 | 018 | Instagram | 6 nov | 894 | 11,7 s | 1 | 3 | |
 | 018 | TikTok | 6 nov | 837 | 8,6 s | 0 | – | |
+| E05 | Instagram | 27 dec | 122 | 2,6 s | 0 | 0 | bara ett par timmar gammal vid hämtningen |
 | ? (”Hej mamma… Johan”) | TikTok | 26 dec | 804 | 3,8 s | 0 | – | utanför vårt schema, okänt vilken video |
 | ? (”Hej Mamma”) | Instagram | 26 dec | 151 | 9,0 s | 0 | 0 | utanför vårt schema, okänt vilken video |
 
