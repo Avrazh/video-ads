@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="sv"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<!-- 047 v1 Familjechatten – genererad av make.py, ändra där. -->
+<style>
+ body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#e9e1d5}
+ #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#e9e1d5;font-family:Inter,sans-serif;color:#1c1a18}
+ #head{position:absolute;left:0;top:0;width:1080px;height:290px;background:#f8f4ed;z-index:9;box-shadow:0 4px 18px rgba(0,0,0,.10)}
+ #head b{position:absolute;left:70px;top:138px;font-size:54px;font-weight:800;line-height:1}
+ #head span{position:absolute;left:70px;top:208px;font-size:34px;font-weight:500;color:#6d655b;line-height:1}
+ #chat{position:absolute;left:0;top:330px;width:1080px;height:3058px}
+ .b{position:absolute;box-sizing:border-box;padding:26px 36px;border-radius:40px;font-weight:600;white-space:nowrap}
+ .me{right:170px;background:#1c1a18;color:#f8f4ed;border-bottom-right-radius:10px;transform-origin:100% 100%}
+ .you{left:70px;background:#fff;border-bottom-left-radius:10px;transform-origin:0 100%}
+ .n{font-size:36px;line-height:46px;height:46px;font-weight:800} .Mamma{color:#b0445f} .Pappa{color:#2c6a9c}
+ .b img{display:block;width:640px;height:640px;object-fit:cover;object-position:50% 42%;border-radius:26px;margin-bottom:18px}
+ .lk{color:#1f6fa8;text-decoration:underline;text-underline-offset:8px;font-weight:800}
+ .g{font-size:36px;line-height:52px;font-weight:600;color:#4c463f}
+ .dots{position:absolute;left:70px;height:96px;box-sizing:border-box;padding:38px 34px;background:#fff;border-radius:40px;opacity:0;display:flex;gap:14px}
+ .dots i{width:20px;height:20px;border-radius:50%;background:#9a9187;display:block}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="22.0" data-width="1080" data-height="1920">
+ <div id="head"><b>Familjen</b><span>Påhittad chatt från RESET</span></div>
+ <div id="chat"><div id="m0" class="b me" style="top:0px;height:232px;font-size:76px;line-height:90px">Mamma, varför ligger<br>mina skor i frysen?</div>
+<div id="m1" class="b you" style="top:254px;height:172px;font-size:62px;line-height:74px"><div class="n Mamma">Mamma</div>Fråga pappa.</div>
+<div id="d1" class="dots" style="top:254px"><i></i><i></i><i></i></div>
+<div id="m2" class="b me" style="top:448px;height:126px;font-size:62px;line-height:74px">PAPPA?!</div>
+<div id="m3" class="b you" style="top:596px;height:246px;font-size:62px;line-height:74px"><div class="n Pappa">Pappa</div>Jag såg ett tips<br>på nätet.</div>
+<div id="d3" class="dots" style="top:596px"><i></i><i></i><i></i></div>
+<div id="m4" class="b me" style="top:864px;height:200px;font-size:62px;line-height:74px">Bredvid<br>köttbullarna?!</div>
+<div id="m5" class="b you" style="top:1086px;height:904px;font-size:62px;line-height:74px"><div class="n Mamma">Mamma</div><img src="assets/pack.jpg" />Älskling, köp<br>RESET MOVE istället.</div>
+<div id="d5" class="dots" style="top:1086px"><i></i><i></i><i></i></div>
+<div id="m6" class="b you" style="top:2002px;height:200px;font-size:62px;line-height:74px">Tar bort dålig lukt<br>och fräschar upp.</div>
+<div id="d6" class="dots" style="top:2002px"><i></i><i></i><i></i></div>
+<div id="m7" class="b you" style="top:2224px;height:246px;font-size:62px;line-height:74px"><div class="n Pappa">Pappa</div>Jaha. Ska jag<br>ta ut skorna då?</div>
+<div id="d7" class="dots" style="top:2224px"><i></i><i></i><i></i></div>
+<div id="m8" class="b me" style="top:2492px;height:126px;font-size:62px;line-height:74px">JA TACK.</div>
+<div id="m9" class="b you" style="top:2640px;height:172px;font-size:62px;line-height:74px"><div class="n Pappa">Pappa</div>Och köttbullarna?</div>
+<div id="d9" class="dots" style="top:2640px"><i></i><i></i><i></i></div>
+<div id="m10" class="b you" style="top:2834px;height:224px;font-size:62px;line-height:74px"><div class="n Mamma">Mamma</div><span class="lk">resetlabs.se</span><div class="g">60 dagars pengarna-tillbaka-garanti</div></div>
+<div id="d10" class="dots" style="top:2834px"><i></i><i></i><i></i></div></div>
+ <audio id="sfx" class="clip" src="assets/sfx.wav" data-start="0" data-duration="22.0" data-track-index="60"></audio>
+</div>
+<script>
+ const tl = gsap.timeline({ paused: true });
+ tl.set("#chat", {y:300}, 0);
+tl.fromTo("#m1", {opacity:0, scale:.82}, {opacity:1, scale:1, duration:.2, ease:"back.out(1.9)"}, 1.8);
+tl.set("#d1", {opacity:1}, 0.95);tl.set("#d1", {opacity:0}, 1.8);
+tl.fromTo("#d1 i", {y:0}, {y:-12, duration:.18, stagger:.09, yoyo:true, repeat:3}, 0.95);
+tl.fromTo("#m2", {opacity:0, scale:.82}, {opacity:1, scale:1, duration:.2, ease:"back.out(1.9)"}, 3.1);
+tl.fromTo("#m3", {opacity:0, scale:.82}, {opacity:1, scale:1, duration:.2, ease:"back.out(1.9)"}, 4.5);
+tl.set("#d3", {opacity:1}, 3.65);tl.set("#d3", {opacity:0}, 4.5);
+tl.fromTo("#d3 i", {y:0}, {y:-12, duration:.18, stagger:.09, yoyo:true, repeat:3}, 3.65);
+tl.to("#chat", {y:188, duration:.26, ease:"power2.out"}, 4.44);
+tl.fromTo("#m4", {opacity:0, scale:.82}, {opacity:1, scale:1, duration:.2, ease:"back.out(1.9)"}, 6.3);
+tl.to("#chat", {y:-34, duration:.26, ease:"power2.out"}, 6.24);
+tl.fromTo("#m5", {opacity:0, scale:.82}, {opacity:1, scale:1, duration:.2, ease:"back.out(1.9)"}, 8.2);
+tl.set("#d5", {opacity:1}, 7.35);tl.set("#d5", {opacity:0}, 8.2);
+tl.fromTo("#d5 i", {y:0}, {y:-12, duration:.18, stagger:.09, yoyo:true, repeat:3}, 7.35);
+tl.to("#chat", {y:-166, duration:.22, ease:"power2.out"}, 7.35);
+tl.to("#chat", {y:-960, duration:.26, ease:"power2.out"}, 8.14);
+tl.fromTo("#m6", {opacity:0, scale:.82}, {opacity:1, scale:1, duration:.2, ease:"back.out(1.9)"}, 10.7);
+tl.set("#d6", {opacity:1}, 9.85);tl.set("#d6", {opacity:0}, 10.7);
+tl.fromTo("#d6 i", {y:0}, {y:-12, duration:.18, stagger:.09, yoyo:true, repeat:3}, 9.85);
+tl.to("#chat", {y:-1082, duration:.22, ease:"power2.out"}, 9.85);
+tl.to("#chat", {y:-1172, duration:.26, ease:"power2.out"}, 10.64);
+tl.fromTo("#m7", {opacity:0, scale:.82}, {opacity:1, scale:1, duration:.2, ease:"back.out(1.9)"}, 13.0);
+tl.set("#d7", {opacity:1}, 12.15);tl.set("#d7", {opacity:0}, 13.0);
+tl.fromTo("#d7 i", {y:0}, {y:-12, duration:.18, stagger:.09, yoyo:true, repeat:3}, 12.15);
+tl.to("#chat", {y:-1304, duration:.22, ease:"power2.out"}, 12.15);
+tl.to("#chat", {y:-1440, duration:.26, ease:"power2.out"}, 12.94);
+tl.fromTo("#m8", {opacity:0, scale:.82}, {opacity:1, scale:1, duration:.2, ease:"back.out(1.9)"}, 14.9);
+tl.to("#chat", {y:-1588, duration:.26, ease:"power2.out"}, 14.84);
+tl.fromTo("#m9", {opacity:0, scale:.82}, {opacity:1, scale:1, duration:.2, ease:"back.out(1.9)"}, 16.7);
+tl.set("#d9", {opacity:1}, 15.85);tl.set("#d9", {opacity:0}, 16.7);
+tl.fromTo("#d9 i", {y:0}, {y:-12, duration:.18, stagger:.09, yoyo:true, repeat:3}, 15.85);
+tl.to("#chat", {y:-1720, duration:.22, ease:"power2.out"}, 15.85);
+tl.to("#chat", {y:-1782, duration:.26, ease:"power2.out"}, 16.64);
+tl.fromTo("#m10", {opacity:0, scale:.82}, {opacity:1, scale:1, duration:.2, ease:"back.out(1.9)"}, 18.7);
+tl.set("#d10", {opacity:1}, 17.85);tl.set("#d10", {opacity:0}, 18.7);
+tl.fromTo("#d10 i", {y:0}, {y:-12, duration:.18, stagger:.09, yoyo:true, repeat:3}, 17.85);
+tl.to("#chat", {y:-1914, duration:.22, ease:"power2.out"}, 17.85);
+tl.to("#chat", {y:-2028, duration:.26, ease:"power2.out"}, 18.64);
+tl.to("#m2", {x:-14, duration:.05, yoyo:true, repeat:7}, 3.3);
+tl.fromTo("#m0", {scale:.94}, {scale:1, duration:.3, ease:"back.out(2)"}, 0);
+ window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script></body></html>
