@@ -1,6 +1,6 @@
 # 049 – Soffan söker kärleken (Home)
 
-**Status:** utkast (v1), väntar på Avraz. Drive UTKAST: `home_soffan-soker-karleken_v1.mp4`, id `1_DVBSSvEqZDYO9LwHnlejQi6f_Vm5V4U`.
+**Status:** godkänd av Avraz 2026-12-29 (i `Redo att publicera`), **inte schemalagd än**: Buffer-kön var full (10/10). Drive: `home_soffan-soker-karleken_v1.mp4`, id `1_DVBSSvEqZDYO9LwHnlejQi6f_Vm5V4U`.
 **Källa:** ChatGPT:s `home_dejtingappen_v1.mp4` (Drive 1Yh0BtpAGzbmNhCMtA-bRUZK79B6S2ahw), ombyggd på Avraz uppdrag 2026-12-29.
 
 | Steg | Innehåll |
@@ -23,3 +23,17 @@
 
 **Versioner**
 - **v1** (2026-12-29) – 18,4 s (ChatGPT:s var 24 s, utan ljud). Nytt: nej-svepen, svensk matchtext, svep- och notisljud (högst −12 dB topp, ingen musik), egen påhittad app ("hemkär"), märkt "Påhittad app från RESET". Bilden på flaskan i handen kommer från ChatGPT:s video, spraybilden är `ai-home-hand-sprayar-kudde.jpg` med etiketten omfärgad till grön. AI-bilder: ska AI-märkas. Egen granskning med kontaktark, ingen separat CD-granskning.
+
+## Plan för Buffer
+Lördag 9 januari 2027 12.00, Instagram + TikTok, `customScheduled`, AI-märkt. Asset `6b330fd2366ceb3c11b3bac6` (uppladdad), omslag 3000 ms.
+
+```
+Soffan, 7, söker någon som fräschar upp den. Doftljuset fick nej. 🛋️❤️
+Reset Home tar bort dålig lukt och fräschar upp. Spraya på soffans textil, låt lufttorka, klart.
+
+Skicka till någon vars soffa behöver en dejt 👇
+Länk i bion 👆
+
+#resetlabs #soffa #dejting #hundägare #hemma
+```
+TikTok: samma text, hashtags `#resetlabs #soffa #dejting #hundägare #svensktiktok`.

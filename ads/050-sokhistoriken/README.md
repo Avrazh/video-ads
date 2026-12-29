@@ -1,6 +1,6 @@
 # 050 – Sökhistoriken (Move)
 
-**Status:** utkast (v1), väntar på Avraz. Drive UTKAST: `move_sokhistoriken_v1.mp4`, id `1nkTc5EO7Vb6XnnbsCAldtLnjY635hNFB`.
+**Status:** godkänd av Avraz 2026-12-29 (i `Redo att publicera`), **inte schemalagd än**: Buffer-kön var full (10/10). Drive: `move_sokhistoriken_v1.mp4`, id `1nkTc5EO7Vb6XnnbsCAldtLnjY635hNFB`.
 **Källa:** ChatGPT:s `move_google-sokhistorik_v1.mp4` (Drive 1h0VN0L9O3zjRn5n2_NHlOlOwdKfNL-hd), ombyggd på Avraz uppdrag 2026-12-29.
 
 | Steg | Innehåll |
@@ -23,3 +23,18 @@
 
 **Versioner**
 - **v1** (2026-12-29) – 18 s (ChatGPT:s var 24 s, utan ljud). Diskmaskinen i stället för frysen (finns i 046 och 047), mamma-sökningen är ny, klockan går, tangentljud (högst −12 dB topp, ingen musik). Bilder: `ai-move-hand-sprayar-sneakers.jpg`, `ai-move-sneakers-gymvaska.jpg` (AI-märks). Googles namn syns: ta bort det om videon ska bli en betald annons. Egen granskning med kontaktark, ingen separat CD-granskning.
+
+## Plan för Buffer
+Tisdag 12 januari 2027 20.30, Instagram + TikTok, `customScheduled`, AI-märkt. Asset `6b330fd4366ceb3c11b3baca` (uppladdad), omslag 7900 ms.
+
+```
+21:38: hur får man bort lukt ur skor
+22:58: kan man bo hos mamma vid 34 😅
+Reset Move tar bort dålig lukt och fräschar upp. Diskmaskinen får vila.
+
+Vad är det konstigaste du har googlat? 👇
+Länk i bion 👆
+
+#resetlabs #sökhistorik #sneakers #sambo #humor
+```
+TikTok: samma text, hashtags `#resetlabs #sökhistorik #sneakers #sambo #svensktiktok`.
