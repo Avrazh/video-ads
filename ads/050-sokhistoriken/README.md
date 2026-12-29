@@ -1,6 +1,6 @@
 # 050 – Sökhistoriken (Move)
 
-**Status:** godkänd av Avraz 2026-12-29 (i `Redo att publicera`), **inte schemalagd än**: Buffer-kön var full (10/10). Drive: `move_sokhistoriken_v1.mp4`, id `1nkTc5EO7Vb6XnnbsCAldtLnjY635hNFB`.
+**Status:** godkänd av Avraz 2026-12-29 (i `Redo att publicera`), **schemalagd** tis 12 jan 2027 20.30 (Instagram `6b3418a0131484acae27ae60`, TikTok `6b3418a3f825697b226c1d96`). Drive: `move_sokhistoriken_v1.mp4`, id `1nkTc5EO7Vb6XnnbsCAldtLnjY635hNFB`.
 **Källa:** ChatGPT:s `move_google-sokhistorik_v1.mp4` (Drive 1h0VN0L9O3zjRn5n2_NHlOlOwdKfNL-hd), ombyggd på Avraz uppdrag 2026-12-29.
 
 | Steg | Innehåll |

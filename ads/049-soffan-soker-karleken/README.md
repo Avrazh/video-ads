@@ -1,6 +1,6 @@
 # 049 – Soffan söker kärleken (Home)
 
-**Status:** godkänd av Avraz 2026-12-29 (i `Redo att publicera`), **inte schemalagd än**: Buffer-kön var full (10/10). Drive: `home_soffan-soker-karleken_v1.mp4`, id `1_DVBSSvEqZDYO9LwHnlejQi6f_Vm5V4U`.
+**Status:** godkänd av Avraz 2026-12-29 (i `Redo att publicera`), **schemalagd** lör 9 jan 2027 12.00 (Instagram `6b34189383506ddadde998f3`, TikTok `6b34189dee76f8b08e2204cb`). Drive: `home_soffan-soker-karleken_v1.mp4`, id `1_DVBSSvEqZDYO9LwHnlejQi6f_Vm5V4U`.
 **Källa:** ChatGPT:s `home_dejtingappen_v1.mp4` (Drive 1Yh0BtpAGzbmNhCMtA-bRUZK79B6S2ahw), ombyggd på Avraz uppdrag 2026-12-29.
 
 | Steg | Innehåll |
