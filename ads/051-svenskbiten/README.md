@@ -1,6 +1,6 @@
 # 051 – Svenskbiten (HOME)
 
-**Status:** utkast (v3), efter Avraz feedback 29 dec. I Drive `UTKAST – dagliga Wear`: `home_svenskbiten_v3.mp4`, id `1SA9QXFJ5BwAW9NnMoC38cshGQVyB8sYQ` (v2 `18iUgeO5s2wcRluoGr9RGRIa6GAtvQEUL` används inte).
+**Status:** utkast (v4), efter Avraz feedback 29 dec. I Drive `UTKAST – dagliga Wear`: `home_svenskbiten_v4.mp4`, id `1YukB_Z15bYIoDnJiM-GYI9oNOLbm10-6` (v2 och v3 används inte).
 **Video (v2):** `ads/051-svenskbiten/v2/reset-051-v2.mp4` (41,3 s, 1080×1920, −14,9 LUFS; sparas inte i git). Bygg om: `v1/importera.py`, `v2/importera.py` (en gång var), `v2/make.py`, `tools/hyperframes/render.sh ads/051-svenskbiten/v2`. Betyg, ordlista och avvikelser nedan gäller v1 där inget annat står i avsnittet om v2.
 **Källa:** `2026-12-29_RESET-HOME_Svenskbiten_v2.pdf` (Drive 1o3MfzAli1JmWCiMXdVcUOd9GqX5YOctX, godkänd av Avraz). Kopia i mappen. Inga Drive-kommentarer.
 **Video (v1):** `ads/051-svenskbiten/v1/reset-051-v1.mp4` (41,3 s, 1080×1920, ca −15 LUFS; sparas inte i git). Bygg om: `v1/importera.py` (en gång), `v1/make.py`, `tools/hyperframes/render.sh ads/051-svenskbiten/v1`.
@@ -139,3 +139,9 @@ v3 byggs när bilden finns. Sökt 29 dec på Pexels utan bra ny fika-serie (prov
 
 ## v3 (2026-12-29)
 Avraz gjorde två klipp i Gemini (AI-märks): `ai-fika-mormor-skjuter-kanelbulle-till-kvinna.mp4` (158oo_Q-fBzZUvofGQFI0M0b12fyDWDUq) och `ai-fika-kvinna-mittemot-mormor-ler.mp4` (1RHIQGGBUYrECRKUBuFl6JiSzsAVqdChS). De ersätter alla gamla fika- och mormorklipp och bulleffekten. Där mormor satt i förgrunden i det andra klippet är hon bortklippt i närbilderna på kvinnan (Avraz). Röst, texter och slutbild som v2. 41,3 s, −14,9 LUFS. Ingen ny CD-granskning; kontrollerad med kontaktark. Fortfarande utan musik.
+
+## v4 (2026-12-30) – Avraz feedback på v3
+Saker försvinner plötsligt (koppar), för mycket av samma klipp på mormor och kvinnan, svensk natur med flagga vid "svenska traditioner", korta klipp.
+- 22 klipp, de flesta 1,1–2,2 s. Gemini-klippen i sju utsnitt (v3: femton); skjut-klippet används bara 0–6 s, därefter försvinner koppar.
+- Inledning: svenska flaggor (Pexels 32316972) och röd stuga vid vatten (32848458); flaggan kommer tillbaka före slutbilden. Manusets "inte flaggor" gäller inte (Avraz).
+- Nytt från Pexels: 11429925, 28676844, 7361105, 8877780, 20714564, 7251365, 8058107. Ingen musik, ingen ny CD-granskning. AI-märks.

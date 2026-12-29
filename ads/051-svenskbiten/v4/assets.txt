@@ -1,0 +1,3 @@
+ads/051-svenskbiten/v4/build/base.mp4
+ads/051-svenskbiten/v4/build/voice.wav
+assets/images/packshots/ai-home-flaska-gron-frilagd.png

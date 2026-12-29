@@ -87,7 +87,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 048 | 2026-12-28 | Home | Tjejernas gruppchatt – påhittad chatt i WhatsApp-stil: dejten kommer om 20 minuter, soffan luktar hund, hon hämtar Linas flaska (ChatGPT:s video ombyggd, utan bilder i chatten) | "Tjejer, HJÄLP. Han kommer om 20 minuter." | schemalagd 30 dec 20.30 (v1) | Instagram, TikTok | organisk |
 | 049 | 2026-12-29 | Home | Soffan söker kärleken – påhittad dejtingapp: soffan svepar nej till doftljuset och tvättmaskinen, matchar med Reset Home (ChatGPT:s video ombyggd) | "Soffan söker kärleken" | schemalagd 9 jan (v1) | Instagram, TikTok | organisk |
 | 050 | 2026-12-29 | Move | Sökhistoriken – påhittade Google-sökningar som spårar ur: skor i diskmaskinen, sambon, bo hos mamma vid 34, Reset Move (ChatGPT:s video ombyggd) | "hur får man bort lukt ur skor" | schemalagd 12 jan (v1) | Instagram, TikTok | organisk |
-| 051 | 2026-12-29 | Home | Svenskbiten – den sista kanelbullen och mormors omtanke, fika → hemmet → HOME (manus-PDF `2026-12-29_RESET-HOME_Svenskbiten_v2.pdf`; utan musik, ingen med rättigheter; v2 efter CD-revisionen, i UTKAST `home_svenskbiten.mp4`, 18iUgeO5s2wcRluoGr9RGRIa6GAtvQEUL) | "En av våra finaste svenska traditioner får plats på ett kakfat." | utkast (v3; Avraz Gemini-klipp; `home_svenskbiten_v3.mp4`, 1SA9QXFJ5BwAW9NnMoC38cshGQVyB8sYQ; AI-märks) | – | – |
+| 051 | 2026-12-29 | Home | Svenskbiten – den sista kanelbullen och mormors omtanke, fika → hemmet → HOME (manus-PDF `2026-12-29_RESET-HOME_Svenskbiten_v2.pdf`; utan musik, ingen med rättigheter; v2 efter CD-revisionen, i UTKAST `home_svenskbiten.mp4`, 18iUgeO5s2wcRluoGr9RGRIa6GAtvQEUL) | "En av våra finaste svenska traditioner får plats på ett kakfat." | utkast (v4; korta klipp, flagga i inledningen; `home_svenskbiten_v4.mp4`, 1YukB_Z15bYIoDnJiM-GYI9oNOLbm10-6; AI-märks) | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |
@@ -149,6 +149,7 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 | Klipp helt ur fokus valt för en känslobild (syns först i helskärm, inte på litet kontaktark) | 051 | 1 av 3 |
 | Manus som bygger på musik, men vi har ingen musik med rättigheter | 051 | 1 av 3 |
 | Personerna i stockklippen syns redan i en annan annons (mormor och barnbarn i 041 och 051); Avraz vill ha nya | 051 | 1 av 3 (Avraz feedback 2026-12-29) |
+| AI-genererade klipp (Gemini) där föremål försvinner mitt i klippet; kontrollera med fyra bilder i sekunden före bygge | 051 v3 | 1 av 3 (Avraz feedback 2026-12-29) |
 
 **Nästa test:** ABO, lika budget per annons (~50 kr/dag i 3–4 dagar, ~1 000 exponeringar var): E01, T01, 018, 026, 019, 027. Bredare målgrupp.
 
