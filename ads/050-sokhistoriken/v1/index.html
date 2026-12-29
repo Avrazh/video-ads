@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="sv"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<!-- 050 v1 Sökhistoriken – genererad av make.py, ändra där. -->
+<style>
+ *{box-sizing:border-box;margin:0;padding:0} i{font-style:normal} body{width:1080px;height:1920px;overflow:hidden;background:#fff}
+ #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#fff;font-family:Inter,sans-serif;color:#202124}
+ .cl{position:absolute;left:62px;top:104px;font-size:44px;font-weight:700;line-height:1}
+ #bat{position:absolute;left:858px;top:108px;width:58px;height:30px;border:4px solid #202124;border-radius:9px} #bat i{position:absolute;left:3px;top:3px;bottom:3px;width:14px;background:#d93025;border-radius:2px}
+ #g{position:absolute;left:0;width:970px;top:176px;text-align:center;font-size:112px;font-weight:600;letter-spacing:-6px;line-height:1.15}
+ #box{position:absolute;left:50px;top:326px;width:870px;height:214px;border:3px solid #dadce0;border-radius:54px;box-shadow:0 6px 20px rgba(60,64,67,.16);background:#fff}
+ #box svg{position:absolute;left:32px;top:44px}
+ .q{position:absolute;left:102px;top:34px;width:760px;font-size:53px;font-weight:600;line-height:72px;letter-spacing:-.5px} .w{white-space:nowrap}
+ #hh{position:absolute;left:62px;top:572px;font-size:36px;font-weight:700;color:#5f6368}
+ #hist{position:absolute;left:62px;top:636px;width:850px}
+ .hi{position:absolute;left:0;top:0;width:850px;display:flex;gap:26px;opacity:0} .hi svg{flex:none;margin-top:6px} .hi p{font-size:47px;line-height:58px;font-weight:500;letter-spacing:-.5px} .hi small{display:block;font-size:34px;line-height:44px;color:#5f6368;font-weight:500}
+ #kb{position:absolute;left:0;top:1296px;width:1080px;height:624px;background:#e3e7ec;z-index:5}
+ .ky{position:absolute;height:106px;background:#fff;border-radius:16px;box-shadow:0 3px 0 rgba(0,0,0,.18);font-size:50px;font-weight:500;display:flex;align-items:center;justify-content:center}
+ #go{left:775px;top:400px;width:276px;background:#1a6fe0;color:#fff;font-weight:700;font-size:46px}
+ #res{position:absolute;left:0;top:572px;width:1080px;height:1348px;background:#fff;opacity:0;z-index:4;padding:10px 0 0 60px}
+ #res small{display:block;font-size:38px;color:#3c4043;font-weight:600} #res b{display:block;font-size:66px;font-weight:700;color:#1a4fc0;line-height:1.15;margin:4px 0 6px} #res p{font-size:52px;font-weight:500;line-height:1.2}
+ #rf{width:850px;height:580px;overflow:hidden;border-radius:36px;margin-top:26px} #rf img{width:100%;height:100%;object-fit:cover}
+ #en{position:absolute;inset:0;z-index:50;background:#f6efec;opacity:0;text-align:center} #en>div{position:absolute;left:60px;width:880px}
+ #ef{top:200px;height:640px} #ef span{display:inline-block;width:640px;height:640px;overflow:hidden;border-radius:44px;box-shadow:0 18px 50px rgba(60,40,40,.2)} #ef img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+ #e2{top:876px} #e2 b{display:block;font-family:'Archivo Black',Inter,sans-serif;font-weight:400;font-size:78px;line-height:1.1} #e2 p{font-size:54px;font-weight:600;line-height:1.2;margin-top:10px}
+ #e3{top:1122px} #e3 b{display:inline-block;background:#202124;color:#fff;border-radius:60px;padding:22px 64px;font-size:50px} #e3 p{font-size:34px;font-weight:600;margin-top:14px}
+ #e4{top:1316px;font-size:46px;font-weight:700;color:#1a4fc0;line-height:1.2}
+ #fic{position:absolute;left:60px;top:1236px;width:850px;text-align:center;font-size:30px;font-weight:600;color:#6b7177;z-index:60}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="18.0" data-width="1080" data-height="1920">
+ <div class="cl" id="cl0" style="opacity:1">21:38</div><div class="cl" id="cl1" style="opacity:0">21:44</div><div class="cl" id="cl2" style="opacity:0">22:31</div><div class="cl" id="cl3" style="opacity:0">22:58</div><div class="cl" id="cl4" style="opacity:0">23:04</div><div id="bat"><i></i></div><div id="g"><i style="color:#4285f4">G</i><i style="color:#ea4335">o</i><i style="color:#fbbc05">o</i><i style="color:#4285f4">g</i><i style="color:#34a853">l</i><i style="color:#ea4335">e</i></div>
+ <div id="box"><svg width="54" height="54" viewBox="0 0 48 48" fill="none" stroke="#5f6368" stroke-width="5" stroke-linecap="round"><circle cx="20" cy="20" r="14"/><path d="M31 31l12 12"/></svg><div class="q" id="q0" style="opacity:1"><span class="w"><i id="q0c0" style="opacity:1">h</i><i id="q0c1" style="opacity:1">u</i><i id="q0c2" style="opacity:1">r</i></span> <span class="w"><i id="q0c4" style="opacity:1">f</i><i id="q0c5" style="opacity:1">å</i><i id="q0c6" style="opacity:1">r</i></span> <span class="w"><i id="q0c8" style="opacity:1">m</i><i id="q0c9" style="opacity:1">a</i><i id="q0c10" style="opacity:1">n</i></span> <span class="w"><i id="q0c12" style="opacity:1">b</i><i id="q0c13" style="opacity:0">o</i><i id="q0c14" style="opacity:0">r</i><i id="q0c15" style="opacity:0">t</i></span> <span class="w"><i id="q0c17" style="opacity:0">l</i><i id="q0c18" style="opacity:0">u</i><i id="q0c19" style="opacity:0">k</i><i id="q0c20" style="opacity:0">t</i></span> <span class="w"><i id="q0c22" style="opacity:0">u</i><i id="q0c23" style="opacity:0">r</i></span> <span class="w"><i id="q0c25" style="opacity:0">s</i><i id="q0c26" style="opacity:0">k</i><i id="q0c27" style="opacity:0">o</i><i id="q0c28" style="opacity:0">r</i></span></div><div class="q" id="q1" style="opacity:0"><span class="w"><i id="q1c0" style="opacity:0">k</i><i id="q1c1" style="opacity:0">a</i><i id="q1c2" style="opacity:0">n</i></span> <span class="w"><i id="q1c4" style="opacity:0">m</i><i id="q1c5" style="opacity:0">a</i><i id="q1c6" style="opacity:0">n</i></span> <span class="w"><i id="q1c8" style="opacity:0">k</i><i id="q1c9" style="opacity:0">ö</i><i id="q1c10" style="opacity:0">r</i><i id="q1c11" style="opacity:0">a</i></span> <span class="w"><i id="q1c13" style="opacity:0">s</i><i id="q1c14" style="opacity:0">k</i><i id="q1c15" style="opacity:0">o</i><i id="q1c16" style="opacity:0">r</i></span> <span class="w"><i id="q1c18" style="opacity:0">i</i></span> <span class="w"><i id="q1c20" style="opacity:0">d</i><i id="q1c21" style="opacity:0">i</i><i id="q1c22" style="opacity:0">s</i><i id="q1c23" style="opacity:0">k</i><i id="q1c24" style="opacity:0">m</i><i id="q1c25" style="opacity:0">a</i><i id="q1c26" style="opacity:0">s</i><i id="q1c27" style="opacity:0">k</i><i id="q1c28" style="opacity:0">i</i><i id="q1c29" style="opacity:0">n</i><i id="q1c30" style="opacity:0">e</i><i id="q1c31" style="opacity:0">n</i></span></div><div class="q" id="q2" style="opacity:0"><span class="w"><i id="q2c0" style="opacity:0">h</i><i id="q2c1" style="opacity:0">u</i><i id="q2c2" style="opacity:0">r</i></span> <span class="w"><i id="q2c4" style="opacity:0">f</i><i id="q2c5" style="opacity:0">ö</i><i id="q2c6" style="opacity:0">r</i><i id="q2c7" style="opacity:0">k</i><i id="q2c8" style="opacity:0">l</i><i id="q2c9" style="opacity:0">a</i><i id="q2c10" style="opacity:0">r</i><i id="q2c11" style="opacity:0">a</i><i id="q2c12" style="opacity:0">r</i></span> <span class="w"><i id="q2c14" style="opacity:0">j</i><i id="q2c15" style="opacity:0">a</i><i id="q2c16" style="opacity:0">g</i></span> <span class="w"><i id="q2c18" style="opacity:0">s</i><i id="q2c19" style="opacity:0">k</i><i id="q2c20" style="opacity:0">o</i><i id="q2c21" style="opacity:0">r</i><i id="q2c22" style="opacity:0">n</i><i id="q2c23" style="opacity:0">a</i></span> <span class="w"><i id="q2c25" style="opacity:0">i</i></span> <span class="w"><i id="q2c27" style="opacity:0">d</i><i id="q2c28" style="opacity:0">i</i><i id="q2c29" style="opacity:0">s</i><i id="q2c30" style="opacity:0">k</i><i id="q2c31" style="opacity:0">m</i><i id="q2c32" style="opacity:0">a</i><i id="q2c33" style="opacity:0">s</i><i id="q2c34" style="opacity:0">k</i><i id="q2c35" style="opacity:0">i</i><i id="q2c36" style="opacity:0">n</i><i id="q2c37" style="opacity:0">e</i><i id="q2c38" style="opacity:0">n</i></span> <span class="w"><i id="q2c40" style="opacity:0">f</i><i id="q2c41" style="opacity:0">ö</i><i id="q2c42" style="opacity:0">r</i></span> <span class="w"><i id="q2c44" style="opacity:0">m</i><i id="q2c45" style="opacity:0">i</i><i id="q2c46" style="opacity:0">n</i></span> <span class="w"><i id="q2c48" style="opacity:0">s</i><i id="q2c49" style="opacity:0">a</i><i id="q2c50" style="opacity:0">m</i><i id="q2c51" style="opacity:0">b</i><i id="q2c52" style="opacity:0">o</i></span></div><div class="q" id="q3" style="opacity:0"><span class="w"><i id="q3c0" style="opacity:0">k</i><i id="q3c1" style="opacity:0">a</i><i id="q3c2" style="opacity:0">n</i></span> <span class="w"><i id="q3c4" style="opacity:0">m</i><i id="q3c5" style="opacity:0">a</i><i id="q3c6" style="opacity:0">n</i></span> <span class="w"><i id="q3c8" style="opacity:0">b</i><i id="q3c9" style="opacity:0">o</i></span> <span class="w"><i id="q3c11" style="opacity:0">h</i><i id="q3c12" style="opacity:0">o</i><i id="q3c13" style="opacity:0">s</i></span> <span class="w"><i id="q3c15" style="opacity:0">m</i><i id="q3c16" style="opacity:0">a</i><i id="q3c17" style="opacity:0">m</i><i id="q3c18" style="opacity:0">m</i><i id="q3c19" style="opacity:0">a</i></span> <span class="w"><i id="q3c21" style="opacity:0">v</i><i id="q3c22" style="opacity:0">i</i><i id="q3c23" style="opacity:0">d</i></span> <span class="w"><i id="q3c25" style="opacity:0">3</i><i id="q3c26" style="opacity:0">4</i></span></div><div class="q" id="q4" style="opacity:0"><span class="w"><i id="q4c0" style="opacity:0">r</i><i id="q4c1" style="opacity:0">e</i><i id="q4c2" style="opacity:0">s</i><i id="q4c3" style="opacity:0">e</i><i id="q4c4" style="opacity:0">t</i></span> <span class="w"><i id="q4c6" style="opacity:0">m</i><i id="q4c7" style="opacity:0">o</i><i id="q4c8" style="opacity:0">v</i><i id="q4c9" style="opacity:0">e</i></span></div></div>
+ <div id="hh">Senaste sökningar</div><div id="hist"><div class="hi" id="h0" style="height:134px"><svg width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#6b7177" stroke-width="4" stroke-linecap="round"><circle cx="24" cy="24" r="19"/><path d="M24 13v12l8 5"/></svg><p>hur får man bort lukt ur skor<small>21:38</small></p></div><div class="hi" id="h1" style="height:134px"><svg width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#6b7177" stroke-width="4" stroke-linecap="round"><circle cx="24" cy="24" r="19"/><path d="M24 13v12l8 5"/></svg><p>kan man köra skor i diskmaskinen<small>21:44</small></p></div><div class="hi" id="h2" style="height:192px"><svg width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#6b7177" stroke-width="4" stroke-linecap="round"><circle cx="24" cy="24" r="19"/><path d="M24 13v12l8 5"/></svg><p>hur förklarar jag skorna i diskmaskinen för min sambo<small>22:31</small></p></div><div class="hi" id="h3" style="height:134px"><svg width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#6b7177" stroke-width="4" stroke-linecap="round"><circle cx="24" cy="24" r="19"/><path d="M24 13v12l8 5"/></svg><p>kan man bo hos mamma vid 34<small>22:58</small></p></div></div>
+ <div id="res"><small>resetlabs.se</small><b>Reset Move</b><p>Tar bort dålig lukt<br>och fräschar upp.</p><div id="rf"><img id="ri" src="assets/spray.jpg" /></div></div>
+ <div id="kb"><div class="ky" id="y0" style="left:29.0px;top:28px;width:82px">q</div><div class="ky" id="y1" style="left:123.0px;top:28px;width:82px">w</div><div class="ky" id="y2" style="left:217.0px;top:28px;width:82px">e</div><div class="ky" id="y3" style="left:311.0px;top:28px;width:82px">r</div><div class="ky" id="y4" style="left:405.0px;top:28px;width:82px">t</div><div class="ky" id="y5" style="left:499.0px;top:28px;width:82px">y</div><div class="ky" id="y6" style="left:593.0px;top:28px;width:82px">u</div><div class="ky" id="y7" style="left:687.0px;top:28px;width:82px">i</div><div class="ky" id="y8" style="left:781.0px;top:28px;width:82px">o</div><div class="ky" id="y9" style="left:875.0px;top:28px;width:82px">p</div><div class="ky" id="y10" style="left:969.0px;top:28px;width:82px">å</div><div class="ky" id="y11" style="left:29.0px;top:152px;width:82px">a</div><div class="ky" id="y12" style="left:123.0px;top:152px;width:82px">s</div><div class="ky" id="y13" style="left:217.0px;top:152px;width:82px">d</div><div class="ky" id="y14" style="left:311.0px;top:152px;width:82px">f</div><div class="ky" id="y15" style="left:405.0px;top:152px;width:82px">g</div><div class="ky" id="y16" style="left:499.0px;top:152px;width:82px">h</div><div class="ky" id="y17" style="left:593.0px;top:152px;width:82px">j</div><div class="ky" id="y18" style="left:687.0px;top:152px;width:82px">k</div><div class="ky" id="y19" style="left:781.0px;top:152px;width:82px">l</div><div class="ky" id="y20" style="left:875.0px;top:152px;width:82px">ö</div><div class="ky" id="y21" style="left:969.0px;top:152px;width:82px">ä</div><div class="ky" id="y22" style="left:217.0px;top:276px;width:82px">z</div><div class="ky" id="y23" style="left:311.0px;top:276px;width:82px">x</div><div class="ky" id="y24" style="left:405.0px;top:276px;width:82px">c</div><div class="ky" id="y25" style="left:499.0px;top:276px;width:82px">v</div><div class="ky" id="y26" style="left:593.0px;top:276px;width:82px">b</div><div class="ky" id="y27" style="left:687.0px;top:276px;width:82px">n</div><div class="ky" id="y28" style="left:781.0px;top:276px;width:82px">m</div><div class="ky" id="ysp" style="left:240px;top:400px;width:520px;font-size:34px;color:#6b7177">svenska</div><div class="ky" style="left:29px;top:400px;width:196px;background:#ccd3da;font-size:38px">123</div><div class="ky" id="go">Sök</div></div>
+ <div id="en"><div id="ef"><span><img src="assets/flaska.jpg" /></span></div>
+  <div id="e2"><b>Reset Move</b><p>Tar bort dålig lukt<br>och fräschar upp.</p></div><div id="e3"><b>resetlabs.se</b><p>60 dagars pengarna-tillbaka-garanti</p></div>
+  <div id="e4">Skicka till någon<br>som har googlat värre.</div></div>
+ <div id="fic">Påhittad sökhistorik från RESET</div>
+ <audio id="sfx" class="clip" src="assets/sfx.wav" data-start="0" data-duration="18.0" data-track-index="60"></audio>
+</div>
+<script>
+ const tl = gsap.timeline({ paused: true });
+ tl.set("#fic", {top:1600}, 12.2);
+ tl.set("#q0c13", {opacity:1}, 0.03);
+tl.set("#y8", {backgroundColor:"#a9c4f5"}, 0.03);tl.set("#y8", {backgroundColor:"#ffffff"}, 0.105);
+tl.set("#q0c14", {opacity:1}, 0.15);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 0.15);tl.set("#y3", {backgroundColor:"#ffffff"}, 0.225);
+tl.set("#q0c15", {opacity:1}, 0.225);
+tl.set("#y4", {backgroundColor:"#a9c4f5"}, 0.225);tl.set("#y4", {backgroundColor:"#ffffff"}, 0.3);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 0.3);tl.set("#ysp", {backgroundColor:"#ffffff"}, 0.375);
+tl.set("#q0c17", {opacity:1}, 0.375);
+tl.set("#y19", {backgroundColor:"#a9c4f5"}, 0.375);tl.set("#y19", {backgroundColor:"#ffffff"}, 0.45);
+tl.set("#q0c18", {opacity:1}, 0.45);
+tl.set("#y6", {backgroundColor:"#a9c4f5"}, 0.45);tl.set("#y6", {backgroundColor:"#ffffff"}, 0.525);
+tl.set("#q0c19", {opacity:1}, 0.525);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 0.525);tl.set("#y18", {backgroundColor:"#ffffff"}, 0.6);
+tl.set("#q0c20", {opacity:1}, 0.6);
+tl.set("#y4", {backgroundColor:"#a9c4f5"}, 0.6);tl.set("#y4", {backgroundColor:"#ffffff"}, 0.675);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 0.675);tl.set("#ysp", {backgroundColor:"#ffffff"}, 0.75);
+tl.set("#q0c22", {opacity:1}, 0.75);
+tl.set("#y6", {backgroundColor:"#a9c4f5"}, 0.75);tl.set("#y6", {backgroundColor:"#ffffff"}, 0.825);
+tl.set("#q0c23", {opacity:1}, 0.825);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 0.825);tl.set("#y3", {backgroundColor:"#ffffff"}, 0.9);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 0.9);tl.set("#ysp", {backgroundColor:"#ffffff"}, 0.975);
+tl.set("#q0c25", {opacity:1}, 0.975);
+tl.set("#y12", {backgroundColor:"#a9c4f5"}, 0.975);tl.set("#y12", {backgroundColor:"#ffffff"}, 1.05);
+tl.set("#q0c26", {opacity:1}, 1.05);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 1.05);tl.set("#y18", {backgroundColor:"#ffffff"}, 1.125);
+tl.set("#q0c27", {opacity:1}, 1.125);
+tl.set("#y8", {backgroundColor:"#a9c4f5"}, 1.125);tl.set("#y8", {backgroundColor:"#ffffff"}, 1.2);
+tl.set("#q0c28", {opacity:1}, 1.2);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 1.2);tl.set("#y3", {backgroundColor:"#ffffff"}, 1.275);
+tl.to("#go", {scale:.86, duration:.07, yoyo:true, repeat:1}, 2.0);
+tl.set("#q0", {opacity:0}, 2.16);tl.set("#q1", {opacity:1}, 2.35);tl.set("#cl0", {opacity:0}, 2.35);tl.set("#cl1", {opacity:1}, 2.35);
+tl.set("#q1c0", {opacity:1}, 2.4);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 2.4);tl.set("#y18", {backgroundColor:"#ffffff"}, 2.475);
+tl.set("#q1c1", {opacity:1}, 2.45);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 2.45);tl.set("#y11", {backgroundColor:"#ffffff"}, 2.525);
+tl.set("#q1c2", {opacity:1}, 2.5);
+tl.set("#y27", {backgroundColor:"#a9c4f5"}, 2.5);tl.set("#y27", {backgroundColor:"#ffffff"}, 2.575);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 2.55);tl.set("#ysp", {backgroundColor:"#ffffff"}, 2.625);
+tl.set("#q1c4", {opacity:1}, 2.6);
+tl.set("#y28", {backgroundColor:"#a9c4f5"}, 2.6);tl.set("#y28", {backgroundColor:"#ffffff"}, 2.675);
+tl.set("#q1c5", {opacity:1}, 2.65);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 2.65);tl.set("#y11", {backgroundColor:"#ffffff"}, 2.725);
+tl.set("#q1c6", {opacity:1}, 2.7);
+tl.set("#y27", {backgroundColor:"#a9c4f5"}, 2.7);tl.set("#y27", {backgroundColor:"#ffffff"}, 2.775);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 2.75);tl.set("#ysp", {backgroundColor:"#ffffff"}, 2.825);
+tl.set("#q1c8", {opacity:1}, 2.8);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 2.8);tl.set("#y18", {backgroundColor:"#ffffff"}, 2.875);
+tl.set("#q1c9", {opacity:1}, 2.85);
+tl.set("#y20", {backgroundColor:"#a9c4f5"}, 2.85);tl.set("#y20", {backgroundColor:"#ffffff"}, 2.925);
+tl.set("#q1c10", {opacity:1}, 2.9);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 2.9);tl.set("#y3", {backgroundColor:"#ffffff"}, 2.975);
+tl.set("#q1c11", {opacity:1}, 2.95);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 2.95);tl.set("#y11", {backgroundColor:"#ffffff"}, 3.025);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 3.0);tl.set("#ysp", {backgroundColor:"#ffffff"}, 3.075);
+tl.set("#q1c13", {opacity:1}, 3.05);
+tl.set("#y12", {backgroundColor:"#a9c4f5"}, 3.05);tl.set("#y12", {backgroundColor:"#ffffff"}, 3.125);
+tl.set("#q1c14", {opacity:1}, 3.1);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 3.1);tl.set("#y18", {backgroundColor:"#ffffff"}, 3.175);
+tl.set("#q1c15", {opacity:1}, 3.15);
+tl.set("#y8", {backgroundColor:"#a9c4f5"}, 3.15);tl.set("#y8", {backgroundColor:"#ffffff"}, 3.225);
+tl.set("#q1c16", {opacity:1}, 3.2);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 3.2);tl.set("#y3", {backgroundColor:"#ffffff"}, 3.275);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 3.25);tl.set("#ysp", {backgroundColor:"#ffffff"}, 3.325);
+tl.set("#q1c18", {opacity:1}, 3.3);
+tl.set("#y7", {backgroundColor:"#a9c4f5"}, 3.3);tl.set("#y7", {backgroundColor:"#ffffff"}, 3.375);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 3.35);tl.set("#ysp", {backgroundColor:"#ffffff"}, 3.425);
+tl.set("#q1c20", {opacity:1}, 3.4);
+tl.set("#y13", {backgroundColor:"#a9c4f5"}, 3.4);tl.set("#y13", {backgroundColor:"#ffffff"}, 3.475);
+tl.set("#q1c21", {opacity:1}, 3.45);
+tl.set("#y7", {backgroundColor:"#a9c4f5"}, 3.45);tl.set("#y7", {backgroundColor:"#ffffff"}, 3.525);
+tl.set("#q1c22", {opacity:1}, 3.5);
+tl.set("#y12", {backgroundColor:"#a9c4f5"}, 3.5);tl.set("#y12", {backgroundColor:"#ffffff"}, 3.575);
+tl.set("#q1c23", {opacity:1}, 3.55);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 3.55);tl.set("#y18", {backgroundColor:"#ffffff"}, 3.625);
+tl.set("#q1c24", {opacity:1}, 3.6);
+tl.set("#y28", {backgroundColor:"#a9c4f5"}, 3.6);tl.set("#y28", {backgroundColor:"#ffffff"}, 3.675);
+tl.set("#q1c25", {opacity:1}, 3.65);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 3.65);tl.set("#y11", {backgroundColor:"#ffffff"}, 3.725);
+tl.set("#q1c26", {opacity:1}, 3.7);
+tl.set("#y12", {backgroundColor:"#a9c4f5"}, 3.7);tl.set("#y12", {backgroundColor:"#ffffff"}, 3.775);
+tl.set("#q1c27", {opacity:1}, 3.75);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 3.75);tl.set("#y18", {backgroundColor:"#ffffff"}, 3.825);
+tl.set("#q1c28", {opacity:1}, 3.8);
+tl.set("#y7", {backgroundColor:"#a9c4f5"}, 3.8);tl.set("#y7", {backgroundColor:"#ffffff"}, 3.875);
+tl.set("#q1c29", {opacity:1}, 3.85);
+tl.set("#y27", {backgroundColor:"#a9c4f5"}, 3.85);tl.set("#y27", {backgroundColor:"#ffffff"}, 3.925);
+tl.set("#q1c30", {opacity:1}, 3.9);
+tl.set("#y2", {backgroundColor:"#a9c4f5"}, 3.9);tl.set("#y2", {backgroundColor:"#ffffff"}, 3.975);
+tl.set("#q1c31", {opacity:1}, 3.95);
+tl.set("#y27", {backgroundColor:"#a9c4f5"}, 3.95);tl.set("#y27", {backgroundColor:"#ffffff"}, 4.025);
+tl.to("#go", {scale:.86, duration:.07, yoyo:true, repeat:1}, 4.65);
+tl.set("#q1", {opacity:0}, 4.81);tl.set("#q2", {opacity:1}, 5.0);tl.set("#cl1", {opacity:0}, 5.0);tl.set("#cl2", {opacity:1}, 5.0);
+tl.set("#q2c0", {opacity:1}, 5.042);
+tl.set("#y16", {backgroundColor:"#a9c4f5"}, 5.042);tl.set("#y16", {backgroundColor:"#ffffff"}, 5.117);
+tl.set("#q2c1", {opacity:1}, 5.083);
+tl.set("#y6", {backgroundColor:"#a9c4f5"}, 5.083);tl.set("#y6", {backgroundColor:"#ffffff"}, 5.158);
+tl.set("#q2c2", {opacity:1}, 5.125);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 5.125);tl.set("#y3", {backgroundColor:"#ffffff"}, 5.2);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 5.166);tl.set("#ysp", {backgroundColor:"#ffffff"}, 5.241);
+tl.set("#q2c4", {opacity:1}, 5.208);
+tl.set("#y14", {backgroundColor:"#a9c4f5"}, 5.208);tl.set("#y14", {backgroundColor:"#ffffff"}, 5.283);
+tl.set("#q2c5", {opacity:1}, 5.249);
+tl.set("#y20", {backgroundColor:"#a9c4f5"}, 5.249);tl.set("#y20", {backgroundColor:"#ffffff"}, 5.324);
+tl.set("#q2c6", {opacity:1}, 5.291);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 5.291);tl.set("#y3", {backgroundColor:"#ffffff"}, 5.366);
+tl.set("#q2c7", {opacity:1}, 5.332);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 5.332);tl.set("#y18", {backgroundColor:"#ffffff"}, 5.407);
+tl.set("#q2c8", {opacity:1}, 5.374);
+tl.set("#y19", {backgroundColor:"#a9c4f5"}, 5.374);tl.set("#y19", {backgroundColor:"#ffffff"}, 5.449);
+tl.set("#q2c9", {opacity:1}, 5.415);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 5.415);tl.set("#y11", {backgroundColor:"#ffffff"}, 5.49);
+tl.set("#q2c10", {opacity:1}, 5.457);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 5.457);tl.set("#y3", {backgroundColor:"#ffffff"}, 5.532);
+tl.set("#q2c11", {opacity:1}, 5.498);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 5.498);tl.set("#y11", {backgroundColor:"#ffffff"}, 5.573);
+tl.set("#q2c12", {opacity:1}, 5.54);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 5.54);tl.set("#y3", {backgroundColor:"#ffffff"}, 5.615);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 5.581);tl.set("#ysp", {backgroundColor:"#ffffff"}, 5.656);
+tl.set("#q2c14", {opacity:1}, 5.623);
+tl.set("#y17", {backgroundColor:"#a9c4f5"}, 5.623);tl.set("#y17", {backgroundColor:"#ffffff"}, 5.698);
+tl.set("#q2c15", {opacity:1}, 5.664);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 5.664);tl.set("#y11", {backgroundColor:"#ffffff"}, 5.739);
+tl.set("#q2c16", {opacity:1}, 5.706);
+tl.set("#y15", {backgroundColor:"#a9c4f5"}, 5.706);tl.set("#y15", {backgroundColor:"#ffffff"}, 5.781);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 5.747);tl.set("#ysp", {backgroundColor:"#ffffff"}, 5.822);
+tl.set("#q2c18", {opacity:1}, 5.789);
+tl.set("#y12", {backgroundColor:"#a9c4f5"}, 5.789);tl.set("#y12", {backgroundColor:"#ffffff"}, 5.864);
+tl.set("#q2c19", {opacity:1}, 5.83);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 5.83);tl.set("#y18", {backgroundColor:"#ffffff"}, 5.905);
+tl.set("#q2c20", {opacity:1}, 5.872);
+tl.set("#y8", {backgroundColor:"#a9c4f5"}, 5.872);tl.set("#y8", {backgroundColor:"#ffffff"}, 5.947);
+tl.set("#q2c21", {opacity:1}, 5.913);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 5.913);tl.set("#y3", {backgroundColor:"#ffffff"}, 5.988);
+tl.set("#q2c22", {opacity:1}, 5.955);
+tl.set("#y27", {backgroundColor:"#a9c4f5"}, 5.955);tl.set("#y27", {backgroundColor:"#ffffff"}, 6.03);
+tl.set("#q2c23", {opacity:1}, 5.996);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 5.996);tl.set("#y11", {backgroundColor:"#ffffff"}, 6.071);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 6.038);tl.set("#ysp", {backgroundColor:"#ffffff"}, 6.113);
+tl.set("#q2c25", {opacity:1}, 6.079);
+tl.set("#y7", {backgroundColor:"#a9c4f5"}, 6.079);tl.set("#y7", {backgroundColor:"#ffffff"}, 6.154);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 6.121);tl.set("#ysp", {backgroundColor:"#ffffff"}, 6.196);
+tl.set("#q2c27", {opacity:1}, 6.162);
+tl.set("#y13", {backgroundColor:"#a9c4f5"}, 6.162);tl.set("#y13", {backgroundColor:"#ffffff"}, 6.237);
+tl.set("#q2c28", {opacity:1}, 6.204);
+tl.set("#y7", {backgroundColor:"#a9c4f5"}, 6.204);tl.set("#y7", {backgroundColor:"#ffffff"}, 6.279);
+tl.set("#q2c29", {opacity:1}, 6.245);
+tl.set("#y12", {backgroundColor:"#a9c4f5"}, 6.245);tl.set("#y12", {backgroundColor:"#ffffff"}, 6.32);
+tl.set("#q2c30", {opacity:1}, 6.287);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 6.287);tl.set("#y18", {backgroundColor:"#ffffff"}, 6.362);
+tl.set("#q2c31", {opacity:1}, 6.328);
+tl.set("#y28", {backgroundColor:"#a9c4f5"}, 6.328);tl.set("#y28", {backgroundColor:"#ffffff"}, 6.403);
+tl.set("#q2c32", {opacity:1}, 6.37);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 6.37);tl.set("#y11", {backgroundColor:"#ffffff"}, 6.445);
+tl.set("#q2c33", {opacity:1}, 6.411);
+tl.set("#y12", {backgroundColor:"#a9c4f5"}, 6.411);tl.set("#y12", {backgroundColor:"#ffffff"}, 6.486);
+tl.set("#q2c34", {opacity:1}, 6.453);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 6.453);tl.set("#y18", {backgroundColor:"#ffffff"}, 6.528);
+tl.set("#q2c35", {opacity:1}, 6.494);
+tl.set("#y7", {backgroundColor:"#a9c4f5"}, 6.494);tl.set("#y7", {backgroundColor:"#ffffff"}, 6.569);
+tl.set("#q2c36", {opacity:1}, 6.536);
+tl.set("#y27", {backgroundColor:"#a9c4f5"}, 6.536);tl.set("#y27", {backgroundColor:"#ffffff"}, 6.611);
+tl.set("#q2c37", {opacity:1}, 6.577);
+tl.set("#y2", {backgroundColor:"#a9c4f5"}, 6.577);tl.set("#y2", {backgroundColor:"#ffffff"}, 6.652);
+tl.set("#q2c38", {opacity:1}, 6.619);
+tl.set("#y27", {backgroundColor:"#a9c4f5"}, 6.619);tl.set("#y27", {backgroundColor:"#ffffff"}, 6.694);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 6.66);tl.set("#ysp", {backgroundColor:"#ffffff"}, 6.735);
+tl.set("#q2c40", {opacity:1}, 6.702);
+tl.set("#y14", {backgroundColor:"#a9c4f5"}, 6.702);tl.set("#y14", {backgroundColor:"#ffffff"}, 6.777);
+tl.set("#q2c41", {opacity:1}, 6.743);
+tl.set("#y20", {backgroundColor:"#a9c4f5"}, 6.743);tl.set("#y20", {backgroundColor:"#ffffff"}, 6.818);
+tl.set("#q2c42", {opacity:1}, 6.785);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 6.785);tl.set("#y3", {backgroundColor:"#ffffff"}, 6.86);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 6.826);tl.set("#ysp", {backgroundColor:"#ffffff"}, 6.901);
+tl.set("#q2c44", {opacity:1}, 6.868);
+tl.set("#y28", {backgroundColor:"#a9c4f5"}, 6.868);tl.set("#y28", {backgroundColor:"#ffffff"}, 6.943);
+tl.set("#q2c45", {opacity:1}, 6.909);
+tl.set("#y7", {backgroundColor:"#a9c4f5"}, 6.909);tl.set("#y7", {backgroundColor:"#ffffff"}, 6.984);
+tl.set("#q2c46", {opacity:1}, 6.951);
+tl.set("#y27", {backgroundColor:"#a9c4f5"}, 6.951);tl.set("#y27", {backgroundColor:"#ffffff"}, 7.026);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 6.992);tl.set("#ysp", {backgroundColor:"#ffffff"}, 7.067);
+tl.set("#q2c48", {opacity:1}, 7.034);
+tl.set("#y12", {backgroundColor:"#a9c4f5"}, 7.034);tl.set("#y12", {backgroundColor:"#ffffff"}, 7.109);
+tl.set("#q2c49", {opacity:1}, 7.075);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 7.075);tl.set("#y11", {backgroundColor:"#ffffff"}, 7.15);
+tl.set("#q2c50", {opacity:1}, 7.117);
+tl.set("#y28", {backgroundColor:"#a9c4f5"}, 7.117);tl.set("#y28", {backgroundColor:"#ffffff"}, 7.192);
+tl.set("#q2c51", {opacity:1}, 7.158);
+tl.set("#y26", {backgroundColor:"#a9c4f5"}, 7.158);tl.set("#y26", {backgroundColor:"#ffffff"}, 7.233);
+tl.set("#q2c52", {opacity:1}, 7.2);
+tl.set("#y8", {backgroundColor:"#a9c4f5"}, 7.2);tl.set("#y8", {backgroundColor:"#ffffff"}, 7.275);
+tl.to("#go", {scale:.86, duration:.07, yoyo:true, repeat:1}, 8.2);
+tl.set("#q2", {opacity:0}, 8.36);tl.set("#q3", {opacity:1}, 8.55);tl.set("#cl2", {opacity:0}, 8.55);tl.set("#cl3", {opacity:1}, 8.55);
+tl.set("#q3c0", {opacity:1}, 8.602);
+tl.set("#y18", {backgroundColor:"#a9c4f5"}, 8.602);tl.set("#y18", {backgroundColor:"#ffffff"}, 8.677);
+tl.set("#q3c1", {opacity:1}, 8.654);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 8.654);tl.set("#y11", {backgroundColor:"#ffffff"}, 8.729);
+tl.set("#q3c2", {opacity:1}, 8.706);
+tl.set("#y27", {backgroundColor:"#a9c4f5"}, 8.706);tl.set("#y27", {backgroundColor:"#ffffff"}, 8.781);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 8.757);tl.set("#ysp", {backgroundColor:"#ffffff"}, 8.832);
+tl.set("#q3c4", {opacity:1}, 8.809);
+tl.set("#y28", {backgroundColor:"#a9c4f5"}, 8.809);tl.set("#y28", {backgroundColor:"#ffffff"}, 8.884);
+tl.set("#q3c5", {opacity:1}, 8.861);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 8.861);tl.set("#y11", {backgroundColor:"#ffffff"}, 8.936);
+tl.set("#q3c6", {opacity:1}, 8.913);
+tl.set("#y27", {backgroundColor:"#a9c4f5"}, 8.913);tl.set("#y27", {backgroundColor:"#ffffff"}, 8.988);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 8.965);tl.set("#ysp", {backgroundColor:"#ffffff"}, 9.04);
+tl.set("#q3c8", {opacity:1}, 9.017);
+tl.set("#y26", {backgroundColor:"#a9c4f5"}, 9.017);tl.set("#y26", {backgroundColor:"#ffffff"}, 9.092);
+tl.set("#q3c9", {opacity:1}, 9.069);
+tl.set("#y8", {backgroundColor:"#a9c4f5"}, 9.069);tl.set("#y8", {backgroundColor:"#ffffff"}, 9.144);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 9.12);tl.set("#ysp", {backgroundColor:"#ffffff"}, 9.195);
+tl.set("#q3c11", {opacity:1}, 9.172);
+tl.set("#y16", {backgroundColor:"#a9c4f5"}, 9.172);tl.set("#y16", {backgroundColor:"#ffffff"}, 9.247);
+tl.set("#q3c12", {opacity:1}, 9.224);
+tl.set("#y8", {backgroundColor:"#a9c4f5"}, 9.224);tl.set("#y8", {backgroundColor:"#ffffff"}, 9.299);
+tl.set("#q3c13", {opacity:1}, 9.276);
+tl.set("#y12", {backgroundColor:"#a9c4f5"}, 9.276);tl.set("#y12", {backgroundColor:"#ffffff"}, 9.351);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 9.328);tl.set("#ysp", {backgroundColor:"#ffffff"}, 9.403);
+tl.set("#q3c15", {opacity:1}, 9.38);
+tl.set("#y28", {backgroundColor:"#a9c4f5"}, 9.38);tl.set("#y28", {backgroundColor:"#ffffff"}, 9.455);
+tl.set("#q3c16", {opacity:1}, 9.431);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 9.431);tl.set("#y11", {backgroundColor:"#ffffff"}, 9.506);
+tl.set("#q3c17", {opacity:1}, 9.483);
+tl.set("#y28", {backgroundColor:"#a9c4f5"}, 9.483);tl.set("#y28", {backgroundColor:"#ffffff"}, 9.558);
+tl.set("#q3c18", {opacity:1}, 9.535);
+tl.set("#y28", {backgroundColor:"#a9c4f5"}, 9.535);tl.set("#y28", {backgroundColor:"#ffffff"}, 9.61);
+tl.set("#q3c19", {opacity:1}, 9.587);
+tl.set("#y11", {backgroundColor:"#a9c4f5"}, 9.587);tl.set("#y11", {backgroundColor:"#ffffff"}, 9.662);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 9.639);tl.set("#ysp", {backgroundColor:"#ffffff"}, 9.714);
+tl.set("#q3c21", {opacity:1}, 9.691);
+tl.set("#y25", {backgroundColor:"#a9c4f5"}, 9.691);tl.set("#y25", {backgroundColor:"#ffffff"}, 9.766);
+tl.set("#q3c22", {opacity:1}, 9.743);
+tl.set("#y7", {backgroundColor:"#a9c4f5"}, 9.743);tl.set("#y7", {backgroundColor:"#ffffff"}, 9.818);
+tl.set("#q3c23", {opacity:1}, 9.794);
+tl.set("#y13", {backgroundColor:"#a9c4f5"}, 9.794);tl.set("#y13", {backgroundColor:"#ffffff"}, 9.869);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 9.846);tl.set("#ysp", {backgroundColor:"#ffffff"}, 9.921);
+tl.set("#q3c25", {opacity:1}, 9.898);
+tl.set("#q3c26", {opacity:1}, 9.95);
+tl.to("#go", {scale:.86, duration:.07, yoyo:true, repeat:1}, 10.8);
+tl.set("#q3", {opacity:0}, 10.96);tl.set("#q4", {opacity:1}, 11.15);tl.set("#cl3", {opacity:0}, 11.15);tl.set("#cl4", {opacity:1}, 11.15);
+tl.set("#q4c0", {opacity:1}, 11.205);
+tl.set("#y3", {backgroundColor:"#a9c4f5"}, 11.205);tl.set("#y3", {backgroundColor:"#ffffff"}, 11.28);
+tl.set("#q4c1", {opacity:1}, 11.26);
+tl.set("#y2", {backgroundColor:"#a9c4f5"}, 11.26);tl.set("#y2", {backgroundColor:"#ffffff"}, 11.335);
+tl.set("#q4c2", {opacity:1}, 11.315);
+tl.set("#y12", {backgroundColor:"#a9c4f5"}, 11.315);tl.set("#y12", {backgroundColor:"#ffffff"}, 11.39);
+tl.set("#q4c3", {opacity:1}, 11.37);
+tl.set("#y2", {backgroundColor:"#a9c4f5"}, 11.37);tl.set("#y2", {backgroundColor:"#ffffff"}, 11.445);
+tl.set("#q4c4", {opacity:1}, 11.425);
+tl.set("#y4", {backgroundColor:"#a9c4f5"}, 11.425);tl.set("#y4", {backgroundColor:"#ffffff"}, 11.5);
+tl.set("#ysp", {backgroundColor:"#a9c4f5"}, 11.48);tl.set("#ysp", {backgroundColor:"#ffffff"}, 11.555);
+tl.set("#q4c6", {opacity:1}, 11.535);
+tl.set("#y28", {backgroundColor:"#a9c4f5"}, 11.535);tl.set("#y28", {backgroundColor:"#ffffff"}, 11.61);
+tl.set("#q4c7", {opacity:1}, 11.59);
+tl.set("#y8", {backgroundColor:"#a9c4f5"}, 11.59);tl.set("#y8", {backgroundColor:"#ffffff"}, 11.665);
+tl.set("#q4c8", {opacity:1}, 11.645);
+tl.set("#y25", {backgroundColor:"#a9c4f5"}, 11.645);tl.set("#y25", {backgroundColor:"#ffffff"}, 11.72);
+tl.set("#q4c9", {opacity:1}, 11.7);
+tl.set("#y2", {backgroundColor:"#a9c4f5"}, 11.7);tl.set("#y2", {backgroundColor:"#ffffff"}, 11.775);
+tl.to("#go", {scale:.86, duration:.07, yoyo:true, repeat:1}, 12.0);
+tl.fromTo("#h0", {opacity:0, y:-150, scale:.96}, {opacity:1, y:0, scale:1, duration:.26, ease:"power3.out"}, 2.16);
+tl.fromTo("#h1", {opacity:0, y:-150, scale:.96}, {opacity:1, y:0, scale:1, duration:.26, ease:"power3.out"}, 4.81);
+tl.to("#h0", {y:134, duration:.26, ease:"power3.out"}, 4.81);
+tl.fromTo("#h2", {opacity:0, y:-150, scale:.96}, {opacity:1, y:0, scale:1, duration:.26, ease:"power3.out"}, 8.36);
+tl.to("#h0", {y:326, duration:.26, ease:"power3.out"}, 8.36);
+tl.to("#h1", {y:192, duration:.26, ease:"power3.out"}, 8.36);
+tl.fromTo("#h3", {opacity:0, y:-150, scale:.96}, {opacity:1, y:0, scale:1, duration:.26, ease:"power3.out"}, 10.96);
+tl.to("#h0", {y:460, duration:.26, ease:"power3.out"}, 10.96);
+tl.to("#h1", {y:326, duration:.26, ease:"power3.out"}, 10.96);
+tl.to("#h2", {y:134, duration:.26, ease:"power3.out"}, 10.96);
+tl.fromTo("#res", {opacity:0, y:120}, {opacity:1, y:0, duration:.28, ease:"power3.out"}, 12.2);
+tl.to("#kb", {y:720, duration:.25, ease:"power2.in"}, 12.149999999999999);
+tl.fromTo("#ri", {scale:1}, {scale:1.08, duration:2.4, ease:"none"}, 12.2);
+tl.fromTo("#en", {opacity:0}, {opacity:1, duration:.15}, 14.6);tl.fromTo("#ef img", {scale:1.08}, {scale:1, duration:3.4, ease:"none"}, 14.6);
+tl.fromTo("#e2", {opacity:0, y:26}, {opacity:1, y:0, duration:.28}, 14.799999999999999);tl.fromTo("#e3", {opacity:0, y:26}, {opacity:1, y:0, duration:.28, ease:"back.out(1.8)"}, 15.1);
+tl.fromTo("#e4", {opacity:0}, {opacity:1, duration:.3}, 15.549999999999999);
+ window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script></body></html>
