@@ -1,0 +1,3 @@
+ads/050-sokhistoriken/v1/build/sfx.wav
+ads/050-sokhistoriken/v1/build/spray.jpg
+ads/050-sokhistoriken/v1/build/flaska.jpg
