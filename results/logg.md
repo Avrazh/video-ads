@@ -15,8 +15,9 @@ Senast uppdaterad 2026-12-29.
   - Allt i `Redo att publicera` är schemalagt 28 dec på kvällen: 10 inlägg per kanal, så kön är full till 29 dec 12.00. Lediga dagar för nya videor: 4 och 6 jan, och från 8 jan.
   - **Näst på tur:** 049 v1 lör 9 jan 12.00 och 050 v1 tis 12 jan 20.30. Schemaläggs 29 dec ca 20.50, när två platser är lediga, av chatten med Avraz (påminnelse satt). Den dagliga uppgiften ska inte lägga in dem dessförinnan. Text, asset-id och omslag står i deras README.
   - Musik: Buffer kan bara söka låtar till Instagram om kontot är kopplat via Facebook-inloggning, det är det inte. Avraz lägger ev. till musik själv i kön; byt inte ut eller ändra 047 och 048 utan att kolla det.
-- **Utkast i UTKAST som väntar på Avraz:** 045 v2. ChatGPT:s chattvideo `wear_mormors-kappa-chat_v1.mp4` (7/10, bör kortas). Högst en chattvideo i veckan.
+- **Utkast i UTKAST som väntar på Avraz:** 045 v2. 051 v2 (`home_svenskbiten.mp4`; samma mormor och barnbarn som i 041, publicera inte tätt; lägg ev. till musik). ChatGPT:s chattvideo `wear_mormors-kappa-chat_v1.mp4` (7/10, bör kortas). Högst en chattvideo i veckan.
 - **Manus som väntar på Avraz:** 043, 044 (godkända av CD där det står i README:n; 043 behöver pris och sko till hooken, högst fem hashtags; 044 spelar Avraz in replikerna till). I `Manus` låg 26 dec åtta obyggda, inget godkänt, bl.a. `2026-12-24_RESET-NIGHT_Hotell-i-kvall_v2.pdf`.
+- **044 väntar på material (29 dec):** manuset är godkänt, men `pappa.m4a` och `tjej.m4a` saknas (instruktion i README:n). E06 är redan publicerad med samma skämt. Inget nytt manus 29 dec: fler än två väntar.
 - **Daglig uppgift** `trig_012y5c3xHS4RDFNx3AxmmaNS` (varje dag kl. 08.00; söndagar även CD:s veckogenomgång och städning). `produktion` kör alltid Sonnet 5.6; `manusforfattare` och `creative-director` ärver modellen (Avraz, 2026-12-22). Den dagliga uppgiften slår ihop sin PR; bara CD ändrar `regler.md` och `bank.md`, ingen ändrar `CLAUDE.md`, `.claude/` eller `tools/`.
 - **Klippbanken** (Avraz, 2026-12-25): 46 klipp WEAR och MOVE i Drive `Spray in action/2026-12-25 – …`, `grep 20261225 assets/KATALOG.md`. Prioritera dem. `tools/materialsok.py` ser dem först när de importerats.
 - **Förslag från produktionen:** (1) be om AI-klipp i riktig 1080p, Real-ESRGAN förvanskar etiketter och ansikten; (2) kör `md5sum` mot `assets/video/footage/` före import från Drive; (3) låt texterna i `make.py` starta en halv bildruta tidigare (`half()` i 036 v3).
@@ -27,6 +28,8 @@ Senast uppdaterad 2026-12-29.
 - Hundmanuset med Jenna ska spelas in igen med Elise (måste läggas till från röstbiblioteket).
 - Fyll i registret: status, plattform och distribution för de annonser där det står "?".
 - Spara COSMOS-intyget för Polyfix (Krahn) och Polyfix tekniska datablad. · Avas mejl från 11 december.
+- **051 Svenskbiten:** CD video runda 1 (29 dec): revision till produktion, 5/10. v2 rättar suddbanden 2,6–4,7, den inklistrade bullen och den oskarpa bilden 18,5–21,8, och levereras utan ny granskning. Feedbacken står i README:n.
+- **Förslag från produktionen (051):** vi saknar musik med rättigheter för annonser. Manus som bygger på musik behöver en licensierad fil i Drive, eller att Avraz lägger till en låt vid publicering.
 
 ## 1. Annonsregister
 En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/NNN-…/README.md`.
@@ -85,6 +88,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 048 | 2026-12-28 | Home | Tjejernas gruppchatt – påhittad chatt i WhatsApp-stil: dejten kommer om 20 minuter, soffan luktar hund, hon hämtar Linas flaska (ChatGPT:s video ombyggd, utan bilder i chatten) | "Tjejer, HJÄLP. Han kommer om 20 minuter." | schemalagd 30 dec 20.30 (v1) | Instagram, TikTok | organisk |
 | 049 | 2026-12-29 | Home | Soffan söker kärleken – påhittad dejtingapp: soffan svepar nej till doftljuset och tvättmaskinen, matchar med Reset Home (ChatGPT:s video ombyggd) | "Soffan söker kärleken" | godkänd (v1), schemaläggs 9 jan | – | – |
 | 050 | 2026-12-29 | Move | Sökhistoriken – påhittade Google-sökningar som spårar ur: skor i diskmaskinen, sambon, bo hos mamma vid 34, Reset Move (ChatGPT:s video ombyggd) | "hur får man bort lukt ur skor" | godkänd (v1), schemaläggs 12 jan | – | – |
+| 051 | 2026-12-29 | Home | Svenskbiten – den sista kanelbullen och mormors omtanke, fika → hemmet → HOME (manus-PDF `2026-12-29_RESET-HOME_Svenskbiten_v2.pdf`; utan musik, ingen med rättigheter; v2 efter CD-revisionen, i UTKAST `home_svenskbiten.mp4`, 18iUgeO5s2wcRluoGr9RGRIa6GAtvQEUL) | "En av våra finaste svenska traditioner får plats på ett kakfat." | utkast (v2; CD video runda 1: revision 5/10, punkterna åtgärdade) | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |
@@ -141,6 +145,10 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 | De två starkaste organiska videorna är 30–38 s, längre än "7–30 s" (`regler.md` §4) | 018, 031 | 2 av 3 |
 | Tyst montage utan röst: kort tittartid (1,9 s TikTok, ett dygn gammal) | 033 | 1 av 3 |
 | Lång frågehook ("Vet du varför så många förknippar …"): kort tittartid (2,3 s TikTok) | E04 | 1 av 3 |
+| Inklistrad effekt (objekt lagt i filmklipp) syns: kantigt snitt, ingen kontaktskugga | 051 | 1 av 3 |
+| Liggande klipp på suddiga band i stället för helbild | 051 | 1 av 3 |
+| Klipp helt ur fokus valt för en känslobild (syns först i helskärm, inte på litet kontaktark) | 051 | 1 av 3 |
+| Manus som bygger på musik, men vi har ingen musik med rättigheter | 051 | 1 av 3 |
 
 **Nästa test:** ABO, lika budget per annons (~50 kr/dag i 3–4 dagar, ~1 000 exponeringar var): E01, T01, 018, 026, 019, 027. Bredare målgrupp.
 

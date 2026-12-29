@@ -983,3 +983,30 @@ Det här är raderna som `tools/materialsok.py` söker i. En rad per klipp, elle
 | RESET_MOVE_Elin-WhatsApp_v5.mp4 | 0–38 | ingen | mobil | stilla | MOVE | stående | egen | FÄRDIG VIDEO (E06, påhittad chatt), inte råmaterial; ligger kvar i 00 Inkorg | 1IC46STGRkxXTLtpAN8aZ-WCVQv1-qBQd | – |
 
 Stillbilder till 041: `assets/images/lifestyle/stock-wear-knapp-fast-ullkappa.png` (knappen fastsydd på den grå ullkappan, Pexels 34446322) och `assets/images/packshots/avraz-wear-flaska-frilagd.png` (WEAR frilagd ur Avraz foto 20260913_175338, Drive 16hNpnXuN8ccoR0uwo3FLMo3h8DGiazcT). v2: `assets/images/lifestyle/stock-wear-knapp-fast-ullkappa-v2.png` och `assets/images/lifestyle/avraz-wear-flaska-pa-puff-slutbild.png` (WEAR på puff, Avraz foto, Drive 13EIJcNAVc4usRs2EcGvto5Y16T8rA5P3, väggen och tyget förlängda i kanterna).
+
+## 051 – Svenskbiten (2026-12-29)
+Pexels 5585330/333/338/340/341/344 (cottonbro, samma mormor och barnbarn som 041), foto 31762658 (kanelbulle). Import: `ads/051-svenskbiten/v1/importera.py`.
+
+| Fil | Tid | Person | Sak | Handling | Produkt | Format | Källa | Beskrivning | Drive-id | Repofil |
+|---|---|---|---|---|---|---|---|---|---|---|
+| stock-fika-kanelbulle-pa-fat-tat.mp4 | 0–3,4 | ingen | kanelbulle, fat | stilla | ingen | stående | Pexels | Kanelbulle med pärlsocker på blommigt fat, tätt (effekt: Pexels 31762658 på 5585341) | – | stock-fika-kanelbulle-pa-fat-tat.mp4 |
+| stock-fika-kanelbulle-pa-fat-hand-lamnar.mp4 | 0–2,8 | hand | kanelbulle, fat, kopp | lämnar | ingen | stående | Pexels | Fikabordet: hand och kopp lämnar, bullen ligger kvar; suddig bakgrund (effekt, 5585341) | – | stock-fika-kanelbulle-pa-fat-hand-lamnar.mp4 |
+| stock-fika-kanelbulle-sockret-narbild.mp4 | 0–2,4 | ingen | kanelbulle | stilla | ingen | stående | Pexels | Kanelbullen i närbild (effekt, 5585341) | – | stock-fika-kanelbulle-sockret-narbild.mp4 |
+| stock-fika-mormor-stallar-fram-porslinskopp.mp4 | 0–4 | hand | kopp, te, fat | ställer fram | ingen | stående | Pexels | Tekopp ställs på blommigt fat ovanifrån (5585341) | – | stock-fika-mormor-stallar-fram-porslinskopp.mp4 |
+| stock-fika-ung-kvinna-tittar-ner-vid-bordet.mp4 | 0–3,2 | kvinna | bord | tittar ner | ingen | stående | Pexels | Ung kvinna vid bordet tittar ner, tvekar (5585338) | – | stock-fika-ung-kvinna-tittar-ner-vid-bordet.mp4 |
+| stock-fika-ung-kvinna-dricker-te.mp4 | 0–2,6 | kvinna | kopp, te | dricker | ingen | stående | Pexels | Ung kvinna dricker te ur blommig kopp (5585338) | – | stock-fika-ung-kvinna-dricker-te.mp4 |
+| stock-fika-mormor-och-barnbarn-vid-fonstret.mp4 | 0–3,6 | flera | bord, kopp | pratar | ingen | stående | Pexels | Mormor och barnbarn vid bordet vid fönstret (5585344) | – | stock-fika-mormor-och-barnbarn-vid-fonstret.mp4 |
+| stock-fika-mormor-och-barnbarn-kopp-vid-fonstret.mp4 | 0–2,6 | flera | bord, kopp | lyfter kopp | ingen | stående | Pexels | Samma bord, koppen lyfts (5585344) | – | stock-fika-mormor-och-barnbarn-kopp-vid-fonstret.mp4 |
+| stock-fika-mormor-tittar-over-glasogonen.mp4 | 0–3,2 | mormor | glasögon | tittar | ingen | stående | Pexels | Mormor i profil tittar över glasögonen, tätt (5585333) | – | stock-fika-mormor-tittar-over-glasogonen.mp4 |
+| stock-fika-mormor-forklarar-narbild.mp4 | 0–2,6 | mormor | sjal | pratar | ingen | stående | Pexels | Mormor förklarar, närbild (5585340) | – | stock-fika-mormor-forklarar-narbild.mp4 |
+| stock-fika-kanelbulle-v2-hand-lamnar.mp4 | 0–3 | hand | kanelbulle, fat, kopp | lyfter kopp | ingen | stående | Pexels | Koppen lyfts från fatet, kanelbullen ligger kvar; helbild (effekt: Pexels 6605197 på 5585341) | – | stock-fika-kanelbulle-v2-hand-lamnar.mp4 |
+| stock-fika-kanelbulle-v2-tat.mp4 | 0–2,6 | ingen | kanelbulle, fat | stilla | ingen | stående | Pexels | Kanelbulle med pärlsocker på blommigt fat, tätt (effekt: Pexels 6605197 på 5585341) | – | stock-fika-kanelbulle-v2-tat.mp4 |
+| stock-fika-kanelbulle-v2-narbild.mp4 | 0–2 | ingen | kanelbulle | stilla | ingen | stående | Pexels | Kanelbullen i närbild (effekt: Pexels 6605197 på 5585341) | – | stock-fika-kanelbulle-v2-narbild.mp4 |
+| stock-fika-mormor-stallar-fram-porslinskopp-v2.mp4 | 0–4 | hand | kopp, te, fat | ställer fram | ingen | stående | Pexels | Tekopp på väg ned mot blommigt fat ovanifrån (5585341) | – | stock-fika-mormor-stallar-fram-porslinskopp-v2.mp4 |
+| stock-fika-mormors-hand-lyfter-koppen.mp4 | 0–3,1 | mormor | kopp, fat | lyfter kopp | ingen | stående | Pexels | Äldre hand tar och lyfter porslinskoppen från fatet, fönster bakom (5585330) | – | stock-fika-mormors-hand-lyfter-koppen.mp4 |
+| stock-fika-barnbarnet-ler-langre.mp4 | 0–3,6 | kvinna | bord | ler | ingen | stående | Pexels | Ung kvinna ler vid bordet, skarp, längre utsnitt (5585343) | – | stock-fika-barnbarnet-ler-langre.mp4 |
+| stock-fika-ung-kvinna-ler-mot-mormor.mp4 | 0–2,6 | kvinna | bord | ler | ingen | stående | Pexels | Ung kvinna i profil ler (5585340) | – | stock-fika-ung-kvinna-ler-mot-mormor.mp4 |
+| stock-fika-mormors-hand-vid-tekoppen.mp4 | 0–2,4 | hand | kopp | rör koppen | ingen | stående | Pexels | Mormors hand vid tekoppen vid fönstret (5585330) | – | stock-fika-mormors-hand-vid-tekoppen.mp4 |
+| ai-home-hand-sprayar-soffa-gron-etikett.mp4 | 0–3,9 | hand | soffa, flaska | sprayar | HOME | stående | AI | Soffdelen ur ai-home-hand-sprayar-soffa-och-sang med etiketten omfärgad till grön | 16adXI78lUE31gj8Im6eNIivuk9OObVqR | ai-home-hand-sprayar-soffa-gron-etikett.mp4 |
+
+Stillbild: `assets/images/packshots/ai-home-flaska-gron-frilagd.png` (HOME 100 ml, grön, frilagd ur `ai-home-flaska-i-handen-gron.jpg`).
