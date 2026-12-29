@@ -1,6 +1,6 @@
 # 051 – Svenskbiten (HOME)
 
-**Status:** utkast (v2), efter CD video runda 1. I Drive `UTKAST – dagliga Wear`: `home_svenskbiten.mp4`, id `18iUgeO5s2wcRluoGr9RGRIa6GAtvQEUL`. Manus-PDF:en flyttad till `Redan producerade`.
+**Status:** utkast (v3), efter Avraz feedback 29 dec. I Drive `UTKAST – dagliga Wear`: `home_svenskbiten_v3.mp4`, id `1SA9QXFJ5BwAW9NnMoC38cshGQVyB8sYQ` (v2 `18iUgeO5s2wcRluoGr9RGRIa6GAtvQEUL` används inte).
 **Video (v2):** `ads/051-svenskbiten/v2/reset-051-v2.mp4` (41,3 s, 1080×1920, −14,9 LUFS; sparas inte i git). Bygg om: `v1/importera.py`, `v2/importera.py` (en gång var), `v2/make.py`, `tools/hyperframes/render.sh ads/051-svenskbiten/v2`. Betyg, ordlista och avvikelser nedan gäller v1 där inget annat står i avsnittet om v2.
 **Källa:** `2026-12-29_RESET-HOME_Svenskbiten_v2.pdf` (Drive 1o3MfzAli1JmWCiMXdVcUOd9GqX5YOctX, godkänd av Avraz). Kopia i mappen. Inga Drive-kommentarer.
 **Video (v1):** `ads/051-svenskbiten/v1/reset-051-v1.mp4` (41,3 s, 1080×1920, ca −15 LUFS; sparas inte i git). Bygg om: `v1/importera.py` (en gång), `v1/make.py`, `tools/hyperframes/render.sh ads/051-svenskbiten/v1`.
@@ -136,3 +136,6 @@ v3 byggs när bilden finns. Sökt 29 dec på Pexels utan bra ny fika-serie (prov
 - Mormor, 75–80, vid fikabord med linneduk och blommigt porslin i vinterljus, skjuter kakfatet med en enda kanelbulle mot en kvinna.
 - Samma mormor i närbild ler varmt och nickar lätt.
 - Samma kvinna, 40–50, tittar på bullen, sedan på mormor, och ler.
+
+## v3 (2026-12-29)
+Avraz gjorde två klipp i Gemini (AI-märks): `ai-fika-mormor-skjuter-kanelbulle-till-kvinna.mp4` (158oo_Q-fBzZUvofGQFI0M0b12fyDWDUq) och `ai-fika-kvinna-mittemot-mormor-ler.mp4` (1RHIQGGBUYrECRKUBuFl6JiSzsAVqdChS). De ersätter alla gamla fika- och mormorklipp och bulleffekten. Där mormor satt i förgrunden i det andra klippet är hon bortklippt i närbilderna på kvinnan (Avraz). Röst, texter och slutbild som v2. 41,3 s, −14,9 LUFS. Ingen ny CD-granskning; kontrollerad med kontaktark. Fortfarande utan musik.
