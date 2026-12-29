@@ -5,7 +5,7 @@
 **Målgrupp:** par och sambor med ett par illaluktande skor i hallen, och döttrar och pappor som känner igen samtalet.
 **Vinkel:** Skorna luktar så att det låter som ett uppbrott. Ett vardagligt samtal till pappa, där lösningen kommer i förbifarten.
 **Typ:** viral
-**Status:** manus – godkänt av Creative Director 2026-12-26 (runda 1, 7/10 på gränsen), väntar på Avraz. PDF:en inte uppladdad. Ingen röst.
+**Status:** väntar på material – Avraz har godkänt manuset (`2026-12-26_RESET-MOVE_Hans-skor_v1.pdf` i `Godkända för produktion`, sett 2026-12-29). Saknas: Avraz inspelningar `pappa.m4a` och `tjej.m4a` (se *Inspelningsinstruktion till Avraz*); lägg dem i `00 Inkorg`. Ingen röst, ingen video.
 
 ## Koncept
 En dotter ringer sin pappa och gråter. Hon tror att hon måste lämna Johan och har ställt ut något på balkongen. Det visar sig vara hans skor. Pappan kör bil, tar det med ro, säger Reset Move och har en i handskfacket. Han stannar aldrig bilen.
