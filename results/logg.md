@@ -1,7 +1,7 @@
 # RESET – logg: annonsregister, resultat och lärdomar
 
 Det gemensamma minnet mellan sessioner. Läs **Pågående** och **Annonsregistret** i början av varje session. Uppdatera när något blir klart, levereras eller testas.
-Senast uppdaterad 2026-12-28.
+Senast uppdaterad 2026-12-29.
 
 ## Pågående och öppna uppgifter
 - **Klippregister (Avraz, 2026-12-27):** fasta fält i `assets/KATALOG.md`, sökbart med `tools/materialsok.py`. Alla mappar under `Annons material` utom Röster är inlagda. Kvar: ett steg i den dagliga uppgiften som skriver rader för nytt material (rutinens instruktion kan bara Avraz ändra).
@@ -15,8 +15,9 @@ Senast uppdaterad 2026-12-28.
   - Allt i `Redo att publicera` är schemalagt 28 dec på kvällen: 10 inlägg per kanal, så kön är full till 29 dec 12.00. Lediga dagar för nya videor: 4 och 6 jan, och från 8 jan.
   - **Näst på tur:** 049 v1 lör 9 jan 12.00 och 050 v1 tis 12 jan 20.30. Schemaläggs 29 dec ca 20.50, när två platser är lediga, av chatten med Avraz (påminnelse satt). Den dagliga uppgiften ska inte lägga in dem dessförinnan. Text, asset-id och omslag står i deras README.
   - Musik: Buffer kan bara söka låtar till Instagram om kontot är kopplat via Facebook-inloggning, det är det inte. Avraz lägger ev. till musik själv i kön; byt inte ut eller ändra 047 och 048 utan att kolla det.
-- **Utkast i UTKAST som väntar på Avraz:** 045 v2. ChatGPT:s chattvideo `wear_mormors-kappa-chat_v1.mp4` (7/10, bör kortas). Högst en chattvideo i veckan.
+- **Utkast i UTKAST som väntar på Avraz:** 045 v2. 051 v2 (`home_svenskbiten.mp4`; samma mormor och barnbarn som i 041, publicera inte tätt; lägg ev. till musik). ChatGPT:s chattvideo `wear_mormors-kappa-chat_v1.mp4` (7/10, bör kortas). Högst en chattvideo i veckan.
 - **Manus som väntar på Avraz:** 043, 044 (godkända av CD där det står i README:n; 043 behöver pris och sko till hooken, högst fem hashtags; 044 spelar Avraz in replikerna till). I `Manus` låg 26 dec åtta obyggda, inget godkänt, bl.a. `2026-12-24_RESET-NIGHT_Hotell-i-kvall_v2.pdf`.
+- **044 väntar på material (29 dec):** manuset är godkänt, men `pappa.m4a` och `tjej.m4a` saknas (instruktion i README:n). E06 är redan publicerad med samma skämt. Inget nytt manus 29 dec: fler än två väntar.
 - **Daglig uppgift** `trig_012y5c3xHS4RDFNx3AxmmaNS` (varje dag kl. 08.00; söndagar även CD:s veckogenomgång och städning). `produktion` kör alltid Sonnet 5.6; `manusforfattare` och `creative-director` ärver modellen (Avraz, 2026-12-22). Den dagliga uppgiften slår ihop sin PR; bara CD ändrar `regler.md` och `bank.md`, ingen ändrar `CLAUDE.md`, `.claude/` eller `tools/`.
 - **Klippbanken** (Avraz, 2026-12-25): 46 klipp WEAR och MOVE i Drive `Spray in action/2026-12-25 – …`, `grep 20261225 assets/KATALOG.md`. Prioritera dem. `tools/materialsok.py` ser dem först när de importerats.
 - **Förslag från produktionen:** (1) be om AI-klipp i riktig 1080p, Real-ESRGAN förvanskar etiketter och ansikten; (2) kör `md5sum` mot `assets/video/footage/` före import från Drive; (3) låt texterna i `make.py` starta en halv bildruta tidigare (`half()` i 036 v3).
@@ -27,6 +28,8 @@ Senast uppdaterad 2026-12-28.
 - Hundmanuset med Jenna ska spelas in igen med Elise (måste läggas till från röstbiblioteket).
 - Fyll i registret: status, plattform och distribution för de annonser där det står "?".
 - Spara COSMOS-intyget för Polyfix (Krahn) och Polyfix tekniska datablad. · Avas mejl från 11 december.
+- **051 Svenskbiten:** CD video runda 1 (29 dec): revision till produktion, 5/10. v2 rättar suddbanden 2,6–4,7, den inklistrade bullen och den oskarpa bilden 18,5–21,8, och levereras utan ny granskning. Feedbacken står i README:n.
+- **Förslag från produktionen (051):** vi saknar musik med rättigheter för annonser. Manus som bygger på musik behöver en licensierad fil i Drive, eller att Avraz lägger till en låt vid publicering.
 
 ## 1. Annonsregister
 En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/NNN-…/README.md`.
@@ -65,12 +68,12 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 028 | 2026-12-16 | Wear | Köpannons: kappan i tio år (Trybe V12/V02) | "Samma kappa. I tio år." | klar (v4) | ? | ? |
 | 029 | 2026-12-19 | Wear | Vinted – second hand-lukten (Trybe V01) | Drömfyndet luktar någon annans garderob | klar (v2) | ? | ? |
 | 030 | 2026-12-19 | Wear | Kunskapshook: loppis kommer från loppor | "Loppis kommer från ordet loppor. Men varför?" | klar (v3) | ? | ? |
-| 031 | 2026-12-20 | Wear | Mormors tre knep | "Mormor tvättade aldrig sin vinterkappa." | publicerad 23 dec (v1); v2 schemalagd 28 dec 12.00 (hooktest B, AI-märkt: ”Vad visste mormor om kläder som vi har glömt?”; jämför snittid med v1, ledtråd och inte bevis – v1 gick ut 23 dec) | Instagram, TikTok | organisk |
+| 031 | 2026-12-20 | Wear | Mormors tre knep | "Mormor tvättade aldrig sin vinterkappa." | publicerad 23 dec (v1); v2 publicerad 28 dec 12.00 (hooktest B, AI-märkt: ”Vad visste mormor om kläder som vi har glömt?”; jämför snittid med v1, ledtråd och inte bevis – v1 gick ut 23 dec) | Instagram, TikTok | organisk |
 | 032 | 2026-12-21 | Alla | Supercut av Trybe-kreatörer | v2: "Jag tänkte att jag skulle lura min sambo." | publicerad 27 dec (v2) | Instagram, TikTok | organisk |
 | 033 | 2026-12-21 | Move | Tyst montage för löpare | "Lukta aldrig på dina löparskor." | publicerad 26 dec (v3), v4 öppen | Instagram, TikTok | organisk |
 | 034 | 2026-12-21 | Wear | Julbordet i kavajen (daglig) | "Varför luktar kavajen julbord dagen efter?" | publicerad 25 dec (v1) | Instagram, TikTok | organisk |
 | 035 | 2026-12-22 | Wear | Erkännandet – vi sniffar alla på kläderna (daglig) | "Du sniffar på kläderna innan du tar på dig dem. Vi vet." | schemalagd 2 jan 12.00 (v1) | Instagram, TikTok | organisk |
-| 036 | 2026-12-22 | Wear | Varför tvättar jag ens den här? – ulltröjan vid maskinen, tre steg (manusagenten) | "Varför tvättar jag ens den här?" | schemalagd 28 dec (v3) | Instagram, TikTok | organisk |
+| 036 | 2026-12-22 | Wear | Varför tvättar jag ens den här? – ulltröjan vid maskinen, tre steg (manusagenten) | "Varför tvättar jag ens den här?" | publicerad 28 dec (v3) | Instagram, TikTok | organisk |
 | 037 | 2026-12-23 | Wear | Tre dagar, sju tröjor – resa med handbagage (manus-PDF, ChatGPT) | "Tre dagar. Varför packar vi sju tröjor?" | schemalagd 31 dec (v4) | Instagram, TikTok | organisk |
 | 038 | 2026-12-25 | Wear | Tvättbråket – dragkamp om byxorna, "är det smutsigt? tvätta" – annars jeansexemplet med Wear (Avraz manus V2, PDF `2026-12-24_RESET-WEAR_Den-ska-i-tvätten_v2.pdf`) | "Den ska i tvätten! Nej, den är ju helt fin." | schemalagd 30 dec 12.00 (v5 på Instagram med rabattkod, v3 på TikTok; test) | Instagram, TikTok | organisk |
 | 039 | 2026-12-24 | Home | Gästen som stannade – gästerna går, matoset blir kvar i soffan (manus-PDF `2026-12-23_RESET-HOME_Gasten-som-stannade_v1.pdf`, ChatGPT) | "Alla gäster gick. En stannade kvar." | schemalagd 29 dec (v2) | Instagram, TikTok | organisk |
@@ -78,13 +81,14 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 041 | 2026-12-25 | Wear | Kära mormor – brev till en levande mormor som sydde i knappen, varumärkesfilm (Avraz manus V3, PDF `2026-12-25_RESET-WEAR_Kara-mormor_v3.pdf`); v1 byggd 2026-12-28 med Avraz klippförslag (Pexels), lös knapp som effekt, 42 s; CD video runda 1: revision till produktion (5/10) – bl.a. ”Kära” klippt till ”Ära”, text över mun, tre olika kappor; v2 byggd 2026-12-28 med alla punkter åtgärdade (42,7 s, levereras utan ny granskning), i UTKAST `wear_kara-mormor.mp4` (1k21Thql500QwNtYI1ndolOdWXI9gN-rq) | "Kära mormor, du märkte den före mig." | schemalagd 3 jan 12.00 (v2) | Instagram, TikTok | organisk |
 | 042 | 2026-12-25 | Wear | Kläder som överlevde civilisationer – Ötzis rock (5 300 år) mot favorittröjan som tappade formen (Avraz idé; v1 byggd 2026-12-27 med Avraz Ötzi-bilder; CD video runda 1: revision till produktion (5/10); v2 byggd 2026-12-27, alla punkter åtgärdade) | "Den här rocken är 5 300 år gammal." | schemalagd 7 jan 20.30 (v2) | Instagram, TikTok | organisk |
 | 043 | 2026-12-25 | Move | Hall of Fumes – tävlingen om de mest illaluktande sneakersen sedan 1975, sedan "den svåraste tävlingen är i hallen hos någon annan" (Avraz idé) | "I USA har stinkande skor vunnit pris." | manus | – | – |
-| 044 | 2026-12-26 | Move | Hans skor – dottern ringer pappa i gråt, hon tror hon måste lämna Johan, det är hans skor; bara en samtalsskärm (Avraz idé och dialog) | "Pappa…" / "Jag tror jag måste lämna Johan." | manus | – | – |
+| 044 | 2026-12-26 | Move | Hans skor – dottern ringer pappa i gråt, hon tror hon måste lämna Johan, det är hans skor; bara en samtalsskärm (Avraz idé och dialog) | "Pappa…" / "Jag tror jag måste lämna Johan." | väntar på material | – | – |
 | 045 | 2026-12-26 | Wear + Move | Detaljen som inte syns – outfitens osynliga detalj, produktduo med grundaren (Avraz manus V1, PDF `2026-12-25_RESET-WEAR-MOVE_Detaljen-som-inte-syns_v1.pdf`); CD video runda 1: revision till produktion (5/10); v2 byggd efter revisionen, i UTKAST `wear-move_detaljen-som-inte-syns.mp4` | "Vad syns aldrig i en outfitvideo?" | utkast (v2) | – | – |
 | 046 | 2026-12-28 | Move | Huskurer från 0 till 10 – frysen, tidningspapper, bikarbonat och solen får betyg för hur smidiga de är, tittaren betygsätter Move (idé ur `results/trender/2026-12-28.md`); CD video runda 1: revision (7/10), v2 byggd med alla punkter, v3 med nytt klipp vid "Nu är det din tur" (Avraz) i `Redo att publicera` `move_huskurer-fran-0-till-10_v3.mp4` (1BOIhrgNfp-gPCHq9pW71tKdrG3i_rv99, ersätter v2 1DS4eQ6ZdpMXIdgowFtB0YJvDzKJ35bph); AI-märks | "Huskurer mot luktande skor, från noll till tio." | schemalagd 29 dec 20.30 (v3) | Instagram, TikTok | organisk |
 | 047 | 2026-12-28 | Move | Familjechatten – påhittad chatt: skorna i frysen, pappas internettips, mamma tipsar om Move (ChatGPT:s video ombyggd och kortad; v1 egen chattdesign, v2 WhatsApp-stil där mamma först skickar en bild på skorna bredvid köttbullarna) | "Mamma, varför ligger mina skor i frysen?" | schemalagd 5 jan 20.30 (v2) | Instagram, TikTok | organisk |
 | 048 | 2026-12-28 | Home | Tjejernas gruppchatt – påhittad chatt i WhatsApp-stil: dejten kommer om 20 minuter, soffan luktar hund, hon hämtar Linas flaska (ChatGPT:s video ombyggd, utan bilder i chatten) | "Tjejer, HJÄLP. Han kommer om 20 minuter." | schemalagd 30 dec 20.30 (v1) | Instagram, TikTok | organisk |
 | 049 | 2026-12-29 | Home | Soffan söker kärleken – påhittad dejtingapp: soffan svepar nej till doftljuset och tvättmaskinen, matchar med Reset Home (ChatGPT:s video ombyggd) | "Soffan söker kärleken" | godkänd (v1), schemaläggs 9 jan | – | – |
 | 050 | 2026-12-29 | Move | Sökhistoriken – påhittade Google-sökningar som spårar ur: skor i diskmaskinen, sambon, bo hos mamma vid 34, Reset Move (ChatGPT:s video ombyggd) | "hur får man bort lukt ur skor" | godkänd (v1), schemaläggs 12 jan | – | – |
+| 051 | 2026-12-29 | Home | Svenskbiten – den sista kanelbullen och mormors omtanke, fika → hemmet → HOME (manus-PDF `2026-12-29_RESET-HOME_Svenskbiten_v2.pdf`; utan musik, ingen med rättigheter; v2 efter CD-revisionen, i UTKAST `home_svenskbiten.mp4`, 18iUgeO5s2wcRluoGr9RGRIa6GAtvQEUL) | "En av våra finaste svenska traditioner får plats på ett kakfat." | utkast (v2; CD video runda 1: revision 5/10, punkterna åtgärdade) | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |
@@ -97,6 +101,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | E04 | 2026-12-20 | Night | Sommarminnen – doft och minne (Drive `RESET-NIGHT-Elin-Sommarminnen-v2.mp4`) | "Vet du varför så många förknippar doften av lavendel med lugn och ro?" | publicerad 24 dec (v2) | Instagram, TikTok | organisk |
 | E05 | 2026-12-27 | Wear | Fräscha upp – flatlay: plagg för plagg (kavaj, skjorta, halsduk, hoodie, mössa, stickat, jacka, jeans) ”…? Fräscha upp ✓”, ljudet lagt på i plattformarna, filen saknar ljudspår (Avraz egen redigering, manus-PDF `2026-12-26_RESET-WEAR-MOVE-HOME_Frascha-upp-flatlay_v1.pdf`, byggs inte igen; Drive `wear_frascha-upp-flatlay_v3.mp4`, 1JCDi5Lo6rMm99xmL_y1brcyYdAz3fnH4) | "Kavajer?" (inlägg: "Hur fräschar du upp plagg som är svåra att tvätta?") | publicerad 27 dec (v3) | Instagram, TikTok | organisk |
 | E06 | 2026-12-26 | Move | Hej mamma – påhittad chatt i WhatsApp-stil: dottern vill lämna Johan, det är hans träningsskor (samma skämt som 044, med mamma och text i stället för pappa och röst). Inte byggd i repot; Drive `RESET_MOVE_Elin-WhatsApp_v5.mp4` (1IC46STGRkxXTLtpAN8aZ-WCVQv1-qBQd, `00 Inkorg`) är 37,8 s, den utlagda 33,0 s, alltså troligen en annan version | "Hej mamma, jag har ett problem…" | publicerad 26 dec | Instagram, TikTok | organisk |
+| E07 | 2026-12-28 | Wear | Kappan luktar restaurang – kvinna i garderob berättar och sprayar (Avraz egen utläggning, inte byggd i repot; Drive `kreator-wear-kappan-luktar-restaurang.mp4`, 16r-7QjtKTXvu6lf9907ZMXuA_xFW9k3R, `05 Kläder`) | "Så här slipper du en kappa som luktar restaurang." | publicerad 28 dec | Instagram | organisk |
 
 ## 2. Resultat och lärdomar
 
@@ -140,6 +145,10 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 | De två starkaste organiska videorna är 30–38 s, längre än "7–30 s" (`regler.md` §4) | 018, 031 | 2 av 3 |
 | Tyst montage utan röst: kort tittartid (1,9 s TikTok, ett dygn gammal) | 033 | 1 av 3 |
 | Lång frågehook ("Vet du varför så många förknippar …"): kort tittartid (2,3 s TikTok) | E04 | 1 av 3 |
+| Inklistrad effekt (objekt lagt i filmklipp) syns: kantigt snitt, ingen kontaktskugga | 051 | 1 av 3 |
+| Liggande klipp på suddiga band i stället för helbild | 051 | 1 av 3 |
+| Klipp helt ur fokus valt för en känslobild (syns först i helskärm, inte på litet kontaktark) | 051 | 1 av 3 |
+| Manus som bygger på musik, men vi har ingen musik med rättigheter | 051 | 1 av 3 |
 
 **Nästa test:** ABO, lika budget per annons (~50 kr/dag i 3–4 dagar, ~1 000 exponeringar var): E01, T01, 018, 026, 019, 027. Bredare målgrupp.
 
