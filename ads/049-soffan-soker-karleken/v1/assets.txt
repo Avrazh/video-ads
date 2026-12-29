@@ -1,0 +1,6 @@
+ads/049-soffan-soker-karleken/v1/build/sfx.wav
+ads/049-soffan-soker-karleken/v1/build/soffa.jpg
+ads/049-soffan-soker-karleken/v1/build/ljus.jpg
+ads/049-soffan-soker-karleken/v1/build/tvatt.jpg
+ads/049-soffan-soker-karleken/v1/build/home.jpg
+ads/049-soffan-soker-karleken/v1/build/flaska.jpg

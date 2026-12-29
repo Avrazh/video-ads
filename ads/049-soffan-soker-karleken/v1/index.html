@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="sv"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<!-- 049 v1 Soffan söker kärleken – genererad av make.py, ändra där. -->
+<style>
+ *{box-sizing:border-box;margin:0;padding:0} body{width:1080px;height:1920px;overflow:hidden;background:#fbf3ee}
+ #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#fbf3ee;font-family:Inter,sans-serif;color:#2a1720}
+ #app{position:absolute;left:60px;top:112px;display:flex;align-items:center;gap:16px;font-size:44px;font-weight:700;color:#b3264f}
+ #app span{color:#8d7680;font-size:32px;font-weight:600;margin-left:10px}
+ .h{position:absolute;left:60px;top:186px;width:880px;font-family:'Archivo Black',Inter,sans-serif;font-size:80px;line-height:1.04;letter-spacing:-1px} #h2{opacity:0}
+ .k{position:absolute;left:50px;top:384px;width:900px;height:1010px;background:#fff;border-radius:44px;box-shadow:0 18px 50px rgba(90,30,50,.2);transform-origin:50% 100%}
+ .im{position:absolute;left:0;top:0;width:900px;height:540px;overflow:hidden;border-radius:44px 44px 0 0} .im img{width:100%;height:100%;object-fit:cover}
+ .k h2{position:absolute;left:44px;top:562px;font-size:66px;font-weight:700;line-height:1.1}
+ .r{position:absolute;left:44px;width:820px} .r small{display:block;font-size:34px;font-weight:700;color:#b3264f;line-height:1.1} .r p{font-size:50px;font-weight:500;line-height:1.16}
+ [id$=r0]{top:654px} [id$=r1]{top:776px} [id$=r2]{top:898px} #k0r2 p{font-weight:700} #k0{height:1048px!important}
+ .say{position:absolute;left:34px;bottom:34px;height:132px;padding:0 44px 0 20px;display:flex;align-items:center;gap:24px;background:#b3264f;color:#fff;border-radius:66px;font-size:48px;white-space:nowrap;transform-origin:0 100%}
+ .say img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #fff} .say b{font-weight:700}
+ .st{position:absolute;top:150px;z-index:3;font-family:'Archivo Black',Inter,sans-serif;font-size:150px;line-height:1;padding:18px 40px;border:14px solid;border-radius:30px;background:rgba(255,255,255,.88);opacity:0}
+ .nej{right:80px;color:#d6344c;rotate:12deg} .ja{left:70px;color:#2f8f5b;rotate:-12deg}
+ #btn{position:absolute;left:50px;top:1412px;width:900px;display:flex;justify-content:center;gap:110px;opacity:0}
+ #btn div{width:150px;height:150px;border-radius:50%;background:#fff;box-shadow:0 10px 28px rgba(90,30,50,.18);display:flex;align-items:center;justify-content:center}
+ #fic{position:absolute;left:60px;bottom:286px;width:880px;text-align:center;font-size:30px;font-weight:600;color:#7d6670;z-index:60}
+ #ma{position:absolute;inset:0;z-index:40;background:#b3264f;color:#fff;opacity:0;overflow:hidden}
+ #mt{position:absolute;left:50px;width:900px;top:290px;text-align:center;font-family:'Archivo Black',Inter,sans-serif;font-size:122px;line-height:1.02}
+ .c{position:absolute;top:620px;width:470px;height:470px;border-radius:50%;border:12px solid #fff;overflow:hidden} .c img{width:100%;height:100%;object-fit:cover}
+ #mh{position:absolute;left:415px;top:945px;width:170px;height:170px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+ #mb{position:absolute;left:80px;top:1180px;background:#fff;color:#2a1720;border-radius:44px;border-bottom-left-radius:8px;padding:30px 44px;font-size:52px;font-weight:600;line-height:1.2;transform-origin:0 100%;width:760px} #mb small{display:block;font-size:34px;color:#b3264f;font-weight:700}
+ .fl{position:absolute;top:1960px;opacity:0}
+ #en{position:absolute;inset:0;z-index:50;background:#fbf3ee;opacity:0;text-align:center} #en>div{position:absolute;left:60px;width:880px}
+ #ef{top:200px;height:640px} #ef span{display:inline-block;width:498px;height:640px;overflow:hidden;border-radius:44px;box-shadow:0 18px 50px rgba(90,30,50,.2)} #ef img{width:100%;height:100%;object-fit:cover}
+ #e2{top:876px} #e2 b{display:block;font-family:'Archivo Black',Inter,sans-serif;font-weight:400;font-size:78px;line-height:1.1} #e2 p{font-size:54px;font-weight:600;line-height:1.2;margin-top:10px}
+ #e3{top:1122px} #e3 b{display:inline-block;background:#2a1720;color:#fff;border-radius:60px;padding:22px 64px;font-size:50px} #e3 p{font-size:34px;font-weight:600;margin-top:14px}
+ #e4{top:1320px;font-size:46px;font-weight:700;color:#b3264f;line-height:1.2}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="18.4" data-width="1080" data-height="1920">
+ <div id="app"><svg width="48" height="48" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#b3264f"/></svg>hemkär</div>
+ <div id="h1" class="h">Soffan söker<br>kärleken</div><div id="h2" class="h">Vem fräschar<br>upp soffan?</div>
+ <div class="k" id="k0" style="z-index:20"><div class="im"><img id="k0i" src="assets/soffa.jpg" /></div><h2>Soffan, 7</h2><div class="r" id="k0r0"><small>Gillar</small><p>Filmkvällar, pizza, hundmys</p></div><div class="r" id="k0r1"><small>Svaghet</small><p>Tar åt mig all lukt</p></div><div class="r" id="k0r2"><small>Söker</small><p>Någon som fräschar upp mig</p></div></div><div class="k" id="k1" style="z-index:19"><div class="im"><img id="k1i" src="assets/ljus.jpg" /></div><div class="st nej" id="k1st">NEJ</div><h2>Doftljuset, 2</h2><div class="r" id="k1r0"><small>Om mig</small><p>Brinner för allt jag gör</p></div><div class="say" id="k1s"><img src="assets/soffa.jpg" /><b>Slocknade första kvällen.</b></div></div><div class="k" id="k2" style="z-index:18"><div class="im"><img id="k2i" src="assets/tvatt.jpg" /></div><div class="st nej" id="k2st">NEJ</div><h2>Tvättmaskinen, 11</h2><div class="r" id="k2r0"><small>Om mig</small><p>Gillar långa program</p></div><div class="say" id="k2s"><img src="assets/soffa.jpg" /><b>Jag får inte plats.</b></div></div><div class="k" id="k3" style="z-index:17"><div class="im"><img id="k3i" src="assets/home.jpg" /></div><div class="st ja" id="k3st">JA!</div><h2>Reset Home, ny här</h2><div class="r" id="k3r0"><small>Om mig</small><p>Tar bort dålig lukt<br>och fräschar upp</p></div><div class="say" id="k3s"><img src="assets/soffa.jpg" /><b>Äntligen!</b></div></div>
+ <div id="btn"><div id="bnej"><svg width="70" height="70" viewBox="0 0 70 70"><path d="M10 10l50 50M60 10L10 60" stroke="#d6344c" stroke-width="13" stroke-linecap="round"/></svg></div><div id="bja"><svg width="84" height="84" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#2f8f5b"/></svg></div></div>
+ <div id="ma"><div class="fl" id="f0" style="left:60px"><svg width="50" height="50" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f1" style="left:439px"><svg width="73" height="73" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f2" style="left:818px"><svg width="96" height="96" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f3" style="left:297px"><svg width="59" height="59" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f4" style="left:676px"><svg width="82" height="82" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f5" style="left:155px"><svg width="105" height="105" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f6" style="left:534px"><svg width="68" height="68" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f7" style="left:913px"><svg width="91" height="91" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f8" style="left:392px"><svg width="54" height="54" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f9" style="left:771px"><svg width="77" height="77" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f10" style="left:250px"><svg width="100" height="100" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f11" style="left:629px"><svg width="63" height="63" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f12" style="left:108px"><svg width="86" height="86" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div class="fl" id="f13" style="left:487px"><svg width="109" height="109" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#ffd9de"/></svg></div><div id="mt">Det är en<br>match!</div><div class="c" id="c1" style="left:60px"><img src="assets/soffa.jpg" /></div><div class="c" id="c2" style="left:470px"><img src="assets/flaska.jpg" style="object-position:50% 62%" /></div>
+  <div id="mh"><svg width="96" height="96" viewBox="0 0 100 94"><path d="M50 88C20 66 6 48 6 30 6 14 18 6 29 6c10 0 17 6 21 13C54 12 61 6 71 6c11 0 23 8 23 24 0 18-14 36-44 58z" fill="#b3264f"/></svg></div><div id="mb"><small>Soffan</small>Hem till mig?<br>Jag är ändå alltid hemma.</div></div>
+ <div id="en"><div id="ef"><span><img src="assets/flaska.jpg" /></span></div>
+  <div id="e2"><b>Reset Home</b><p>Tar bort dålig lukt<br>och fräschar upp.</p></div><div id="e3"><b>resetlabs.se</b><p>60 dagars pengarna-tillbaka-garanti</p></div>
+  <div id="e4">Skicka till någon vars soffa<br>behöver en dejt.</div></div>
+ <div id="fic">Påhittad app från RESET</div>
+ <audio id="sfx" class="clip" src="assets/sfx.wav" data-start="0" data-duration="18.4" data-track-index="60"></audio>
+</div>
+<script>
+ const tl = gsap.timeline({ paused: true });
+ tl.fromTo("#k0r1", {opacity:0, y:26}, {opacity:1, y:0, duration:.22, ease:"back.out(1.8)"}, 1.0);
+tl.fromTo("#k0r2", {opacity:0, y:26}, {opacity:1, y:0, duration:.22, ease:"back.out(1.8)"}, 2.3);
+tl.fromTo("#k0i", {scale:1.0}, {scale:1.09, duration:4.3, ease:"none", immediateRender:false}, 0);
+tl.to("#k0", {y:-900, scale:.3, opacity:0, duration:0.42, ease:"power2.in"}, 3.88);
+tl.fromTo("#k1s", {opacity:0, scale:.7}, {opacity:1, scale:1, duration:.24, ease:"back.out(2)"}, 5.449999999999999);
+tl.fromTo("#k1i", {scale:1.0}, {scale:1.09, duration:3.1, ease:"none", immediateRender:false}, 4.3);
+tl.fromTo("#k1", {scale:.94, opacity:0}, {scale:1, opacity:1, duration:.25, ease:"power2.out"}, 4.0);
+tl.fromTo("#k1st", {opacity:0, scale:1.9}, {opacity:1, scale:1, duration:.18, ease:"power3.in"}, 6.45);
+tl.to("#bnej", {scale:1.28, duration:.12, yoyo:true, repeat:1}, 6.45);
+tl.to("#k1", {rotation:-3, x:-40, duration:.2}, 6.57);
+tl.to("#k1", {x:-1250, rotation:-22, duration:0.42, ease:"power2.in"}, 6.98);
+tl.fromTo("#k2s", {opacity:0, scale:.7}, {opacity:1, scale:1, duration:.24, ease:"back.out(2)"}, 8.5);
+tl.fromTo("#k2i", {scale:1.0}, {scale:1.09, duration:2.9, ease:"none", immediateRender:false}, 7.4);
+tl.fromTo("#k2", {scale:.94, opacity:0}, {scale:1, opacity:1, duration:.25, ease:"power2.out"}, 7.1);
+tl.fromTo("#k2st", {opacity:0, scale:1.9}, {opacity:1, scale:1, duration:.18, ease:"power3.in"}, 9.35);
+tl.to("#bnej", {scale:1.28, duration:.12, yoyo:true, repeat:1}, 9.35);
+tl.to("#k2", {rotation:-3, x:-40, duration:.2}, 9.469999999999999);
+tl.to("#k2", {x:-1250, rotation:-22, duration:0.42, ease:"power2.in"}, 9.88);
+tl.fromTo("#k3s", {opacity:0, scale:.7}, {opacity:1, scale:1, duration:.24, ease:"back.out(2)"}, 11.75);
+tl.fromTo("#k3i", {scale:1.0}, {scale:1.09, duration:2.7, ease:"none", immediateRender:false}, 10.3);
+tl.fromTo("#k3", {scale:.94, opacity:0}, {scale:1, opacity:1, duration:.25, ease:"power2.out"}, 10.0);
+tl.fromTo("#k3st", {opacity:0, scale:1.9}, {opacity:1, scale:1, duration:.18, ease:"power3.in"}, 12.05);
+tl.to("#bja", {scale:1.28, duration:.12, yoyo:true, repeat:1}, 12.05);
+tl.to("#k3", {rotation:3, x:40, duration:.2}, 12.17);
+tl.to("#k3", {x:1250, rotation:22, duration:0.42, ease:"power2.in"}, 12.58);
+tl.fromTo("#k0", {scale:.965, rotation:-1.2}, {scale:1, rotation:0, duration:.35, ease:"back.out(2)"}, 0);
+tl.set("#h1", {opacity:0}, 4.2);tl.fromTo("#h2", {opacity:0, y:20}, {opacity:1, y:0, duration:.25}, 4.2);
+tl.fromTo("#btn", {opacity:0, y:60}, {opacity:1, y:0, duration:.3, ease:"back.out(1.6)"}, 4.2);
+tl.fromTo("#ma", {opacity:0}, {opacity:1, duration:.12}, 12.95);
+tl.fromTo("#mt", {scale:.3, rotation:-8}, {scale:1, rotation:-3, duration:.45, ease:"back.out(2.4)"}, 13.0);
+tl.fromTo("#c1", {x:-700}, {x:0, duration:.42, ease:"back.out(1.5)"}, 13.0);tl.fromTo("#c2", {x:700}, {x:0, duration:.42, ease:"back.out(1.5)"}, 13.0);
+tl.fromTo("#mh", {scale:0}, {scale:1, duration:.35, ease:"back.out(3)"}, 13.35);tl.to("#mh", {scale:1.16, duration:.22, yoyo:true, repeat:5}, 13.75);
+tl.fromTo("#mb", {opacity:0, scale:.75}, {opacity:1, scale:1, duration:.25, ease:"back.out(2)"}, 13.85);
+tl.set("#fic", {color:"#ffe3e8"}, 13.0);tl.set("#fic", {color:"#7d6670"}, 15.28);
+tl.fromTo("#en", {opacity:0}, {opacity:1, duration:.15}, 15.2);tl.fromTo("#ef img", {scale:1.08}, {scale:1, duration:3.2, ease:"none"}, 15.2);
+tl.fromTo("#e2", {opacity:0, y:26}, {opacity:1, y:0, duration:.28}, 15.399999999999999);tl.fromTo("#e3", {opacity:0, y:26}, {opacity:1, y:0, duration:.28, ease:"back.out(1.8)"}, 15.7);
+tl.fromTo("#e4", {opacity:0}, {opacity:1, duration:.3}, 16.15);
+tl.fromTo("#f0", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.0);
+tl.fromTo("#f1", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.5);
+tl.fromTo("#f2", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.29);
+tl.fromTo("#f3", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.07);
+tl.fromTo("#f4", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.57);
+tl.fromTo("#f5", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.36);
+tl.fromTo("#f6", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.14);
+tl.fromTo("#f7", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.64);
+tl.fromTo("#f8", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.43);
+tl.fromTo("#f9", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.21);
+tl.fromTo("#f10", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.0);
+tl.fromTo("#f11", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.5);
+tl.fromTo("#f12", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.29);
+tl.fromTo("#f13", {y:0, opacity:0}, {y:-1900, opacity:.75, duration:1.5, ease:"none"}, 13.07);
+ window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script></body></html>
