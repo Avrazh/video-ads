@@ -1,6 +1,6 @@
 # 051 – Svenskbiten (HOME)
 
-**Status:** utkast (v4), efter Avraz feedback 29 dec. I Drive `UTKAST – dagliga Wear`: `home_svenskbiten_v4.mp4`, id `1YukB_Z15bYIoDnJiM-GYI9oNOLbm10-6` (v2 och v3 används inte).
+**Status:** godkänd av Avraz i chatten 2026-12-30 (v4). I Drive `Video/Redo att publicera`: `home_svenskbiten_v4.mp4`, id `1YukB_Z15bYIoDnJiM-GYI9oNOLbm10-6`. Inte schemalagd än.
 **Video (v2):** `ads/051-svenskbiten/v2/reset-051-v2.mp4` (41,3 s, 1080×1920, −14,9 LUFS; sparas inte i git). Bygg om: `v1/importera.py`, `v2/importera.py` (en gång var), `v2/make.py`, `tools/hyperframes/render.sh ads/051-svenskbiten/v2`. Betyg, ordlista och avvikelser nedan gäller v1 där inget annat står i avsnittet om v2.
 **Källa:** `2026-12-29_RESET-HOME_Svenskbiten_v2.pdf` (Drive 1o3MfzAli1JmWCiMXdVcUOd9GqX5YOctX, godkänd av Avraz). Kopia i mappen. Inga Drive-kommentarer.
 **Video (v1):** `ads/051-svenskbiten/v1/reset-051-v1.mp4` (41,3 s, 1080×1920, ca −15 LUFS; sparas inte i git). Bygg om: `v1/importera.py` (en gång), `v1/make.py`, `tools/hyperframes/render.sh ads/051-svenskbiten/v1`.
@@ -145,3 +145,16 @@ Saker försvinner plötsligt (koppar), för mycket av samma klipp på mormor och
 - 22 klipp, de flesta 1,1–2,2 s. Gemini-klippen i sju utsnitt (v3: femton); skjut-klippet används bara 0–6 s, därefter försvinner koppar.
 - Inledning: svenska flaggor (Pexels 32316972) och röd stuga vid vatten (32848458); flaggan kommer tillbaka före slutbilden. Manusets "inte flaggor" gäller inte (Avraz).
 - Nytt från Pexels: 11429925, 28676844, 7361105, 8877780, 20714564, 7251365, 8058107. Ingen musik, ingen ny CD-granskning. AI-märks.
+
+## Plan för Buffer
+Onsdag 6 januari 2027 12.00, Instagram + TikTok, AI-märkt (inte 4 jan: 041 med mormor går ut 3 jan).
+
+```
+En av våra finaste traditioner får plats på ett kakfat ☕
+Reset Home tar bort dålig lukt och fräschar upp.
+
+Har ni också alltid något kvar på fatet? 👇
+Länk i bion 👆
+
+#resetlabs #svenskfika #svenskatraditioner #hemma #omtanke
+```
