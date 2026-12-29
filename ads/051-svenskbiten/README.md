@@ -127,3 +127,12 @@ Ny bild var 1–4 s. "Dramatiserad berättelse" uppe till vänster 0–37,8 s.
 **Ordlista v2 (ändrade rader):** 0–2,6 koppen lyfts från fatet (nivå 2) · 2,6–4,7 bullen tätt (2) · 7,5–9,4 närbild (1) · 12,6–14,5 mormor ler (1) · 14,5–17,3 handen lyfter koppen (2) · 17,3–20,3 barnbarnet ler (3) · 20,3–24,1 koppen ställs fram (1). Övriga rader som v1.
 
 **Kvar:** ingen musik (se Avvikelser). Bullen är fortfarande en effekt: AI-märk/redigerad bild vid publicering. Bättre material: filmad kanelbulle på kakfat med en hand som hejdar sig (OpenArt-prompten ovan).
+
+## Avraz feedback (2026-12-29, chatten) – underlag till v3
+1. Kanelbullen är inte bra (effekten). Avraz skaffar en bild; lägg den i `00 Inkorg`.
+2. Mormorklippen har använts förut (041). Nya klipp, inte samma serie (Pexels 5585xxx).
+
+v3 byggs när bilden finns. Sökt 29 dec på Pexels utan bra ny fika-serie (provade 4828603, 6248170, 6248244, 8308764, 8308785: fel scen). Annars OpenArt, samma startbild för alla tre så att det blir samma personer (9:16, 5–10 s, lugn kamera, ingen text, ingen pratar):
+- Mormor, 75–80, vid fikabord med linneduk och blommigt porslin i vinterljus, skjuter kakfatet med en enda kanelbulle mot en kvinna.
+- Samma mormor i närbild ler varmt och nickar lätt.
+- Samma kvinna, 40–50, tittar på bullen, sedan på mormor, och ler.
