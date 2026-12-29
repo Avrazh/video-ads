@@ -22,7 +22,10 @@
 | Fil | Storlek |
 |---|---|
 | `ai-home-golden-i-soffan.jpg` | 1080×1920 (9:16) |
-| `ai-home-hand-sprayar-kudde.jpg` | 1254×1254 (kvadrat) |
+| `ai-home-hand-sprayar-kudde.jpg` | 1254×1254 (kvadrat), **lila etikett = gammal färg**, använd `-gron` |
+| `ai-home-hand-sprayar-kudde-gron.jpg` | 1254×1254, samma bild med etiketten omfärgad till grön (rätt färg) |
+| `ai-home-flaska-i-handen-gron.jpg` | 560×720, HOME 100 ml med grön etikett i handen, blå bakgrund (ur ChatGPT:s dejtingvideo) |
+| `stock-doftljus-slocknat-rok.jpg` | 1440×1080, doftljus som precis slocknat, rök (Pexels 6577554) |
 | `ai-home-hund-i-soffan.jpg` | 1080×1920 (9:16) |
 | `ai-home-kudde-narbild.jpg` | 1122×1402 (stående) |
 | `ai-home-soffa.jpg` | 1080×1920 (9:16) |
