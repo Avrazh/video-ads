@@ -1,7 +1,7 @@
 # 039 – Gästen som stannade (HOME)
 
 **Källa:** manus-PDF `2026-12-23_RESET-HOME_Gasten-som-stannade_v1.pdf` (Drive 116v7Bh8luR_ggCcQ4iWDVc4TMebBZhHI), godkänd av Avraz. Manusets text är oförändrad.
-**Status:** utkast (v2). Uppladdad till Drive `Video/UTKAST – dagliga Wear` som `home_gasten-som-stannade.mp4`, **Drive-id `1_ncFOgWGZmw1WyWAxINn10HrufCXU6IY`**.
+**Status:** publicerad 29 dec 2026 (v2, Instagram och TikTok; ligger i `Video/PUBLICERADE`). Uppladdad till Drive `Video/UTKAST – dagliga Wear` som `home_gasten-som-stannade.mp4`, **Drive-id `1_ncFOgWGZmw1WyWAxINn10HrufCXU6IY`**.
 **Röst:** Magnus (`rnQGZ02KW5bdMteXp4DW`) – enligt manuset. `eleven_v4`, speed 1,2, 2 tagningar, tagning 2 vald (tagning 1 hördes som "Matdoset" i turbo). Kontrollerad med stable-ts (`turbo`/`small`). `v1/röst.mp3` = `assets/audio/voiceover/reset-039-v1-magnus-v4.mp3` (Drive `12 Röster`, 1xF8_ohbqAq2QI_qHM-7Az6wUGb0rLQO2).
 **Längd:** v2 27,2 s (v1 28,5 s; manuset räknade med 26 s). −14,9 LUFS.
 
