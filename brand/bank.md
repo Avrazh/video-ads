@@ -61,7 +61,7 @@ Allt ska vara sant – kontrollera markerade fakta innan de används. Berättels
 
 | Fakta | Koppling | Kolla |
 |---|---|---|
-| Ricinbönan innehåller ett av världens farligaste gifter – men av den pressas en olja som blir en av de bästa luktbindarna, används i deodoranter | Vår luktbindare – deodorant för kläderna | ⚠️ Bekräfta att Polyfix ZRC = zinkricinoleat (ricinolja) och att giftet inte följer med i oljan |
+| Ricinbönan innehåller ett av världens farligaste gifter – men av den pressas en olja som blir en av de bästa luktbindarna, används i deodoranter | Vår luktbindare – deodorant för kläderna | Polyfix innehåller zinkricinoleat (bekräftat av Avraz 2026-12-30). ⚠️ Bekräfta att giftet inte följer med i oljan |
 | Färsk svett luktar nästan inget – lukten uppstår när hudens bakterier bryter ner den (används i 013) | Move: spraya direkt efter passet | Säg inte att Reset påverkar bakterier |
 | Hjärnan slutar registrera dofter du känner hela tiden – du känner inte ditt hems lukt, gästerna gör det direkt | Home: soffan, mattan · "tagga någon vars hem har en egen doft" | |
 | Levi's vd sa 2014 att hans jeans inte tvättats på ett år | Wear: "men luktar de?" | ⚠️ Källa: Chip Bergh, Fortune 2014 |
