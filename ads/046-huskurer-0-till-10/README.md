@@ -5,7 +5,7 @@
 **Målgrupp:** alla med skor som luktar i hallen, och de som har fått ett välmenande husmorstips. Humorn ska fungera även för 45+.
 **Vinkel:** Huskur-myten, som en rangordning. Betyget gäller hur **smidiga** huskurerna är, aldrig om de fungerar.
 **Typ:** viral
-**Status:** schemalagd (v3) 2026-12-29 kl. 20.30 på Instagram och TikTok, AI-märkt, omslag 1,5 s. I `Redo att publicera` som `move_huskurer-fran-0-till-10_v3.mp4` (Drive 1BOIhrgNfp-gPCHq9pW71tKdrG3i_rv99). Ersätter v2 (`move_huskurer-fran-0-till-10.mp4`, Drive 1DS4eQ6ZdpMXIdgowFtB0YJvDzKJ35bph). Manus-PDF: `2026-12-28_RESET-MOVE_Huskurer-från-0-till-10_v1.pdf` (Drive 1-tOAWx5VnLHFfkpJtSYqwGmUTWiW0Hcy), godkänt av Avraz 2026-12-28.
+**Status:** publicerad (v3), ligger i `Video/PUBLICERADE`. Var schemalagd 2026-12-29 kl. 20.30 på Instagram och TikTok, AI-märkt, omslag 1,5 s. I `Redo att publicera` som `move_huskurer-fran-0-till-10_v3.mp4` (Drive 1BOIhrgNfp-gPCHq9pW71tKdrG3i_rv99). Ersätter v2 (`move_huskurer-fran-0-till-10.mp4`, Drive 1DS4eQ6ZdpMXIdgowFtB0YJvDzKJ35bph). Manus-PDF: `2026-12-28_RESET-MOVE_Huskurer-från-0-till-10_v1.pdf` (Drive 1-tOAWx5VnLHFfkpJtSYqwGmUTWiW0Hcy), godkänt av Avraz 2026-12-28.
 
 ## Koncept
 Fyra kända huskurer får betyg i stigande ordning, med ett torrt skämt var: frysen, tidningspapper, bikarbonat och solen. Den femte, Reset Move, får inget betyg av oss: den sätter tittaren. Det är mer trovärdigt än att ge sig själv en tia, och ger folk något att skriva i kommentarerna.
