@@ -37,3 +37,5 @@ Länk i bion 👆
 #resetlabs #soffa #dejting #hundägare #hemma
 ```
 TikTok: samma text, hashtags `#resetlabs #soffa #dejting #hundägare #svensktiktok`.
+
+**Flyttad 30 dec (Avraz):** går ut tors 31 dec 11.00 i stället för 9 jan (bytt plats med 037).
