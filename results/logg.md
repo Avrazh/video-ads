@@ -4,7 +4,7 @@ Det gemensamma minnet mellan sessioner. Läs **Pågående** och **Annonsregistre
 Senast uppdaterad 2026-12-31.
 
 ## Pågående och öppna uppgifter
-- **Ny mappstruktur i Drive (Avraz, 2026-12-31):** fem mappar under `Video`, organiskt och betalt var för sig (`CLAUDE.md`, *Struktur* och *Betalda annonser*). 12 använda annonser flyttade till `5 Betalt – använda i Meta`; de åtta namnlösa `.mov`-filerna är Trybe-videor (parade med Meta på exakt längd) och heter nu `trybe_<namn>_<trybe-id>.mov`. Avraz byter själv namn på de tre gamla mapparna. Lösa videor direkt i `Video` och `VetenskapsAds` är inte sorterade.
+- **Ny mappstruktur i Drive (Avraz, 2026-12-31):** fem mappar under `Video`, organiskt och betalt var för sig (`CLAUDE.md`, *Struktur* och *Betalda annonser*). 12 använda annonser flyttade till `5 Betalt – använda i Meta`; de åtta namnlösa `.mov`-filerna är Trybe-videor (parade med Meta på exakt längd) och heter nu `trybe_<namn>_<trybe-id>.mov`. Avraz byter själv namn på de tre gamla mapparna. De lösa videorna i `Video` är sorterade 31 dec. Kvar: `VetenskapsAds` (åtta Wear-videor `Vetenskapen-H01`–`H08`, samma film med olika öppningar) – Avraz stämmer av med sin bror vilka som ska till `4 Betalt – redo`.
 - **Meta (läst 2026-12-31):** alla annonser är pausade, inget spenderat efter perioden 28 nov–4 dec. Kampanjen `Sverige - test 1` är fortfarande på med 200 kr/dag. Inför nästa test: Avraz räknar ut vad ett köp får kosta (snittorder ca 433 kr).
 - **Klippregister (Avraz, 2026-12-27):** fasta fält i `assets/KATALOG.md`, sökbart med `tools/materialsok.py`. Alla mappar under `Annons material` utom Röster är inlagda (kontrollerat 30 dec: inget nytt).
 - **Veckogenomgång 2026-12-27 (Creative Director):** resultatanalysen står under *Lärdomar, organiskt* (§2). Kort: av videorna med annons-id har de två mormor/tradition-videorna (031, 018) längst tittartid; TikTok-visningarna är ungefär lika för allt, så jämför tittartid; inga delningar sedan 21 dec. Nästa genomgång: 032 och 035–039 har då gått ut, och 033 har en veckas siffror.
@@ -21,7 +21,7 @@ Senast uppdaterad 2026-12-31.
 - **Buffer-kö:** 051 v4 ons 6 jan 12.00 (godkänd av Avraz 30 dec, AI-märks; text i README:n). Inte 4 jan: 041 med mormor går ut 3 jan.
 - **Buffer-kö: E08** `Reset-Wear-Educational-Technical_video.mp4` (1UHJYLufgRixQbpmGx3cJmUlZmDnwnxGz) mån 4 jan 12.00, Instagram + TikTok, AI-märkt. Godkänd av Avraz 30 dec som den är: effektformuleringen, slutraden ”Don’t wash. Just reset.”, längden och upplösningen är ok för det här testet, och ingrediensen är zinkricinoleat. Kön var full (10/10) 30 dec; lägg in när en plats är ledig. Text:
   `Varför luktar skjortan först på mötet? 👔 / Reset Wear tar bort dålig lukt och fräschar upp. Tvätta när det är smutsigt, inte när det bara luktar. / Har du märkt det? 👇 / Länk i bion 👆 / #resetlabs #tvättamindre #klädvård #visstedu #skjorta` (snedstreck = ny rad)
-- **Utkast i `1 Utkast` som väntar på Avraz:** 045 v2. ChatGPT:s chattvideo `wear_mormors-kappa-chat_v1.mp4` (7/10, bör kortas). Högst en chattvideo i veckan.
+- **Utkast i `1 Utkast` som väntar på Avraz:** 045 v2, 029 v2, E10–E14. ChatGPT:s chattvideo `wear_mormors-kappa-chat_v1.mp4` (7/10, bör kortas). Högst en chattvideo i veckan.
 - **Manus som väntar på Avraz:** 043, 044 (godkända av CD där det står i README:n; 043 behöver pris och sko till hooken, högst fem hashtags; 044 spelar Avraz in replikerna till). I `Manus` låg 26 dec åtta obyggda, inget godkänt, bl.a. `2026-12-24_RESET-NIGHT_Hotell-i-kvall_v2.pdf`.
 - **044 väntar på material (29 dec):** manuset är godkänt, men `pappa.m4a` och `tjej.m4a` saknas (instruktion i README:n). E06 är redan publicerad med samma skämt. Inget nytt manus 29 dec: fler än två väntar.
 - **Daglig uppgift** `trig_012y5c3xHS4RDFNx3AxmmaNS` (varje dag kl. 08.00; söndagar även CD:s veckogenomgång och städning). `produktion` kör alltid Sonnet 5.6; `manusforfattare` och `creative-director` ärver modellen (Avraz, 2026-12-22). Den dagliga uppgiften slår ihop sin PR; bara CD ändrar `regler.md` och `bank.md`, ingen ändrar `CLAUDE.md`, `.claude/` eller `tools/`.
@@ -69,7 +69,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 023 | 2026-11-12 | Alla | Grundaren: tre frågor | "3 frågor jag får mest" | manus | – | – |
 | 024 | 2026-11-13 | Move | Huskur: lök i skorna | "POV: du googlade 'luktande skor'" | klar (v2) | ? | ? |
 | 025 | 2026-11-13 | Wear | Rädda kavajen efter festen | Kavajen på väg in i tvättmaskinen → "STOPP." | klar (v1) | ? | ? |
-| 026 | 2026-11-16 | Wear | Plaggen ingen tvättar | "Här är plaggen nästan ingen tvättar." | klar (v1) | Meta | betald (Wear_vinter) |
+| 026 | 2026-11-16 | Wear | Plaggen ingen tvättar | "Här är plaggen nästan ingen tvättar." | klar (v1) | Meta | betald (troligen i `Flexible ads 8 videos + 2 bilder`, 20 kr för alla tio) |
 | 027 | 2026-11-30 | Wear | Sovande lukt | Luktar på ärmen: "Den luktade ju inte i morse." | klar (v2) | Meta | betald (knappt budget) |
 | 028 | 2026-12-16 | Wear | Köpannons: kappan i tio år (Trybe V12/V02) | "Samma kappa. I tio år." | klar (v4) | ? | ? |
 | 029 | 2026-12-19 | Wear | Vinted – second hand-lukten (Trybe V01) | Drömfyndet luktar någon annans garderob | klar (v2) | ? | ? |
@@ -111,6 +111,12 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | E06 | 2026-12-26 | Move | Hej mamma – påhittad chatt i WhatsApp-stil: dottern vill lämna Johan, det är hans träningsskor (samma skämt som 044, med mamma och text i stället för pappa och röst). Inte byggd i repot; Drive `RESET_MOVE_Elin-WhatsApp_v5.mp4` (1IC46STGRkxXTLtpAN8aZ-WCVQv1-qBQd, `00 Inkorg`) är 37,8 s, den utlagda 33,0 s, alltså troligen en annan version | "Hej mamma, jag har ett problem…" | publicerad 26 dec | Instagram, TikTok | organisk |
 | E07 | 2026-12-28 | Wear | Kappan luktar restaurang – kvinna i garderob berättar och sprayar (Avraz egen utläggning, inte byggd i repot; Drive `kreator-wear-kappan-luktar-restaurang.mp4`, 16r-7QjtKTXvu6lf9907ZMXuA_xFW9k3R, `05 Kläder`) | "Så här slipper du en kappa som luktar restaurang." | publicerad 28 dec | Instagram | organisk |
 | E08 | 2026-12-30 | Wear | Animerad förklaring: varför lukten kommer tillbaka och hur zinkricinoleat binder den (Avraz bror, inte byggd i repot, 95 s; Drive 1UHJYLufgRixQbpmGx3cJmUlZmDnwnxGz) | "Din tvättkorg är full av kläder som inte behöver tvättas." | godkänd (schemaläggs 4 jan) | – | – |
+| E09 | 2026-11-18 | Wear | Vinterplaggen luktar förråd – bildannons, inte 026 (rättat 2026-12-31, Meta visar bara bilder) | "Vintern är här!" | publicerad | Meta | betald (Wear_vinter) |
+| E10 | 2026-12-30 | Wear + kit | Unken – animerad lukt som bor i en stickad tröja och vaknar när du blir varm (Avraz bror; Drive `Unken-film-v2.mp4`, 1DSCHxduaBWJtphByfZwDkHm3mB6ng6mw, 60 s). Night-flaskan är grön, ska vara lila | "Schh, jag sover." | utkast | – | – |
+| E11 | 2026-12-29 | Wear | Unken väntar på mötet kl. 10 – samma figur, sedan animerad förklaring med zinkricinoleat (Drive `Reset-Wear-Unken-03-59s-9x16.mp4`, 13Dei4-Bsr-d7R6f9vP7vq6IPaidvqcnG, 59 s) | "Schh! Han tror att jag är borta." | utkast | – | – |
+| E12 | 2026-12-30 | Wear | Kappan och restaurangen, version 2 av E07 med ny öppning (Avraz bror; Drive `restaurangen_version2.mp4`, 1EOrSxw5s6z_byc06mAhsJOXGY8Jj9I7C, 41 s) | "Sluta kemtvätta kappan efter varje middag ute." | utkast | – | – |
+| E13 | 2026-12-21 | Alla | Trybe-reaktioner i rutnät, liknar 032 (Drive `RESET-Trybe-Reaktioner-v4.mp4`, 1io-Ge__zafVqNgFCpqAn0yhyollLJIQS, 27 s) | "Har du också upptäckt RESET?" | utkast | – | – |
+| E14 | 2026-12-20 | Night | Kvällsritualen – nästan samma röst som E04, andra bilder (Drive `RESET-NIGHT-Elin-Kvallsritualen.mp4`, 1sfenfan4mzHNyX5E_6xPf5gMf1atgKWH, 60 s). Night-flaskan är grön, ska vara lila | "Vet du varför så många förknippar doften av lavendel med lugn och ro?" | utkast | – | – |
 
 ## 2. Resultat och lärdomar
 
@@ -177,7 +183,7 @@ En rad per annons och period. Rådata i `results/meta/`. Hook rate och ROAS sakn
 | T05 | 13–19 nov | 59 | 88 | – | 1,1 % | – | 0 | – | – |
 | 013 | 13–19 nov | 42 | 118 | – | 1,7 % | – | 0 | – | – |
 | 019 | 13–19 nov | 39 | 64 | – | 3,1 % | – | 0 | – | – |
-| 026 | 13–19 nov | 15 | 26 | – | – | – | 0 | – | – |
+| E09 | 13–19 nov | 15 | 26 | – | – | – | 0 | – | – |
 | 022 v6 | 13–19 nov | 8 | 21 | – | 4,8 % | – | **1** | 8 | – |
 | **Totalt** | 13–19 nov | 2 587 | | | | 11 | 1 | | |
 | E01 | 16–29 nov | 2 365 | 5 104 | – | 2,2 % | 13 | **7** | **338** | – |
@@ -188,7 +194,7 @@ En rad per annons och period. Rådata i `results/meta/`. Hook rate och ROAS sakn
 | E03 | 16–29 nov | 109 | 184 | – | 2,2 % | – | 0 | – | – |
 | 019 | 16–29 nov | 72 | 127 | – | 2,4 % | – | 0 | – | – |
 | T06 | 16–29 nov | 45 | 82 | – | 1,2 % | 1 | 1 | 45 | – |
-| 026 | 16–29 nov | 15 | 26 | – | – | – | – | – | – |
+| E09 | 16–29 nov | 15 | 26 | – | – | – | – | – | – |
 | 022 v6 | 16–29 nov | 6 | 15 | – | 6,7 % | – | 1 | 6 | – |
 | **Totalt** | 16–29 nov | 5 901 | | | | 25 | 11 | 536 | |
 | E01 | 14 nov–4 dec | 2 429 | 5 272 | – | 2,3 % | 15 | **7** | **347** | 1,24 |
