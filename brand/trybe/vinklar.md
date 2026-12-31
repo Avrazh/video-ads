@@ -44,7 +44,7 @@ Under varje vinkel: *Våra videor* (egna annonser i `ads/`) och *Resultat* (Tryb
 - "Det här är det smartaste jag köpt i år."
 
 **Visa:** Visa tre plagg du använder ofta (jeans, kavaj, stickat). Häng upp, spraya, låt torka.
-**Våra videor:** "Wear – Deodorant fast för kläderna" (Drive PUBLICERADE) · **Resultat:** 16–29 nov: 2 365 kr, 7 köp, CPA 338 kr – bästa annonsen. Kit 3-pack-versionen: 0 köp.
+**Våra videor:** "Wear – Deodorant fast för kläderna" (Drive `5 Betalt – använda i Meta`) · **Resultat:** 14 nov–4 dec: 2 429 kr, 7 köp, CPA 347 kr – bästa annonsen. Kit 3-pack-versionen: 725 kr, 2 köp, CPA 363 kr.
 
 ## V03 · Stolen i sovrummet — Wear · Move · *Aktiv*
 **Situation:** Kläder som inte är smutsiga, men inte rena heller.
