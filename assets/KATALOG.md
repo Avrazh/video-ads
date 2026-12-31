@@ -338,6 +338,10 @@ Andra brands och kreatörers TikTok-videor, 576×1024 med TikTok-vattenstämpel.
 | `ref-mothers-earth-allrengoring-unboxing.mp4` | Mother's Earth: doftbilder (tall, fönster, kök) → glasflaska → unboxing av refill. 58 s | 1bD86xlPhBTCLpcqyDBN2LURYAg4sSSx9 |
 | `ref-tiktok-prank-sprayar-brorsans-tvatt.mp4` | Prank: sprayar broderns tvätt med textilspray, text i bild. 9 s | 1tOARrN7hkcKqpAKmZ2yKKTQTXGYOgH_R |
 
+### Färdiga videor i `00 Inkorg` (inte material, klipps aldrig in)
+
+Exakta kopior (samma md5) av videor i `Video/1 Utkast`: `restaurangen_version2.mp4` (1xsfVQfu52KigLSOVGCOhqxuwcZgDJfvI = E12) och `Unken-film-v2.mp4` (1vcfdH_GD3LSpR9YSn0wlEqB0fP1k60pD = E10).
+
 ## Ljud
 | Fil | Beskrivning |
 |---|---|
