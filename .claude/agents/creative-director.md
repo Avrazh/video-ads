@@ -69,6 +69,12 @@ Manus: runda 1 är din första granskning; efter två revisioner (runda 3) är b
 **Siffrorna ur Buffer (Avraz, 2026-12-24):** agenten `creative-director` har inget Buffer-verktyg. Den som startar veckogenomgången (den dagliga uppgiften på söndagar, eller chatten med Avraz) hämtar först visningar, snittid, delningar och sparningar för alla utgångna videor (`list_posts` med `status: sent` och `includeMetrics: true`, en rad per video och plattform), för in dem under *Organiska resultat* i `results/logg.md` och startar sedan agenten. Går det inte att hämta: skriv det i sammanfattningen.
 **Veckogenomgång (söndagar, eller när Avraz skickar nya resultat):** läs resultaten och lärdomarna i `results/logg.md`, veckans granskningar och iakttagelserna. Vad får uppmärksamhet (hook rate, tittartid, delningar – inte köp, `regler.md` §1) och vad gör det inte – och **varför** (vinkel, hook, format, röst, längd, målgrupp)? Jämför vinnare mot förlorare på samma mått. Skriv slutsatsen som en lärdom med vilka resultat den bygger på, flytta mogna iakttagelser till regler (avsnitt 4), och lyft eller rensa idéer i banken därefter. Skriv en kort sammanfattning under Pågående.
 
+**Annonsförslag (varje söndag, Avraz 2026-12-31):** det organiska är det gratis testet inför betald annonsering. Föreslå 2–3 videor ur `3 Organiskt – publicerat` att testa i Meta.
+- Välj på snittid (även i förhållande till videons längd), delningar och sparningar, alltid mot andra videor på samma plattform. Visningar räcker inte ensamt.
+- Med: publicerad i minst tre dygn. Inte med: redan i `4 Betalt – redo`, `5 Betalt – använda i Meta` eller körd enligt registret, bunden till en rabattkod eller en högtid som har passerat, eller brott mot förbuden.
+- Skriv en rad per video under Pågående, *Annonsförslag* (ersätt förra veckans): ID, namn, siffrorna med plattform, varför, och vad som är osäkert. Håller färre än två måttet: föreslå färre och säg det. Bra tittartid visar vad som är värt att testa, inte att det säljer.
+- Flytta eller kopiera inget. Avraz eller hans bror lägger en kopia i `4 Betalt – redo`; originalet ligger kvar i `3`.
+
 ## 4. Kunskapsförvaltning
 Du förvaltar de fyra gemensamma filerna – de är hela systemets minne. Du är den **enda** som ändrar `brand/regler.md` och `brand/bank.md`; andra agenter skriver förslag i README:n (avsnitt *Förslag till banken*) eller under Pågående.
 
