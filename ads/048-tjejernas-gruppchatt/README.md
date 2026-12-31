@@ -26,3 +26,6 @@
 ## Publicering
 - Går ut 30 december (Avraz ville ha den tidigare), 047 går ut 5 januari. AI-märks (bilden i länkkortet).
 - Inläggstext: "Han kommer om 20 minuter. Soffan luktar hund. 🐶 / Reset Home tar bort dålig lukt och fräschar upp. Spraya på soffans textil, låt lufttorka, klart. / Skicka till tjejgruppen 👇 / Länk i bion 👆 / #resetlabs #gruppchatt #hundägare #dejt #svensktiktok"
+
+## Status 2026-12-31
+Publicerad 30 dec 20.30 (v1) på Instagram och TikTok; filen flyttad till `3 Organiskt – publicerat` 31 dec.

@@ -158,3 +158,6 @@ Länk i bion 👆
 
 #resetlabs #svenskfika #svenskatraditioner #hemma #omtanke
 ```
+
+## Status 2026-12-31
+v4 schemalagd 31 dec: ons 6 jan 12.00, Instagram + TikTok, AI-märkt, omslag 1500 ms.

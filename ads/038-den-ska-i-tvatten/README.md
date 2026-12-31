@@ -248,3 +248,6 @@ Kontrollerat: inga brott mot förbuden, texten följer rösten ordagrant (stable
 2. 18,4–21,7 s: garanti- och paketraden minst 40 px (nu 30 px).
 3. 8,3–16,9 s: jeansdemon är videons längsta stillastående del (8,6 s, samma vinkel). Tydligare skillnad mellan utsnitten.
 4. Bättre material för en senare video: två ansikten i bråket, två röster för replikerna och en demo där ordet WEAR syns.
+
+## Status 2026-12-31
+Publicerad 30 dec 12.00 (v5 Instagram, v3 TikTok); båda filerna flyttade till `3 Organiskt – publicerat` 31 dec.
