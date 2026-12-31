@@ -45,7 +45,7 @@ Läs `brand/regler.md` §4, §6 och §7 och `tools/README.md`. Förbuden står i
 
 ## 6. Leverera
 - README i `ads/NNN-…/` (koncept, mallen ifylld, vad varje version ändrar) och en rad i annonsregistret i `results/logg.md`.
-- Ladda upp videon en gång till Drive `Video/UTKAST – dagliga Wear` med `tools/drive_upload.py` (namn `produkt_vinkel.mp4`, se CLAUDE.md) och skriv Drive-id:t i README:n. Avraz flyttar den till `PUBLICERADE` om han använder den (`CLAUDE.md`, *Godkännande och feedback*).
+- Ladda upp videon en gång till Drive `Video/1 Utkast` med `tools/drive_upload.py` (namn `produkt_vinkel.mp4`, se CLAUDE.md) och skriv Drive-id:t i README:n. Avraz flyttar den till `3 Organiskt – publicerat` om han använder den (`CLAUDE.md`, *Godkännande och feedback*).
 - Flytta sedan manus-PDF:en till `Redan producerade` (`CLAUDE.md`, *Godkännande och feedback*, Manus).
 - Git: arbeta på den angivna grenen, `git fetch origin main && git checkout -B <gren> origin/main` före ändringar; commit med attribution-raderna (aldrig den färdiga videon, `CLAUDE.md`, *Arbetsflöde* – bara klipp, röst och byggfiler); push; skapa PR och slå ihop (merge) med `expectedHeadSha`; synka grenen mot main igen.
 - Skicka videon med `SendUserFile` (komprimera med crf 25 om filen är över ~30 MB).

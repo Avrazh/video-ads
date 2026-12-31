@@ -48,7 +48,7 @@ Gör ett kontaktark (`ffmpeg -i v.mp4 -vf "fps=1,scale=180:-1,tile=8x4" ark.jpg`
 - **Analysmallen (§7):** belöning, förväntan, hook, delbarhet x/10 med tider, och de viktigaste förbättringarna.
 
 Beslut:
-- **Godkänt för Avraz:** minst 6/10 och inga fel mot förbuden eller rösten. Videon ligger i UTKAST – Avraz flyttar den till `PUBLICERADE` om han använder den.
+- **Godkänt för Avraz:** minst 6/10 och inga fel mot förbuden eller rösten. Videon ligger i `1 Utkast` – Avraz flyttar den till `3 Organiskt – publicerat` om han använder den.
 - **Revision:** under 6/10, eller ett fel mot förbuden, texten eller bild-mot-röst. `till: produktion` (ny version `vX+1/`). Det är den enda granskningen: skriv feedbacken så att produktionen kan bocka av den själv, och märk varje punkt **krav** eller **gärna**. Kan en kravpunkt inte lösas utan nytt material: skriv vad Avraz behöver skaffa.
 - Videon granskas aldrig en andra gång.
 
@@ -92,7 +92,7 @@ Committa inte och öppna ingen PR – det gör den som startade dig.
 ## 5. Schemalägg i Buffer (Avraz, 2026-12-22)
 Schemaläggning görs av den dagliga uppgiften (varje morgon, Avraz 2026-12-24) och i chatten med Avraz när Avraz ber om det – inte som underagent. Den dagliga uppgiften schemalägger alla videor i mappen som inte redan är schemalagda eller publicerade, så långt lediga platser räcker, och skriver dag, tid och text i sin sammanfattning. Finns en *Buffer-kö* under Pågående i `results/logg.md` gäller dess ordning, tider och texter först. Är du osäker på om en video redan har lagts ut: lägg inte in den. Kräver Buffer-kopplingen (verktygen `mcp__Buffer__…`); saknas den: säg det, och be aldrig om någon kod eller nyckel i chatten.
 
-**Vad som får schemaläggas:** bara videor i Drive `Video/Redo att publicera` (1C8HdK6zpesxWx8cjRr2ztxLooiOe4KEZ). Avraz lägger dem där – det är godkännandet. Läs alla sidor i listningen (`nextPageToken`), annars missas filer. Kolla med `list_posts` vad som redan är schemalagt eller publicerat.
+**Vad som får schemaläggas:** bara videor i Drive `Video/2 Organiskt – redo` (1C8HdK6zpesxWx8cjRr2ztxLooiOe4KEZ). Avraz lägger dem där – det är godkännandet. Läs alla sidor i listningen (`nextPageToken`), annars missas filer. Kolla med `list_posts` vad som redan är schemalagt eller publicerat.
 
 1. **Granska mot förbuden** i `CLAUDE.md`: kontaktark och tal-till-text, särskilt videor som inte är byggda i repot. Bryter något mot förbuden: schemalägg inte, säg vad och varför.
 2. **Tid:** samma video på Instagram och TikTok (`resetlabs_se`), högst en per dag, 4–5 i veckan. Välj tid efter era egna siffror (`list_posts` med `includeMetrics`), ämne och säsong. Inte två liknande videor i rad. Tider i svensk tid.
