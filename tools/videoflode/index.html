@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><base target="_top">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#fff;color:#131513;color-scheme:light;font:16px/1.35 "Hanken Grotesk",system-ui,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}
+button:focus-visible,textarea:focus-visible{outline:3px solid #1f56b3;outline-offset:2px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#app{height:100%;max-width:480px;margin:auto;display:flex;flex-direction:column}
+nav{display:flex;gap:22px;padding:8px 20px 0;align-items:center}
+nav button{height:44px;font-size:18px;font-weight:600;color:#6a6f6a;border-bottom:3px solid #0000;white-space:nowrap}
+nav i{font-style:normal;font-size:14px;font-weight:400;margin-left:2px}
+nav [aria-selected=true]{color:#131513;border-color:#131513}nav [aria-selected=true][data-t=o]{border-color:#2c7a48}nav [aria-selected=true][data-t=b]{border-color:#1f56b3}
+#seg{display:flex;gap:18px;padding:4px 20px 0}#seg button{height:44px;font-size:15px;color:#6a6f6a}#seg [aria-pressed=true]{color:#1f5a34;font-weight:700}
+#bar{display:flex;align-items:center;gap:8px;padding:2px 20px 0}
+#info{flex:1}#info h1{font-size:19px;line-height:1.2;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mk{white-space:nowrap}#info p{margin:0;color:#5c615c;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pos{height:44px;color:#5c615c;font-size:15px;white-space:nowrap;display:flex;align-items:center;gap:6px}
+#pos svg{width:18px;height:18px}
+.ar{position:absolute;top:50%;translate:0 -50%;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 1px 6px #0004;display:grid;place-items:center;z-index:2}.ar:disabled{display:none}@media(hover:none){.ar{display:none}}
+main{flex:1;min-height:0;margin-top:8px;position:relative;display:flex}
+#prev{left:8px}#next{right:8px}
+#rail{flex:1;height:100%;display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;container-type:size}
+#rail::-webkit-scrollbar{display:none}
+.s{--h:min(100cqh,142cqw);flex:none;height:var(--h);aspect-ratio:9/16;align-self:center;scroll-snap-align:center;position:relative;border-radius:16px;overflow:hidden;background:#222;transition:opacity .18s,transform .18s}
+#rail::before,#rail::after{content:"";flex:none;width:calc(50cqw - min(100cqh,142cqw)*9/32 - 12px)}
+.s.bort{opacity:0;transform:translateY(-24px) scale(.95)}
+.s video{width:100%;height:100%;object-fit:cover;display:block}
+.pl{position:absolute;inset:0;display:grid;place-items:center;color:#fff}
+.pl svg{width:60px;height:60px;padding:17px 14px 17px 18px;border-radius:50%;background:#000a;fill:#fff}
+.s.on .pl svg{opacity:0}
+.len,.mk{position:absolute;font-size:14px;font-weight:600;border-radius:8px;padding:2px 8px;color:#fff;background:#000a}
+.len{right:8px;bottom:8px}.mk{left:8px;bottom:38px;background:#ffcf4a;color:#221a00}
+#act{padding:10px 20px max(12px,env(safe-area-inset-bottom));display:grid;gap:8px}
+.r{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.k{min-height:52px;border-radius:14px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:9px;line-height:1.15;text-align:left;padding:4px 10px}
+.g{background:#d5e8d3;color:#123d20}.b{background:#d3e3fb;color:#143f88}.w{border:1.5px solid #131513;min-height:46px}
+.l{min-height:44px;color:#444944;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.n{margin:0;padding:9px 12px;border-radius:12px;background:#f1f2f0;font-size:15px}
+#tom{flex:1;display:grid;place-content:center;justify-items:center;text-align:center;padding:24px;gap:6px}#tom b{font-size:20px}#tom p{margin:0;color:#5c615c;max-width:30ch}
+#toast{position:absolute;left:16px;right:16px;bottom:8px;background:#131513;color:#fff;border-radius:14px;padding:6px 6px 6px 16px;display:flex;align-items:center;gap:8px;z-index:5;font-size:15px}
+#toast span{flex:1}#toast button{height:44px;padding:0 16px;border-radius:10px;background:#fff;color:#131513;font-weight:700}
+[hidden]{display:none!important}
+dialog{border:0;padding:0;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:#0008}
+.sh{margin:auto auto 0;width:min(480px,100%);max-height:82%;border-radius:20px 20px 0 0;overflow:auto;background:#fff}
+.sh>div{padding:18px 16px max(16px,env(safe-area-inset-bottom));display:grid;gap:12px}
+.sh h2{font-size:20px;margin:0;line-height:1.2}.sh p{margin:0;color:#444944}
+textarea{width:100%;height:110px;font:inherit;padding:12px;border:1.5px solid #8b908b;border-radius:12px;resize:none;background:#fff;color:inherit}
+.tid{justify-self:start;height:44px;padding:0 14px;border-radius:12px;background:#f1f2f0;font-weight:600}
+.m{background:#131513;color:#fff;justify-content:center}.m:disabled{opacity:.4}
+.li{display:flex;gap:12px;align-items:center;text-align:left;width:100%;padding:6px;border-radius:12px}.li[aria-current=true]{background:#f1f2f0}
+.li img{width:45px;height:80px;object-fit:cover;border-radius:8px}.tom{width:45px;height:80px;border-radius:8px;background:#d5e8d3}.li b,.li small{display:block}.li small{color:#5c615c;font-size:14px}
+@media(prefers-reduced-motion:reduce){.s{transition:none}.bygg i{animation:none!important}}
+.k{justify-content:center;text-align:center}.gr,.mer{background:#f1f2f0}.r.u{grid-template-columns:1fr 1fr 56px}
+#act .n{background:none;color:#143f88;font-weight:600;min-height:52px;display:grid;place-items:center}
+.v{display:block;text-align:left;min-height:60px;padding:8px 4px;color:#5c615c;font-size:15px}.v b{display:block;color:#131513;font-size:17px}.v+.v{border-top:1px solid #e6e8e5}
+#topp{display:flex;align-items:center;padding-right:20px}#topp nav{flex:1;gap:18px;padding-right:8px}
+#ny{width:44px;height:44px;margin-top:8px;border-radius:50%;background:#131513;color:#fff;display:grid;place-items:center;flex:none}
+.sh.top{margin:0 auto auto;border-radius:0 0 20px 20px;max-height:100%}.sh.top>div{padding-top:max(18px,env(safe-area-inset-top))}
+.bygg{width:100%;height:100%;background:#e4efe3;color:#123d20;padding:22px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.bygg b{font-size:22px}.bygg p{margin:0;display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.bygg i{width:34px;height:34px;border-radius:50%;border:4px solid #123d2030;border-top-color:#1f5a34;animation:sn 1.2s linear infinite;margin-bottom:14px;flex:none}@keyframes sn{to{rotate:1turn}}
+.ex{color:#444944;text-decoration:underline;text-underline-offset:3px;min-height:44px;justify-self:start}
+@media(max-width:350px),(max-height:600px){.tal{padding:40px 9px 9px}.tal dd{font-size:16px}}
+@media(max-width:350px){#topp nav{gap:11px}nav button{font-size:16px}}
+#spol{-webkit-appearance:none;appearance:none;height:28px;margin:4px 20px 0;padding:0;background:none;cursor:pointer;touch-action:none;--p:0%}
+#spol::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(90deg,#131513 var(--p),#d9dcd8 var(--p))}
+#spol::-moz-range-track{height:4px;border-radius:2px;background:linear-gradient(90deg,#131513 var(--p),#d9dcd8 var(--p))}
+#spol::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;margin-top:-6px;border-radius:50%;background:#131513;border:0}
+#spol::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#131513;border:0}
+#spol:focus-visible{outline:3px solid #1f56b3;border-radius:8px}
+#seg.bl [aria-pressed=true]{color:#1f56b3}
+.tal{position:absolute;left:0;right:0;bottom:0;margin:0;padding:56px 12px 14px;display:flex;justify-content:space-between;gap:8px;color:#fff;background:linear-gradient(#0000,#000c 45%);pointer-events:none;transition:opacity .2s}
+.tal div{display:flex;flex-direction:column-reverse}.tal dt{font-size:13px}.tal dd{margin:0;font-size:22px;font-weight:700;line-height:1.1;white-space:nowrap}
+.tal~.len{bottom:auto;top:8px}.s.on .tal{opacity:0}
+@media(max-width:350px),(max-height:600px){.tal{padding:40px 9px 9px}.tal dd{font-size:16px}}
+.vant{background:none!important;padding:0!important;border:5px solid #fff5;border-top-color:#fff!important;animation:sn 1s linear infinite;width:56px;height:56px;border-radius:50%}
+.pc{position:absolute;top:calc(50% + 40px);left:0;right:0;text-align:center;color:#fff;font-weight:700;text-shadow:0 1px 4px #000}
+.s{background-size:cover;background-position:center}.s video[poster=""]{opacity:0}
+</style></head><body>
+<div id="app">
+<div id="topp"><nav role="tablist" id="nav"></nav><button id="ny" aria-label="Ny video"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+<div id="seg" hidden></div>
+<main><div id="rail" tabindex="-1"></div><div id="tom" hidden></div>
+<button class="ar" id="prev" aria-label="Förra videon"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+<button class="ar" id="next" aria-label="Nästa video"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+<div id="toast" role="status" hidden><span></span><button id="undo">Ångra</button></div>
+</main>
+<input type="range" id="spol" min="0" max="100" step="0.1" value="0" aria-label="Spola i videon">
+<div id="bar"><div id="info"><h1></h1><p></p></div>
+<button id="pos" aria-label="Visa alla videor"></button></div>
+<div id="act"></div></div>
+<dialog class="sh" id="ark"><div></div></dialog>
+<script>{
+const K=<?!= JSON.stringify(nyckel) ?>;
+const $=q=>document.querySelector(q);
+const kor=(fn,...a)=>new Promise((ok,nej)=>google.script.run.withSuccessHandler(ok).withFailureHandler(e=>nej(new Error((e&&e.message||'Något gick fel').replace(/^Error: /,''))))[fn](K,...a));
+const T={u:'Utkast',o:'Organiskt',b:'Betalt'},N={...T,p:'Publicerat',m:'I Meta'};
+let F={},D={},S={L:{u:[],o:[],b:[],p:[],m:[]},note:{},ny:{},t:'u',i:{u:0,o:0,b:0,p:0,m:0}},P={},laddat=false;
+let old=null,timer,busy=false,utkast='',ko=Promise.resolve(),vantar=0,senast=0;
+const ic={play:'<path d="M7 4v16l13-8z"/>',list:'<path d="m6 9 6 6 6-6"/>',ok:'<path d="m5 13 4.500 4.500L19 7"/>'};
+const I=n=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ic[n]}</svg>`;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const mm=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+/* Uppgifter om en video: Claudes data (Drive-id, annars samma filnamn), annars filnamnet. */
+const info=id=>{const f=F[id]||{fil:''},v=D.videor||{};return v[id]||Object.values(v).find(x=>x.fil===f.fil)||{}};
+const PR=/^(reset[-_ ])?(wear-move|wear|move|home|night|alla|trybe)[-_ ]+/i;
+const prod=id=>{const m=(F[id]?.fil||'').match(PR);return info(id).produkt||(m?m[2].toUpperCase():'')};
+const titel=id=>{if(info(id).titel)return info(id).titel;let n=(F[id]?.fil||'Video').replace(/\.\w+$/,'').replace(PR,'').replace(/[-_]+/g,' ').trim()||'Video';return n[0].toUpperCase()+n.slice(1)};
+const metaNamn=id=>info(id).metaNamn||titel(id);
+const list=()=>S.L[S.t],cur=()=>list()[S.i[S.t]];
+const samma=(id,k)=>S.L[k].find(x=>x!==id&&F[x]?.fil===F[id]?.fil);
+const dag=t=>new Date(t).toLocaleString('sv-SE',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}).replace(':','.');
+const rail=$('#rail'),slide=()=>rail.children[S.i[S.t]];
+function under(id){const x=info(id);
+ if(S.t==='o')return x.gar?'Går ut '+dag(x.gar):x.obs||'Får en tid i morgon bitti';
+ if(S.t==='p')return x.siffror||'Siffror kommer på söndag';
+ if(S.t==='m')return x.meta?`${x.meta.spenderat} spenderat · ${x.meta.status}`:'Siffror saknas';
+ if(S.t==='b')return 'Namn i Meta: '+metaNamn(id);
+ return [prod(id),S.note[id]&&'Ändring begärd'].filter(Boolean).join(' · ')}
+function meta(){
+ const l=list(),n=l.length,i=S.i[S.t],id=cur();
+ const flik=S.t==='p'?'o':S.t==='m'?'b':S.t;
+ $('#nav').innerHTML=Object.keys(T).map(k=>`<button role="tab" data-t="${k}" aria-selected="${k===flik}">${T[k]} <i>${laddat?S.L[k].length:''}</i></button>`).join('');
+ const bet=flik==='b';$('#seg').hidden=S.t==='u';$('#seg').className=bet?'bl':'';$('#seg').innerHTML=(bet?[['b','Redo'],['m','I Meta']]:[['o','På väg ut'],['p','Publicerat']]).map(([k,x])=>`<button data-t="${k}" aria-pressed="${k===S.t}">${x} ${S.L[k].length}</button>`).join('');
+ $('#bar').hidden=!n;$('#spol').hidden=!n;if(!n){$('#act').innerHTML='';$('#prev').disabled=$('#next').disabled=true;return}
+ const ny=S.ny[id];$('#info h1').textContent=ny?'Ny video':titel(id);$('#info p').textContent=ny?(ny.status==='byggs'?'Claude letar klipp och bygger':'Claude börjar vid nästa körning, kl 08.00'):under(id);
+ $('#pos').innerHTML=`${i+1} av ${n}`+I('list');$('#prev').disabled=!i;$('#next').disabled=i===n-1;
+ $('#act').innerHTML=ny?(ny.status==='byggs'?'':'<div class="r"><button class="k gr" data-a="rätta">Ändra texten</button><button class="k gr" data-a="avbryt">Avbryt</button></div>'):S.t==='u'?`<div class="r u"><button class="k g" data-a="o" aria-label="Godkänn organiskt">${I('ok')}Organiskt</button><button class="k b" data-a="b" aria-label="Godkänn betalt">${I('ok')}Betalt</button><button class="k mer" data-a="mer" aria-label="Fler val"><svg viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.500"/></svg></button></div>`
+ :S.t==='m'?(info(id).meta?.omdome?`<p class="n">${esc(info(id).meta.omdome)}</p>`:'')
+ :S.t==='p'?(samma(id,'m')?'<p class="n">Används redan i Meta</p>':samma(id,'b')?'<p class="n">Ligger i Betalt, redo för Meta</p>':'<button class="k b" data-a="test">Testa som annons</button>')
+ :S.t==='o'?'<button class="k gr" data-a="back">Tillbaka till Utkast</button>'
+ :`<div class="r"><button class="k b" data-a="copy">Kopiera namnet</button><button class="k gr" data-a="back">${samma(id,'o')||samma(id,'p')?'Ta bort':'Till Utkast'}</button></div>`;
+ tid();clearTimeout(meta.t);meta.t=setTimeout(forladda,350);
+}
+function draw(){
+ const l=list();S.i[S.t]=Math.max(0,Math.min(S.i[S.t],l.length-1));
+ rail.hidden=!l.length;$('#tom').hidden=!!l.length;
+ rail.innerHTML=l.map(id=>{if(S.ny[id])return `<div class="s" data-id="${id}"><div class="bygg">${S.ny[id].status==='byggs'?'<i></i><b>Byggs</b>':'<b>Skickat till Claude</b>'}<p>${esc(S.ny[id].text)}</p></div></div>`;
+  const x=info(id),b=S.t==='m'&&x.meta;
+  return `<div class="s" data-id="${id}"><video ${B[id]?.url?`src="${B[id].url}"`:''} ${P[id]?`poster="${P[id]}"`:''} preload="metadata" playsinline></video><button class="pl" aria-label="Spela upp ${esc(titel(id))}">${I('play')}</button>${S.t==='p'&&x.forslag&&!samma(id,'b')&&!samma(id,'m')?'<span class="mk">Claude föreslår</span>':''}${b?`<dl class="tal"><div><dt>klickar</dt><dd>${esc(b.klick)}</dd></div><div><dt>köp</dt><dd>${esc(b.kop)}</dd></div><div><dt>per köp</dt><dd>${esc(b.perKop)}</dd></div></dl>`:''}<span class="len">${mm(F[id]?.sek||0)}</span></div>`}).join('');
+ if(!l.length)$('#tom').innerHTML=!laddat?'<b>Hämtar videor…</b>':{u:'<b>Allt är granskat</b><p>Nya videor hamnar här när Claude har byggt dem.</p>',o:'<b>Inget på väg ut</b><p>Godkänn en video i Utkast så hamnar den här.</p>',b:'<b>Inga videor redo för Meta</b><p>Tryck på Betalt i Utkast så hamnar videon här.</p>',p:'<b>Inget publicerat än</b>',m:'<b>Inga annonser än</b>'}[S.t];
+ meta();go(false);hamtaBilder();
+}
+/* ---------- Bilder och video ---------- */
+const bh=new Set();
+async function hamtaBilder(){const i=S.i[S.t],l=list().filter(id=>F[id]&&!P[id]&&!bh.has(id)).sort((a,b)=>Math.abs(list().indexOf(a)-i)-Math.abs(list().indexOf(b)-i));
+ for(let n=0;n<l.length;n+=6){const d=l.slice(n,n+6);d.forEach(x=>bh.add(x));
+  kor('bilder',d).then(r=>{for(const id in r){P[id]=r[id];const v=rail.querySelector(`[data-id="${id}"] video`);if(v)v.poster=r[id];const im=$(`#ark [data-b="${id}"]`);if(im)im.src=r[id]}},()=>d.forEach(x=>bh.delete(x)))}}
+const B={},BIT=3*1024*1024;
+function hamta(id){
+ if(B[id])return B[id].p;const f=F[id],k=f.fv||f,o=B[id]={klart:0,stl:k.stl,anv:Date.now()};
+ o.p=(async()=>{const n=Math.ceil(k.stl/BIT),del=Array(n);let nasta=0;
+  await Promise.all(Array.from({length:Math.min(4,n)},async()=>{while(nasta<n&&!o.stopp){const i=nasta++,a=i*BIT,z=Math.min(k.stl,a+BIT)-1;let s;
+   for(let f=0;;f++)try{s=await kor('bit',k.id,a,z);break}catch(e){if(f>1)throw e;await new Promise(r=>setTimeout(r,600))}
+   const t=atob(s),u=new Uint8Array(t.length);for(let j=0;j<t.length;j++)u[j]=t.charCodeAt(j);del[i]=u;o.klart+=u.length;visaPc(id)}}));
+  if(o.stopp)throw new Error('avbruten');
+  o.url=URL.createObjectURL(new Blob(del,{type:k.typ==='video/quicktime'?'video/mp4':k.typ}));rensa(id);
+  const v=rail.querySelector(`[data-id="${id}"] video`);if(v&&!v.src)v.src=o.url;return o.url})();
+ o.p.catch(()=>{if(B[id]===o)delete B[id]});return o.p}
+function rensa(ny){const l=Object.keys(B).filter(x=>B[x].url&&x!==ny&&x!==cur()).sort((a,b)=>B[a].anv-B[b].anv);while(l.length>4){const x=l.shift(),v=rail.querySelector(`[data-id="${x}"] video`);if(v){v.removeAttribute('src');v.load()}URL.revokeObjectURL(B[x].url);delete B[x]}}
+/* Små förhandsversioner hämtas i förväg (den här och nästa). Stora original hämtas först när man trycker. */
+function forladda(){for(const id of [cur(),list()[S.i[S.t]+1]])if(F[id]?.fv)hamta(id).catch(()=>{})}
+function visaPc(id){const o=B[id],e=rail.querySelector(`[data-id="${id}"] .pc`);if(o&&e)e.textContent=Math.round(o.klart/o.stl*100)+' %'}
+let vill=null;
+function vanta(s,pa){const b=s.querySelector('.pl');b.innerHTML=pa?'<i class="vant"></i>':I('play');s.querySelector('.pc')?.remove();if(pa){b.insertAdjacentHTML('afterend','<span class="pc"></span>');visaPc(s.dataset.id)}}
+async function spela(s){const id=s.dataset.id,v=s.querySelector('video');if(B[id])B[id].anv=Date.now();
+ if(B[id]?.url){if(!v.src)v.src=B[id].url;return v.play().catch(e=>{if(e.name!=='AbortError')toast('Videon gick inte att spela upp',false)})}
+ if(vill===id){vill=null;vanta(s,false);if(!F[id].fv&&B[id])B[id].stopp=true;return}
+ vill=id;v.load();vanta(s,true);
+ try{await hamta(id);if(vill===id&&s.isConnected){if(!v.src)v.src=B[id].url;await v.play().catch(()=>{})}}
+ catch(e){if(vill===id)toast('Videon gick inte att hämta. Tryck igen.',false)}
+ finally{if(vill===id)vill=null;if(s.isConnected)vanta(s,false)}}
+function stop(){if(vill){const s=rail.querySelector(`[data-id="${vill}"]`);if(!F[vill]?.fv&&B[vill]&&!B[vill].url)B[vill].stopp=true;vill=null;if(s)vanta(s,false)}rail.querySelectorAll('video').forEach(v=>v.pause())}
+/* ---------- Bläddra ---------- */
+let mal=null,mt;
+function go(smooth=true){const e=slide();if(!e)return;mal=1;clearTimeout(mt);mt=setTimeout(()=>mal=null,150);rail.scrollTo({left:e.offsetLeft-(rail.clientWidth-e.offsetWidth)/2,behavior:smooth&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'instant'})}
+function step(d){const n=S.i[S.t]+d;if(n<0||n>=list().length)return;stop();S.i[S.t]=n;meta();go()}
+rail.addEventListener('scroll',()=>{clearTimeout(mt);mt=setTimeout(()=>mal=null,120);if(busy||mal!==null)return;const c=rail.scrollLeft+rail.clientWidth/2;let b=0,m=1e9;[...rail.children].forEach((e,i)=>{const d=Math.abs(e.offsetLeft+e.offsetWidth/2-c);if(d<m){m=d;b=i}});if(b!==S.i[S.t]){stop();S.i[S.t]=b;meta()}});
+rail.addEventListener('pointerdown',()=>mal=null);
+new ResizeObserver(()=>go(false)).observe(rail);
+/* ---------- Ändra ---------- */
+function toast(txt,undo=true){$('#toast span').textContent=txt;$('#undo').hidden=!undo;$('#toast').hidden=false;clearTimeout(timer);timer=setTimeout(()=>{$('#toast').hidden=true;if(undo)old=null},undo?8000:4000)}
+/* Allt visas direkt; Drive ändras i kö. Går något fel hämtas läget på nytt. */
+function ikon(fn){vantar++;const p=ko.then(fn);ko=p.catch(()=>{}).then(()=>{vantar--});return p.catch(async e=>{old=null;await hamtaLista();toast(e.message,false);throw e})}
+function change(lokalt,server,txt,ut=true){if(busy)return;busy=true;stop();const fore=JSON.stringify(S),steg=[];old={fore,steg};if(ut)slide()?.classList.add('bort');
+ setTimeout(()=>{lokalt();busy=false;draw();toast(txt);ikon(()=>server(steg)).catch(()=>{})},ut?190:0)}
+$('#undo').onclick=()=>{$('#toast').hidden=true;if(!old||busy)return;const o=old;old=null;stop();S=JSON.parse(o.fore);draw();
+ ikon(async()=>{for(const f of o.steg.reverse())await f()}).then(()=>hamtaLista(),()=>{})};
+const drop=(k,id)=>S.L[k]=S.L[k].filter(x=>x!==id);
+async function gFlytta(st,id,a,b){await kor('flytta',id,a,b);st.push(()=>kor('flytta',id,b,a))}
+async function gKopia(st,id,a,tmp){const r=await kor('kopiera',id,a);st.push(()=>kor('slang',r.id,'b'));byt(tmp,r.id)}
+async function gSlang(st,id,a){const r=await kor('slang',id,a);st.push(()=>kor('aterstall',id,a));return r}
+async function gNote(st,id){const n=S.note[id]||st.note;if(!n)return;await kor('avbrytOnskan',n.oid);st.push(()=>kor('onska',{typ:'andring',id,fil:F[id].fil,text:n.text}))}
+function byt(tmp,id){F[id]={...F[tmp],id};if(P[tmp])P[id]=P[tmp];for(const k in S.L)S.L[k]=S.L[k].map(x=>x===tmp?id:x);const e=rail.querySelector(`[data-id="${tmp}"]`);if(e)e.dataset.id=id}
+/* ---------- Ark ---------- */
+function sheet(h,top){$('#ark').classList.toggle('top',!!top);$('#ark>div').innerHTML=h;$('#ark').showModal()}
+const shut=()=>$('#ark').close();
+function back(){const id=cur(),t=S.t,k=t==='b'?(samma(id,'o')?'o':samma(id,'p')?'p':null):null;
+ if(k)change(()=>drop(t,id),st=>gSlang(st,id,'b'),`Borttagen här, kvar i ${N[k]}`);
+ else change(()=>{drop(t,id);S.L.u.unshift(id)},st=>gFlytta(st,id,t,'u'),'Tillbaka i Utkast')}
+$('#seg').onclick=$('#nav').onclick=e=>{const b=e.target.closest('button');if(!b||busy)return;stop();$('#toast').hidden=true;old=null;S.t=b.dataset.t;if(S.t==='b'&&e.currentTarget.id==='nav'&&!S.L.b.length)S.t='m';draw()};
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+addEventListener('keydown',e=>{if(document.querySelector('dialog[open]')||/TEXTAREA|INPUT/.test(e.target.tagName))return;if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+rail.onclick=e=>{const s=e.target.closest('.s');if(!s)return;const i=[...rail.children].indexOf(s);if(i!==S.i[S.t]){step(i-S.i[S.t]);return}
+ if(S.ny[s.dataset.id])return;const v=s.querySelector('video');if(v.paused)spela(s);else v.pause()};
+const spol=$('#spol'),vnu=()=>slide()?.querySelector('video');
+function tid(){const v=vnu();spol.hidden=!v;if(!v)return;const d=v.duration||F[cur()]?.sek||1,s=v.currentTime;spol.max=d;spol.value=s;spol.disabled=!v.src;spol.style.setProperty('--p',s/d*100+'%');spol.setAttribute('aria-valuetext',mm(s)+' av '+mm(d));v.parentNode.querySelector('.len').textContent=s?mm(s)+' / '+mm(d):mm(d)}
+for(const n of ['play','pause','ended','timeupdate','seeked','loadedmetadata'])rail.addEventListener(n,e=>{const p=e.target.parentNode;if(!p)return;if(n==='play'){rail.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause());p.classList.add('on')}if(n==='pause'||n==='ended')p.classList.remove('on');if(e.target===vnu())tid()},true);
+spol.oninput=()=>{const v=vnu(),s=+spol.value;if(!v)return;spol.style.setProperty('--p',s/spol.max*100+'%');if(v.readyState)v.currentTime=s};
+function onska(id){stop();
+ sheet(`<h2>${id?'Ändra önskemålet':'Vad vill du ha för video?'}</h2><p>Tryck på mikrofonen på tangentbordet och berätta ungefär.</p><textarea id="txt" maxlength="3000" aria-label="Önskad video" placeholder="T.ex. produkt, idé, känsla och längd"></textarea><button class="k m" id="ja">${id?'Spara':'Skapa video'}</button>`,1);
+ const x=$('#txt'),ok=()=>{$('#ja').disabled=!x.value.trim();if(!id)utkast=x.value};x.value=id?S.ny[id].text:utkast;ok();x.oninput=ok;x.focus();
+ $('#ja').onclick=()=>{const w=x.value.trim();shut();
+  if(id){const f=S.ny[id].text;change(()=>S.ny[id].text=w,async st=>{await kor('onska',{oid:id,typ:'ny',text:w});st.push(()=>kor('onska',{oid:id,typ:'ny',text:f}))},'Önskemålet är ändrat',false);return}
+  utkast='';const k='ny'+Date.now();change(()=>{S.ny[k]={text:w,status:'väntar'};S.t='u';S.L.u.push(k);S.i.u=S.L.u.length-1},async st=>{const r=await kor('onska',{typ:'ny',text:w});st.push(()=>kor('avbrytOnskan',r.oid));S.ny[r.oid]=S.ny[k]||{text:w,status:'väntar'};delete S.ny[k];byt(k,r.oid)},'Skickat till Claude',false)}}
+$('#ny').onclick=()=>{if(!busy&&laddat)onska()};
+$('#ark').onclick=e=>{if(e.target===$('#ark'))shut()};
+$('#pos').onclick=()=>{stop();sheet(`<h2>${N[S.t]}</h2>`+list().map((id,i)=>`<button class="li" data-i="${i}" aria-current="${i===S.i[S.t]}">${S.ny[id]?'<span class="tom"></span>':`<img ${P[id]?`src="${P[id]}"`:''} data-b="${id}" alt="">`}<span><b>${S.ny[id]?'Ny video':esc(titel(id))}</b><small>${S.ny[id]?esc(S.ny[id].text.slice(0,60)):[prod(id),mm(F[id]?.sek||0),S.note[id]&&'Ändring begärd'].filter(Boolean).join(' · ')}</small></span></button>`).join(''));
+ $('#ark').querySelectorAll('.li').forEach(b=>b.onclick=()=>{S.i[S.t]=+b.dataset.i;shut();meta();go(false)})};
+function kopieraText(t){const nod=()=>{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();return ok?Promise.resolve():Promise.reject()};
+ return (navigator.clipboard?.writeText(t)||Promise.reject()).catch(nod).then(()=>toast('Namnet är kopierat',false),()=>toast('Det gick inte att kopiera. Namnet står ovan.',false))}
+$('#act').onclick=e=>act(e.target.closest('button')?.dataset.a);
+function act(a){const id=cur();if(!a||busy||!id)return;const not=S.note[id];
+ if(a==='o'||a==='b')change(()=>{drop('u',id);delete S.note[id];S.L[a].push(id)},async st=>{await gFlytta(st,id,'u',a);st.note=not;await gNote(st,id)},a==='o'?'Godkänd organiskt':'Godkänd betalt');
+ if(a==='ob'){const tmp='tmp'+Date.now();F[tmp]={...F[id],id:tmp};change(()=>{drop('u',id);delete S.note[id];S.L.o.push(id);S.L.b.push(tmp)},async st=>{await gKopia(st,id,'u',tmp);await gFlytta(st,id,'u','o');st.note=not;await gNote(st,id)},'Godkänd för båda')}
+ if(a==='test'){const tmp='tmp'+Date.now();F[tmp]={...F[id],id:tmp};change(()=>S.L.b.push(tmp),st=>gKopia(st,id,'p',tmp),'Kopia lagd i Betalt',false)}
+ if(a==='nej')change(()=>{drop('u',id);delete S.note[id]},async st=>{const r=await gSlang(st,id,'u');st.note=not;await gNote(st,id);if(!r.papperskorg&&old&&old.steg===st)toast('Flyttad till mappen Inte aktuell')},'Flyttad till papperskorgen');
+ if(a==='rätta')onska(id);
+ if(a==='avbryt'){const w=S.ny[id].text;change(()=>{drop('u',id);delete S.ny[id]},async st=>{await kor('avbrytOnskan',id);st.push(()=>kor('onska',{typ:'ny',text:w}))},'Önskemålet är borttaget')}
+ if(a==='mer'){stop();sheet(`<button class="v" data-m="ob"><b>Godkänn för båda</b>Organiskt och betalt</button><button class="v" data-m="edit"><b>${not?'Ändra önskemålet':'Be om ändring'}</b>Claude gör en ny version</button><button class="v" data-m="nej"><b>Inte aktuell</b>Flyttas till papperskorgen</button>`);$('#ark').querySelectorAll('.v').forEach(b=>b.onclick=()=>{shut();act(b.dataset.m)})}
+ if(a==='copy')kopieraText(metaNamn(id));
+ if(a==='back'){if(S.t==='o'&&info(id).gar){stop();sheet(`<h2>Ta tillbaka en schemalagd video?</h2><p>Den går ut ${dag(info(id).gar)}. Ta också bort den ur kön i Buffer, annars publiceras den ändå.</p><button class="k m" id="ja">Tillbaka till Utkast</button><button class="l" id="av">Avbryt</button>`);$('#ja').onclick=()=>{shut();back()};$('#av').onclick=shut}else back()}
+ if(a==='edit'){const s=vnu()?.currentTime||0;stop();
+  sheet(`<h2>Vad ska ändras?</h2><p>${esc(titel(id))}</p><textarea id="txt" maxlength="3000" aria-label="Önskad ändring" placeholder="T.ex. byt klippet, texten syns för kort"></textarea>${s?`<button class="tid">Lägg till tiden ${mm(s)}</button>`:''}<button class="k m" id="ja">Skicka till Claude</button>`,1);
+  const x=$('#txt'),ok=()=>$('#ja').disabled=!x.value.trim();x.value=not?.text||'';ok();x.oninput=ok;x.focus();
+  if(s)$('.tid').onclick=()=>{x.value+=(x.value&&!/\s$/.test(x.value)?' ':'')+'Vid '+mm(s)+': ';ok();x.focus()};
+  $('#ja').onclick=()=>{const t=x.value.trim();shut();change(()=>S.note[id]={oid:not?.oid,text:t},async st=>{const r=await kor('onska',{typ:'andring',id,fil:F[id].fil,text:t});if(S.note[id])S.note[id].oid=r.oid;st.push(()=>not?kor('onska',{typ:'andring',id,fil:F[id].fil,text:not.text}):kor('avbrytOnskan',r.oid))},'Ändringen är skickad',false)}}}
+/* ---------- Hämta läget ---------- */
+async function hamtaLista(){let r;try{r=await kor('lista')}catch(e){if(!laddat){$('#tom').innerHTML=`<b>Det gick inte att hämta videorna</b><p>${esc(e.message)}</p><button class="k gr" id="igen" style="padding:0 24px">Försök igen</button>`;$('#igen').onclick=()=>{$('#tom').innerHTML='<b>Hämtar videor…</b>';hamtaLista()}}else toast('Ingen kontakt just nu',false);return}
+ if(vantar>1||busy)return;senast=Date.now();
+ const nu={};for(const k in S.L)nu[k]=S.L[k][S.i[k]];
+ D=r.data||{};F={};S.ny={};S.note={};
+ for(const k in r.mappar){r.mappar[k].forEach(f=>F[f.id]=f);S.L[k]=r.mappar[k].map(f=>f.id)}
+ S.L.o.sort((a,b)=>(info(a).gar||'9').localeCompare(info(b).gar||'9'));
+ S.L.p.sort((a,b)=>(info(b).ut||'').localeCompare(info(a).ut||''));
+ S.L.m.sort((a,b)=>(+info(b).meta?.kop||0)-(+info(a).meta?.kop||0)||(info(b).meta?1:0)-(info(a).meta?1:0));
+ for(const o of r.onskemal){if(o.typ==='ny'){S.ny[o.oid]=o;S.L.u.push(o.oid)}else if(F[o.id])S.note[o.id]=o}
+ for(const k in S.L){const i=S.L[k].indexOf(nu[k]);if(i>=0)S.i[k]=i}
+ laddat=true;const v=vnu();if(v&&!v.paused&&slide().dataset.id===cur()){meta();return}draw()}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else if(laddat&&!vantar&&!busy&&!old&&!document.querySelector('dialog[open]')&&Date.now()-senast>60000)hamtaLista()});
+draw();hamtaLista();
+}</script></body></html>
