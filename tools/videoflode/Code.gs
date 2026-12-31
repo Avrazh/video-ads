@@ -1,0 +1,250 @@
+/**
+ * RESET Videoflöde – mobilapp för att granska och flytta videor i Drive (Apps Script-webbapp).
+ *
+ * Länken innehåller en nyckel (?k=…). Utan rätt nyckel händer ingenting. Nyckeln skapas av start()
+ * och ligger bara i skriptets egenskaper – aldrig i koden, repot (som är publikt) eller chatten.
+ *
+ * Appen kan bara: visa videor i de fem Video-mapparna, flytta mellan Utkast, Organiskt – redo och
+ * Betalt – redo, lägga en kopia i Betalt – redo, lägga en video från Utkast eller Betalt – redo i
+ * papperskorgen (går att ångra) och spara önskemål till Claude. Den publicerar ingenting.
+ */
+var MAPP = {
+  u: '1rXd0aWjWBiRgwmwCaX677hDb9e7mkgmA',  // 1 Utkast
+  o: '1C8HdK6zpesxWx8cjRr2ztxLooiOe4KEZ',  // 2 Organiskt – redo
+  p: '16deDgYEbGpmNdxmlbE2ixRfYwGnXyaPg',  // 3 Organiskt – publicerat (bara läsning)
+  b: '1lQA9jQ-qThKje1PwUpiXh5XmbovZ3WCr',  // 4 Betalt – redo
+  m: '142fcWtXWGPRYCNE6IGUg7nbBStIKck5l'   // 5 Betalt – använda i Meta (bara läsning)
+};
+var VIDEO_MAPP = '1oTg0H9sFLWFwf3GcYc-SNiFM9OWN10b3';
+var FLYTT = {uo: 1, ub: 1, ou: 1, bu: 1};
+var MAX_BIT = 6 * 1024 * 1024;
+var API = 'https://www.googleapis.com/drive/v3/files';
+
+/* ---------- Inställning (körs en gång i redigeraren) ---------- */
+function start() {
+  var p = egenskaper();
+  if (!p.getProperty('MAPP')) p.setProperty('MAPP', DriveApp.createFolder('RESET Videoflöde – appens filer (rör inte)').getId());
+  if (!p.getProperty('NYCKEL')) nyNyckel();
+  else visaNyckel();
+}
+// Byter nyckel: den gamla länken slutar fungera direkt.
+function nyNyckel() {
+  egenskaper().setProperty('NYCKEL', (Utilities.getUuid() + Utilities.getUuid()).replace(/-/g, ''));
+  visaNyckel();
+}
+function visaNyckel() {
+  Logger.log('Klart! Lägg till detta sist i webbappens länk:\n\n?k=' + egenskaper().getProperty('NYCKEL'));
+}
+
+/* ---------- Sidan ---------- */
+function doGet(e) {
+  if (!ratt(e && e.parameter && e.parameter.k)) return HtmlService.createHtmlOutput('<p style="font:18px sans-serif;padding:24px">Länken stämmer inte.</p>');
+  var t = HtmlService.createTemplateFromFile('index');
+  t.nyckel = e.parameter.k;
+  return t.evaluate().setTitle('RESET Videoflöde')
+    .addMetaTag('viewport', 'width=device-width, initial-scale=1, viewport-fit=cover')
+    .addMetaTag('apple-mobile-web-app-capable', 'yes').addMetaTag('mobile-web-app-capable', 'yes');
+}
+
+/* ---------- Anrop från sidan (google.script.run) ---------- */
+function lista(k) {
+  krav(k);
+  var q = Object.keys(MAPP).map(function (m) { return fraga(MAPP[m]); });
+  q.push(fraga(appMapp()));
+  var svar = UrlFetchApp.fetchAll(q).map(function (r) {
+    if (r.getResponseCode() !== 200) throw new Error('Drive svarade ' + r.getResponseCode());
+    return JSON.parse(r.getContentText()).files;
+  });
+  var fv = {};
+  svar.pop().forEach(function (f) { fv[f.name.replace(/\.\w+$/, '')] = {id: f.id, stl: +f.size, typ: f.mimeType}; });
+  var ut = {mappar: {}, data: lasJson('data.json', {}), onskemal: oppna()}, ok = {};
+  Object.keys(MAPP).forEach(function (m, i) {
+    ut.mappar[m] = svar[i].map(function (f) {
+      var v = f.videoMediaMetadata || {}, p = fv[f.md5Checksum];
+      ok[f.id] = 1; if (p) ok[p.id] = 1;
+      return {id: f.id, fil: f.name, stl: +f.size, typ: f.mimeType, md5: f.md5Checksum, skapad: f.createdTime,
+        sek: Math.round((v.durationMillis || 0) / 1000), fv: p || null};
+    });
+  });
+  CacheService.getScriptCache().put('ok', JSON.stringify(Object.keys(ok)), 21600);
+  return ut;
+}
+
+// Små bilder: {id: data-URI}
+function bilder(k, ids) {
+  krav(k);
+  ids = ids.slice(0, 30).filter(synlig);
+  if (!ids.length) return {};
+  var ut = {}, lank = [];
+  UrlFetchApp.fetchAll(ids.map(function (id) { return anrop(API + '/' + id + '?fields=id,thumbnailLink&supportsAllDrives=true'); }))
+    .forEach(function (r, i) {
+      var l = r.getResponseCode() === 200 && JSON.parse(r.getContentText()).thumbnailLink;
+      if (l) lank.push({id: ids[i], url: l.replace(/=s\d+$/, '=s640')});
+    });
+  if (lank.length) UrlFetchApp.fetchAll(lank.map(function (l) { return anrop(l.url); })).forEach(function (r, i) {
+    if (r.getResponseCode() === 200) ut[lank[i].id] = 'data:image/jpeg;base64,' + Utilities.base64Encode(r.getContent());
+  });
+  return ut;
+}
+
+// En bit av videofilen som base64. Då behöver mobilen ingen inloggning eller nyckel till Drive.
+function bit(k, id, fran, till) {
+  krav(k);
+  if (!synlig(id)) throw new Error('Videon finns inte i flödet längre');
+  fran = Math.floor(fran); till = Math.floor(till);
+  if (!(fran >= 0 && till >= fran && till - fran < MAX_BIT)) throw new Error('Ogiltig del');
+  var a = anrop(API + '/' + id + '?alt=media&supportsAllDrives=true');
+  a.headers.Range = 'bytes=' + fran + '-' + till;
+  var r = UrlFetchApp.fetchAll([a])[0], kod = r.getResponseCode();
+  if (kod !== 206 && !(kod === 200 && fran === 0)) throw new Error('Drive svarade ' + kod);
+  return Utilities.base64Encode(r.getContent());
+}
+
+function flytta(k, id, fran, till) {
+  krav(k);
+  if (!FLYTT[fran + till]) throw new Error('Den flytten är inte tillåten');
+  return las(function () {
+    iMapp(id, fran).moveTo(DriveApp.getFolderById(MAPP[till]));
+    return {id: id};
+  });
+}
+
+// Lägger en kopia i Betalt – redo. Originalet ligger kvar.
+function kopiera(k, id, fran) {
+  krav(k);
+  if (fran !== 'u' && fran !== 'o' && fran !== 'p') throw new Error('Den kopian är inte tillåten');
+  return las(function () {
+    var f = iMapp(id, fran), finns = DriveApp.getFolderById(MAPP.b).getFilesByName(f.getName());
+    if (finns.hasNext()) throw new Error('Videon ligger redan i Betalt');
+    var kopia = f.makeCopy(f.getName(), DriveApp.getFolderById(MAPP.b));
+    tillat(kopia.getId());
+    return {id: kopia.getId()};
+  });
+}
+
+// Papperskorgen. En fil som ägs av ett annat konto kan inte slängas härifrån – då flyttas den till "Inte aktuell".
+function slang(k, id, fran) {
+  krav(k);
+  if (fran !== 'u' && fran !== 'b') throw new Error('Den mappen är skrivskyddad');
+  return las(function () {
+    var f = iMapp(id, fran);
+    try { f.setTrashed(true); return {id: id, papperskorg: true}; }
+    catch (e) { f.moveTo(inteAktuell()); return {id: id, papperskorg: false}; }
+  });
+}
+function aterstall(k, id, till) {
+  krav(k);
+  if (till !== 'u' && till !== 'b') throw new Error('Ogiltig mapp');
+  return las(function () {
+    var f = DriveApp.getFileById(id);
+    if (f.isTrashed()) { if (!har(f, MAPP[till])) throw new Error('Filen hör inte till flödet'); f.setTrashed(false); }
+    else { if (!har(f, inteAktuell().getId())) throw new Error('Filen hör inte till flödet'); f.moveTo(DriveApp.getFolderById(MAPP[till])); }
+    return {id: id};
+  });
+}
+
+// Önskemål till Claude: {oid?, typ: 'ny'|'andring', id?, fil?, text}
+function onska(k, o) {
+  krav(k);
+  var text = String(o.text || '').trim().slice(0, 3000);
+  if (!text || (o.typ !== 'ny' && o.typ !== 'andring')) throw new Error('Skriv vad du önskar');
+  return las(function () {
+    var l = lasJson('onskemal.json', []), r = null;
+    l.forEach(function (x) { if (x.status !== 'klar' && (x.oid === o.oid || (o.typ === 'andring' && x.typ === 'andring' && x.id === o.id))) r = x; });
+    if (!r) {
+      if (l.filter(function (x) { return x.status !== 'klar'; }).length >= 50) throw new Error('För många önskemål väntar redan');
+      r = {oid: Utilities.getUuid(), typ: o.typ, status: 'väntar', tid: new Date().toISOString()};
+      if (o.typ === 'andring') { r.id = String(o.id); r.fil = String(o.fil || '').slice(0, 200); }
+      l.push(r);
+    }
+    r.text = text;
+    sparJson('onskemal.json', l);
+    return r;
+  });
+}
+function avbrytOnskan(k, oid) {
+  krav(k);
+  return las(function () {
+    sparJson('onskemal.json', lasJson('onskemal.json', []).filter(function (x) { return x.oid !== oid || x.status === 'klar'; }));
+    return {oid: oid};
+  });
+}
+
+/* ---------- Anrop från Claude (tools/videoflode.py) ---------- */
+function doPost(e) {
+  try {
+    var d = JSON.parse(e.postData.contents), ut;
+    krav(d.k);
+    if (d.action === 'lista') ut = lista(d.k);
+    else if (d.action === 'data') { sparJson('data.json', d.data); ut = {}; }
+    else if (d.action === 'forhandsvisning') {
+      if (!/^[a-f0-9]{32}$/.test(d.md5)) throw new Error('md5 krävs');
+      var m = DriveApp.getFolderById(appMapp()), namn = d.md5 + '.mp4', g = m.getFilesByName(namn);
+      if (!g.hasNext()) m.createFile(Utilities.newBlob(Utilities.base64Decode(d.innehall), 'video/mp4', namn));
+      ut = {};
+    } else if (d.action === 'onskemal-status') {
+      if (['väntar', 'byggs', 'klar'].indexOf(d.status) < 0) throw new Error('ogiltig status');
+      ut = las(function () {
+        var l = lasJson('onskemal.json', []), t = 0;
+        l.forEach(function (x) { if (x.oid === d.oid) { x.status = d.status; t++; } });
+        if (!t) throw new Error('önskemålet finns inte');
+        sparJson('onskemal.json', l);
+        return {};
+      });
+    } else throw new Error('okänd action');
+    return json({ok: true, svar: ut});
+  } catch (err) { return json({ok: false, fel: String(err && err.message || err)}); }
+}
+
+/* ---------- Hjälp ---------- */
+function egenskaper() { return PropertiesService.getScriptProperties(); }
+function ratt(k) { var n = egenskaper().getProperty('NYCKEL'); return !!n && k === n; }
+function krav(k) { if (!ratt(k)) throw new Error('Länken stämmer inte'); }
+function appMapp() { var m = egenskaper().getProperty('MAPP'); if (!m) throw new Error('Kör start() först'); return m; }
+function json(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
+function anrop(url) { return {url: url, headers: {Authorization: 'Bearer ' + ScriptApp.getOAuthToken()}, muteHttpExceptions: true}; }
+function fraga(mapp) {
+  return anrop(API + '?pageSize=300&orderBy=createdTime%20desc&supportsAllDrives=true&includeItemsFromAllDrives=true&fields=' +
+    encodeURIComponent('files(id,name,size,mimeType,md5Checksum,createdTime,videoMediaMetadata(durationMillis))') +
+    '&q=' + encodeURIComponent("'" + mapp + "' in parents and trashed = false and mimeType contains 'video/'"));
+}
+function las(fn) {
+  var l = LockService.getScriptLock();
+  if (!l.tryLock(20000)) throw new Error('Upptaget, försök igen');
+  try { return fn(); } finally { l.releaseLock(); }
+}
+function har(fil, mapp) {
+  var p = fil.getParents();
+  while (p.hasNext()) if (p.next().getId() === mapp) return true;
+  return false;
+}
+function iMapp(id, m) {
+  var f = DriveApp.getFileById(id);
+  if (f.isTrashed() || !har(f, MAPP[m])) throw new Error('Videon har redan flyttats');
+  if (f.getMimeType().indexOf('video/') !== 0) throw new Error('Bara videor kan flyttas');
+  return f;
+}
+// Bara filer i de fem mapparna (eller deras förhandsversioner) får läsas.
+function synlig(id) {
+  if (JSON.parse(CacheService.getScriptCache().get('ok') || '[]').indexOf(id) >= 0) return true;
+  var p = DriveApp.getFileById(id).getParents();
+  while (p.hasNext()) { var x = p.next().getId(); for (var m in MAPP) if (MAPP[m] === x) return true; }
+  return false;
+}
+function tillat(id) {
+  var c = CacheService.getScriptCache(), l = JSON.parse(c.get('ok') || '[]');
+  l.push(id); c.put('ok', JSON.stringify(l), 21600);
+}
+function inteAktuell() {
+  var v = DriveApp.getFolderById(VIDEO_MAPP), m = v.getFoldersByName('Inte aktuell');
+  return m.hasNext() ? m.next() : v.createFolder('Inte aktuell');
+}
+function oppna() { return lasJson('onskemal.json', []).filter(function (x) { return x.status !== 'klar'; }); }
+function lasJson(namn, annars) {
+  var f = DriveApp.getFolderById(appMapp()).getFilesByName(namn);
+  return f.hasNext() ? JSON.parse(f.next().getBlob().getDataAsString('UTF-8')) : annars;
+}
+function sparJson(namn, o) {
+  var m = DriveApp.getFolderById(appMapp()), f = m.getFilesByName(namn), t = JSON.stringify(o);
+  if (f.hasNext()) f.next().setContent(t); else m.createFile(namn, t, 'application/json');
+}
