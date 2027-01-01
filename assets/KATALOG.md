@@ -342,6 +342,8 @@ Andra brands och kreatörers TikTok-videor, 576×1024 med TikTok-vattenstämpel.
 
 Exakta kopior (samma md5) av videor i `Video/1 Utkast`: `restaurangen_version2.mp4` (1xsfVQfu52KigLSOVGCOhqxuwcZgDJfvI = E12) och `Unken-film-v2.mp4` (1vcfdH_GD3LSpR9YSn0wlEqB0fP1k60pD = E10).
 
+Lösa färdiga videor i roten av `Annons material` (inte material): `Reset-Wear-Unken-03-59s-9x16.mp4` (1D3_pRRuvI5qbQ1WJznlJPXa-Q0FmLsld, exakt kopia av E11) · `Wear_kappa_behover_klippas.mp4` (1jACUxFiUSHmFKXBo3PbxaNM1Sa7oiqoD, 42 s med ljud: utkast, kvinna pratar om kappa och visar WEAR; 24–32 s är en platshållare med texten "PLATSHÅLLARE - dina iPhone-klipp" – ska inte publiceras).
+
 ## Ljud
 | Fil | Beskrivning |
 |---|---|
@@ -1025,3 +1027,8 @@ Pexels 5585330/333/338/340/341/344 (cottonbro, samma mormor och barnbarn som 041
 | ai-home-hand-sprayar-soffa-gron-etikett.mp4 | 0–3,9 | hand | soffa, flaska | sprayar | HOME | stående | AI | Soffdelen ur ai-home-hand-sprayar-soffa-och-sang med etiketten omfärgad till grön | 16adXI78lUE31gj8Im6eNIivuk9OObVqR | ai-home-hand-sprayar-soffa-gron-etikett.mp4 |
 
 Stillbild: `assets/images/packshots/ai-home-flaska-gron-frilagd.png` (HOME 100 ml, grön, frilagd ur `ai-home-flaska-i-handen-gron.jpg`).
+| ai-home-man-sprayar-matta-vid-filt-med-hund.mp4 | 0–6 | man | soffa, plagg, flaska | sprayar | HOME | stående | AI | Man på knä sprayar mattan vid en korg med filt, hund nosar bakom; 720×1280. Förvanskad etikett, inte som produktnärbild | 10d-Ft_NC9XJe6wgzqo_iMl7xolVYDuJC | – |
+| ai-home-hund-lamnar-soffan-man-luktar-sprayar.mp4 | 0–2 | man | soffa, hund | går | ingen | stående | AI | Hunden hoppar ner ur soffan, mannen sitter kvar (flaska på bordet); 720×1280 | 1noB0gYGWnnXeWADS5mkaWUEaSROED_GM | – |
+| ai-home-hund-lamnar-soffan-man-luktar-sprayar.mp4 | 2–8 | man | soffa, flaska | luktar, sprayar | HOME | stående | AI | Mannen böjer sig och luktar på soffan (2–4), tar flaskan och sprayar (4–6). Förvanskad etikett, inte som produktnärbild | 1noB0gYGWnnXeWADS5mkaWUEaSROED_GM | – |
+
+Klipp i mappen `Hund` flyttade till `08 Hemmet` 2027-01-01. HOME-flaskan har grön etikett med förvanskad text – inte som produktnärbild.

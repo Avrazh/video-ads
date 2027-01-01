@@ -1,6 +1,6 @@
 # 049 – Soffan söker kärleken (Home)
 
-**Status:** godkänd av Avraz 2026-12-29 (i `Redo att publicera`), **schemalagd** lör 9 jan 2027 12.00 (Instagram `6b34189383506ddadde998f3`, TikTok `6b34189dee76f8b08e2204cb`). Drive: `home_soffan-soker-karleken_v1.mp4`, id `1_DVBSSvEqZDYO9LwHnlejQi6f_Vm5V4U`.
+**Status:** godkänd av Avraz 2026-12-29, **publicerad** tors 31 dec 2026 11.00 på Instagram och TikTok (`6b34189383506ddadde998f3`, `6b34189dee76f8b08e2204cb`); flyttad till `3 Organiskt – publicerat` 1 jan 2027. Drive: `home_soffan-soker-karleken_v1.mp4`, id `1_DVBSSvEqZDYO9LwHnlejQi6f_Vm5V4U`.
 **Källa:** ChatGPT:s `home_dejtingappen_v1.mp4` (Drive 1Yh0BtpAGzbmNhCMtA-bRUZK79B6S2ahw), ombyggd på Avraz uppdrag 2026-12-29.
 
 | Steg | Innehåll |
