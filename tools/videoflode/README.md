@@ -15,6 +15,7 @@ Appen visar videorna i Drive och låter Avraz (och hans bror) godkänna, flytta,
 - **Från början:** nytt projekt, klistra in `Code.gs`, kör `start` (ger nyckeln i loggen), **Implementera → Ny implementering → Webbapp**.
 
 ## Så fungerar det
+- **Minne i telefonen:** listan, bilderna och de 30 senast sedda förhandsversionerna sparas i webbläsaren (IndexedDB), så att appen öppnas direkt. Läget i Drive hämtas ändå i bakgrunden varje gång.
 - Regler för flytt: Utkast → Organiskt/Betalt, Organiskt eller Betalt → Utkast, kopia till Betalt. `3 Organiskt – publicerat` och `5 Betalt – använda i Meta` är låsta.
 - *Inte aktuell* lägger videon i papperskorgen (30 dagar). Ägs filen av ett annat konto går det inte – då flyttas den till `Video/Inte aktuell`.
 - Drive tillåter inte att videor spelas upp direkt på andra sidor. Skriptet hämtar därför filen i bitar. För att det ska gå snabbt gör Claude små förhandsversioner; saknas en hämtas originalet när man trycker på spela.
