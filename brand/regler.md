@@ -108,7 +108,7 @@ Flyttade till `CLAUDE.md` (avsnittet "Förbud och påståenden"), så att de all
 
 ## 6. Röstmanus (ElevenLabs)
 - **Talspråk:** hela meningar. Pauser görs med kommatecken – **inga "…"** och inga `<break>`-taggar (de ger långa, ojämna pauser).
-- **Produktnamn på engelska och inne i meningen:** "Reset Wear tar bort dålig lukt, och fräschar upp." Skriv aldrig namnen i versaler. Ge alltid en fonetisk reservrad: `Ri-sett Wär …` / `Ri-sett Moov …`.
+- **Produktnamn på engelska och inne i meningen:** "Reset Wear tar bort dålig lukt, och fräschar upp." Skriv aldrig namnen i versaler. **Till ElevenLabs skrivs "Reset" alltid `Ri-sett`** (Avraz hörde "Räsett" i 038 och 052): `Ri-sett Wär` / `Ri-sett Moov` / `Ri-sett Håom`. Manuset och texten i bild har kvar "Reset". **Mät varje ny röst innan videon byggs:** `python3 tools/uttal.py röst.mp3`; blir något "Reset" FEL, gör en ny tagning.
 - **CTA i röst:** "Beställ … idag."
 - **Siffror alltid med bokstäver** (Avraz, 2026-12-21): "fyrtiofem procent", aldrig "45 %". Om ett tal ändå uttalas konstigt: prova "fyrtio-fem" eller skriv om meningen.
 - **Ordval:** svenska ord som ElevenLabs kan läsa fel (t.ex. "snötvätt") skrivs tydligt; ge en reservrad.
