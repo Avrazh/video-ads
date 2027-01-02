@@ -25,7 +25,8 @@ Problem, vinklar, fakta, hooks och avslut kan återanvändas. **Idéer som blir 
 | Vi är oense om plagget ska tvättas | Wear | "Den är ju helt fin!" | 038 |
 | Skorna luktar, man vågar inte ta av dem inför andra | Move | "Luktar jag? Märker de det?" | 003, 017, 024, 033, 043 |
 | Partnerns skor luktar i hela hallen | Move | "Jag står inte ut med hans skor längre." | 044 |
-| Gymväskan från i går | Move | "Jag vill inte öppna den." | 007 |
+| Gymväskan från i går | Move | "Jag vill inte öppna den." | 007, 052 |
+| Träningskläderna tvättas efter varje pass, skorna och gymväskan aldrig | Move | "Den där väskan vill jag inte öppna." | 052 |
 | Barnens fotbollsskor och kläder i hallen | Move | "Hela hallen luktar träning." | 009 |
 | Soffan där hunden ligger | Home | "Känner gästerna hundlukten?" | |
 | Gäster om tio minuter | Home | "Det ska vara fint när folk kommer." | 005 |
@@ -91,6 +92,7 @@ Hooken ska säga tittarens inre mening (`regler.md` regel 13). Bilder som redan 
 - "Tvättar du dina jeans? Men de måste fortfarande kännas fräscha." (`ai-hook-tvattar-du-din-jeans.jpg`)
 - "Varför tvättar jag ens den här?" (favoriten – vid tvättmaskinen, blick in i kameran; används i 036)
 - "Gäster om tio minuter?" (`ai-home-gaster-om-5-minuter.jpg`)
+- "Tröjan tvättar du direkt. Men skorna då?" (052)
 - "Du använder deo. Varför inte på kläderna?"
 - "Har någon hittat ett enklare sätt?" (efter det jobbiga gamla sättet – svaret i slutet)
 
@@ -209,6 +211,7 @@ Filma stående på 3–5 ställen med olika åldrar (gärna 45+), mikrofon nära
 - "Tagga din klockan tre-kompis." (019)
 - "Tagga hanen i ditt hem!" (016)
 - "Tagga den som har löparskorna i hallen." (033)
+- "Skicka till den vars gymväska du inte vågar öppna." (052)
 - "Tagga någon som tvättar allt efter en gång." (036)
 - "Skicka till den som aldrig har tvättat sin vinterjacka." (026)
 - "Skicka till någon som har ärvt en kappa." (031)
