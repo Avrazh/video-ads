@@ -38,6 +38,7 @@ Senast uppdaterad 2027-01-02.
 - Hundmanuset med Jenna ska spelas in igen med Elise (måste läggas till från röstbiblioteket).
 - Fyll i registret: status, plattform och distribution för de annonser där det står "?".
 - Spara COSMOS-intyget för Polyfix (Krahn) och Polyfix tekniska datablad. · Avas mejl från 11 december.
+- **052 Men skorna då?** (2 jan): CD video runda 1: revision till produktion, 6/10. v2 med alla punkter ligger i `1 Utkast` (2 jan). Förslagen till banken är införda (problem och delningsrad).
 - **051 Svenskbiten:** CD video runda 1 (29 dec): revision till produktion, 5/10. v2 rättar suddbanden 2,6–4,7, den inklistrade bullen och den oskarpa bilden 18,5–21,8, och levereras utan ny granskning. Feedbacken står i README:n.
 - **Förslag från produktionen (051):** vi saknar musik med rättigheter för annonser. Manus som bygger på musik behöver en licensierad fil i Drive, eller att Avraz lägger till en låt vid publicering.
 
@@ -99,6 +100,7 @@ En rad per annons. Ny annons eller version → uppdatera raden. Detaljer i `ads/
 | 049 | 2026-12-29 | Home | Soffan söker kärleken – påhittad dejtingapp: soffan svepar nej till doftljuset och tvättmaskinen, matchar med Reset Home (ChatGPT:s video ombyggd) | "Soffan söker kärleken" | publicerad 31 dec (v1) | Instagram, TikTok | organisk |
 | 050 | 2026-12-29 | Move | Sökhistoriken – påhittade Google-sökningar som spårar ur: skor i diskmaskinen, sambon, bo hos mamma vid 34, Reset Move (ChatGPT:s video ombyggd) | "hur får man bort lukt ur skor" | schemalagd 12 jan (v1) | Instagram, TikTok | organisk |
 | 051 | 2026-12-29 | Home | Svenskbiten – den sista kanelbullen och mormors omtanke, fika → hemmet → HOME (manus-PDF `2026-12-29_RESET-HOME_Svenskbiten_v2.pdf`; utan musik, ingen med rättigheter; v2 efter CD-revisionen, i `1 Utkast` `home_svenskbiten.mp4`, 18iUgeO5s2wcRluoGr9RGRIa6GAtvQEUL) | "En av våra finaste svenska traditioner får plats på ett kakfat." | schemalagd 6 jan 12.00 (v4; korta klipp, flagga i inledningen; `home_svenskbiten_v4.mp4`, 1YukB_Z15bYIoDnJiM-GYI9oNOLbm10-6; AI-märks) | Instagram, TikTok | organisk |
+| 052 | 2027-01-02 | Move | Men skorna då? – tröjan tvättas, skorna och gymväskan inte; snabbklippt med kvinnlig röst (beställd i appen Videoflöde; 26 s; CD video runda 1: revision (6/10), v2 byggd med alla punkter, i `1 Utkast` `move_men-skorna-da.mp4`, 1gomMpFtNRjB5zTkLqfekR2ZI3fJnWWfU; AI-märks) | "Tröjan tvättar du direkt. Men skorna då?" | utkast (v2) | – | – |
 | T01 | 2026-11 | Alla | Molly Sjöwall, 4 sprayer | – | publicerad | Meta | betald |
 | T02 | 2026-11 | ? | Ebba Wernlund | – | publicerad | Meta | betald |
 | T03 | 2026-11 | ? | Johanna Isacsson | – | publicerad | Meta | betald |
@@ -153,7 +155,7 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 | Delningsraden ger lite skäl att skicka (går inte att förstå direkt, eller pekar inte ut någon) | 040, 045, 046 (rättad i manuset) | 3 av 3 |
 | Omslag i Buffer: Avraz valde människor och resultat i stället för hookrutan (036, 032). Ett val, inget bevis och ingen regel (Avraz, 2026-12-22) – vilket omslag som är bäst vet vi inte. Ändra inte omslag Avraz har valt | 032, 036 | blir regel bara om resultat visar det |
 | Avraz ratar AI-bilder som syns vara AI (person som pratar till kameran utan att höras, plagg som åker på som av sig självt) och scener som ser billiga ut (spray mot plagg i badrum) | 037 | 1 av 3 (Avraz feedback 2026-12-23) |
-| Löftet om lösningen kommer först efter 5 s (regel 3), här ca 7 s | 038 | 1 av 3 |
+| Löftet om lösningen kommer först efter 5 s (regel 3): 038 ca 7 s, 052 manus ca 11 s | 038, 052 | 2 av 3 |
 | Inläggstextens första rad avslöjar vändningen som videon bygger sin förväntan på | 044 | 1 av 3 |
 | Manuset säger mer än källan stödjer (soporna som brinner upp utan källa; presens om en tävling senast belagd 2018) | 040, 043 | 2 av 3 |
 | Inläggstexten har fler än fem hashtags | 043 | 1 av 3 |
@@ -168,6 +170,7 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 | Liggande klipp på suddiga band i stället för helbild | 051 | 1 av 3 |
 | Klipp helt ur fokus valt för en känslobild (syns först i helskärm, inte på litet kontaktark) | 051 | 1 av 3 |
 | Manus som bygger på musik, men vi har ingen musik med rättigheter | 051 | 1 av 3 |
+| Slutbildens packshot (`ai-move-rosa-staende.jpg`) har en silverplomb som ser ut att spräcka etiketten | 052 | 1 av 3 |
 | Personerna i stockklippen syns redan i en annan annons (mormor och barnbarn i 041 och 051); Avraz vill ha nya | 051 | 1 av 3 (Avraz feedback 2026-12-29) |
 | AI-genererade klipp (Gemini) där föremål försvinner mitt i klippet; kontrollera med fyra bilder i sekunden före bygge | 051 v3 | 1 av 3 (Avraz feedback 2026-12-29) |
 
