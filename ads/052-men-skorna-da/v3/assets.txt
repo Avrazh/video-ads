@@ -1,0 +1,4 @@
+ads/052-men-skorna-da/v3/build/base.mp4
+ads/052-men-skorna-da/v3/build/voice.wav
+ads/052-men-skorna-da/v3/build/packshot.png
+assets/brand/logo/reset-logo-vit-fran-v1.png

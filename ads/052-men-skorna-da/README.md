@@ -1,7 +1,7 @@
 # 052 – Men skorna då? (MOVE, viral)
 
 **Produkt:** Reset Move
-**Status:** utkast (v2) byggt 2027-01-02 efter Creative Directors videorunda 1; levereras utan ny granskning, inte uppladdat. v1 laddas inte upp. Beställt i appen RESET Videoflöde: "en video annons med olika klipp som går snabbt för Move, rösten ska vara en tjejröst och följa våra regler".
+**Status:** utkast (v3) i `1 Utkast` 2027-01-02 (nytt uttal av "Reset Move" efter önskemål i appen). v2 ligger kvar i Utkast. Beställt i appen RESET Videoflöde: "en video annons med olika klipp som går snabbt för Move, rösten ska vara en tjejröst och följa våra regler".
 **Målgrupp:** den som tränar (gymmaren och löparen), kvinnor och män.
 **Typ:** viral.
 **Vinkel:** det man inte tvättar. Tröjan åker i maskinen efter varje pass, skorna och gymväskan gör det inte.
@@ -166,3 +166,12 @@ Bygg: `python3 ads/052-men-skorna-da/v2/make.py && tools/hyperframes/render.sh a
 4. ✔ 17,6–20,0 s: strumpfoten 1,2 s, vid "utan en tanke" (18,8 s) ett tydligt närmare utsnitt.
 5. ✔ 15,2–16,2 s: `…-032.mp4` från 1,55 s i halv fart (mellanbilder), ansiktet syns och han ser neutral ut.
 6. ✔ Slutbilden: ren packshot `ai-move-narbild.jpg` med hel kork och läsbar etikett (bilden är använd många gånger, men är den rena Move-packshoten).
+
+## v3 – nytt uttal av "Reset Move" (önskemål från appen 2027-01-02)
+Önskemål: "rösten säger reset move på fel sätt Det ska vara reset kan du ändra den rösten bara".
+
+**Drive:** `1 Utkast` `move_men-skorna-da_v3.mp4`, id 150997tdhyi60K_jVd-ACQIipoSOELrlq. v2 är inte flyttad.
+Bygg: `python3 ads/052-men-skorna-da/v3/make.py && tools/hyperframes/render.sh ads/052-men-skorna-da/v3`. 26,2 s, −15 LUFS.
+
+- Bara de två meningarna med namnet är utbytta ("Reset Move tar bort dålig lukt" och "Beställ Reset Move idag"). Samma röst (Elin) och inställningar, namnet skrivet `Ri-sett Moov`: `assets/audio/voiceover/reset-052-v3-elin-namnet.mp3` (även i `12 Röster`). Övrig röst, klipp och text som v2.
+- Talkontroll: originalet hördes otydligt (turbo: "Recet moves" / "Reset moves", låg säkerhet), den nya tagningen tydligt "Reset Move". ⚠️ Uttalet är inte bedömt med öron.
