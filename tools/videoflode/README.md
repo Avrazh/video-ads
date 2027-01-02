@@ -2,24 +2,17 @@
 
 Appen visar videorna i Drive och låter Avraz (och hans bror) godkänna, flytta, ångra, be om ändring och beskriva nya videor. Den publicerar ingenting i Buffer eller Meta.
 
-## Sätt upp (Avraz, ca 10 min, på datorn)
-Använd **hello@resetlabs.se**.
+## Två delar
+- **Sidan** (`index.html`, `ikon.png`) ligger på GitHub Pages, grenen `gh-pages`. Den innehåller inga uppgifter och ingen nyckel. Den ligger inte på Googles adress, eftersom Apps Script-sidor ofta inte går att öppna när man är inloggad på flera Google-konton.
+- **Servern** (`Code.gs`) ligger i projektet **RESET Videoflöde** på script.google.com, kontot **hello@resetlabs.se**. Kör som: Jag. Åtkomst: Alla.
 
-1. Gå till **script.google.com** → **Nytt projekt**. Döp det till **RESET Videoflöde**.
-2. Öppna `Code.gs` i projektet, ta bort allt och klistra in innehållet i [`Code.gs`](Code.gs).
-3. Tryck på **+** vid *Filer* → **HTML**. Döp filen till **index** (bara `index`). Ta bort allt i den och klistra in innehållet i [`index.html`](index.html). Tryck **Spara**.
-4. Välj funktionen **start** högst upp och tryck **Kör**. Godkänn behörigheten (**Avancerat → Gå till RESET Videoflöde → Tillåt**).
-5. Längst ner i loggen står en kod som börjar med `?k=`. Kopiera den.
-6. **Implementera → Ny implementering** (heter **Distribuera** i vissa versioner) → kugghjulet → **Webbapp**. Kör som: **Jag**. Vem har åtkomst: **Alla**. Tryck **Implementera** och kopiera **webbappens URL** (slutar på `/exec`).
-7. Sätt ihop länken: URL:en och koden direkt efter varandra, `https://…/exec?k=…`.
-8. Skapa ett Google-dokument (delat med Avraz gmail) som heter exakt **`RESET Videoflöde länk`** och klistra in hela länken. Dela det inte med någon annan.
-9. Öppna länken i mobilen och välj **Dela → Lägg till på hemskärmen**.
-
-Länken är nyckeln till appen: den som har hela länken kan flytta videor. Lägg den aldrig i chatten eller i repot (som är publikt).
+**Länken** är `https://avrazh.github.io/video-ads/#a=<id ur /exec-adressen>&k=<nyckel>`. Den är nyckeln till appen: den som har den kan flytta videor. Skriv den aldrig i chatten eller repot (som är publikt).
 
 ## Uppdatera
-Klistra in de nya filerna, **Spara**, och sedan **Implementera → Hantera implementeringar → pennan → Version: Ny version → Implementera**. Då är länken densamma.
-**Byt nyckel** (om länken hamnat fel): kör `nyNyckel` och byt slutet på länken. **Stäng av:** arkivera implementeringen.
+- **Sidan:** Claude lägger de två filerna på `gh-pages`. Avraz behöver inte göra något.
+- **Servern (Avraz):** öppna projektet på hello@, byt ut allt i `Code.gs` mot [`Code.gs`](Code.gs), **Spara**, sedan **Implementera → Hantera implementeringar → pennan → Version: Ny version → Implementera**. Adressen blir densamma.
+- **Byt nyckel** (om länken hamnat fel): kör `nyNyckel` och byt slutet på länken. **Stäng av:** arkivera implementeringen.
+- **Från början:** nytt projekt, klistra in `Code.gs`, kör `start` (ger nyckeln i loggen), **Implementera → Ny implementering → Webbapp**.
 
 ## Så fungerar det
 - Regler för flytt: Utkast → Organiskt/Betalt, Organiskt eller Betalt → Utkast, kopia till Betalt. `3 Organiskt – publicerat` och `5 Betalt – använda i Meta` är låsta.

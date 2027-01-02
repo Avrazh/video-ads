@@ -1,7 +1,7 @@
 /**
  * RESET Videoflöde – mobilapp för att granska och flytta videor i Drive (Apps Script-webbapp).
  *
- * Länken innehåller en nyckel (?k=…). Utan rätt nyckel händer ingenting. Nyckeln skapas av start()
+ * Länken innehåller en nyckel (k=…). Utan rätt nyckel händer ingenting. Nyckeln skapas av start()
  * och ligger bara i skriptets egenskaper – aldrig i koden, repot (som är publikt) eller chatten.
  *
  * Appen kan bara: visa videor i de fem Video-mapparna, flytta mellan Utkast, Organiskt – redo och
@@ -36,17 +36,13 @@ function visaNyckel() {
   Logger.log('Klart! Lägg till detta sist i webbappens länk:\n\n?k=' + egenskaper().getProperty('NYCKEL'));
 }
 
-/* ---------- Sidan ---------- */
-function doGet(e) {
-  if (!ratt(e && e.parameter && e.parameter.k)) return HtmlService.createHtmlOutput('<p style="font:18px sans-serif;padding:24px">Länken stämmer inte.</p>');
-  var t = HtmlService.createTemplateFromFile('index');
-  t.nyckel = e.parameter.k;
-  return t.evaluate().setTitle('RESET Videoflöde')
-    .addMetaTag('viewport', 'width=device-width, initial-scale=1, viewport-fit=cover')
-    .addMetaTag('apple-mobile-web-app-capable', 'yes').addMetaTag('mobile-web-app-capable', 'yes');
+/* ---------- Sidan ligger på GitHub Pages (index.html) och anropar doPost ---------- */
+function doGet() {
+  return HtmlService.createHtmlOutput('<p style="font:18px sans-serif;padding:24px">RESET Videoflöde är igång. Appen har en egen adress.</p>');
 }
+var FRAN_SIDAN = {lista: lista, bilder: bilder, bit: bit, flytta: flytta, kopiera: kopiera, slang: slang, aterstall: aterstall, onska: onska, avbrytOnskan: avbrytOnskan};
 
-/* ---------- Anrop från sidan (google.script.run) ---------- */
+/* ---------- Det sidan får göra ---------- */
 function lista(k) {
   krav(k);
   var q = Object.keys(MAPP).map(function (m) { return fraga(MAPP[m]); });
@@ -170,12 +166,15 @@ function avbrytOnskan(k, oid) {
   });
 }
 
-/* ---------- Anrop från Claude (tools/videoflode.py) ---------- */
+/* ---------- Ingång: sidan (kor) och Claude (tools/videoflode.py) ---------- */
 function doPost(e) {
   try {
     var d = JSON.parse(e.postData.contents), ut;
     krav(d.k);
-    if (d.action === 'lista') ut = lista(d.k);
+    if (d.action === 'kor') {
+      if (!Object.prototype.hasOwnProperty.call(FRAN_SIDAN, d.fn) || !Array.isArray(d.args)) throw new Error('okänt anrop');
+      ut = FRAN_SIDAN[d.fn].apply(null, [d.k].concat(d.args));
+    } else if (d.action === 'lista') ut = lista(d.k);
     else if (d.action === 'data') { sparJson('data.json', d.data); ut = {}; }
     else if (d.action === 'forhandsvisning') {
       if (!/^[a-f0-9]{32}$/.test(d.md5)) throw new Error('md5 krävs');
