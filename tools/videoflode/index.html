@@ -1,5 +1,8 @@
 <!DOCTYPE html>
-<html lang="sv"><head><meta charset="utf-8"><base target="_top">
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RESET Videoflöde</title><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Videoflöde">
+<link rel="icon" type="image/png" href="ikon.png"><link rel="apple-touch-icon" href="ikon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap">
 <style>
 *{box-sizing:border-box;min-width:0}
@@ -95,9 +98,15 @@ textarea{width:100%;height:110px;font:inherit;padding:12px;border:1.5px solid #8
 <div id="act"></div></div>
 <dialog class="sh" id="ark"><div></div></dialog>
 <script>{
-const K=<?!= JSON.stringify(nyckel) ?>;
+/* Länken bär nyckeln efter # (skickas aldrig till webbservern): #a=<Apps Script-id>&k=<nyckel>. Den ligger kvar i adressen så att "Lägg till på hemskärmen" får med den. */
+let A='',K='';
+function lasLank(t){const a=t.match(/(?:#a=|[&]a=|\/s\/)([\w-]{30,})/),k=t.match(/[?&#]k=([a-f0-9]{32,})/);if(!a||!k)return false;A=a[1];K=k[1];return true}
+function minne(v){try{if(v===undefined)return localStorage.getItem('reset-lank')||'';localStorage.setItem('reset-lank',v)}catch(e){return ''}}
 const $=q=>document.querySelector(q);
-const kor=(fn,...a)=>new Promise((ok,nej)=>google.script.run.withSuccessHandler(ok).withFailureHandler(e=>nej(new Error((e&&e.message||'Något gick fel').replace(/^Error: /,''))))[fn](K,...a));
+/* Utan inloggning (credentials: omit), så det spelar ingen roll vilka Google-konton webbläsaren har. */
+async function kor(fn,...args){let r;const a=new AbortController(),t=setTimeout(()=>a.abort(),60000);
+ try{r=await(await fetch(`https://script.google.com/macros/s/${A}/exec`,{method:'POST',credentials:'omit',signal:a.signal,body:JSON.stringify({k:K,action:'kor',fn,args})})).json()}catch(e){throw new Error('Ingen kontakt. Försök igen.')}finally{clearTimeout(t)}
+ if(!r.ok)throw new Error(r.fel||'Något gick fel');return r.svar}
 const T={u:'Utkast',o:'Organiskt',b:'Betalt'},N={...T,p:'Publicerat',m:'I Meta'};
 let F={},D={},S={L:{u:[],o:[],b:[],p:[],m:[]},note:{},ny:{},t:'u',i:{u:0,o:0,b:0,p:0,m:0}},P={},laddat=false;
 let old=null,timer,busy=false,utkast='',ko=Promise.resolve(),vantar=0,senast=0;
@@ -252,5 +261,9 @@ async function hamtaLista(){let r;try{r=await kor('lista')}catch(e){if(!laddat){
  for(const k in S.L){const i=S.L[k].indexOf(nu[k]);if(i>=0)S.i[k]=i}
  laddat=true;const v=vnu();if(v&&!v.paused&&slide().dataset.id===cur()){meta();return}draw()}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else if(laddat&&!vantar&&!busy&&!old&&!document.querySelector('dialog[open]')&&Date.now()-senast>60000)hamtaLista()});
-draw();hamtaLista();
+function borja(){const h=`#a=${A}&k=${K}`;minne(h);if(location.hash!==h)history.replaceState(null,'',h);draw();hamtaLista()}
+if(lasLank(location.hash)||lasLank(minne()))borja();
+else{$('#rail').hidden=$('#bar').hidden=$('#spol').hidden=$('#ny').hidden=true;$('#tom').hidden=false;
+ $('#tom').innerHTML='<b>Klistra in er länk</b><p>Den behövs bara första gången.</p><textarea id="lank" aria-label="Länk" style="height:90px"></textarea><button class="k m" id="oppna" style="width:100%">Öppna</button>';
+ $('#oppna').onclick=()=>{if(lasLank($('#lank').value.replace(/\s/g,''))){$('#rail').hidden=$('#ny').hidden=false;borja()}else toast('Länken stämmer inte',false)}}
 }</script></body></html>
