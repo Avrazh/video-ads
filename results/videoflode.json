@@ -141,8 +141,8 @@
    "titel": "Tvättmaskin i rymden",
    "produkt": "WEAR",
    "metaNamn": "040 Tvättmaskin i rymden",
-   "obs": "Publicerad 1 jan, flyttas i morgon bitti",
-   "ut": "2027-01-01T11:00:00Z"
+   "ut": "2027-01-01T11:00:00Z",
+   "siffror": "356 visningar · 8,2 s på Insta"
   },
   "1_DVBSSvEqZDYO9LwHnlejQi6f_Vm5V4U": {
    "fil": "home_soffan-soker-karleken_v1.mp4",
@@ -150,7 +150,7 @@
    "produkt": "HOME",
    "metaNamn": "049 Soffan söker kärleken",
    "ut": "2026-12-31T10:00:00Z",
-   "siffror": "830 visningar · 3,6 s på Insta"
+   "siffror": "833 visningar · 3,4 s på Insta"
   },
   "1D-B62jidWvcrTw76QsirkFc5l4j5GHg3": {
    "fil": "home_tjejernas-gruppchatt_v2-whatsapp.mp4",
@@ -158,7 +158,7 @@
    "produkt": "HOME",
    "metaNamn": "048 Tjejernas gruppchatt",
    "ut": "2026-12-30T19:30:00Z",
-   "siffror": "912 visningar · 4,8 s på Insta"
+   "siffror": "913 visningar · 4,7 s på Insta"
   },
   "1pjG4lDDut46F6R1NDDRQx2XwgrG_l3IB": {
    "fil": "wear_den-ska-i-tvatten_v5-INSTAGRAM-rabattkod.mp4",
@@ -166,7 +166,7 @@
    "produkt": "WEAR",
    "metaNamn": "038 Tvättbråket med rabattkod (Insta)",
    "ut": "2026-12-30T11:00:00Z",
-   "siffror": "124 visningar · 5,0 s på Insta"
+   "siffror": "124 visningar · 5,1 s på Insta"
   },
   "19Q0PRulglUiE6eUzsXHfdShMplmPrnr8": {
    "fil": "wear_den-ska-i-tvatten_v3.mp4",
@@ -198,7 +198,7 @@
    "produkt": "WEAR",
    "metaNamn": "E05 Fräscha upp, plagg för plagg",
    "ut": "2026-12-27T19:53:00Z",
-   "siffror": "924 visningar · 3,2 s på Insta"
+   "siffror": "925 visningar · 3,2 s på Insta"
   },
   "1_ncFOgWGZmw1WyWAxINn10HrufCXU6IY": {
    "fil": "home_gasten-som-stannade.mp4",
@@ -214,7 +214,7 @@
    "produkt": "WEAR",
    "metaNamn": "036 Varför tvättar jag ens den här?",
    "ut": "2026-12-28T19:30:00Z",
-   "siffror": "1 950 visningar · 8,7 s på Insta"
+   "siffror": "1 951 visningar · 8,7 s på Insta"
   },
   "1ZRE2mlMe6XR156Shle4OpSCuyYQhQ9_R": {
    "fil": "wear_julbordet-i-kavajen.mp4",
@@ -262,7 +262,7 @@
    "produkt": "WEAR",
    "metaNamn": "031 Mormors tre knep",
    "ut": "2026-12-23T11:00:00Z",
-   "siffror": "3 470 visningar · 14,6 s på Insta",
+   "siffror": "3 471 visningar · 14,6 s på Insta",
    "forslag": true
   },
   "1hTvTyW_lzGJTJ38kBUrSnON9vDgGcO3C": {
@@ -445,6 +445,23 @@
    "fil": "wear_plaggen-ingen-tvättar.mp4",
    "titel": "Plaggen ingen tvättar",
    "produkt": "WEAR"
+  },
+  "14JcMRiRxem6pRyqUfRFfo2C9YyD66Vbo": {
+   "fil": "Wear efter restaurang.mp4",
+   "titel": "Kappan efter restaurangen (utkast)",
+   "produkt": "WEAR",
+   "obs": "Har platshållartext i bild, inte klar"
+  },
+  "1N9fwYMx56ozhYPROObPTRj7GxgivBjmX": {
+   "fil": "Reset-Wear-Vetenskapen-H01-9x16.mp4",
+   "titel": "Varför luktar den först på mötet?",
+   "produkt": "WEAR"
+  },
+  "1V68kInsk3Pge_2f53y7Cg_ScR71FSIFv": {
+   "fil": "wear_mormors-kappa.mp4",
+   "titel": "Mormors tre knep",
+   "produkt": "WEAR",
+   "metaNamn": "031 Mormors tre knep"
   }
  }
 }
