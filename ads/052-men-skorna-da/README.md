@@ -174,4 +174,4 @@ Bygg: `python3 ads/052-men-skorna-da/v2/make.py && tools/hyperframes/render.sh a
 Bygg: `python3 ads/052-men-skorna-da/v3/make.py && tools/hyperframes/render.sh ads/052-men-skorna-da/v3`. 26,2 s, −15 LUFS.
 
 - Bara de två meningarna med namnet är utbytta ("Reset Move tar bort dålig lukt" och "Beställ Reset Move idag"). Samma röst (Elin) och inställningar, namnet skrivet `Ri-sett Moov`: `assets/audio/voiceover/reset-052-v3-elin-namnet.mp3` (även i `12 Röster`). Övrig röst, klipp och text som v2.
-- Talkontroll: originalet hördes otydligt (turbo: "Recet moves" / "Reset moves", låg säkerhet), den nya tagningen tydligt "Reset Move". ⚠️ Uttalet är inte bedömt med öron.
+- Talkontroll: originalet hördes otydligt (turbo: "Recet moves" / "Reset moves", låg säkerhet), den nya tagningen tydligt "Reset Move". Uppmätt efteråt med `tools/uttal.py`: v2 "Räsett" på båda ställena (F1 ca 620), v3 rätt på båda (F1 332 och 402).

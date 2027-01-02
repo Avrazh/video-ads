@@ -162,7 +162,6 @@ Enstaka fynd från granskningar. Ett fynd blir regel när det setts i minst tre 
 | Plagget som ska visa problemet ser nytt och omtyckt ut (stockmodell som poserar eller gosar), så problemet syns inte | 042 | 1 av 3 |
 | Slutbildens flaska är beskuren i överkanten (pump eller kork) | 039, 040, 046 (rättad i v2) | 3 av 3 |
 | Personer i stockklipp ska kännas som målgruppen och bära vardagskläder (Avraz bytte ett klipp med traditionella kläder) | 046 | 1 av 3 |
-| "Reset" utan produktnamn efter sig ("Kommentera Reset, …") uttalades "Räsett" av Evelina. Tal-till-text hör det inte. Skrivet `Ree-set` eller `Ri-sett` blev vokalen rätt; mät vokalen (praat-parselmouth, F1 under ca 500 Hz) mot ett rätt "Reset" | 038 v4 | 1 av 3 (Avraz hörde det) |
 | De två starkaste organiska videorna är 30–38 s, längre än "7–30 s" (`regler.md` §4) | 018, 031 | 2 av 3 |
 | Tyst montage utan röst: kort tittartid (1,9 s TikTok, ett dygn gammal) | 033 | 1 av 3 |
 | Lång frågehook ("Vet du varför så många förknippar …"): kort tittartid (2,3 s TikTok) | E04 | 1 av 3 |
