@@ -86,6 +86,9 @@ textarea{width:100%;height:110px;font:inherit;padding:12px;border:1.5px solid #8
 #upp{display:flex;align-items:center;gap:12px;margin:8px 20px 0;padding:0 6px 0 14px;border-radius:12px;font-size:15px;font-weight:600;background:linear-gradient(90deg,#d5e8d3 var(--p,0%),#f1f2f0 var(--p,0%))}
 #upp span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#upp button{height:44px;padding:0 10px;text-decoration:underline;text-underline-offset:3px}
 #namn{width:100%;height:52px;font:inherit;padding:0 12px;border:1.5px solid #8b908b;border-radius:12px;background:#fff;color:inherit}
+#prata{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;border-radius:14px;background:#d3e3fb;color:#143f88;font-weight:700}
+#prata.pa{background:#c8372d;color:#fff}#prata.pa svg{animation:pu 1s infinite alternate}@keyframes pu{to{opacity:.35}}
+#insp{display:flex;align-items:center;justify-content:space-between;padding-left:14px;border-radius:12px;background:#f1f2f0;font-weight:600}#insp button{height:44px;padding:0 14px;text-decoration:underline;text-underline-offset:3px}
 </style></head><body>
 <div id="app">
 <div id="topp"><nav role="tablist" id="nav"></nav><button id="ny" aria-label="Ny video"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
@@ -161,7 +164,7 @@ function meta(){
 function draw(){
  const l=list();S.i[S.t]=Math.max(0,Math.min(S.i[S.t],l.length-1));
  rail.hidden=!l.length;$('#tom').hidden=!!l.length;
- rail.innerHTML=l.map(id=>{if(S.ny[id])return `<div class="s" data-id="${id}"><div class="bygg">${S.ny[id].status==='byggs'?'<i></i><b>Byggs</b>':'<b>Skickat till Claude</b>'}<p>${esc(S.ny[id].text)}</p></div></div>`;
+ rail.innerHTML=l.map(id=>{if(S.ny[id])return `<div class="s" data-id="${id}"><div class="bygg">${S.ny[id].status==='byggs'?'<i></i><b>Byggs</b>':'<b>Skickat till Claude</b>'}<p>${esc(sagt(S.ny[id]))}</p></div></div>`;
   const x=info(id),b=S.t==='m'&&x.meta;
   return `<div class="s" data-id="${id}"><video ${B[id]?.url?`src="${B[id].url}"`:''} ${P[id]?`poster="${P[id]}"`:''} preload="metadata" playsinline></video><button class="pl" aria-label="Spela upp ${esc(titel(id))}">${I('play')}</button>${S.t==='p'&&x.forslag&&!samma(id,'b')&&!samma(id,'m')?'<span class="mk">Claude föreslår</span>':''}${b?`<dl class="tal"><div><dt>klickar</dt><dd>${esc(b.klick)}</dd></div><div><dt>köp</dt><dd>${esc(b.kop)}</dd></div><div><dt>per köp</dt><dd>${esc(b.perKop)}</dd></div></dl>`:''}<span class="len">${mm(F[id]?.sek||0)}</span></div>`}).join('');
  if(!l.length)$('#tom').innerHTML=!laddat?'<b>Hämtar videor…</b>':{u:'<b>Allt är granskat</b><p>Nya videor hamnar här när Claude har byggt dem.</p>',o:'<b>Inget på väg ut</b><p>Godkänn en video i Utkast så hamnar den här.</p>',b:'<b>Inga videor redo för Meta</b><p>Tryck på Betalt i Utkast så hamnar videon här.</p>',p:'<b>Inget publicerat än</b>',m:'<b>Inga annonser än</b>'}[S.t];
@@ -219,7 +222,7 @@ const drop=(k,id)=>S.L[k]=S.L[k].filter(x=>x!==id);
 async function gFlytta(st,id,a,b){await kor('flytta',id,a,b);st.push(()=>kor('flytta',id,b,a))}
 async function gKopia(st,id,a,tmp){const r=await kor('kopiera',id,a);st.push(()=>kor('slang',r.id,'b'));byt(tmp,r.id)}
 async function gSlang(st,id,a){const r=await kor('slang',id,a);st.push(()=>kor('aterstall',id,a));return r}
-async function gNote(st,id){const n=S.note[id]||st.note;if(!n)return;await kor('avbrytOnskan',n.oid);st.push(()=>kor('onska',{typ:'andring',id,fil:F[id].fil,text:n.text}))}
+async function gNote(st,id){const n=S.note[id]||st.note;if(!n)return;await kor('avbrytOnskan',n.oid);st.push(()=>kor('onska',{typ:'andring',id,fil:F[id].fil,text:n.text,ljudFil:n.ljud}))}
 function byt(tmp,id){F[id]={...F[tmp],id};if(P[tmp])P[id]=P[tmp];for(const k in S.L)S.L[k]=S.L[k].map(x=>x===tmp?id:x);const e=rail.querySelector(`[data-id="${tmp}"]`);if(e)e.dataset.id=id}
 /* ---------- Ark ---------- */
 function sheet(h,top){$('#ark').classList.toggle('top',!!top);$('#ark>div').innerHTML=h;$('#ark').showModal()}
@@ -236,12 +239,47 @@ const spol=$('#spol'),vnu=()=>slide()?.querySelector('video');
 function tid(){const v=vnu();spol.hidden=!v;if(!v)return;const d=v.duration||F[cur()]?.sek||1,s=v.currentTime;spol.max=d;spol.value=s;spol.disabled=!v.src;spol.style.setProperty('--p',s/d*100+'%');spol.setAttribute('aria-valuetext',mm(s)+' av '+mm(d));v.parentNode.querySelector('.len').textContent=s?mm(s)+' / '+mm(d):mm(d)}
 for(const n of ['play','pause','ended','timeupdate','seeked','loadedmetadata'])rail.addEventListener(n,e=>{const p=e.target.parentNode;if(!p)return;if(n==='play'){rail.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause());p.classList.add('on')}if(n==='pause'||n==='ended')p.classList.remove('on');if(e.target===vnu())tid()},true);
 spol.oninput=()=>{const v=vnu(),s=+spol.value;if(!v)return;spol.style.setProperty('--p',s/spol.max*100+'%');if(v.readyState)v.currentTime=s};
+/* ---------- Prata in ---------- */
+const MIK='<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11a6.500 6.500 0 0 0 13 0M12 17.500V21"/></svg>';
+const TALA='<button id="prata" type="button"></button><div id="insp" hidden><span></span><button type="button">Ta bort</button></div>';
+const sagt=o=>o.text||'Inspelat meddelande';
+let kanTala=false,taligenkanning=true,tystna=()=>{};
+/* Talet blir text direkt om webbläsaren klarar det. Annars spelas det in, och Claude lyssnar på inspelningen. */
+function talare(x,andrad,ljud){const k=$('#prata'),SR=window.SpeechRecognition||window.webkitSpeechRecognition,kanSpela=kanTala&&!!(window.MediaRecorder&&navigator.mediaDevices?.getUserMedia);
+ let rec=ljud?{fil:ljud}:null,lage='';
+ const ritaInsp=()=>{$('#insp').hidden=!rec;$('#insp span').textContent=rec?.sek?'Inspelat · '+mm(rec.sek):'Inspelat meddelande'};
+ const knapp=(t,pa)=>{k.innerHTML=MIK+`<span>${t}</span>`;k.classList.toggle('pa',!!pa);andrad()},vila=()=>{lage='';tystna=()=>{};knapp('Prata in')};
+ vila();ritaInsp();k.hidden=!(SR||kanSpela);$('#insp button').onclick=()=>{rec=null;ritaInsp();andrad()};
+ const kvar=()=>k.isConnected&&$('#ark').open;
+ function lyssna(){let igen=false,stopp=false,hort=false,g;lage='tal';knapp('Lyssnar … tryck när du är klar',1);
+  const miss=()=>{clearTimeout(vakt);if(lage!=='tal')return;stopp=true;try{g.abort()}catch(e){}taligenkanning=false;if(kanSpela&&kvar())spelaIn();else{vila();toast2('Det gick inte här. Använd mikrofonen på tangentbordet.')}};
+  const vakt=setTimeout(miss,12000);tystna=()=>{stopp=true;knapp('Skriver …',1);try{g.stop()}catch(e){}setTimeout(()=>{if(lage==='tal')vila()},1500)};
+  const omgang=()=>{const fore=x.value.trim();g=new SR();g.lang='sv-SE';g.continuous=true;g.interimResults=true;igen=false;
+   g.onstart=()=>clearTimeout(vakt);
+   g.onresult=e=>{if(!kvar())return;igen=hort=true;const d=[];for(const q of e.results){const t=q[0].transcript.trim();if(!t)continue;const f=d[d.length-1];if(f&&t.toLowerCase().startsWith(f.toLowerCase()))d[d.length-1]=t;else d.push(t)}
+    x.value=[fore,d.join(' ')].filter(Boolean).join(' ').slice(0,3000);x.scrollTop=x.scrollHeight;andrad()};
+   g.onerror=e=>{if(!/no-speech|aborted/.test(e.error)&&!hort)miss()};
+   g.onend=()=>{if(lage!=='tal')return;if(igen&&!stopp&&kvar())return omgang();clearTimeout(vakt);vila()};
+   try{g.start()}catch(e){miss()}};omgang()}
+ async function spelaIn(){lage='ljud';knapp('Startar mikrofonen …',1);let st;tystna=()=>{};
+  try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){if(kvar())vila();toast2('Mikrofonen är inte tillåten. Använd mikrofonen på tangentbordet.');return}
+  const slut=()=>st.getTracks().forEach(t=>t.stop());if(!kvar()){slut();return}
+  const typ=['audio/mp4','audio/webm'].find(t=>MediaRecorder.isTypeSupported(t)),m=new MediaRecorder(st,{...(typ&&{mimeType:typ}),audioBitsPerSecond:32000}),del=[],t0=Date.now();
+  const klocka=setInterval(()=>{const n=(Date.now()-t0)/1000;knapp('Spelar in '+mm(n)+' … tryck när du är klar',1);if(n>180||!kvar())tystna()},250);
+  m.ondataavailable=e=>{if(e.data.size)del.push(e.data)};
+  m.onstop=async()=>{clearInterval(klocka);slut();const b=new Blob(del),sek=Math.max(1,(Date.now()-t0)/1000);if(!kvar())return;vila();if(!b.size)return;
+   rec={typ:(m.mimeType||typ||'audio/mp4').split(';')[0],b64:await b64(b),sek};ritaInsp();andrad()};
+  tystna=()=>{tystna=()=>{};if(m.state!=='inactive')m.stop()};m.start();knapp('Spelar in 0:00 … tryck när du är klar',1)}
+ const toast2=t=>{const p=$('#ark p');if(p&&kvar())p.textContent=t};
+ k.onclick=()=>{if(lage)return tystna();x.blur();if(SR&&taligenkanning)lyssna();else if(kanSpela)spelaIn();else toast2('Det gick inte här. Använd mikrofonen på tangentbordet.')};
+ return {har:()=>!!rec,spelar:()=>lage==='ljud',data:()=>!rec?{}:rec.fil?{ljudFil:rec.fil}:{ljud:{typ:rec.typ,b64:rec.b64}}}}
+$('#ark').addEventListener('close',()=>tystna());
 function onska(id){stop();
- sheet(`<h2>${id?'Ändra önskemålet':'Vad vill du ha för video?'}</h2><p>Tryck på mikrofonen på tangentbordet och berätta ungefär.</p><textarea id="txt" maxlength="3000" aria-label="Önskad video" placeholder="T.ex. produkt, idé, känsla och längd"></textarea><button class="k m" id="ja">${id?'Spara':'Skapa video'}</button>`,1);
- const x=$('#txt'),ok=()=>{$('#ja').disabled=!x.value.trim();if(!id)utkast=x.value};x.value=id?S.ny[id].text:utkast;ok();x.oninput=ok;x.focus();
- $('#ja').onclick=()=>{const w=x.value.trim();shut();
-  if(id){const f=S.ny[id].text;change(()=>S.ny[id].text=w,async st=>{await kor('onska',{oid:id,typ:'ny',text:w});st.push(()=>kor('onska',{oid:id,typ:'ny',text:f}))},'Önskemålet är ändrat',false);return}
-  utkast='';const k='ny'+Date.now();change(()=>{S.ny[k]={text:w,status:'väntar'};S.t='u';S.L.u.push(k);S.i.u=S.L.u.length-1},async st=>{const r=await kor('onska',{typ:'ny',text:w});st.push(()=>kor('avbrytOnskan',r.oid));S.ny[r.oid]=S.ny[k]||{text:w,status:'väntar'};delete S.ny[k];byt(k,r.oid)},'Skickat till Claude',false)}}
+ sheet(`<h2>${id?'Ändra önskemålet':'Vad vill du ha för video?'}</h2><p>Berätta ungefär vad du vill ha, eller skriv.</p>${TALA}<textarea id="txt" maxlength="3000" aria-label="Önskad video" placeholder="T.ex. produkt, idé, känsla och längd"></textarea><button class="k m" id="ja">${id?'Spara':'Skapa video'}</button>`,1);
+ let tal;const x=$('#txt'),ok=()=>{$('#ja').disabled=tal?.spelar()||!x.value.trim()&&!tal?.har();if(!id)utkast=x.value};x.value=id?S.ny[id].text:utkast;tal=talare(x,ok,id&&S.ny[id].ljud);ok();x.oninput=ok;if($('#prata').hidden)x.focus();
+ $('#ja').onclick=()=>{const w=x.value.trim(),l=tal.data();shut();
+  if(id){const f=S.ny[id];change(()=>S.ny[id]={...f,text:w,ljud:l.ljudFil||(l.ljud?'ny':'')},async st=>{const r=await kor('onska',{oid:id,typ:'ny',text:w,...l});if(S.ny[id])S.ny[id].ljud=r.ljud;st.push(()=>kor('onska',{oid:id,typ:'ny',text:f.text,ljudFil:f.ljud}))},'Önskemålet är ändrat',false);return}
+  utkast='';const k='ny'+Date.now();change(()=>{S.ny[k]={text:w,ljud:l.ljud?'ny':'',status:'väntar'};S.t='u';S.L.u.push(k);S.i.u=S.L.u.length-1},async st=>{const r=await kor('onska',{typ:'ny',text:w,...l});st.push(()=>kor('avbrytOnskan',r.oid));S.ny[r.oid]={...S.ny[k],text:w,status:'väntar',ljud:r.ljud};delete S.ny[k];byt(k,r.oid)},'Skickat till Claude',false)}}
 $('#ny').onclick=()=>{if(busy||!laddat)return;if(!kanLadda)return onska();stop();
  sheet('<button class="v" id="v1"><b>Ladda upp en video</b>Från telefonen eller datorn, hamnar i Utkast</button><button class="v" id="v2"><b>Låt Claude göra en video</b>Berätta vad du vill ha</button>');
  $('#v1').onclick=()=>{$('#fil').click();shut()};$('#v2').onclick=()=>{shut();onska()}};
@@ -278,7 +316,7 @@ async function sandUpp(o,nr){let uid,fel=0,fraga=false;const BITU=(o.f.size>40*1
    fraga=!!uid;if(++fel>4){o.fel=true;visaUpp(o,nr);await new Promise(r=>o.igen=r);fel=0;visaUpp(o,nr)}else await new Promise(r=>setTimeout(r,1000*fel))}}}
 addEventListener('beforeunload',e=>{if(UPP.length)e.preventDefault()});
 $('#ark').onclick=e=>{if(e.target===$('#ark'))shut()};
-$('#pos').onclick=()=>{stop();sheet(`<h2>${N[S.t]}</h2>`+list().map((id,i)=>`<button class="li" data-i="${i}" aria-current="${i===S.i[S.t]}">${S.ny[id]?'<span class="tom"></span>':`<img ${P[id]?`src="${P[id]}"`:''} data-b="${id}" alt="">`}<span><b>${S.ny[id]?'Ny video':esc(titel(id))}</b><small>${S.ny[id]?esc(S.ny[id].text.slice(0,60)):[prod(id),mm(F[id]?.sek||0),S.note[id]&&'Ändring begärd'].filter(Boolean).join(' · ')}</small></span></button>`).join(''));
+$('#pos').onclick=()=>{stop();sheet(`<h2>${N[S.t]}</h2>`+list().map((id,i)=>`<button class="li" data-i="${i}" aria-current="${i===S.i[S.t]}">${S.ny[id]?'<span class="tom"></span>':`<img ${P[id]?`src="${P[id]}"`:''} data-b="${id}" alt="">`}<span><b>${S.ny[id]?'Ny video':esc(titel(id))}</b><small>${S.ny[id]?esc(sagt(S.ny[id]).slice(0,60)):[prod(id),mm(F[id]?.sek||0),S.note[id]&&'Ändring begärd'].filter(Boolean).join(' · ')}</small></span></button>`).join(''));
  $('#ark').querySelectorAll('.li').forEach(b=>b.onclick=()=>{S.i[S.t]=+b.dataset.i;shut();meta();go(false)})};
 function kopieraText(t){const nod=()=>{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();return ok?Promise.resolve():Promise.reject()};
  return (navigator.clipboard?.writeText(t)||Promise.reject()).catch(nod).then(()=>toast('Namnet är kopierat',false),()=>toast('Det gick inte att kopiera. Namnet står ovan.',false))}
@@ -289,15 +327,15 @@ function act(a){const id=cur();if(!a||busy||!id)return;const not=S.note[id];
  if(a==='test'){const tmp='tmp'+Date.now();F[tmp]={...F[id],id:tmp};change(()=>S.L.b.push(tmp),st=>gKopia(st,id,'p',tmp),'Kopia lagd i Betalt',false)}
  if(a==='nej')change(()=>{drop('u',id);delete S.note[id]},async st=>{const r=await gSlang(st,id,'u');st.note=not;await gNote(st,id);if(!r.papperskorg&&old&&old.steg===st)toast('Flyttad till mappen Inte aktuell')},'Flyttad till papperskorgen');
  if(a==='rätta')onska(id);
- if(a==='avbryt'){const w=S.ny[id].text;change(()=>{drop('u',id);delete S.ny[id]},async st=>{await kor('avbrytOnskan',id);st.push(()=>kor('onska',{typ:'ny',text:w}))},'Önskemålet är borttaget')}
+ if(a==='avbryt'){const w=S.ny[id];change(()=>{drop('u',id);delete S.ny[id]},async st=>{await kor('avbrytOnskan',id);st.push(()=>kor('onska',{typ:'ny',text:w.text,ljudFil:w.ljud}))},'Önskemålet är borttaget')}
  if(a==='mer'){stop();sheet(`<button class="v" data-m="ob"><b>Godkänn för båda</b>Organiskt och betalt</button><button class="v" data-m="edit"><b>${not?'Ändra önskemålet':'Be om ändring'}</b>Claude gör en ny version</button><button class="v" data-m="nej"><b>Inte aktuell</b>Flyttas till papperskorgen</button>`);$('#ark').querySelectorAll('.v').forEach(b=>b.onclick=()=>{shut();act(b.dataset.m)})}
  if(a==='copy')kopieraText(metaNamn(id));
  if(a==='back'){if(S.t==='o'&&info(id).gar){stop();sheet(`<h2>Ta tillbaka en schemalagd video?</h2><p>Den går ut ${dag(info(id).gar)}. Ta också bort den ur kön i Buffer, annars publiceras den ändå.</p><button class="k m" id="ja">Tillbaka till Utkast</button><button class="l" id="av">Avbryt</button>`);$('#ja').onclick=()=>{shut();back()};$('#av').onclick=shut}else back()}
  if(a==='edit'){const s=vnu()?.currentTime||0;stop();
-  sheet(`<h2>Vad ska ändras?</h2><p>${esc(titel(id))}</p><textarea id="txt" maxlength="3000" aria-label="Önskad ändring" placeholder="T.ex. byt klippet, texten syns för kort"></textarea>${s?`<button class="tid">Lägg till tiden ${mm(s)}</button>`:''}<button class="k m" id="ja">Skicka till Claude</button>`,1);
-  const x=$('#txt'),ok=()=>$('#ja').disabled=!x.value.trim();x.value=not?.text||'';ok();x.oninput=ok;x.focus();
+  sheet(`<h2>Vad ska ändras?</h2><p>${esc(titel(id))}</p>${TALA}<textarea id="txt" maxlength="3000" aria-label="Önskad ändring" placeholder="T.ex. byt klippet, texten syns för kort"></textarea>${s?`<button class="tid">Lägg till tiden ${mm(s)}</button>`:''}<button class="k m" id="ja">Skicka till Claude</button>`,1);
+  let tal;const x=$('#txt'),ok=()=>$('#ja').disabled=tal?.spelar()||!x.value.trim()&&!tal?.har();x.value=not?.text||'';tal=talare(x,ok,not?.ljud);ok();x.oninput=ok;if($('#prata').hidden)x.focus();
   if(s)$('.tid').onclick=()=>{x.value+=(x.value&&!/\s$/.test(x.value)?' ':'')+'Vid '+mm(s)+': ';ok();x.focus()};
-  $('#ja').onclick=()=>{const t=x.value.trim();shut();change(()=>S.note[id]={oid:not?.oid,text:t},async st=>{const r=await kor('onska',{typ:'andring',id,fil:F[id].fil,text:t});if(S.note[id])S.note[id].oid=r.oid;st.push(()=>not?kor('onska',{typ:'andring',id,fil:F[id].fil,text:not.text}):kor('avbrytOnskan',r.oid))},'Ändringen är skickad',false)}}}
+  $('#ja').onclick=()=>{const t=x.value.trim(),l=tal.data();shut();change(()=>S.note[id]={oid:not?.oid,text:t},async st=>{const r=await kor('onska',{typ:'andring',id,fil:F[id].fil,text:t,...l});if(S.note[id])Object.assign(S.note[id],{oid:r.oid,ljud:r.ljud});st.push(()=>not?kor('onska',{typ:'andring',id,fil:F[id].fil,text:not.text,ljudFil:not.ljud}):kor('avbrytOnskan',r.oid))},'Ändringen är skickad',false)}}}
 /* ---------- Hämta läget ---------- */
 let version=0,sist=null,forst,sparat;
 const upptagen=()=>vantar>0||busy||!!old||!!document.querySelector('dialog[open]')||(vnu()&&!vnu().paused);
@@ -310,7 +348,7 @@ async function hamtaLista(){const ver=version;let r;try{r=await kor('lista')}cat
 async function visaSparat(){const m=await las('lista');if(!m||m.k!==K||laddat)return;
  const f=Object.values(m.r.mappar).flat().filter(x=>x.md5),b=[];await lager(0,s=>{f.forEach((x,i)=>{const q=s.get('b:'+x.md5);q.onsuccess=()=>b[i]=q.result})});
  if(laddat)return;f.forEach((x,i)=>{if(b[i])P[x.id]=b[i]});visa(m.r);sist=JSON.stringify(m.r)}
-function visa(r){kanLadda=!!r.ladda;
+function visa(r){kanLadda=!!r.ladda;kanTala=!!r.tal;
  const nu={};for(const k in S.L)nu[k]=S.L[k][S.i[k]];
  D=r.data||{};F={};S.ny={};S.note={};
  for(const k in r.mappar){r.mappar[k].forEach(f=>F[f.id]=f);S.L[k]=r.mappar[k].map(f=>f.id)}
@@ -320,7 +358,7 @@ function visa(r){kanLadda=!!r.ladda;
  for(const o of r.onskemal){if(o.typ==='ny'){S.ny[o.oid]=o;S.L.u.push(o.oid)}else if(F[o.id])S.note[o.id]=o}
  for(const k in S.L){const i=S.L[k].indexOf(nu[k]);if(i>=0)S.i[k]=i}
  laddat=true;draw()}
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&UPP.length)vaken();if(document.hidden)stop();else if(laddat&&!vantar&&!busy&&!old&&!document.querySelector('dialog[open]')&&Date.now()-senast>60000)hamtaLista()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&UPP.length)vaken();if(document.hidden){stop();tystna()}else if(laddat&&!vantar&&!busy&&!old&&!document.querySelector('dialog[open]')&&Date.now()-senast>60000)hamtaLista()});
 function borja(){const h=`#a=${A}&k=${K}`;minne(h);if(location.hash!==h)history.replaceState(null,'',h);draw();sparat=visaSparat();forst=hamtaLista()}
 if(lasLank(location.hash)||lasLank(minne()))borja();
 else{$('#rail').hidden=$('#bar').hidden=$('#spol').hidden=$('#ny').hidden=true;$('#tom').hidden=false;

@@ -54,7 +54,7 @@ function lista(k) {
   });
   var fv = {};
   svar.pop().forEach(function (f) { fv[f.name.replace(/\.\w+$/, '')] = {id: f.id, stl: +f.size, typ: f.mimeType}; });
-  var ut = {mappar: {}, data: lasJson('data.json', {}), onskemal: oppna(), ladda: true}, ok = {};
+  var ut = {mappar: {}, data: lasJson('data.json', {}), onskemal: oppna(), ladda: true, tal: true}, ok = {};
   Object.keys(MAPP).forEach(function (m, i) {
     ut.mappar[m] = svar[i].map(function (f) {
       var v = f.videoMediaMetadata || {}, p = fv[f.md5Checksum];
@@ -188,11 +188,19 @@ function aterstall(k, id, till) {
   });
 }
 
-// Önskemål till Claude: {oid?, typ: 'ny'|'andring', id?, fil?, text}
+// Önskemål till Claude: {oid?, typ: 'ny'|'andring', id?, fil?, text, ljud?: {typ, b64}, ljudFil?}. En inspelning kan ersätta texten.
 function onska(k, o) {
   krav(k);
   var text = String(o.text || '').trim().slice(0, 3000);
-  if (!text || (o.typ !== 'ny' && o.typ !== 'andring')) throw new Error('Skriv vad du önskar');
+  if (o.typ !== 'ny' && o.typ !== 'andring') throw new Error('Skriv vad du önskar');
+  var ljud = '';
+  if (o.ljud) {
+    var t = /^audio\/(mp4|webm|ogg|mpeg|aac)/.exec(String(o.ljud.typ)), b = String(o.ljud.b64 || '');
+    if (!t || !b || b.length > 8e6) throw new Error('Inspelningen gick inte att spara');
+    ljud = 'ljud-' + Utilities.getUuid() + '.' + t[1];
+    DriveApp.getFolderById(appMapp()).createFile(Utilities.newBlob(Utilities.base64Decode(b), 'audio/' + t[1], ljud));
+  } else if (/^ljud-[a-f0-9-]{36}\.\w+$/.test(o.ljudFil || '')) ljud = o.ljudFil;
+  if (!text && !ljud) throw new Error('Skriv eller prata in vad du önskar');
   return las(function () {
     var l = lasJson('onskemal.json', []), r = null;
     l.forEach(function (x) { if (x.status !== 'klar' && (x.oid === o.oid || (o.typ === 'andring' && x.typ === 'andring' && x.id === o.id))) r = x; });
@@ -203,6 +211,7 @@ function onska(k, o) {
       l.push(r);
     }
     r.text = text;
+    if (ljud) r.ljud = ljud; else delete r.ljud;
     sparJson('onskemal.json', l);
     return r;
   });
@@ -225,7 +234,11 @@ function doPost(e) {
       ut = FRAN_SIDAN[d.fn].apply(null, [d.k].concat(d.args));
     } else if (d.action === 'lista') ut = lista(d.k);
     else if (d.action === 'data') { sparJson('data.json', d.data); ut = {}; }
-    else if (d.action === 'forhandsvisning') {
+    else if (d.action === 'ljud') {
+      var o = oppna().filter(function (x) { return x.oid === d.oid && x.ljud; })[0], lf = o && DriveApp.getFolderById(appMapp()).getFilesByName(o.ljud);
+      if (!lf || !lf.hasNext()) throw new Error('inspelningen finns inte');
+      ut = {fil: o.ljud, b64: Utilities.base64Encode(lf.next().getBlob().getBytes())};
+    } else if (d.action === 'forhandsvisning') {
       if (!/^[a-f0-9]{32}$/.test(d.md5)) throw new Error('md5 krävs');
       var m = DriveApp.getFolderById(appMapp()), namn = d.md5 + '.mp4', g = m.getFilesByName(namn);
       if (!g.hasNext()) m.createFile(Utilities.newBlob(Utilities.base64Decode(d.innehall), 'video/mp4', namn));

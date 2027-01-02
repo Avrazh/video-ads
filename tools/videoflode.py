@@ -5,6 +5,7 @@
     python3 tools/videoflode.py forhandsvisningar [N]    # gör små förhandsversioner (högst N) av videor som saknar en
     python3 tools/videoflode.py data data.json           # siffror, titlar och tider till appen (format: README)
     python3 tools/videoflode.py onskemal <oid> byggs|klar
+    python3 tools/videoflode.py ljud <oid>               # skriver ut ett inspelat önskemål som text
 
 Länken (med ?k=…) läses från VIDEOFLODE_URL eller ~/.reset_videoflode_url. Skriv aldrig ut den.
 """
@@ -68,6 +69,8 @@ def main():
         print(f'== Önskemål ({len(s["onskemal"])})')
         for o in s['onskemal']:
             print(json.dumps(o, ensure_ascii=False))
+            if o.get('ljud'):
+                print(f'  ^ INSPELAT: läs det först med  python3 tools/videoflode.py ljud {o["oid"]}  (gäller utöver texten)')
     elif a[0] == 'forhandsvisningar':
         s, sett = anropa('lista'), {}
         for m in 'uobpm':
@@ -88,6 +91,13 @@ def main():
     elif a[0] == 'data' and len(a) == 2:
         anropa('data', data=json.load(open(a[1])))
         print('✓ data skickad')
+    elif a[0] == 'ljud' and len(a) == 2:
+        s = anropa('ljud', oid=a[1])
+        with tempfile.TemporaryDirectory() as t:
+            f = os.path.join(t, 'ljud.' + s['fil'].rsplit('.', 1)[1])
+            open(f, 'wb').write(base64.b64decode(s['b64']))
+            import stable_whisper
+            print(stable_whisper.load_model('small').transcribe(f, language='sv', verbose=None).text.strip())
     elif a[0] == 'onskemal' and len(a) == 3:
         anropa('onskemal-status', oid=a[1], status=a[2])
         print('✓ status ändrad')

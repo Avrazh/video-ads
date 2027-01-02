@@ -15,6 +15,7 @@ Appen visar videorna i Drive och låter Avraz (och hans bror) godkänna, flytta,
 - **Från början:** nytt projekt, klistra in `Code.gs`, kör `start` (ger nyckeln i loggen), **Implementera → Ny implementering → Webbapp**.
 
 ## Så fungerar det
+- **Prata in:** talet blir text direkt i webbläsare som klarar det (taligenkänning på svenska). Annars spelas det in (högst 3 min) och sparas i appens mapp; `lista` visar då *INSPELAT* och `tools/videoflode.py ljud <oid>` skriver ut det som text.
 - **Ladda upp (+ → Ladda upp en video):** filen skickas i bitar om 4–8 MB via servern till `1 Utkast` (högst 500 MB) och fortsätter där den var om nätet bryts. Videor som laddas upp så har ingen annons i repot. Knappen visas bara om servern stöder det (`ladda: true` i `lista`).
 - **Minne i telefonen:** listan, bilderna och de 30 senast sedda förhandsversionerna sparas i webbläsaren (IndexedDB), så att appen öppnas direkt. Läget i Drive hämtas ändå i bakgrunden varje gång.
 - Regler för flytt: Utkast → Organiskt/Betalt, Organiskt eller Betalt → Utkast, kopia till Betalt. `3 Organiskt – publicerat` och `5 Betalt – använda i Meta` är låsta.
