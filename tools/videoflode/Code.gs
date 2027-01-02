@@ -6,7 +6,7 @@
  *
  * Appen kan bara: visa videor i de fem Video-mapparna, flytta mellan Utkast, Organiskt – redo och
  * Betalt – redo, lägga en kopia i Betalt – redo, lägga en video från Utkast eller Betalt – redo i
- * papperskorgen (går att ångra) och spara önskemål till Claude. Den publicerar ingenting.
+ * papperskorgen (går att ångra), ladda upp nya videor till Utkast och spara önskemål till Claude. Den publicerar ingenting.
  */
 var MAPP = {
   u: '1rXd0aWjWBiRgwmwCaX677hDb9e7mkgmA',  // 1 Utkast
@@ -40,7 +40,8 @@ function visaNyckel() {
 function doGet() {
   return HtmlService.createHtmlOutput('<p style="font:18px sans-serif;padding:24px">RESET Videoflöde är igång. Appen har en egen adress.</p>');
 }
-var FRAN_SIDAN = {lista: lista, bilder: bilder, bit: bit, flytta: flytta, kopiera: kopiera, slang: slang, aterstall: aterstall, onska: onska, avbrytOnskan: avbrytOnskan};
+var FRAN_SIDAN = {lista: lista, bilder: bilder, bit: bit, flytta: flytta, kopiera: kopiera, slang: slang, aterstall: aterstall, onska: onska, avbrytOnskan: avbrytOnskan,
+  laddaStart: laddaStart, laddaBit: laddaBit, laddaAvbryt: laddaAvbryt};
 
 /* ---------- Det sidan får göra ---------- */
 function lista(k) {
@@ -53,7 +54,7 @@ function lista(k) {
   });
   var fv = {};
   svar.pop().forEach(function (f) { fv[f.name.replace(/\.\w+$/, '')] = {id: f.id, stl: +f.size, typ: f.mimeType}; });
-  var ut = {mappar: {}, data: lasJson('data.json', {}), onskemal: oppna()}, ok = {};
+  var ut = {mappar: {}, data: lasJson('data.json', {}), onskemal: oppna(), ladda: true}, ok = {};
   Object.keys(MAPP).forEach(function (m, i) {
     ut.mappar[m] = svar[i].map(function (f) {
       var v = f.videoMediaMetadata || {}, p = fv[f.md5Checksum];
@@ -94,6 +95,54 @@ function bit(k, id, fran, till) {
   var r = UrlFetchApp.fetchAll([a])[0], kod = r.getResponseCode();
   if (kod !== 206 && !(kod === 200 && fran === 0)) throw new Error('Drive svarade ' + kod);
   return Utilities.base64Encode(r.getContent());
+}
+
+// Uppladdning till Utkast, bit för bit. Drives uppladdningsadress stannar här; mobilen får bara ett id.
+var UPP_MAX = 500 * 1024 * 1024, UPP_BIT = 8 * 1024 * 1024;
+function laddaStart(k, o) {
+  krav(k);
+  var stl = Math.floor(o.stl), typ = String(o.typ || ''), namn = String(o.namn || '').replace(/[\/\\:*?"<>|\x00-\x1f]+/g, ' ').trim().slice(-120);
+  if (!/^video\/[\w.+-]+$/.test(typ) || !namn) throw new Error('Bara videor kan laddas upp');
+  if (!(stl > 0)) throw new Error('Filen är tom');
+  if (stl > UPP_MAX) throw new Error('Videon är för stor (högst 500 MB)');
+  var a = anrop('https://www.googleapis.com/upload/drive/v3/files?uploadType=resumable&supportsAllDrives=true&fields=id');
+  a.method = 'post'; a.contentType = 'application/json; charset=UTF-8';
+  a.headers['X-Upload-Content-Type'] = typ; a.headers['X-Upload-Content-Length'] = String(stl);
+  a.payload = JSON.stringify({name: namn, mimeType: typ, parents: [MAPP.u]});
+  var r = UrlFetchApp.fetchAll([a])[0], h = r.getAllHeaders(), url = h.Location || h.location;
+  if (r.getResponseCode() !== 200 || !url) throw new Error('Drive svarade ' + r.getResponseCode());
+  var uid = Utilities.getUuid();
+  CacheService.getScriptCache().put('upp-' + uid, JSON.stringify({url: url, stl: stl}), 21600);
+  return {uid: uid};
+}
+// Tar emot en bit. Utan innehåll: frågar Drive hur långt uppladdningen har kommit. Ger {klart} eller {id} när allt är framme.
+function laddaBit(k, uid, fran, innehall) {
+  krav(k);
+  var u = uppladdning(uid), a = {url: u.url, method: 'put', headers: {}, muteHttpExceptions: true, followRedirects: false};
+  if (innehall) {
+    var b = Utilities.base64Decode(innehall);
+    fran = Math.floor(fran);
+    if (!(fran >= 0) || b.length > UPP_BIT || fran + b.length > u.stl) throw new Error('Ogiltig del');
+    a.headers['Content-Range'] = 'bytes ' + fran + '-' + (fran + b.length - 1) + '/' + u.stl;
+    a.contentType = 'application/octet-stream'; a.payload = b;
+  } else a.headers['Content-Range'] = 'bytes */' + u.stl;
+  var r = UrlFetchApp.fetchAll([a])[0], kod = r.getResponseCode();
+  if (kod === 308) { var h = r.getAllHeaders(), m = /-(\d+)$/.exec(h.Range || h.range || ''); return {klart: m ? +m[1] + 1 : 0}; }
+  if (kod !== 200 && kod !== 201) throw new Error('Drive svarade ' + kod);
+  var id = JSON.parse(r.getContentText()).id;
+  tillat(id);
+  return {id: id};
+}
+function laddaAvbryt(k, uid) {
+  krav(k);
+  UrlFetchApp.fetchAll([{url: uppladdning(uid).url, method: 'delete', muteHttpExceptions: true}]);
+  CacheService.getScriptCache().remove('upp-' + uid);
+  return {};
+}
+function uppladdning(uid) {
+  var u = CacheService.getScriptCache().get('upp-' + uid);
+  if (!u) throw new Error('Uppladdningen finns inte längre. Börja om.');
+  return JSON.parse(u);
 }
 
 function flytta(k, id, fran, till) {
