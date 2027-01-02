@@ -107,6 +107,15 @@ const $=q=>document.querySelector(q);
 async function kor(fn,...args){let r;const a=new AbortController(),t=setTimeout(()=>a.abort(),60000);
  try{r=await(await fetch(`https://script.google.com/macros/s/${A}/exec`,{method:'POST',credentials:'omit',signal:a.signal,body:JSON.stringify({k:K,action:'kor',fn,args})})).json()}catch(e){throw new Error('Ingen kontakt. Försök igen.')}finally{clearTimeout(t)}
  if(!r.ok)throw new Error(r.fel||'Något gick fel');return r.svar}
+/* Minne i telefonen: listan, bilderna och de senast sedda förhandsversionerna, så att appen öppnas direkt. Fungerar det inte hämtas allt som vanligt. */
+const LAGRA=30,db=new Promise(ok=>{setTimeout(ok,1500);try{const o=indexedDB.open('videoflode',1);o.onupgradeneeded=()=>o.result.createObjectStore('m');o.onsuccess=()=>ok(o.result);o.onerror=()=>ok()}catch(e){ok()}});
+async function lager(skriv,fn){const d=await db;if(!d)return;return new Promise(ok=>{try{const t=d.transaction('m',skriv?'readwrite':'readonly'),q=fn(t.objectStore('m'));t.oncomplete=()=>ok(q?.result);t.onerror=t.onabort=()=>ok()}catch(e){ok()}})}
+const las=k=>lager(0,s=>s.get(k)),spara=(k,v)=>lager(1,s=>s.put(v,k));
+/* Glömmer bilder och videor som inte finns i mapparna, och allt utom de senast sedda videorna. */
+async function stada(){const kvar=new Set(Object.values(F).map(f=>f.md5)),n=(await lager(0,s=>s.getAllKeys()))||[],anv=(await las('anv'))||{};
+ const v=n.filter(k=>k.startsWith('v:')).sort((a,b)=>(anv[b]||0)-(anv[a]||0)),bort=n.filter(k=>/^[bv]:/.test(k)&&!kvar.has(k.slice(2))||v.indexOf(k)>=LAGRA);
+ if(bort.length)await lager(1,s=>{bort.forEach(k=>s.delete(k))})}
+async function anvand(k){await lager(1,s=>{const q=s.get('anv');q.onsuccess=()=>s.put({...q.result,[k]:Date.now()},'anv')})}
 const T={u:'Utkast',o:'Organiskt',b:'Betalt'},N={...T,p:'Publicerat',m:'I Meta'};
 let F={},D={},S={L:{u:[],o:[],b:[],p:[],m:[]},note:{},ny:{},t:'u',i:{u:0,o:0,b:0,p:0,m:0}},P={},laddat=false;
 let old=null,timer,busy=false,utkast='',ko=Promise.resolve(),vantar=0,senast=0;
@@ -156,18 +165,21 @@ function draw(){
 }
 /* ---------- Bilder och video ---------- */
 const bh=new Set();
-async function hamtaBilder(){const i=S.i[S.t],l=list().filter(id=>F[id]&&!P[id]&&!bh.has(id)).sort((a,b)=>Math.abs(list().indexOf(a)-i)-Math.abs(list().indexOf(b)-i));
+async function hamtaBilder(){if(!laddat)return;const i=S.i[S.t],l=list().filter(id=>F[id]&&!P[id]&&!bh.has(id)).sort((a,b)=>Math.abs(list().indexOf(a)-i)-Math.abs(list().indexOf(b)-i));
  for(let n=0;n<l.length;n+=6){const d=l.slice(n,n+6);d.forEach(x=>bh.add(x));
-  kor('bilder',d).then(r=>{for(const id in r){P[id]=r[id];const v=rail.querySelector(`[data-id="${id}"] video`);if(v)v.poster=r[id];const im=$(`#ark [data-b="${id}"]`);if(im)im.src=r[id]}},()=>d.forEach(x=>bh.delete(x)))}}
+  kor('bilder',d).then(r=>{for(const id in r){P[id]=r[id];if(F[id]?.md5)spara('b:'+F[id].md5,r[id]);const v=rail.querySelector(`[data-id="${id}"] video`);if(v)v.poster=r[id];const im=$(`#ark [data-b="${id}"]`);if(im)im.src=r[id]}},()=>d.forEach(x=>bh.delete(x)))}}
 const B={},BIT=3*1024*1024;
 function hamta(id){
  if(B[id])return B[id].p;const f=F[id],k=f.fv||f,o=B[id]={klart:0,stl:k.stl,anv:Date.now()};
- o.p=(async()=>{const n=Math.ceil(k.stl/BIT),del=Array(n);let nasta=0;
+ const mk=f.fv&&f.md5?'v:'+f.md5:null;
+ o.p=(async()=>{const n=Math.ceil(k.stl/BIT);let del=Array(n),nasta=0;
+  const sparad=mk&&await las(mk);if(sparad?.byteLength===k.stl){del=[sparad];nasta=n;o.klart=k.stl}else await forst;
   await Promise.all(Array.from({length:Math.min(4,n)},async()=>{while(nasta<n&&!o.stopp){const i=nasta++,a=i*BIT,z=Math.min(k.stl,a+BIT)-1;let s;
    for(let f=0;;f++)try{s=await kor('bit',k.id,a,z);break}catch(e){if(f>1)throw e;await new Promise(r=>setTimeout(r,600))}
    const t=atob(s),u=new Uint8Array(t.length);for(let j=0;j<t.length;j++)u[j]=t.charCodeAt(j);del[i]=u;o.klart+=u.length;visaPc(id)}}));
   if(o.stopp)throw new Error('avbruten');
   o.url=URL.createObjectURL(new Blob(del,{type:k.typ==='video/quicktime'?'video/mp4':k.typ}));rensa(id);
+  if(mk){if(nasta!==n||del[0]!==sparad)new Blob(del).arrayBuffer().then(x=>spara(mk,x)).catch(()=>{});anvand(mk)}
   const v=rail.querySelector(`[data-id="${id}"] video`);if(v&&!v.src)v.src=o.url;return o.url})();
  o.p.catch(()=>{if(B[id]===o)delete B[id]});return o.p}
 function rensa(ny){const l=Object.keys(B).filter(x=>B[x].url&&x!==ny&&x!==cur()).sort((a,b)=>B[a].anv-B[b].anv);while(l.length>4){const x=l.shift(),v=rail.querySelector(`[data-id="${x}"] video`);if(v){v.removeAttribute('src');v.load()}URL.revokeObjectURL(B[x].url);delete B[x]}}
@@ -195,9 +207,9 @@ new ResizeObserver(()=>go(false)).observe(rail);
 function toast(txt,undo=true){$('#toast span').textContent=txt;$('#undo').hidden=!undo;$('#toast').hidden=false;clearTimeout(timer);timer=setTimeout(()=>{$('#toast').hidden=true;if(undo)old=null},undo?8000:4000)}
 /* Allt visas direkt; Drive ändras i kö. Går något fel hämtas läget på nytt. */
 function ikon(fn){vantar++;const p=ko.then(fn);ko=p.catch(()=>{}).then(()=>{vantar--});return p.catch(async e=>{old=null;await hamtaLista();toast(e.message,false);throw e})}
-function change(lokalt,server,txt,ut=true){if(busy)return;busy=true;stop();const fore=JSON.stringify(S),steg=[];old={fore,steg};if(ut)slide()?.classList.add('bort');
+function change(lokalt,server,txt,ut=true){if(busy)return;busy=true;version++;sist=null;stop();const fore=JSON.stringify(S),steg=[];old={fore,steg};if(ut)slide()?.classList.add('bort');
  setTimeout(()=>{lokalt();busy=false;draw();toast(txt);ikon(()=>server(steg)).catch(()=>{})},ut?190:0)}
-$('#undo').onclick=()=>{$('#toast').hidden=true;if(!old||busy)return;const o=old;old=null;stop();S=JSON.parse(o.fore);draw();
+$('#undo').onclick=()=>{$('#toast').hidden=true;if(!old||busy)return;const o=old;old=null;version++;sist=null;stop();S=JSON.parse(o.fore);draw();
  ikon(async()=>{for(const f of o.steg.reverse())await f()}).then(()=>hamtaLista(),()=>{})};
 const drop=(k,id)=>S.L[k]=S.L[k].filter(x=>x!==id);
 async function gFlytta(st,id,a,b){await kor('flytta',id,a,b);st.push(()=>kor('flytta',id,b,a))}
@@ -249,8 +261,18 @@ function act(a){const id=cur();if(!a||busy||!id)return;const not=S.note[id];
   if(s)$('.tid').onclick=()=>{x.value+=(x.value&&!/\s$/.test(x.value)?' ':'')+'Vid '+mm(s)+': ';ok();x.focus()};
   $('#ja').onclick=()=>{const t=x.value.trim();shut();change(()=>S.note[id]={oid:not?.oid,text:t},async st=>{const r=await kor('onska',{typ:'andring',id,fil:F[id].fil,text:t});if(S.note[id])S.note[id].oid=r.oid;st.push(()=>not?kor('onska',{typ:'andring',id,fil:F[id].fil,text:not.text}):kor('avbrytOnskan',r.oid))},'Ändringen är skickad',false)}}}
 /* ---------- Hämta läget ---------- */
-async function hamtaLista(){let r;try{r=await kor('lista')}catch(e){if(!laddat){$('#tom').innerHTML=`<b>Det gick inte att hämta videorna</b><p>${esc(e.message)}</p><button class="k gr" id="igen" style="padding:0 24px">Försök igen</button>`;$('#igen').onclick=()=>{$('#tom').innerHTML='<b>Hämtar videor…</b>';hamtaLista()}}else toast('Ingen kontakt just nu',false);return}
- if(vantar>1||busy)return;senast=Date.now();
+let version=0,sist=null,forst,sparat;
+const upptagen=()=>vantar>0||busy||!!old||!!document.querySelector('dialog[open]')||(vnu()&&!vnu().paused);
+/* Kom svaret mitt i något (du ändrade, skrev eller tittade) hämtas läget igen när det är lugnt. */
+function senare(){clearTimeout(senare.t);senare.t=setTimeout(()=>upptagen()?senare():hamtaLista(),1000)}
+async function hamtaLista(){const ver=version;let r;try{r=await kor('lista')}catch(e){await sparat;if(!laddat){$('#tom').innerHTML=`<b>Det gick inte att hämta videorna</b><p>${esc(e.message)}</p><button class="k gr" id="igen" style="padding:0 24px">Försök igen</button>`;$('#igen').onclick=()=>{$('#tom').innerHTML='<b>Hämtar videor…</b>';hamtaLista()}}else toast(e.message,false);return}
+ if(laddat&&(ver!==version||vantar>1||busy||document.querySelector('dialog[open]')||(vnu()&&!vnu().paused))){senare();return}
+ senast=Date.now();const t=JSON.stringify(r);if(t===sist){meta();return}visa(r);sist=t;
+ spara('lista',{k:K,r});stada()}
+async function visaSparat(){const m=await las('lista');if(!m||m.k!==K||laddat)return;
+ const f=Object.values(m.r.mappar).flat().filter(x=>x.md5),b=[];await lager(0,s=>{f.forEach((x,i)=>{const q=s.get('b:'+x.md5);q.onsuccess=()=>b[i]=q.result})});
+ if(laddat)return;f.forEach((x,i)=>{if(b[i])P[x.id]=b[i]});visa(m.r);sist=JSON.stringify(m.r)}
+function visa(r){
  const nu={};for(const k in S.L)nu[k]=S.L[k][S.i[k]];
  D=r.data||{};F={};S.ny={};S.note={};
  for(const k in r.mappar){r.mappar[k].forEach(f=>F[f.id]=f);S.L[k]=r.mappar[k].map(f=>f.id)}
@@ -259,9 +281,9 @@ async function hamtaLista(){let r;try{r=await kor('lista')}catch(e){if(!laddat){
  S.L.m.sort((a,b)=>(+info(b).meta?.kop||0)-(+info(a).meta?.kop||0)||(info(b).meta?1:0)-(info(a).meta?1:0));
  for(const o of r.onskemal){if(o.typ==='ny'){S.ny[o.oid]=o;S.L.u.push(o.oid)}else if(F[o.id])S.note[o.id]=o}
  for(const k in S.L){const i=S.L[k].indexOf(nu[k]);if(i>=0)S.i[k]=i}
- laddat=true;const v=vnu();if(v&&!v.paused&&slide().dataset.id===cur()){meta();return}draw()}
+ laddat=true;draw()}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else if(laddat&&!vantar&&!busy&&!old&&!document.querySelector('dialog[open]')&&Date.now()-senast>60000)hamtaLista()});
-function borja(){const h=`#a=${A}&k=${K}`;minne(h);if(location.hash!==h)history.replaceState(null,'',h);draw();hamtaLista()}
+function borja(){const h=`#a=${A}&k=${K}`;minne(h);if(location.hash!==h)history.replaceState(null,'',h);draw();sparat=visaSparat();forst=hamtaLista()}
 if(lasLank(location.hash)||lasLank(minne()))borja();
 else{$('#rail').hidden=$('#bar').hidden=$('#spol').hidden=$('#ny').hidden=true;$('#tom').hidden=false;
  $('#tom').innerHTML='<b>Klistra in er länk</b><p>Den behövs bara första gången.</p><textarea id="lank" aria-label="Länk" style="height:90px"></textarea><button class="k m" id="oppna" style="width:100%">Öppna</button>';
