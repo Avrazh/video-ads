@@ -201,7 +201,7 @@ function onska(k, o) {
     DriveApp.getFolderById(appMapp()).createFile(Utilities.newBlob(Utilities.base64Decode(b), 'audio/' + t[1], ljud));
   } else if (/^ljud-[a-f0-9-]{36}\.\w+$/.test(o.ljudFil || '')) ljud = o.ljudFil;
   if (!text && !ljud) throw new Error('Skriv eller prata in vad du önskar');
-  return las(function () {
+  var sparat = las(function () {
     var l = lasJson('onskemal.json', []), r = null;
     l.forEach(function (x) { if (x.status !== 'klar' && (x.oid === o.oid || (o.typ === 'andring' && x.typ === 'andring' && x.id === o.id))) r = x; });
     if (!r) {
@@ -214,6 +214,34 @@ function onska(k, o) {
     if (ljud) r.ljud = ljud; else delete r.ljud;
     sparJson('onskemal.json', l);
     return r;
+  });
+  if (sparat.status === 'väntar' && !sparat.vackt && vack(sparat.oid)) {
+    sparat.vackt = true;
+    try { andraOnskan(sparat.oid, function (x) { x.vackt = true; }); } catch (e) {}
+  }
+  return sparat;
+}
+// Väcker Claude direkt. Kräver skriptegenskapen VACK_TOKEN. Utan den, eller efter DYGN väckningar, byggs önskemålet kl 08.00.
+var UPPGIFT = 'https://api.anthropic.com/v1/claude_code/routines/trig_012y5c3xHS4RDFNx3AxmmaNS/fire', DYGN = 8;
+function vack(oid) {
+  try {
+    var p = egenskaper(), t = String(p.getProperty('VACK_TOKEN') || '').trim(), dag = new Date().toISOString().slice(0, 10), a = String(p.getProperty('VACK_DAG') || '').split(':'), n = a[0] === dag ? +a[1] : 0;
+    if (!t || n >= DYGN) return false;
+    var r = UrlFetchApp.fetchAll([{url: UPPGIFT, method: 'post', contentType: 'application/json', muteHttpExceptions: true,
+      headers: {Authorization: 'Bearer ' + t, 'anthropic-version': '2023-06-01', 'anthropic-beta': 'experimental-cc-routine-2026-04-01'},
+      payload: JSON.stringify({text: 'APP-ÖNSKEMÅL ' + oid})}])[0];
+    if (r.getResponseCode() !== 200) { Logger.log('Claude svarade ' + r.getResponseCode()); return false; }
+    p.setProperty('VACK_DAG', dag + ':' + (n + 1));
+    return true;
+  } catch (e) { return false; }
+}
+function andraOnskan(oid, fn) {
+  return las(function () {
+    var l = lasJson('onskemal.json', []), t = l.filter(function (x) { return x.oid === oid; });
+    if (!t.length) throw new Error('önskemålet finns inte');
+    t.forEach(fn);
+    sparJson('onskemal.json', l);
+    return {};
   });
 }
 function avbrytOnskan(k, oid) {
@@ -245,13 +273,7 @@ function doPost(e) {
       ut = {};
     } else if (d.action === 'onskemal-status') {
       if (['väntar', 'byggs', 'klar'].indexOf(d.status) < 0) throw new Error('ogiltig status');
-      ut = las(function () {
-        var l = lasJson('onskemal.json', []), t = 0;
-        l.forEach(function (x) { if (x.oid === d.oid) { x.status = d.status; t++; } });
-        if (!t) throw new Error('önskemålet finns inte');
-        sparJson('onskemal.json', l);
-        return {};
-      });
+      ut = andraOnskan(d.oid, function (x) { x.status = d.status; x.statusTid = new Date().toISOString(); });
     } else throw new Error('okänd action');
     return json({ok: true, svar: ut});
   } catch (err) { return json({ok: false, fel: String(err && err.message || err)}); }
