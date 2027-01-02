@@ -83,9 +83,13 @@ textarea{width:100%;height:110px;font:inherit;padding:12px;border:1.5px solid #8
 .vant{background:none!important;padding:0!important;border:5px solid #fff5;border-top-color:#fff!important;animation:sn 1s linear infinite;width:56px;height:56px;border-radius:50%}
 .pc{position:absolute;top:calc(50% + 40px);left:0;right:0;text-align:center;color:#fff;font-weight:700;text-shadow:0 1px 4px #000}
 .s{background-size:cover;background-position:center}.s video[poster=""]{opacity:0}
+#upp{display:flex;align-items:center;gap:12px;margin:8px 20px 0;padding:0 6px 0 14px;border-radius:12px;font-size:15px;font-weight:600;background:linear-gradient(90deg,#d5e8d3 var(--p,0%),#f1f2f0 var(--p,0%))}
+#upp span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#upp button{height:44px;padding:0 10px;text-decoration:underline;text-underline-offset:3px}
+#namn{width:100%;height:52px;font:inherit;padding:0 12px;border:1.5px solid #8b908b;border-radius:12px;background:#fff;color:inherit}
 </style></head><body>
 <div id="app">
 <div id="topp"><nav role="tablist" id="nav"></nav><button id="ny" aria-label="Ny video"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+<div id="upp" role="status" hidden><span></span><button></button></div><input type="file" id="fil" accept="video/*" multiple hidden>
 <div id="seg" hidden></div>
 <main><div id="rail" tabindex="-1"></div><div id="tom" hidden></div>
 <button class="ar" id="prev" aria-label="Förra videon"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
@@ -104,7 +108,7 @@ function lasLank(t){const a=t.match(/(?:#a=|[&]a=|\/s\/)([\w-]{30,})/),k=t.match
 function minne(v){try{if(v===undefined)return localStorage.getItem('reset-lank')||'';localStorage.setItem('reset-lank',v)}catch(e){return ''}}
 const $=q=>document.querySelector(q);
 /* Utan inloggning (credentials: omit), så det spelar ingen roll vilka Google-konton webbläsaren har. */
-async function kor(fn,...args){let r;const a=new AbortController(),t=setTimeout(()=>a.abort(),60000);
+async function kor(fn,...args){let r;const a=new AbortController(),t=setTimeout(()=>a.abort(),fn==='laddaBit'?180000:60000);
  try{r=await(await fetch(`https://script.google.com/macros/s/${A}/exec`,{method:'POST',credentials:'omit',signal:a.signal,body:JSON.stringify({k:K,action:'kor',fn,args})})).json()}catch(e){throw new Error('Ingen kontakt. Försök igen.')}finally{clearTimeout(t)}
  if(!r.ok)throw new Error(r.fel||'Något gick fel');return r.svar}
 /* Minne i telefonen: listan, bilderna och de senast sedda förhandsversionerna, så att appen öppnas direkt. Fungerar det inte hämtas allt som vanligt. */
@@ -204,7 +208,7 @@ rail.addEventListener('scroll',()=>{clearTimeout(mt);mt=setTimeout(()=>mal=null,
 rail.addEventListener('pointerdown',()=>mal=null);
 new ResizeObserver(()=>go(false)).observe(rail);
 /* ---------- Ändra ---------- */
-function toast(txt,undo=true){$('#toast span').textContent=txt;$('#undo').hidden=!undo;$('#toast').hidden=false;clearTimeout(timer);timer=setTimeout(()=>{$('#toast').hidden=true;if(undo)old=null},undo?8000:4000)}
+function toast(txt,undo=true){if(!undo)old=null;$('#toast span').textContent=txt;$('#undo').hidden=!undo;$('#toast').hidden=false;clearTimeout(timer);timer=setTimeout(()=>{$('#toast').hidden=true;if(undo)old=null},undo?8000:4000)}
 /* Allt visas direkt; Drive ändras i kö. Går något fel hämtas läget på nytt. */
 function ikon(fn){vantar++;const p=ko.then(fn);ko=p.catch(()=>{}).then(()=>{vantar--});return p.catch(async e=>{old=null;await hamtaLista();toast(e.message,false);throw e})}
 function change(lokalt,server,txt,ut=true){if(busy)return;busy=true;version++;sist=null;stop();const fore=JSON.stringify(S),steg=[];old={fore,steg};if(ut)slide()?.classList.add('bort');
@@ -238,7 +242,41 @@ function onska(id){stop();
  $('#ja').onclick=()=>{const w=x.value.trim();shut();
   if(id){const f=S.ny[id].text;change(()=>S.ny[id].text=w,async st=>{await kor('onska',{oid:id,typ:'ny',text:w});st.push(()=>kor('onska',{oid:id,typ:'ny',text:f}))},'Önskemålet är ändrat',false);return}
   utkast='';const k='ny'+Date.now();change(()=>{S.ny[k]={text:w,status:'väntar'};S.t='u';S.L.u.push(k);S.i.u=S.L.u.length-1},async st=>{const r=await kor('onska',{typ:'ny',text:w});st.push(()=>kor('avbrytOnskan',r.oid));S.ny[r.oid]=S.ny[k]||{text:w,status:'väntar'};delete S.ny[k];byt(k,r.oid)},'Skickat till Claude',false)}}
-$('#ny').onclick=()=>{if(!busy&&laddat)onska()};
+$('#ny').onclick=()=>{if(busy||!laddat)return;if(!kanLadda)return onska();stop();
+ sheet('<button class="v" id="v1"><b>Ladda upp en video</b>Från telefonen eller datorn, hamnar i Utkast</button><button class="v" id="v2"><b>Låt Claude göra en video</b>Berätta vad du vill ha</button>');
+ $('#v1').onclick=()=>{$('#fil').click();shut()};$('#v2').onclick=()=>{shut();onska()}};
+/* ---------- Ladda upp till Utkast ---------- */
+let kanLadda=false,laser=null;const UPP=[];
+const TYP={mp4:'video/mp4',m4v:'video/mp4',mov:'video/quicktime',webm:'video/webm'};
+$('#fil').onchange=e=>{const l=[...e.target.files].map(f=>{const a=(f.name.match(/\.(\w+)$/)||[])[1]?.toLowerCase();return {f,typ:f.type||TYP[a]||'',slut:a||(f.type==='video/quicktime'?'mov':'mp4'),namn:f.name}});e.target.value='';
+ if(!l.length)return;if(l.some(x=>!x.typ.startsWith('video/')))return toast('Bara videor kan laddas upp',false);
+ if(l.some(x=>x.f.size>500*1048576))return toast('Videon är för stor (högst 500 MB)',false);
+ if(l.length>1)return ladda(l);
+ const x=l[0],n=x.namn.replace(/\.\w+$/,''),dalig=/^(img|vid|mov|dsc|pxl|copy|trim|video|screen|\d|[a-f0-9-]{16,})[-_ \d.a-f]*/i.test(n)&&/\d{3}/.test(n);
+ sheet(`<h2>Vad heter videon?</h2><input id="namn" maxlength="80" aria-label="Videons namn" placeholder="T.ex. Kavajen på julfesten" autocomplete="off"><button class="k m" id="ja">Ladda upp</button>`,1);
+ $('#namn').value=dalig?'':n;$('#namn').focus();$('#ja').onclick=()=>{const t=$('#namn').value.trim();if(t)x.namn=t+'.'+x.slut;shut();ladda([x])};$('#namn').onkeydown=e=>{if(e.key==='Enter')$('#ja').click()}};
+function ladda(l){UPP.push(...l);if(UPP.length===l.length)korUpp()}
+function visaUpp(o,nr){$('#upp').hidden=false;const pc=Math.round((o.pos||0)/o.f.size*100);$('#upp').style.setProperty('--p',pc+'%');
+ $('#upp span').textContent=o.fel?'Uppladdningen stannade':`Laddar upp${UPP.length>1?` ${nr+1} av ${UPP.length}`:''} · ${pc} %`;
+ $('#upp button').textContent=o.fel?'Fortsätt':'Avbryt';$('#upp button').onclick=()=>{if(o.fel){o.fel=false;o.igen()}else{o.stopp=true;$('#upp button').textContent='Avbryter…'}}}
+const b64=b=>new Promise((ok,nej)=>{const r=new FileReader();r.onload=()=>ok(r.result.slice(r.result.indexOf(',')+1));r.onerror=()=>nej(new Error('Filen gick inte att läsa'));r.readAsDataURL(b)});
+async function vaken(){try{laser=await navigator.wakeLock?.request('screen')}catch(e){}}
+async function korUpp(){vaken();let sist=null,klara=0;
+ for(let i=0;i<UPP.length;i++){const o=UPP[i];o.pos=0;visaUpp(o,i);
+  try{const id=await sandUpp(o,i);if(id){klara++;sist=id;B[id]={url:URL.createObjectURL(new Blob([o.f],{type:o.typ==='video/quicktime'?'video/mp4':o.typ})),klart:o.f.size,stl:o.f.size,anv:Date.now()};B[id].p=Promise.resolve(B[id].url)}}
+  catch(e){toast(e.message,false)}}
+ UPP.length=0;$('#upp').hidden=true;laser?.release?.().catch(()=>{});laser=null;if(!klara)return;
+ while(upptagen())await new Promise(r=>setTimeout(r,500));
+ await hamtaLista();const n=S.L.u.indexOf(sist);if(n>=0&&!upptagen()){S.t='u';S.i.u=n;draw();toast(klara>1?klara+' videor ligger i Utkast':'Videon ligger i Utkast',false)}}
+/* Bryts nätet frågar vi Drive hur långt vi kom och fortsätter därifrån. */
+async function sandUpp(o,nr){let uid,fel=0,fraga=false;const BITU=(o.f.size>40*1048576?8:4)*1048576;
+ for(;;){if(o.stopp){if(uid)kor('laddaAvbryt',uid).catch(()=>{});return null}
+  try{if(!uid)uid=(await kor('laddaStart',{namn:o.namn,stl:o.f.size,typ:o.typ})).uid;
+   const r=fraga?await kor('laddaBit',uid,0,''):await kor('laddaBit',uid,o.pos,await b64(o.f.slice(o.pos,o.pos+BITU)));
+   fraga=false;fel=0;if(r.id)return r.id;o.pos=r.klart;if(!o.stopp)visaUpp(o,nr)}
+  catch(e){if(/för stor|Bara videor|är tom|Börja om|gick inte att läsa|stämmer inte/.test(e.message))throw e;
+   fraga=!!uid;if(++fel>4){o.fel=true;visaUpp(o,nr);await new Promise(r=>o.igen=r);fel=0;visaUpp(o,nr)}else await new Promise(r=>setTimeout(r,1000*fel))}}}
+addEventListener('beforeunload',e=>{if(UPP.length)e.preventDefault()});
 $('#ark').onclick=e=>{if(e.target===$('#ark'))shut()};
 $('#pos').onclick=()=>{stop();sheet(`<h2>${N[S.t]}</h2>`+list().map((id,i)=>`<button class="li" data-i="${i}" aria-current="${i===S.i[S.t]}">${S.ny[id]?'<span class="tom"></span>':`<img ${P[id]?`src="${P[id]}"`:''} data-b="${id}" alt="">`}<span><b>${S.ny[id]?'Ny video':esc(titel(id))}</b><small>${S.ny[id]?esc(S.ny[id].text.slice(0,60)):[prod(id),mm(F[id]?.sek||0),S.note[id]&&'Ändring begärd'].filter(Boolean).join(' · ')}</small></span></button>`).join(''));
  $('#ark').querySelectorAll('.li').forEach(b=>b.onclick=()=>{S.i[S.t]=+b.dataset.i;shut();meta();go(false)})};
@@ -272,7 +310,7 @@ async function hamtaLista(){const ver=version;let r;try{r=await kor('lista')}cat
 async function visaSparat(){const m=await las('lista');if(!m||m.k!==K||laddat)return;
  const f=Object.values(m.r.mappar).flat().filter(x=>x.md5),b=[];await lager(0,s=>{f.forEach((x,i)=>{const q=s.get('b:'+x.md5);q.onsuccess=()=>b[i]=q.result})});
  if(laddat)return;f.forEach((x,i)=>{if(b[i])P[x.id]=b[i]});visa(m.r);sist=JSON.stringify(m.r)}
-function visa(r){
+function visa(r){kanLadda=!!r.ladda;
  const nu={};for(const k in S.L)nu[k]=S.L[k][S.i[k]];
  D=r.data||{};F={};S.ny={};S.note={};
  for(const k in r.mappar){r.mappar[k].forEach(f=>F[f.id]=f);S.L[k]=r.mappar[k].map(f=>f.id)}
@@ -282,7 +320,7 @@ function visa(r){
  for(const o of r.onskemal){if(o.typ==='ny'){S.ny[o.oid]=o;S.L.u.push(o.oid)}else if(F[o.id])S.note[o.id]=o}
  for(const k in S.L){const i=S.L[k].indexOf(nu[k]);if(i>=0)S.i[k]=i}
  laddat=true;draw()}
-document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else if(laddat&&!vantar&&!busy&&!old&&!document.querySelector('dialog[open]')&&Date.now()-senast>60000)hamtaLista()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&UPP.length)vaken();if(document.hidden)stop();else if(laddat&&!vantar&&!busy&&!old&&!document.querySelector('dialog[open]')&&Date.now()-senast>60000)hamtaLista()});
 function borja(){const h=`#a=${A}&k=${K}`;minne(h);if(location.hash!==h)history.replaceState(null,'',h);draw();sparat=visaSparat();forst=hamtaLista()}
 if(lasLank(location.hash)||lasLank(minne()))borja();
 else{$('#rail').hidden=$('#bar').hidden=$('#spol').hidden=$('#ny').hidden=true;$('#tom').hidden=false;
